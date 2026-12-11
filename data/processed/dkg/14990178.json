@@ -1,0 +1,137 @@
+{
+ "problem": "To provide improved traction and impact absorption in footwear by utilizing an auxetic structure that expands and contracts in response to tension and compression.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "auxetic structure",
+   "type": "component",
+   "essential": true,
+   "genus": "structure"
+  },
+  {
+   "id": "E2",
+   "name": "sole",
+   "type": "component",
+   "essential": true,
+   "genus": "structure"
+  },
+  {
+   "id": "E3",
+   "name": "tristar-shaped void",
+   "type": "component",
+   "essential": true,
+   "genus": "pattern"
+  },
+  {
+   "id": "E4",
+   "name": "radial segment",
+   "type": "component",
+   "essential": true,
+   "genus": "segment"
+  },
+  {
+   "id": "E5",
+   "name": "ground contacting surface",
+   "type": "component",
+   "essential": true,
+   "genus": "surface"
+  },
+  {
+   "id": "E6",
+   "name": "compressive force",
+   "type": "parameter",
+   "essential": true,
+   "genus": "force"
+  },
+  {
+   "id": "E7",
+   "name": "debris",
+   "type": "material",
+   "essential": false,
+   "genus": "material"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "includes",
+   "subject": null,
+   "object": "E2",
+   "description": "The sole includes an auxetic structure.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "integrally forms",
+   "subject": "E2",
+   "object": "E1",
+   "description": "The auxetic structure is integrally formed into the base surface of the sole.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "increases",
+   "subject": "E1",
+   "object": "E5",
+   "description": "The auxetic structure increases the surface area of the base surface when under compressive force.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "absorbs",
+   "subject": "E1",
+   "object": "E6",
+   "description": "The auxetic structure absorbs some of the impact with the playing surface.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "increases",
+   "subject": "E1",
+   "object": "E5",
+   "description": "The auxetic structure increases its length and width when under tension.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E3"
+  },
+  {
+   "source": "E3",
+   "relation": "includes",
+   "target": "E4"
+  },
+  {
+   "source": "E1",
+   "relation": "increases",
+   "target": "E5"
+  },
+  {
+   "source": "E1",
+   "relation": "absorbs",
+   "target": "E6"
+  },
+  {
+   "source": "E1",
+   "relation": "increases",
+   "target": "E5"
+  }
+ ],
+ "inventive_features": [
+  "Auxetic structure with tristar-shaped pattern",
+  "Radial segments of equal length",
+  "Radial segments substantially aligned",
+  "Surface area increase of at least five percent"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3344,
+  "completion_tokens": 707,
+  "total_tokens": 4051,
+  "cached_calls": 0,
+  "seconds": 16.61
+ }
+}

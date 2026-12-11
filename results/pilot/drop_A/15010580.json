@@ -1,0 +1,571 @@
+{
+ "patent_id": "15010580",
+ "condition": "drop_A",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the drill across the work surface.",
+  "U": 0.7431551467132675,
+  "U_all": 0.765129288927723,
+  "scores": {
+   "B": 0.64101,
+   "N": 0.7695,
+   "F": 0.98373,
+   "D": 0.605,
+   "A": 0.125,
+   "K": 0.28347
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+ "final_U": 0.8220309362104572,
+ "final_U_all": 0.8100257801753811,
+ "iterations": 12,
+ "converged_at": null,
+ "usage": {
+  "calls": 14,
+  "prompt_tokens": 18244,
+  "completion_tokens": 2074,
+  "total_tokens": 20318,
+  "cached_calls": 4,
+  "seconds": 177.88
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "D",
+   "priorities": {
+    "B": 0.359,
+    "N": 0.2305,
+    "F": 0.0163,
+    "D": 0.395,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing coil springs to the top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool by a user; positioning the body in a second position relative to the base plate; and sliding the base plate and the drill across the work surface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74194,
+    "B": 0.63413,
+    "N": 0.77003,
+    "F": 0.984,
+    "D": 0.605,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the drill across the work surface.",
+   "U": 0.7431551467132675,
+   "U_all": 0.765129288927723,
+   "scores": {
+    "B": 0.64101,
+    "N": 0.7695,
+    "F": 0.98373,
+    "D": 0.605,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1400,
+    "completion_tokens": 142,
+    "total_tokens": 1542,
+    "cached_calls": 1,
+    "seconds": 18.72
+   }
+  },
+  {
+   "iter": 2,
+   "target": "B",
+   "priorities": {
+    "B": 0.359,
+    "N": 0.2305,
+    "F": 0.0163,
+    "D": 0.1975,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; compressing the springs in response to a downward directed load exerted on the tool; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.80377,
+    "B": 0.67137,
+    "N": 0.76057,
+    "F": 0.9819,
+    "D": 0.605,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; compressing the springs in response to a downward directed load exerted on the tool; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.8037674135984123,
+   "U_all": 0.7948061779986769,
+   "scores": {
+    "B": 0.67137,
+    "N": 0.76057,
+    "F": 0.9819,
+    "D": 0.605,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2898,
+    "completion_tokens": 267,
+    "total_tokens": 3165,
+    "cached_calls": 2,
+    "seconds": 30.64
+   }
+  },
+  {
+   "iter": 3,
+   "target": "B",
+   "priorities": {
+    "B": 0.3286,
+    "N": 0.2394,
+    "F": 0.0181,
+    "D": 0.1975,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to the top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to the top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; compressing the springs in response to a downward directed load exerted on the tool; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80283,
+    "B": 0.66931,
+    "N": 0.75793,
+    "F": 0.9819,
+    "D": 0.605,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; compressing the springs in response to a downward directed load exerted on the tool; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.8037674135984123,
+   "U_all": 0.7948061779986769,
+   "scores": {
+    "B": 0.67137,
+    "N": 0.76057,
+    "F": 0.9819,
+    "D": 0.605,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4382,
+    "completion_tokens": 393,
+    "total_tokens": 4775,
+    "cached_calls": 3,
+    "seconds": 43.24
+   }
+  },
+  {
+   "iter": 4,
+   "target": "N",
+   "priorities": {
+    "B": 0.1643,
+    "N": 0.2394,
+    "F": 0.0181,
+    "D": 0.1975,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface to selectively position the cutting tool over a drill bushing, thereby reducing the need for the operator to lift the cutting tool between each hole drilled.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73678,
+    "B": 0.57589,
+    "N": 0.81214,
+    "F": 0.97432,
+    "D": 0.605,
+    "A": 0.0,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; compressing the springs in response to a downward directed load exerted on the tool; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.8037674135984123,
+   "U_all": 0.7948061779986769,
+   "scores": {
+    "B": 0.67137,
+    "N": 0.76057,
+    "F": 0.9819,
+    "D": 0.605,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5794,
+    "completion_tokens": 561,
+    "total_tokens": 6355,
+    "cached_calls": 3,
+    "seconds": 55.66
+   }
+  },
+  {
+   "iter": 5,
+   "target": "D",
+   "priorities": {
+    "B": 0.1643,
+    "N": 0.1197,
+    "F": 0.0181,
+    "D": 0.1975,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.82203,
+    "B": 0.67746,
+    "N": 0.77109,
+    "F": 0.98161,
+    "D": 0.68,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.8220309362104572,
+   "U_all": 0.8100257801753811,
+   "scores": {
+    "B": 0.67746,
+    "N": 0.77109,
+    "F": 0.98161,
+    "D": 0.68,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7779,
+    "completion_tokens": 896,
+    "total_tokens": 8675,
+    "cached_calls": 3,
+    "seconds": 86.67
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'plate'",
+     "missing article before 'springs'",
+     "missing article before 'body'",
+     "missing article before 'rods'",
+     "redundant 'the' before 'plate'",
+     "redundant 'the' before 'tool'",
+     "redundant 'the' before 'plate'",
+     "redundant 'the' before 'tool'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "D",
+   "priorities": {
+    "B": 0.1613,
+    "N": 0.1145,
+    "F": 0.0184,
+    "D": 0.32,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; applying a downward force to the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81136,
+    "B": 0.64553,
+    "N": 0.74781,
+    "F": 0.98345,
+    "D": 0.68,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.8220309362104572,
+   "U_all": 0.8100257801753811,
+   "scores": {
+    "B": 0.67746,
+    "N": 0.77109,
+    "F": 0.98161,
+    "D": 0.68,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9143,
+    "completion_tokens": 1031,
+    "total_tokens": 10174,
+    "cached_calls": 3,
+    "seconds": 96.14
+   }
+  },
+  {
+   "iter": 7,
+   "target": "B",
+   "priorities": {
+    "B": 0.1613,
+    "N": 0.1145,
+    "F": 0.0184,
+    "D": 0.16,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82203,
+    "B": 0.67746,
+    "N": 0.77109,
+    "F": 0.98161,
+    "D": 0.68,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.8220309362104572,
+   "U_all": 0.8100257801753811,
+   "scores": {
+    "B": 0.67746,
+    "N": 0.77109,
+    "F": 0.98161,
+    "D": 0.68,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10622,
+    "completion_tokens": 1151,
+    "total_tokens": 11773,
+    "cached_calls": 3,
+    "seconds": 105.16
+   }
+  },
+  {
+   "iter": 8,
+   "target": "D",
+   "priorities": {
+    "B": 0.0806,
+    "N": 0.1145,
+    "F": 0.0184,
+    "D": 0.16,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs by applying a downward force to the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79686,
+    "B": 0.64553,
+    "N": 0.75034,
+    "F": 0.98345,
+    "D": 0.605,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.8220309362104572,
+   "U_all": 0.8100257801753811,
+   "scores": {
+    "B": 0.67746,
+    "N": 0.77109,
+    "F": 0.98161,
+    "D": 0.68,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 11986,
+    "completion_tokens": 1287,
+    "total_tokens": 13273,
+    "cached_calls": 3,
+    "seconds": 115.51
+   }
+  },
+  {
+   "iter": 9,
+   "target": "N",
+   "priorities": {
+    "B": 0.0806,
+    "N": 0.1145,
+    "F": 0.0184,
+    "D": 0.08,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing a plurality of coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; applying a downward force to the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface to selectively position the cutting tool over a drill bushing, thereby reducing the need for the operator to lift the cutting tool between each hole drilled.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75285,
+    "B": 0.57589,
+    "N": 0.81752,
+    "F": 0.97432,
+    "D": 0.68,
+    "A": 0.0,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.8220309362104572,
+   "U_all": 0.8100257801753811,
+   "scores": {
+    "B": 0.67746,
+    "N": 0.77109,
+    "F": 0.98161,
+    "D": 0.68,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13393,
+    "completion_tokens": 1453,
+    "total_tokens": 14846,
+    "cached_calls": 3,
+    "seconds": 129.56
+   }
+  },
+  {
+   "iter": 10,
+   "target": "B",
+   "priorities": {
+    "B": 0.0806,
+    "N": 0.0572,
+    "F": 0.0184,
+    "D": 0.08,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to the top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to the top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82143,
+    "B": 0.67545,
+    "N": 0.77011,
+    "F": 0.98161,
+    "D": 0.68,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.8220309362104572,
+   "U_all": 0.8100257801753811,
+   "scores": {
+    "B": 0.67746,
+    "N": 0.77109,
+    "F": 0.98161,
+    "D": 0.68,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15473,
+    "completion_tokens": 1789,
+    "total_tokens": 17262,
+    "cached_calls": 4,
+    "seconds": 158.28
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'plate'",
+     "missing article before 'springs'",
+     "missing article before 'body'",
+     "missing article before 'rods'",
+     "redundant 'the' before 'plate'",
+     "redundant 'the' before 'tool'",
+     "redundant 'the' before 'plate'",
+     "redundant 'the' before 'tool'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "D",
+   "priorities": {
+    "B": 0.0403,
+    "N": 0.0572,
+    "F": 0.0184,
+    "D": 0.08,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing a plurality of coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs by applying a downward force to the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79551,
+    "B": 0.63873,
+    "N": 0.75011,
+    "F": 0.98373,
+    "D": 0.605,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.8220309362104572,
+   "U_all": 0.8100257801753811,
+   "scores": {
+    "B": 0.67746,
+    "N": 0.77109,
+    "F": 0.98161,
+    "D": 0.68,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 16837,
+    "completion_tokens": 1928,
+    "total_tokens": 18765,
+    "cached_calls": 4,
+    "seconds": 168.4
+   }
+  },
+  {
+   "iter": 12,
+   "target": "N",
+   "priorities": {
+    "B": 0.0403,
+    "N": 0.0572,
+    "F": 0.0184,
+    "D": 0.04,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; applying a downward force to the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface to selectively position the cutting tool over a drill bushing.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81559,
+    "B": 0.62241,
+    "N": 0.79153,
+    "F": 0.984,
+    "D": 0.68,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; applying a downward force to the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.8220309362104572,
+   "U_all": 0.8100257801753811,
+   "scores": {
+    "B": 0.67746,
+    "N": 0.77109,
+    "F": 0.98161,
+    "D": 0.68,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18244,
+    "completion_tokens": 2074,
+    "total_tokens": 20318,
+    "cached_calls": 4,
+    "seconds": 177.88
+   }
+  }
+ ],
+ "wall_seconds": 114.3,
+ "generator": "qwen2.5:7b-instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1794,
+  "completion_tokens": 139,
+  "total_tokens": 1933,
+  "cached_calls": 0,
+  "seconds": 11.76
+ }
+}

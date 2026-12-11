@@ -1,0 +1,135 @@
+{
+ "problem": "Mitigating sag in the forming body of a glass forming apparatus to prolong its service life and stabilize the dimensional characteristics of the glass ribbon.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "forming body",
+   "type": "component",
+   "essential": true,
+   "genus": "body"
+  },
+  {
+   "id": "E2",
+   "name": "cradle assembly",
+   "type": "component",
+   "essential": true,
+   "genus": "assembly"
+  },
+  {
+   "id": "E3",
+   "name": "forming surface",
+   "type": "component",
+   "essential": true,
+   "genus": "surface"
+  },
+  {
+   "id": "E4",
+   "name": "end block",
+   "type": "component",
+   "essential": true,
+   "genus": "block"
+  },
+  {
+   "id": "E5",
+   "name": "holding force",
+   "type": "signal",
+   "essential": true,
+   "genus": "force"
+  },
+  {
+   "id": "E6",
+   "name": "compression force",
+   "type": "signal",
+   "essential": true,
+   "genus": "force"
+  },
+  {
+   "id": "E7",
+   "name": "glass ribbon",
+   "type": "material",
+   "essential": true,
+   "genus": "ribbon"
+  },
+  {
+   "id": "E8",
+   "name": "sag",
+   "type": "parameter",
+   "essential": true,
+   "genus": "deformation"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "engages",
+   "subject": "E2",
+   "object": "E3",
+   "description": "The cradle assembly engages with the forming surfaces.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "applies",
+   "subject": "E2",
+   "object": "E5",
+   "description": "The cradle assembly applies a holding force to the forming body.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "applies",
+   "subject": "E4",
+   "object": "E6",
+   "description": "The end block applies a compression force to the forming body.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "mitigates",
+   "subject": null,
+   "object": "E8",
+   "description": "The holding force and compression force mitigate sag in the forming body.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E4"
+  },
+  {
+   "source": "E2",
+   "relation": "engages",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "applies",
+   "target": "E5"
+  },
+  {
+   "source": "E4",
+   "relation": "applies",
+   "target": "E6"
+  }
+ ],
+ "inventive_features": [
+  "Engaging cradle assemblies with forming surfaces to apply holding force.",
+  "Applying compression force to the end face of the forming body.",
+  "Mitigating sag to stabilize the glass ribbon."
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3600,
+  "completion_tokens": 682,
+  "total_tokens": 4282,
+  "cached_calls": 0,
+  "seconds": 15.56
+ }
+}

@@ -1,0 +1,564 @@
+{
+ "patent_id": "15010580",
+ "condition": "drop_F",
+ "active": [
+  "B",
+  "N",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the drill across the work surface.",
+  "U": 0.7214087370304502,
+  "U_all": 0.765129288927723,
+  "scores": {
+   "B": 0.64101,
+   "N": 0.7695,
+   "F": 0.98373,
+   "D": 0.605,
+   "A": 0.125,
+   "K": 0.28347
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to the bottom surface of the base plate; extending the coil springs upwardly from the bottom surface of the base plate; fixing a body to the top ends of the coil springs, the body supporting a cutting tool on a support surface; extending guide rods upwardly from the bottom surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+ "final_U": 0.8346709858902628,
+ "final_U_all": 0.8578218570439445,
+ "iterations": 12,
+ "converged_at": null,
+ "usage": {
+  "calls": 14,
+  "prompt_tokens": 18560,
+  "completion_tokens": 2267,
+  "total_tokens": 20827,
+  "cached_calls": 9,
+  "seconds": 174.02
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "D",
+   "priorities": {
+    "B": 0.359,
+    "N": 0.2305,
+    "D": 0.395,
+    "A": 0.125,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing coil springs to the top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool by a user; positioning the body in a second position relative to the base plate; and sliding the base plate and the drill across the work surface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72014,
+    "B": 0.63413,
+    "N": 0.77003,
+    "F": 0.984,
+    "D": 0.605,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the drill across the work surface.",
+   "U": 0.7214087370304502,
+   "U_all": 0.765129288927723,
+   "scores": {
+    "B": 0.64101,
+    "N": 0.7695,
+    "F": 0.98373,
+    "D": 0.605,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1400,
+    "completion_tokens": 142,
+    "total_tokens": 1542,
+    "cached_calls": 1,
+    "seconds": 18.72
+   }
+  },
+  {
+   "iter": 2,
+   "target": "B",
+   "priorities": {
+    "B": 0.359,
+    "N": 0.2305,
+    "D": 0.1975,
+    "A": 0.125,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; compressing the springs in response to a downward directed load exerted on the tool; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.75739,
+    "B": 0.67137,
+    "N": 0.76057,
+    "F": 0.9819,
+    "D": 0.605,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; compressing the springs in response to a downward directed load exerted on the tool; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.7573883926408757,
+   "U_all": 0.7948061779986769,
+   "scores": {
+    "B": 0.67137,
+    "N": 0.76057,
+    "F": 0.9819,
+    "D": 0.605,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2898,
+    "completion_tokens": 267,
+    "total_tokens": 3165,
+    "cached_calls": 2,
+    "seconds": 30.64
+   }
+  },
+  {
+   "iter": 3,
+   "target": "B",
+   "priorities": {
+    "B": 0.3286,
+    "N": 0.2394,
+    "D": 0.1975,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to the top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to the top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; compressing the springs in response to a downward directed load exerted on the tool; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75645,
+    "B": 0.66931,
+    "N": 0.75793,
+    "F": 0.9819,
+    "D": 0.605,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a plate on a work surface; fixing springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; compressing the springs in response to a downward directed load exerted on the tool; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface.",
+   "U": 0.7573883926408757,
+   "U_all": 0.7948061779986769,
+   "scores": {
+    "B": 0.67137,
+    "N": 0.76057,
+    "F": 0.9819,
+    "D": 0.605,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4382,
+    "completion_tokens": 393,
+    "total_tokens": 4775,
+    "cached_calls": 3,
+    "seconds": 43.24
+   }
+  },
+  {
+   "iter": 4,
+   "target": "A",
+   "priorities": {
+    "B": 0.1643,
+    "N": 0.2394,
+    "D": 0.1975,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, wherein the method reduces the need for overhead support and reduces cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.79938,
+    "B": 0.52059,
+    "N": 0.93381,
+    "F": 0.97479,
+    "D": 0.605,
+    "A": 0.0625,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, wherein the method reduces the need for overhead support and reduces cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "U": 0.7993808980827932,
+   "U_all": 0.8286158049527609,
+   "scores": {
+    "B": 0.52059,
+    "N": 0.93381,
+    "F": 0.97479,
+    "D": 0.605,
+    "A": 0.0625,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5765,
+    "completion_tokens": 560,
+    "total_tokens": 6325,
+    "cached_calls": 4,
+    "seconds": 56.42
+   }
+  },
+  {
+   "iter": 5,
+   "target": "B",
+   "priorities": {
+    "B": 0.2397,
+    "N": 0.0662,
+    "D": 0.1975,
+    "A": 0.0625,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a plate on a work surface; fixing one or more springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; compressing the springs in response to a downward directed load exerted on the tool; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface, supporting a large motor drill on an upper horizontal work surface without requiring overhead support and reducing the need for the operator to lift the drill between each hole drilled.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70777,
+    "B": 0.59576,
+    "N": 0.89893,
+    "F": 0.97295,
+    "D": 0.645,
+    "A": 0.1875,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "U": 0.8216168089885084,
+   "U_all": 0.8470667043127076,
+   "scores": {
+    "B": 0.58088,
+    "N": 0.9222,
+    "F": 0.97432,
+    "D": 0.605,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7940,
+    "completion_tokens": 927,
+    "total_tokens": 8867,
+    "cached_calls": 6,
+    "seconds": 80.41
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'base'",
+     "unnecessary 'wherein' clause",
+     "rephrasing of 'compressing' step"
+    ],
+    "applied": true,
+    "U_before": 0.79938,
+    "U_after": 0.82162
+   }
+  },
+  {
+   "iter": 6,
+   "target": "D",
+   "priorities": {
+    "B": 0.1048,
+    "N": 0.0778,
+    "D": 0.1975,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.82972,
+    "B": 0.58586,
+    "N": 0.92273,
+    "F": 0.97382,
+    "D": 0.64,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "U": 0.8297179496790317,
+   "U_all": 0.8537342381380603,
+   "scores": {
+    "B": 0.58586,
+    "N": 0.92273,
+    "F": 0.97382,
+    "D": 0.64,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9366,
+    "completion_tokens": 1089,
+    "total_tokens": 10455,
+    "cached_calls": 7,
+    "seconds": 94.28
+   }
+  },
+  {
+   "iter": 7,
+   "target": "D",
+   "priorities": {
+    "B": 0.1035,
+    "N": 0.0773,
+    "D": 0.36,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82972,
+    "B": 0.58586,
+    "N": 0.92273,
+    "F": 0.97382,
+    "D": 0.64,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "U": 0.8297179496790317,
+   "U_all": 0.8537342381380603,
+   "scores": {
+    "B": 0.58586,
+    "N": 0.92273,
+    "F": 0.97382,
+    "D": 0.64,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10772,
+    "completion_tokens": 1251,
+    "total_tokens": 12023,
+    "cached_calls": 8,
+    "seconds": 105.24
+   }
+  },
+  {
+   "iter": 8,
+   "target": "D",
+   "priorities": {
+    "B": 0.1035,
+    "N": 0.0773,
+    "D": 0.18,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; positioning a body on top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8209,
+    "B": 0.58088,
+    "N": 0.91862,
+    "F": 0.97432,
+    "D": 0.605,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "U": 0.8297179496790317,
+   "U_all": 0.8537342381380603,
+   "scores": {
+    "B": 0.58586,
+    "N": 0.92273,
+    "F": 0.97382,
+    "D": 0.64,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 12178,
+    "completion_tokens": 1416,
+    "total_tokens": 13594,
+    "cached_calls": 9,
+    "seconds": 114.79
+   }
+  },
+  {
+   "iter": 9,
+   "target": "B",
+   "priorities": {
+    "B": 0.1035,
+    "N": 0.0773,
+    "D": 0.09,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a plate on a work surface; fixing one or more springs to a top surface of the plate; extending the springs upwardly from the top surface of the plate; fixing a body to top ends of the springs; supporting a tool on a support surface of the body; extending rods upwardly from the top surface of the plate; mounting the body on the rods for reciprocating movements; exerting a downward directed load on the tool to compress the springs; positioning the body in a second position relative to the plate; and sliding the plate and the tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82071,
+    "B": 0.62241,
+    "N": 0.90363,
+    "F": 0.97198,
+    "D": 0.64,
+    "A": 0.0625,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "U": 0.8297179496790317,
+   "U_all": 0.8537342381380603,
+   "scores": {
+    "B": 0.58586,
+    "N": 0.92273,
+    "F": 0.97382,
+    "D": 0.64,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13699,
+    "completion_tokens": 1563,
+    "total_tokens": 15262,
+    "cached_calls": 9,
+    "seconds": 127.33
+   }
+  },
+  {
+   "iter": 10,
+   "target": "D",
+   "priorities": {
+    "B": 0.0518,
+    "N": 0.0773,
+    "D": 0.09,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to the top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to the top ends of the coil springs, the body supporting a cutting tool on a support surface; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.83453,
+    "B": 0.59781,
+    "N": 0.93038,
+    "F": 0.97358,
+    "D": 0.64444,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to the top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to the top ends of the coil springs, the body supporting a cutting tool on a support surface; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "U": 0.834526935640489,
+   "U_all": 0.857701815169133,
+   "scores": {
+    "B": 0.59781,
+    "N": 0.93038,
+    "F": 0.97358,
+    "D": 0.64444,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15748,
+    "completion_tokens": 1942,
+    "total_tokens": 17690,
+    "cached_calls": 9,
+    "seconds": 153.88
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'base'",
+     "unnecessary 'the' before 'body'",
+     "unnecessary 'the' before 'cutting'",
+     "unnecessary 'the' before 'guide'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "D",
+   "priorities": {
+    "B": 0.0503,
+    "N": 0.0696,
+    "D": 0.3556,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to the bottom surface of the base plate; extending the coil springs upwardly from the bottom surface of the base plate; fixing a body to the top ends of the coil springs, the body supporting a cutting tool on a support surface; extending guide rods upwardly from the bottom surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs by exerting a downward directed load on the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82736,
+    "B": 0.59781,
+    "N": 0.93345,
+    "F": 0.97379,
+    "D": 0.60556,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to the top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to the top ends of the coil springs, the body supporting a cutting tool on a support surface; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "U": 0.834526935640489,
+   "U_all": 0.857701815169133,
+   "scores": {
+    "B": 0.59781,
+    "N": 0.93038,
+    "F": 0.97358,
+    "D": 0.64444,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 17154,
+    "completion_tokens": 2105,
+    "total_tokens": 19259,
+    "cached_calls": 9,
+    "seconds": 163.61
+   }
+  },
+  {
+   "iter": 12,
+   "target": "D",
+   "priorities": {
+    "B": 0.0503,
+    "N": 0.0696,
+    "D": 0.1778,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to the bottom surface of the base plate; extending the coil springs upwardly from the bottom surface of the base plate; fixing a body to the top ends of the coil springs, the body supporting a cutting tool on a support surface; extending guide rods upwardly from the bottom surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.83467,
+    "B": 0.59781,
+    "N": 0.9311,
+    "F": 0.97358,
+    "D": 0.64444,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to the bottom surface of the base plate; extending the coil springs upwardly from the bottom surface of the base plate; fixing a body to the top ends of the coil springs, the body supporting a cutting tool on a support surface; extending guide rods upwardly from the bottom surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.",
+   "U": 0.8346709858902628,
+   "U_all": 0.8578218570439445,
+   "scores": {
+    "B": 0.59781,
+    "N": 0.9311,
+    "F": 0.97358,
+    "D": 0.64444,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18560,
+    "completion_tokens": 2267,
+    "total_tokens": 20827,
+    "cached_calls": 9,
+    "seconds": 174.02
+   }
+  }
+ ],
+ "wall_seconds": 59.4,
+ "generator": "qwen2.5:7b-instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1794,
+  "completion_tokens": 139,
+  "total_tokens": 1933,
+  "cached_calls": 0,
+  "seconds": 11.76
+ }
+}

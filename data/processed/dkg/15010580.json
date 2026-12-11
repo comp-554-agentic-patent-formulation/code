@@ -1,0 +1,189 @@
+{
+ "problem": "To address the ergonomic issues and reduce the cycle time of drilling operations on upper horizontal surfaces of aircraft components by providing a counterbalance system that supports a large motor drill without requiring overhead support or additional setup/teardown time.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "base plate",
+   "type": "component",
+   "essential": true,
+   "genus": "plate"
+  },
+  {
+   "id": "E2",
+   "name": "coil springs",
+   "type": "component",
+   "essential": true,
+   "genus": "spring"
+  },
+  {
+   "id": "E3",
+   "name": "body",
+   "type": "component",
+   "essential": true,
+   "genus": "body"
+  },
+  {
+   "id": "E4",
+   "name": "cutting tool",
+   "type": "component",
+   "essential": true,
+   "genus": "tool"
+  },
+  {
+   "id": "E5",
+   "name": "guide rods",
+   "type": "component",
+   "essential": true,
+   "genus": "rod"
+  },
+  {
+   "id": "E6",
+   "name": "work surface",
+   "type": "material",
+   "essential": true,
+   "genus": "surface"
+  },
+  {
+   "id": "E7",
+   "name": "drill jig",
+   "type": "material",
+   "essential": false,
+   "genus": "jig"
+  },
+  {
+   "id": "E8",
+   "name": "drill bushing",
+   "type": "material",
+   "essential": false,
+   "genus": "bushing"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "positions",
+   "subject": "E1",
+   "object": null,
+   "description": "The base plate is positioned on the work surface.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "fixes",
+   "subject": null,
+   "object": "E2",
+   "description": "Coil springs are fixed to the top surface of the base plate.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "extends",
+   "subject": "E2",
+   "object": null,
+   "description": "Coil springs extend upwardly from the top surface of the base plate.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "fixes",
+   "subject": null,
+   "object": "E3",
+   "description": "The body is fixed to the top ends of the coil springs.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "supports",
+   "subject": "E3",
+   "object": "E4",
+   "description": "The body supports the cutting tool on the support surface.",
+   "essential": true
+  },
+  {
+   "id": "A6",
+   "verb": "extends",
+   "subject": "E5",
+   "object": null,
+   "description": "Guide rods extend upwardly from the top surface of the base plate.",
+   "essential": true
+  },
+  {
+   "id": "A7",
+   "verb": "mounts",
+   "subject": null,
+   "object": "E3",
+   "description": "Guide rods mount the body on the guide rods for reciprocating movements.",
+   "essential": true
+  },
+  {
+   "id": "A8",
+   "verb": "compresses",
+   "subject": "E4",
+   "object": "E2",
+   "description": "A downward directed load on the cutting tool compresses the coil springs.",
+   "essential": true
+  },
+  {
+   "id": "A9",
+   "verb": "positions",
+   "subject": "E3",
+   "object": null,
+   "description": "The body is positioned in a second position relative to the base plate.",
+   "essential": true
+  },
+  {
+   "id": "A10",
+   "verb": "slides",
+   "subject": null,
+   "object": "E1",
+   "description": "The operator slides the base plate and the drill across the work surface.",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "has",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "has",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "extends",
+   "target": "E1"
+  },
+  {
+   "source": "E3",
+   "relation": "supports",
+   "target": "E4"
+  },
+  {
+   "source": "E5",
+   "relation": "extends",
+   "target": "E1"
+  },
+  {
+   "source": "E5",
+   "relation": "mounts",
+   "target": "E3"
+  }
+ ],
+ "inventive_features": [
+  "Supports a large motor drill on an upper horizontal work surface without requiring overhead support.",
+  "Allows the drill to slide across the work surface to selectively position the drill over a drill bushing.",
+  "Reduces the need for the operator to lift the drill between each hole drilled.",
+  "Can be used in various upper horizontally oriented surfaces of aircraft components."
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3044,
+  "completion_tokens": 1046,
+  "total_tokens": 4090,
+  "cached_calls": 0,
+  "seconds": 21.75
+ }
+}

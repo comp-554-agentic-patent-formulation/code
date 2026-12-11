@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# raw downloads (re-fetch with scripts/fetch_data.sh)
+data/raw/
+
+# large or regenerable processed artifacts
+data/processed/hupd_corpus.jsonl
+data/processed/priorart_emb.npy
+data/processed/pedantic.jsonl
+data/processed/indefinite_lr.pkl
+
+# LLM response cache and logs
+results/cache/
+results/logs/
+results/smoke/
+*.tmp

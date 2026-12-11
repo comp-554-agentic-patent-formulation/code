@@ -1,0 +1,233 @@
+{
+ "problem": "To provide a reliable and cost-effective method and apparatus for monitoring the function of a safety switch means, particularly for switching an actuator, without interrupting the actuator's operation.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "safety switch means",
+   "type": "component",
+   "essential": true,
+   "genus": "switch"
+  },
+  {
+   "id": "E2",
+   "name": "actuator",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E3",
+   "name": "trigger means",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E4",
+   "name": "evaluation means",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E5",
+   "name": "control input",
+   "type": "signal",
+   "essential": true,
+   "genus": "input"
+  },
+  {
+   "id": "E6",
+   "name": "test input",
+   "type": "signal",
+   "essential": true,
+   "genus": "input"
+  },
+  {
+   "id": "E7",
+   "name": "feedback input",
+   "type": "signal",
+   "essential": true,
+   "genus": "input"
+  },
+  {
+   "id": "E8",
+   "name": "trigger output",
+   "type": "signal",
+   "essential": true,
+   "genus": "output"
+  },
+  {
+   "id": "E9",
+   "name": "monitoring input",
+   "type": "signal",
+   "essential": true,
+   "genus": "input"
+  },
+  {
+   "id": "E10",
+   "name": "function status output",
+   "type": "signal",
+   "essential": true,
+   "genus": "output"
+  },
+  {
+   "id": "E11",
+   "name": "feedback output",
+   "type": "signal",
+   "essential": true,
+   "genus": "output"
+  },
+  {
+   "id": "E12",
+   "name": "operational mode",
+   "type": "parameter",
+   "essential": false,
+   "genus": "mode"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "receiving",
+   "subject": null,
+   "object": "E5",
+   "description": "The trigger means receives a signal at the control input.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "changing",
+   "subject": "E3",
+   "object": "E8",
+   "description": "The trigger means changes the signal at the trigger output.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "detecting",
+   "subject": "E4",
+   "object": "E9",
+   "description": "The evaluation means detects a change of a signal at the switching output.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "forwarding",
+   "subject": "E4",
+   "object": "E11",
+   "description": "The evaluation means forwards a signal with information regarding the change via the feedback output.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "providing",
+   "subject": "E3",
+   "object": "E8",
+   "description": "The trigger means provides a signal at the trigger output.",
+   "essential": true
+  },
+  {
+   "id": "A6",
+   "verb": "resetting",
+   "subject": "E4",
+   "object": "E10",
+   "description": "The evaluation means resets the signal at the function status output.",
+   "essential": false
+  },
+  {
+   "id": "A7",
+   "verb": "providing",
+   "subject": "E4",
+   "object": "E10",
+   "description": "The evaluation means provides a signal with information regarding the change of the signal at the switching output.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E4"
+  },
+  {
+   "source": "E3",
+   "relation": "connects",
+   "target": "E1"
+  },
+  {
+   "source": "E3",
+   "relation": "connects",
+   "target": "E8"
+  },
+  {
+   "source": "E4",
+   "relation": "connects",
+   "target": "E9"
+  },
+  {
+   "source": "E4",
+   "relation": "connects",
+   "target": "E10"
+  },
+  {
+   "source": "E4",
+   "relation": "connects",
+   "target": "E11"
+  },
+  {
+   "source": "E5",
+   "relation": "connects",
+   "target": "E3"
+  },
+  {
+   "source": "E6",
+   "relation": "connects",
+   "target": "E3"
+  },
+  {
+   "source": "E7",
+   "relation": "connects",
+   "target": "E3"
+  },
+  {
+   "source": "E8",
+   "relation": "connects",
+   "target": "E1"
+  },
+  {
+   "source": "E9",
+   "relation": "connects",
+   "target": "E4"
+  },
+  {
+   "source": "E10",
+   "relation": "connects",
+   "target": "E4"
+  },
+  {
+   "source": "E11",
+   "relation": "connects",
+   "target": "E4"
+  }
+ ],
+ "inventive_features": [
+  "Reliable and cost-effective function monitoring of safety switch means",
+  "Universal function monitoring applicable to various components",
+  "Short test switch-off to minimize actuator status change",
+  "Redundant function monitoring for highest security level"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3019,
+  "completion_tokens": 1200,
+  "total_tokens": 4219,
+  "cached_calls": 0,
+  "seconds": 46.73
+ }
+}

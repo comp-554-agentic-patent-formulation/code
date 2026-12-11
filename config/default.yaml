@@ -1,0 +1,95 @@
+# Reference configuration for the scaled-down reimplementation of Sharma (GAISS 2026).
+# Every parameter the original paper leaves unspecified is fixed here, with the reason.
+# See docs/DESIGN.md for the full rationale of each choice.
+
+seed: 20261210
+
+paths:
+  hupd_dir: data/raw/hupd/sample/2016
+  pedantic: data/processed/pedantic.jsonl
+  patentscore_expert: data/raw/patentscore/PatentScore.csv
+  processed: data/processed
+  runs: results/runs
+  cache: results/cache/llm_cache.sqlite
+
+llm:
+  # All models sit behind an OpenAI-compatible /v1/chat/completions API, so the same code runs
+  # on laptops (Ollama), on NOTS GPUs (vLLM) and against OpenAI (optional GPT-4.1 subset).
+  # Pick a profile with --profile or APO_PROFILE; individual URLs can be overridden with
+  # APO_GENERATOR_URL / APO_JUDGE_URL.
+  profile: local
+  profiles:
+    local:            # laptop debugging: `ollama serve` (see README for the env vars)
+      generator: {base_url: "http://localhost:11434/v1", model: "qwen2.5:7b-instruct"}
+      judge:     {base_url: "http://localhost:11434/v1", model: "gemma3:12b"}
+      max_workers: 8
+    nots:             # NOTS GPU node: two vLLM servers started by slurm/run_experiments.slurm
+      generator: {base_url: "http://localhost:8000/v1", model: "Qwen/Qwen2.5-7B-Instruct"}
+      judge:     {base_url: "http://localhost:8001/v1", model: "google/gemma-3-12b-it"}
+      max_workers: 32
+    openai:           # optional GPT-4.1 comparison with the original paper; judge stays local
+      generator: {base_url: "https://api.openai.com/v1", model: "gpt-4.1", api_key_env: OPENAI_API_KEY}
+      judge:     {base_url: "http://localhost:8001/v1", model: "google/gemma-3-12b-it"}
+      max_workers: 8
+  timeout_s: 180                      # a stalled request is retried rather than waited on
+  edit_temperature: 0.7               # some exploration so the loop can escape local optima
+  judge_temperature: 0.0
+
+data:
+  n_main: 50                          # patents for the full pipeline, baselines, RQ1, RQ4
+  n_ablation: 30                      # subset (first 30 of the main sample) for RQ3 ablations
+  n_pilot: 5
+  # Stratify by CPC section so every technology area the original reports by is present.
+  cpc_sections: [A, B, C, G, H]
+  min_claim_words: 40                 # skip trivially short or truncated method claims
+  max_claim_words: 350
+  disclosure_max_words: 2500          # summary + start of detailed description (claims excluded)
+
+embeddings:
+  model: AI-Growth-Lab/PatentSBERTa   # patent-domain sentence embeddings
+  device: auto                        # cuda on NOTS, mps on Apple silicon, else cpu
+
+metrics:
+  # U = (B + N + F + D + (1-A) + (1-K)) / 6 as in the paper; weights are equal there.
+  weights: {B: 1.0, N: 1.0, F: 1.0, D: 1.0, A: 1.0, K: 1.0}
+  breadth:
+    len_center: 150                   # words; ~median first-claim length (Kuhn & Thompson; Marco et al.)
+    len_scale: 50
+    free_elements: 2
+    elem_scale: 6
+    narrow_scale: 4
+  novelty:
+    bm25_top: 50
+    sim_low: null                     # calibrated from the sample at build time (5th pct of max-sim)
+    sim_high: null                    # calibrated (95th pct)
+    feature_sim: 0.55                 # embedding similarity counted as "feature retained"
+  fidelity:
+    ground_sim: 0.62
+    essential_sim: 0.55
+  detectability:
+    actor_penalty: 0.15
+  complexity:
+    scale: 3.0
+
+optimizer:
+  # OPV policy (unspecified in the paper): deficit-greedy with stagnation decay.
+  # priority_i = w_i * (1 - goodness_i) * decay^(consecutive failed attempts on i)
+  opv_policy: deficit                 # deficit | round_robin | random
+  stagnation_decay: 0.5
+  acceptance: improve                 # keep an edit only if U strictly increases (hill climbing)
+  compliance_every: 5                 # compliance agent cadence (iterations)
+  max_iters: 100
+  # Convergence rule (paper: |dU| < eps). With greedy acceptance a single rejected edit gives
+  # dU = 0, so we require the best U to improve by less than eps over `patience` iterations.
+  eps: 0.005
+  patience: 10
+  ablation_budget: 40                 # fixed iteration budget used for RQ3 comparisons
+
+baselines:
+  self_refine_max_iters: 8
+
+evaluation:
+  checkpoints: [0, 5, 10, 20, 30, 40, 60, 80, 100]
+  patentscore_samples: 1              # paper uses 10 GPT-4o-mini samples; 1 greedy sample here (cost)
+  bootstrap: 5000
+  validate_n: 400                     # PatentScore expert-rated claims used to validate the evaluators

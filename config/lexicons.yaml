@@ -1,0 +1,90 @@
+# Lexical databases behind the programmatic metrics. These are documented design choices,
+# not legal standards. Sources: USPTO 2019 Revised Patent Subject Matter Eligibility Guidance
+# (abstract-idea groupings), MPEP 2173.05 (indefiniteness: relative terms, exemplary language,
+# antecedent basis), PEDANTIC indefiniteness categories, and infringement-detectability
+# discussions in claim-drafting practice (single actor; externally observable acts).
+
+# --- Detectability (D): the "observability database" the original leaves unspecified ---------
+observable_verbs: [display, present, output, emit, transmit, send, broadcast, print, render,
+  play, illuminate, project, dispense, inject, spray, deliver, actuate, move, rotate, heat, cool,
+  cut, weld, mold, form, deposit, coat, attach, insert, mount, install, apply, administer,
+  notify, alert, prompt, show, upload, publish, sound, vibrate, open, close, lock, unlock,
+  charge, discharge, pump, inflate, release, eject, press, drive, irradiate, expose, etch,
+  bond, assemble, package, ship, wear, implant, mix, pour, heat-treat]
+observable_nouns: [display, screen, user interface, interface, notification, message, packet,
+  signal, light, sound, image, video, web page, webpage, report, label, alert, icon, button,
+  speaker, indicator, product, article, device, housing, package, beam, output, printout,
+  advertisement, email, text message, prompt, menu, window, actuator, motor, valve, door]
+hidden_verbs: [compute, calculate, determine, estimate, derive, infer, predict, train, learn,
+  weight, hash, encrypt, decrypt, encode, decode, compress, decompress, index, cache, map,
+  compare, rank, score, classify, cluster, filter, aggregate, normalize, transform, update,
+  maintain, store, buffer, allocate, schedule, optimize, evaluate, analyze, identify, select,
+  generate, process, parse, extract, model, simulate, iterate, query, look up, lookup, assign]
+hidden_nouns: [memory, register, cache, buffer, database, table, index, vector, matrix,
+  weight, parameter, model, intermediate, internal, hash, key, pointer, thread, kernel,
+  embedding, feature vector, score, threshold, counter, queue, latent, hidden layer, log]
+actors: [user, server, client, terminal, operator, customer, merchant, provider, vendor,
+  administrator, patient, physician, clinician, third party, host, base station,
+  mobile device, user equipment, access point, network node]
+
+# --- Abstraction risk (A): Alice/Mayo step 2A proxies -------------------------------------
+abstract_math: [calculate, calculating, compute, computing, equation, formula, algorithm,
+  mathematical, statistic, statistical, probability, average, sum, summing, multiply,
+  regression, vector, matrix, coefficient, correlation, score, scoring, weight, weighting,
+  optimization, optimize, function of, numerical, value, values]
+abstract_mental: [determine, determining, identify, identifying, compare, comparing,
+  evaluate, evaluating, analyze, analyzing, select, selecting, decide, deciding, judge,
+  classify, classifying, recognize, recognizing, assess, assessing, estimate, estimating,
+  predict, predicting, infer, inferring, decision, rule, rules, mental]
+abstract_organizing: [transaction, payment, pay, purchase, sale, sales, advertisement,
+  advertising, marketing, offer, coupon, price, pricing, insurance, contract, loan, credit,
+  account, financial, finance, business, commerce, commercial, customer, merchant, social,
+  recommend, recommendation, reward, incentive, schedule, scheduling, booking, reservation,
+  subscription, auction, bid, invoice, billing, risk, investment, trading, portfolio,
+  content item, user preference, rating, game, wager]
+abstract_data: [receiving data, receive data, collecting, gathering, obtaining data,
+  storing data, transmitting data, displaying data, information, data]
+generic_computer: [computer, processor, memory, server, device, computing device, network,
+  database, module, unit, system, client, terminal, controller, circuitry, storage,
+  non-transitory, medium, machine, platform, application, software, program, interface]
+technical_anchors: [sensor, actuator, motor, valve, pump, circuit, transistor, voltage,
+  current, resistor, capacitor, inductor, electrode, battery, laser, optical, lens, wafer,
+  substrate, semiconductor, plasma, etching, deposition, temperature, pressure, heat,
+  heating, cooling, fluid, liquid, gas, chemical, compound, composition, polymer, alloy,
+  metal, ceramic, catalyst, reaction, reactor, solution, solvent, crystal, molecule, protein,
+  cell, cells, tissue, antibody, nucleic, peptide, dna, rna, gene, drug, dosage, dose,
+  administering, mold, molding, injection, welding, cutting, drilling, machining, engine,
+  turbine, combustion, vehicle, wheel, brake, gear, shaft, bearing, spring, frame, housing,
+  antenna, radio frequency, waveform, modulation, frequency band, beam, photodetector,
+  image sensor, camera, accelerometer, gyroscope, magnetic, coil, membrane, filter element,
+  conduit, nozzle, blade, film, layer, coating, fiber, textile, sole, outsole, implant,
+  catheter, stent, needle, light source, led, display panel, pixel, thin film, oxide,
+  hydrogen, oxygen, carbon, silicon, nitride, glass, concrete, steel, aluminum, copper,
+  resin, adhesive, powder, particle, emulsion, tablet, capsule, kilogram, millimeter,
+  nanometer, degrees, celsius, wavelength, physical, mechanical, electrical, magnetic field,
+  power supply, transmission line, channel estimation, subcarrier, reference signal]
+technical_improvement: [thereby reducing, thereby increasing, thereby improving, reduces latency,
+  reduce latency, reduces power, reduce power, power consumption, memory usage, bandwidth,
+  throughput, signal-to-noise, interference, heat dissipation, wear, efficiency of the]
+
+# --- Complexity / definiteness (K): MPEP 2173.05 and PEDANTIC categories --------------------
+relative_terms: [substantially, about, approximately, relatively, generally, significantly,
+  sufficient, sufficiently, suitable, suitably, optimal, optimally, efficient, efficiently,
+  quickly, rapidly, slowly, easily, readily, high, higher, low, lower, large, larger, small,
+  smaller, thin, thick, near, close to, far, long, short, strong, weak, essentially, nearly,
+  similar, typical, normal, conventional, appropriate, desired, desirable, advantageous,
+  improved, enhanced, better, effective, effectively, adequate, reasonable, certain, various,
+  some, many, few, several, much, about, around, roughly]
+exemplary_terms: ["such as", "for example", "e.g.", "i.e.", "etc.", "preferably",
+  "and/or", "like", "or the like", "or similar", "type of", "or other", "optionally",
+  "may be", "can be", "if desired", "in particular", "especially", "including but not limited"]
+narrowing_terms: ["consisting of", "consisting essentially of", "only", "exactly", "solely",
+  "exclusively", "precisely", "at most", "at least", "no more than", "no less than", "wherein",
+  "whereby", "in which", "such that", "each of", "all of", "both"]
+unit_pattern: '\b\d+(?:\.\d+)?\s*(?:%|percent|mm|cm|m|nm|um|µm|kg|g|mg|ml|l|hz|khz|mhz|ghz|v|mv|kv|a|ma|w|kw|°c|° c|degrees|s|ms|seconds|minutes|hours|bar|psi|pa|kpa|mpa|rpm|wt|mol|db|ppm)\b'
+antecedent_exempt: [same, art, following, presence, absence, basis, form, use, time, case,
+  amount, number, step, steps, method, process, end, way, purpose, extent, order, group,
+  manner, fact, context, event, help, aid, need, likelihood, ability, foregoing,
+  above, other, rest, remainder, first, second, third, plurality, one, ones, at least one, sum, total,
+  majority, range, direction, size, shape, length, width, height, thickness, side, top,
+  bottom, center, surface, outer, inner, interior, exterior, periphery, edge, state, level]

@@ -1,0 +1,129 @@
+{
+ "problem": "The technical problem addressed is the lack of reliable communication networks during disasters, which prevents victims from communicating with each other or emergency services, leading to potential delays in rescue operations and increased casualties.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "User Equipment (UE)",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E2",
+   "name": "Base Station",
+   "type": "component",
+   "essential": true,
+   "genus": "network infrastructure"
+  },
+  {
+   "id": "E3",
+   "name": "Wi-Fi Access Point",
+   "type": "component",
+   "essential": true,
+   "genus": "network infrastructure"
+  },
+  {
+   "id": "E4",
+   "name": "Local Database",
+   "type": "data",
+   "essential": true,
+   "genus": "database"
+  },
+  {
+   "id": "E5",
+   "name": "Emergency Network Access Points",
+   "type": "component",
+   "essential": true,
+   "genus": "network infrastructure"
+  },
+  {
+   "id": "E6",
+   "name": "Localised Information Distribution Server (LIDS)",
+   "type": "actor",
+   "essential": true,
+   "genus": "server"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "receiving",
+   "subject": null,
+   "object": "E1",
+   "description": "Receiving a list of base station sites and Wi-Fi access points",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "creating",
+   "subject": "E1",
+   "object": "E4",
+   "description": "Creating a local database storing information received",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "sending",
+   "subject": "E6",
+   "object": "E1",
+   "description": "Sending a list of emergency network access points to UE",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "storing",
+   "subject": "E1",
+   "object": "E4",
+   "description": "Storing information in the local database",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "implementing",
+   "subject": "E1",
+   "object": null,
+   "description": "Implementing a machine learning approach to determine ad hoc emergency mode switching",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "receiving",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "receiving",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "creating",
+   "target": "E4"
+  },
+  {
+   "source": "E6",
+   "relation": "sending",
+   "target": "E1"
+  },
+  {
+   "source": "E4",
+   "relation": "storing",
+   "target": "E1"
+  }
+ ],
+ "inventive_features": [
+  "Automatic switching to D2D ad hoc mode for all affected devices simultaneously",
+  "Use of a Localised Information Distribution Server (LIDS) to provide necessary information to devices",
+  "Creation of a local database to store information for ad hoc emergency mode switching"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3225,
+  "completion_tokens": 691,
+  "total_tokens": 3916,
+  "cached_calls": 0,
+  "seconds": 32.93
+ }
+}
