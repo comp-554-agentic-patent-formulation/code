@@ -65,11 +65,21 @@ uv run python -m apo.rq2 --n-dkg 0        # programmatic part of RQ2, no LLM nee
 
 ## Full experiments (NOTS)
 
+NOTS home directories have a small quota, and jobs that read or write under `$HOME` can be
+killed, so the repository, both Python environments, the model weights (~45 GB) and all caches
+live under `$SHARED_SCRATCH/$USER/apo` (no quota, but purged now and then). `slurm/nots_env.sh`
+sets every path; each job copies its small result files back to `~/apo_results` when it ends.
+
 ```bash
-bash slurm/setup_nots.sh                  # once: uv env + separate vLLM env
-export HF_TOKEN=...                       # Gemma weights are gated on Hugging Face
-# edit the TODO partition/account lines in slurm/*.slurm, then:
-sbatch slurm/run_experiments.slurm        # prepare -> optimize -> evaluate -> rq2 -> analysis
+# laptop: copy code + processed data (~400 MB) to scratch (find the path with `echo $SHARED_SCRATCH` on NOTS)
+rsync -av --exclude .venv --exclude data/raw --exclude results ./ <netid>@nots.rice.edu:<SHARED_SCRATCH>/<netid>/apo/repo/
+rsync -av data/raw/patentscore <netid>@nots.rice.edu:<SHARED_SCRATCH>/<netid>/apo/repo/data/raw/
+
+# NOTS login node
+echo 'export HF_TOKEN=hf_...' >> ~/.bashrc   # Gemma weights are gated on Hugging Face
+cd $SHARED_SCRATCH/$USER/apo/repo
+bash slurm/setup_nots.sh                     # once: uv env + separate vLLM env, all on scratch
+sbatch slurm/run_experiments.slurm           # prepare -> optimize -> evaluate -> rq2 -> analysis
 ```
 
 Every stage is resumable (one JSON per condition×patent, plus a response cache), so

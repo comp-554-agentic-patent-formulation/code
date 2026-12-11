@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #SBATCH --job-name=apo-gpt41
-#SBATCH --partition=commons            # TODO: confirm partition
-#SBATCH --account=TODO                 # TODO: allocation
+#SBATCH --partition=commons            # NOTS default pool (24 h max); "long" allows 72 h
+#SBATCH --account=commons              # check with: sacctmgr show assoc cluster=nots user=$USER
 #SBATCH --nodes=1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=48G
@@ -17,14 +17,15 @@
 #   ~1,300 calls x ~1.6k tokens ~= 2M tokens.
 set -euo pipefail
 cd "$SLURM_SUBMIT_DIR"
+source slurm/nots_env.sh          # everything large on $SHARED_SCRATCH; submit from the scratch copy
+apo_require_scratch
 mkdir -p results/logs
-export PATH="$HOME/.local/bin:$PATH"
 export APO_PROFILE=openai
 : "${OPENAI_API_KEY:?set OPENAI_API_KEY}"
 N=${N:-10}
 
 bash slurm/start_vllm.sh   # starts the judge (the generator server is unused but harmless)
-trap 'kill $(cat results/logs/vllm_generator.pid results/logs/vllm_judge.pid) 2>/dev/null || true' EXIT
+trap 'kill $(cat results/logs/vllm_generator.pid results/logs/vllm_judge.pid) 2>/dev/null || true; apo_backup_results' EXIT
 
 uv run python -m apo.run optimize --conditions full,self_refine --n "$N" --out results/runs_gpt41
 uv run python -m apo.run evaluate --stage collect,auto,patentscore,judge,pairwise --out results/runs_gpt41

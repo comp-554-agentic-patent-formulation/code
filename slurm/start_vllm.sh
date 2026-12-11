@@ -6,7 +6,7 @@
 # Needs: a venv with vLLM (see slurm/setup_nots.sh) and HF_TOKEN for gated Gemma weights.
 set -euo pipefail
 
-VLLM_VENV=${VLLM_VENV:-$HOME/venvs/vllm}
+source "$(dirname "$0")/nots_env.sh"   # weights and caches on $SHARED_SCRATCH
 GEN_MODEL=${GEN_MODEL:-Qwen/Qwen2.5-7B-Instruct}
 JUDGE_MODEL=${JUDGE_MODEL:-google/gemma-3-12b-it}
 LOG_DIR=${LOG_DIR:-results/logs}
