@@ -1,0 +1,72 @@
+validate: 40 to score (0 cached)
+{
+  "n": 40,
+  "patentscore": {
+    "pearson": 0.23225120003743432,
+    "spearman": 0.20220744145695116,
+    "n": 40
+  },
+  "ps_CS": {
+    "pearson": -0.028714891237846624,
+    "spearman": -0.00912763551543996,
+    "n": 40
+  },
+  "ps_CP": {
+    "pearson": 0.08081632697537842,
+    "spearman": 0.05719788346141937,
+    "n": 40
+  },
+  "ps_ER": {
+    "pearson": 0.15191956169215062,
+    "spearman": 0.1224721397156503,
+    "n": 40
+  },
+  "ps_AB": {
+    "pearson": 0.3227732109833946,
+    "spearman": 0.3311954521793092,
+    "n": 40
+  },
+  "ps_VU": {
+    "pearson": 0.232005916186509,
+    "spearman": 0.20454253934167707,
+    "n": 40
+  },
+  "ps_AS": {
+    "pearson": 0.10662362937158096,
+    "spearman": 0.08830159931761791,
+    "n": 40
+  },
+  "judge_overall": {
+    "pearson": 0.23545773915480456,
+    "spearman": 0.1628977955396717,
+    "n": 40
+  },
+  "judge_clarity": {
+    "pearson": 0.1673383332420067,
+    "spearman": 0.16653345310334164,
+    "n": 40
+  },
+  "neg_p_indefinite": {
+    "pearson": 0.008644006017691244,
+    "spearman": 0.04495775500808977
+  }
+}
+collected 43 claim rows (39 distinct)
+auto: scored 39 claims (indefiniteness model test AUC 0.625)
+patentscore: 39 to score (0 cached)
+[transformers] [1mRobertaModel LOAD REPORT[0m from: roberta-large
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+judge: 39 to score (0 cached)
+pairwise: 35 to score (0 cached)
