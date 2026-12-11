@@ -34,7 +34,7 @@ for stage in $STAGES; do
     optimize) uv run python -m apo.run optimize --conditions all ;;
     evaluate) uv run python -m apo.run evaluate --stage all ;;
     rq2)      uv run python -m apo.rq2 --n-pedantic 3710 --n-dkg 1500 --n-hupd 6000 ;;
-    analysis) uv run python -m apo.analysis.report --runs results/runs ;;
+    analysis) uv run python -m apo.analysis.report --runs results/runs && uv run python -m apo.analysis.writeup --runs results/runs --rq2 results/rq2 ;;
     *) echo "unknown stage $stage"; exit 1 ;;
   esac
 done

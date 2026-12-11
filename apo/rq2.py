@@ -80,7 +80,7 @@ def part_112(world: World, n: int, n_dkg: int, out_dir: Path) -> dict:
             a = json.loads(line)
             if a["number"] in want:
                 apps[a["number"]] = a
-    dkg_dir = Path(cfg["paths"]["processed"]) / "dkg_pedantic"
+    dkg_dir = Path(cfg["paths"]["processed"]) / "dkg_pedantic" / world.generator.model.replace("/", "_").replace(":", "_")
     dkg_dir.mkdir(parents=True, exist_ok=True)
 
     def with_dkg(r):

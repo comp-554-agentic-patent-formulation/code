@@ -32,7 +32,9 @@ class World:
         self.calibrate()
         self.sample = sample_patents(c, self.corpus)
         self._contexts: dict[str, PatentContext] = {}
-        self.dkg_dir = Path(c["paths"]["processed"]) / "dkg"
+        # DKGs are keyed by the generator that built them, so laptop (Ollama) and cluster (vLLM)
+        # results never share intermediate artefacts.
+        self.dkg_dir = Path(c["paths"]["processed"]) / "dkg" / self.generator.model.replace("/", "_").replace(":", "_")
         self.dkg_dir.mkdir(parents=True, exist_ok=True)
 
     def calibrate(self):

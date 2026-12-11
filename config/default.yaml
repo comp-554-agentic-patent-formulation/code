@@ -27,6 +27,7 @@ llm:
       generator: {base_url: "http://localhost:8000/v1", model: "Qwen/Qwen2.5-7B-Instruct"}
       judge:     {base_url: "http://localhost:8001/v1", model: "google/gemma-3-12b-it"}
       max_workers: 32
+      patentscore_samples: 5          # closer to the paper's 10-sample average; cheap on vLLM
     openai:           # optional GPT-4.1 comparison with the original paper; judge stays local
       generator: {base_url: "https://api.openai.com/v1", model: "gpt-4.1", api_key_env: OPENAI_API_KEY}
       judge:     {base_url: "http://localhost:8001/v1", model: "google/gemma-3-12b-it"}
@@ -90,6 +91,6 @@ baselines:
 
 evaluation:
   checkpoints: [0, 5, 10, 20, 30, 40, 60, 80, 100]
-  patentscore_samples: 1              # paper uses 10 GPT-4o-mini samples; 1 greedy sample here (cost)
+  patentscore_samples: 1              # default (laptop); a profile may override. Paper: 10 GPT-4o-mini samples
   bootstrap: 5000
   validate_n: 400                     # PatentScore expert-rated claims used to validate the evaluators

@@ -43,9 +43,12 @@ def load_eval(eval_dir: Path) -> pd.DataFrame:
     pw = read_jsonl(eval_dir / "pairwise.jsonl")
     if len(pw):
         pw = pw.drop_duplicates("id", keep="last")
+        # A pair score belongs to the claim (vs. that patent's one-shot claim), whatever condition
+        # produced it, so merge on the claim id alone.
         pw["cid"] = pw["id"].str.split("|").str[0]
-        claims = claims.merge(pw[["cid", "condition", "pair_score"]].rename(columns={"cid": "id"}),
-                              on=["id", "condition"], how="left")
+        pw = pw.drop_duplicates("cid", keep="last")
+        claims = claims.merge(pw[["cid", "pair_score"]].rename(columns={"cid": "id"}), on="id", how="left")
+        claims.loc[claims.condition == "one_shot", "pair_score"] = 0.5  # compared with itself
     return claims
 
 
@@ -162,13 +165,15 @@ def gaming_examples(df: pd.DataFrame, out: Path, k: int = 5) -> list[dict]:
 # ----------------------------------------------------------------------------- RQ3
 def rq3(df: pd.DataFrame, out: Path, cfg: dict) -> dict:
     nb, seed = cfg["evaluation"]["bootstrap"], cfg["seed"]
-    budget = cfg["optimizer"]["ablation_budget"]
-    ref_name = f"full@{budget}"
     abl = [c for c in df.condition.unique() if c.startswith(("drop_", "opv_", "no_compliance")) and "@" not in c]
+    # Reference: the full run's prefix at the ablations' budget (the config value, or what the runs used).
+    used = df[df.condition.isin(abl)]["iteration"].dropna()
+    budget = int(used.mode().iloc[0]) if len(used) else cfg["optimizer"]["ablation_budget"]
+    ref_name = f"full@{budget}"
     abl_patents = df[df.condition.isin(abl)].patent.unique()
     metrics = ["U_all"] + [k for k in ["patentscore", "judge_overall", "neg_p_indefinite", "pair_score", "words"] if k in df]
     table = []
-    order = ["human", "one_shot", "self_refine", ref_name, "full@conv", "full@100"] + sorted(abl)
+    order = list(dict.fromkeys(["human", "one_shot", "self_refine", ref_name, "full@conv", "full@100"])) + sorted(abl)
     for cond in order:
         sub = df[df.condition == cond]
         if not len(sub):

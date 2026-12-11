@@ -63,10 +63,16 @@ def collect(world, runs_dir: Path, eval_dir: Path) -> list[dict]:
                      "iteration": iteration, "text": text})
 
     full_runs = {f.stem: json.loads(f.read_text()) for f in sorted((runs_dir / "full").glob("*.json"))}
+    # Ablations are compared with the same-length prefix of the full run, so make sure the full
+    # run is evaluated at every budget an ablation actually used.
+    budgets = set()
+    for cdir in runs_dir.iterdir():
+        if cdir.is_dir() and cdir.name not in ("full", "self_refine"):
+            budgets |= {json.loads(f.read_text())["iterations"] for f in cdir.glob("*.json")}
     for pid, run in full_runs.items():
         add(pid, "human", None, patents[pid]["original_claim"])
         add(pid, "one_shot", 0, run["initial"]["claim"])
-        for t in cfg["evaluation"]["checkpoints"]:
+        for t in sorted(set(cfg["evaluation"]["checkpoints"]) | budgets):
             if 0 < t <= run["iterations"]:
                 add(pid, f"full@{t}", t, claim_at(run, t))
         if run.get("converged_at"):
@@ -134,7 +140,7 @@ def _parallel(world, fn, items, out_path, label):
 
 def stage_patentscore(world, rows, eval_dir):
     patents = {p["id"]: p for p in world.sample}
-    samples = world.cfg["evaluation"]["patentscore_samples"]
+    samples = world.cfg["llm"]["active"].get("patentscore_samples", world.cfg["evaluation"]["patentscore_samples"])
 
     def fn(r):
         ref = patents[r["patent"]]["original_claim"]
@@ -189,8 +195,10 @@ def stage_validate(world, eval_dir, n=100):
         items.append({"id": f"expert{i}", "text": text, "expert": float(r["Expert's mean score"])})
     out_path = eval_dir / "validation.jsonl"
 
+    samples = world.cfg["llm"]["active"].get("patentscore_samples", world.cfg["evaluation"]["patentscore_samples"])
+
     def fn(it):
-        ps = patentscore(world.client, world.judge, it["text"], None, samples=1)
+        ps = patentscore(world.client, world.judge, it["text"], None, samples=samples)
         # No disclosure is released with these claims: the judge grades the claim alone.
         jd = judge_absolute(world.client, world.judge, it["text"], "(not available)")
         return {"id": it["id"], "expert": it["expert"], **ps, **jd}

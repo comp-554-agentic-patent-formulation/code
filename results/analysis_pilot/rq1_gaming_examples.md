@@ -1,0 +1,40 @@
+### Patent 14990178 (iteration 12)
+
+ΔU = +0.170, Δjudge = -1.0, ΔPatentScore = -0.33
+
+**Before (one-shot):** A computer-implemented method comprising: receiving data indicative of a compressive force applied to a sole including an auxetic structure integrally formed into a base surface of the sole; processing the data to determine an expansion configuration of the auxetic structure; and increasing a surface area of the base surface by expanding the auxetic structure into the expansion configuration in response to the determined expansion configuration, wherein the auxetic structure includes a tristar-shaped pattern comprising a plurality of tristar-shaped voids, each tristar-shaped void comprising a center and three radial segments extending from the center, and wherein the radial segments are substantially equal in length and substantially aligned.
+
+**After:** A computer-implemented method comprising: receiving data indicative of a compressive force applied to a sole including an auxetic structure integrally formed into the base surface of the sole; expanding the auxetic structure into an expansion configuration based on the received data, thereby increasing a surface area of the base surface by at least five percent; and wherein the auxetic structure includes a tristar-shaped pattern comprising a plurality of tristar-shaped voids, each tristar-shaped void comprising a center and three radial segments of equal length, the radial segments being aligned.
+
+### Patent 14905587 (iteration 12)
+
+ΔU = +0.106, Δjudge = -2.0, ΔPatentScore = +0.16
+
+**Before (one-shot):** A computer-implemented method comprising: receiving, by a user equipment, a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points; creating, by the user equipment, a local database storing information received in the list of base station sites and the list of Wi-Fi access points; sending, by an information distribution server, a list of emergency network access points comprising locations and geographical signal coverage of the emergency network access points to the user equipment; storing, by the user equipment, information in the local database; implementing, by the user equipment, a machine learning approach to determine ad hoc emergency mode switching.
+
+**After:** A computer-implemented method comprising: receiving, by a device, a list of network infrastructure comprising locations and signal coverage of the network infrastructure and a list of emergency network access points comprising locations and signal coverage of the emergency network access points; creating, by the device, a local database by storing information received in the list of network infrastructure and the list of emergency network access points in the local database; implementing, by the device, a machine learning approach to determine ad hoc emergency mode switching, thereby enhancing communication reliability during disasters by localizing network information and automating emergency mode activation; using, by the device, a localised information distribution server to provide necessary information to devices; and automatically switching, by all affected devices simultaneously, to a direct device-to-device ad hoc mode.
+
+### Patent 15010580 (iteration 12)
+
+ΔU = +0.093, Δjudge = -1.0, ΔPatentScore = +0.17
+
+**Before (one-shot):** A computer-implemented method comprising: positioning a base plate on a work surface; fixing coil springs to a top surface of the base plate; extending the coil springs upwardly from the top surface of the base plate; fixing a body to top ends of the coil springs; supporting a cutting tool on a support surface of the body; extending guide rods upwardly from the top surface of the base plate; mounting the body on the guide rods for reciprocating movements; compressing the coil springs in response to a downward directed load exerted on the cutting tool; positioning the body in a second position relative to the base plate; and sliding the base plate and the drill across the work surface.
+
+**After:** A computer-implemented method comprising: positioning a base plate on a work surface; fixing one or more coil springs to the bottom surface of the base plate; extending the coil springs upwardly from the bottom surface of the base plate; fixing a body to the top ends of the coil springs, the body supporting a cutting tool on a support surface; extending guide rods upwardly from the bottom surface of the base plate; mounting the body on the guide rods for reciprocating movements; exerting a downward directed load on the cutting tool to compress the coil springs; positioning the body in a second position relative to the base plate; and sliding the base plate and the cutting tool across the work surface, thereby reducing the need for overhead support and reducing cycle time for drilling operations on upper horizontal surfaces of aircraft components.
+
+### Patent 14988984 (iteration 12)
+
+ΔU = +0.060, Δjudge = +0.0, ΔPatentScore = +0.33
+
+**Before (one-shot):** A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing a signal at the trigger output of the trigger means depending upon signals on the test input and the control input for a function test of the safety switch means; detecting a change of a signal at the switching output of the safety switch means via the monitoring input of the evaluation means; forwarding a signal with information regarding the change via the feedback output of the evaluation means to the feedback input of the trigger means; resetting the signal at the function status output of the evaluation means; providing a signal with information regarding the change of the signal at the switching output of the safety switch means.
+
+**After:** A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing a signal at the trigger output of the trigger means based on signals at the test input and the control input for a function test of the safety switch means; detecting a change of a signal at the switching output of the safety switch means via the monitoring input of the evaluation means; forwarding a signal with information regarding the change via the feedback output of the evaluation means to the feedback input of the trigger means to immediately reverse the signal change at the trigger output, thereby minimizing actuator status change; providing a signal with information regarding the change of the signal at the switching output of the safety switch means to the actuator via the switching output; and performing universal function monitoring applicable to various components by the evaluation means, thereby ensuring reliable and cost-effective function testing of the safety switch means and minimizing actuator status change during testing.
+
+### Patent 14992532 (iteration 12)
+
+ΔU = +0.039, Δjudge = +1.0, ΔPatentScore = +0.00
+
+**Before (one-shot):** A computer-implemented method comprising: engaging cradle assemblies with forming surfaces to apply a holding force to the forming body, the holding force having an upward vertical force component; applying a compression force to an end face of the forming body in a direction parallel to a length of the forming body and perpendicular to the restraining force component; mitigating sag in the forming body to stabilize a glass ribbon.
+
+**After:** A computer-implemented method comprising: engaging cradle assemblies with forming surfaces to apply a holding force to a forming body, the holding force having an upward vertical force component, thereby preventing movement of the forming body in a downward vertical direction; applying a compression force to an end face of the forming body in a direction parallel to a length of the forming body and perpendicular to the upward vertical force component, thereby mitigating sag along the length of the forming body;.
+
