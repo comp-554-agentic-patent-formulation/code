@@ -1,12 +1,14 @@
 # Who Grades the Grader? Stress-testing score-guided agentic patent claim optimization
 
-A fully specified, open reference implementation of the score-guided claim optimiser of
-Sharma (IEEE GAISS 2026), plus the four stress tests from our preliminary report:
+Start with [AGENTS.md](AGENTS.md) for the Rice NOTS setup, pilot, full study and result checks.
+
+This project reconstructs Sharma’s score-guided claim optimizer (IEEE GAISS 2026)
+and runs the four stress tests proposed in our preliminary report.
 
 | RQ | Question | Code | Output |
 |---|---|---|---|
 | RQ1 | Do self-scores diverge from independent evaluators over iterations (metric gaming)? | `apo/analysis/report.py` | `results/analysis_runs/rq1_*` |
-| RQ2 | Do the metrics track real examiner outcomes (§112(b), §101 proxies)? | `apo/rq2.py` | `results/rq2/` |
+| RQ2 | Do the metrics track real examiner outcomes (§112(b), §101 proxies)? | `apo/rq2.py` | `results/rq2_full/` |
 | RQ3 | Which components matter (metric drops, OPV swaps, no compliance, one-shot, Self-Refine)? | `apo/run.py` + report | `results/analysis_runs/rq3_*` |
 | RQ4 | What does each unit of utility cost (early stop vs. fixed 100 iterations)? | report | `results/analysis_runs/rq4_*` |
 
@@ -44,7 +46,7 @@ code runs everywhere. Only the profile changes (`--profile` or `APO_PROFILE`):
 | `nots` | `Qwen/Qwen2.5-7B-Instruct` (vLLM :8000) | `google/gemma-3-12b-it` (vLLM :8001) | NOTS GPU node: real experiments |
 | `openai` | `gpt-4.1` (needs `OPENAI_API_KEY`) | local Gemma | optional comparison with the paper |
 
-Single endpoints can be redirected with `APO_GENERATOR_URL`, `APO_JUDGE_URL`,
+For manual runs, single endpoints can be redirected with `APO_GENERATOR_URL`, `APO_JUDGE_URL`,
 `APO_GENERATOR_MODEL` and `APO_JUDGE_MODEL`.
 
 ## Quick start (laptop)
@@ -60,35 +62,19 @@ OLLAMA_CONTEXT_LENGTH=8192 OLLAMA_NUM_PARALLEL=8 OLLAMA_MAX_LOADED_MODELS=3 olla
 uv run python -m apo.run pilot --n 5 --n-ablation 2 --max-iters 12   # ~15 min smoke run
 uv run python -m apo.run evaluate --out results/pilot --stage collect,auto,patentscore,judge,pairwise
 uv run python -m apo.analysis.report --runs results/pilot
-uv run python -m apo.rq2 --n-dkg 0        # programmatic part of RQ2, no LLM needed
+uv run python -m apo.rq2 --n-dkg 0 --out results/rq2_local        # programmatic part of RQ2, no LLM needed
 ```
 
-## Full experiments (NOTS)
+## Full experiments on Rice NOTS
 
-NOTS home directories have a small quota, and jobs that read or write under `$HOME` can be
-killed, so the repository, both Python environments, the model weights (~45 GB) and all caches
-live under `$SHARED_SCRATCH/$USER/apo` (no quota, but purged now and then). `slurm/nots_env.sh`
-sets every path; each job copies its small result files back to `~/apo_results` when it ends.
+Follow the [NOTS handoff](AGENTS.md#start-on-nots) from a fresh clone under
+`$SHARED_SCRATCH`. The setup script downloads the data omitted from Git.
+Run the isolated Slurm pilot first. The checked-in Ollama pilot and preliminary
+RQ2 results are examples from development.
 
-```bash
-# laptop: copy code + processed data (~400 MB) to scratch (find the path with `echo $SHARED_SCRATCH` on NOTS)
-rsync -av --exclude .venv --exclude data/raw --exclude results ./ <netid>@nots.rice.edu:<SHARED_SCRATCH>/<netid>/apo/repo/
-rsync -av data/raw/patentscore <netid>@nots.rice.edu:<SHARED_SCRATCH>/<netid>/apo/repo/data/raw/
-
-# NOTS login node
-echo 'export HF_TOKEN=hf_...' >> ~/.bashrc   # Gemma weights are gated on Hugging Face
-cd $SHARED_SCRATCH/$USER/apo/repo
-bash slurm/setup_nots.sh                     # once: uv env + separate vLLM env, all on scratch
-sbatch slurm/run_experiments.slurm           # prepare -> optimize -> evaluate -> rq2 -> analysis
-```
-
-Every stage is resumable (one JSON per condition×patent, plus a response cache), so
-resubmitting after a time-out continues where the job stopped. Optional GPT-4.1 subset:
-`OPENAI_API_KEY=... sbatch slurm/run_gpt41_subset.slurm`.
-
-Approximate size of the full grid: 50×100 iterations (`full`) + 9 ablations × 30 patents × 40
-iterations + Self-Refine ≈ 20k generator calls; evaluation ≈ 7k judge calls. On a laptop
-(M-series, 7B at ~27 calls/min) that is about 15–20 hours, which is why the full grid goes to NOTS.
+The full study produces 370 optimization traces, evaluates them with Gemma
+and other scorers, and writes `results/analysis_runs/RESULTS.md`. Review the
+validation summary and all four research questions before interpreting the results.
 
 ## Data
 

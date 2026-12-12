@@ -103,6 +103,7 @@ def cmd_optimize(world: World, conds: list[str], n_main: int, n_ablation: int, o
         jobs += [(p, cond) for p in pats]
     print(f"{len(jobs)} jobs over {len(conds)} conditions -> {out_dir}", flush=True)
     done = 0
+    failed = 0
     with cf.ThreadPoolExecutor(world.max_workers) as ex:
         futs = {ex.submit(run_one, world, p, c, table[c], inits[p["id"]], out_dir, overrides): (p["id"], c)
                 for p, c in jobs}
@@ -111,10 +112,13 @@ def cmd_optimize(world: World, conds: list[str], n_main: int, n_ablation: int, o
             try:
                 status = fut.result()
             except Exception:
+                failed += 1
                 status = "ERROR"
                 traceback.print_exc()
             done += 1
             print(f"[{done}/{len(jobs)}] {c} {pid} {status}", flush=True)
+    if failed:
+        raise RuntimeError(f"{failed} jobs failed. Rerun the same command to retry missing jobs.")
 
 
 def main(argv=None):
@@ -128,9 +132,14 @@ def main(argv=None):
     ap.add_argument("--out", default=None)
     ap.add_argument("--stage", default="all", help="evaluate: comma list of stages")
     ap.add_argument("--validate-n", type=int, default=None, help="expert-rated claims for evaluator validation")
+    ap.add_argument("--patentscore-samples", type=int, help="samples per component for scoring and validation")
     args = ap.parse_args(argv)
 
     cfg = load_config(profile=args.profile)
+    if args.patentscore_samples is not None:
+        if args.patentscore_samples < 1:
+            ap.error("--patentscore-samples must be positive")
+        cfg["llm"]["active"]["patentscore_samples"] = args.patentscore_samples
     world = World(cfg)
     n_main = args.n or cfg["data"]["n_main"]
     n_abl = min(args.n_ablation or cfg["data"]["n_ablation"], n_main)

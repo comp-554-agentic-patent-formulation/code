@@ -11,7 +11,7 @@ original numbers.** All parameters live in `config/default.yaml` and `config/lex
 | Stage | Original (as described) | This implementation |
 |---|---|---|
 | Input | Invention disclosure | Approximated from the HUPD specification: title, abstract, summary, start of the detailed description (2,500 words). Claims are never included. |
-| DKG | Disclosure Knowledge Graph | One LLM call (JSON mode) gives entities (with *essential* flag and *genus* term), ordered actions, relations, and 1–4 *inventive features*. Cached per patent and shared by all conditions and generators, so differences between conditions come only from the optimiser. |
+| DKG | Disclosure Knowledge Graph | A JSON request extracts entities, actions, relations and inventive features. Each generator has its own cache. All conditions for one patent and generator share the same graph. |
 | Candidate claim | Independent method claim from the DKG | One-shot draft from DKG + disclosure excerpt. **The same draft starts every condition** (paired design); it is also the one-shot baseline. |
 | Scoring | Six programmatic metrics, U = (B+N+F+D+(1−A)+(1−K))/6 | Same formula, equal weights; metric definitions below. |
 | Orchestrator | Optimization Priority Vector (OPV) picks an objective | *Deficit-greedy with stagnation decay*: priority_i = w_i·(1−goodness_i)·0.5^(failed attempts on i in a row). Ablations: round-robin, uniform random. |

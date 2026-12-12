@@ -127,15 +127,19 @@ def _parallel(world, fn, items, out_path, label):
     done = {r["id"] for r in read_jsonl(out_path)}
     todo = [it for it in items if it["id"] not in done]
     print(f"{label}: {len(todo)} to score ({len(done)} cached)", flush=True)
+    failures = 0
     with cf.ThreadPoolExecutor(world.max_workers) as ex:
         futs = {ex.submit(fn, it): it for it in todo}
         for i, fut in enumerate(cf.as_completed(futs), 1):
             try:
                 append_jsonl(out_path, [fut.result()])
             except Exception as err:  # keep going; a rerun retries failures
+                failures += 1
                 print(f"{label}: failed {futs[fut]['id']}: {err}")
             if i % 50 == 0:
                 print(f"{label}: {i}/{len(todo)}", flush=True)
+    if failures:
+        raise RuntimeError(f"{label}: {failures} failed. Rerun evaluation to retry missing scores.")
 
 
 def stage_patentscore(world, rows, eval_dir):

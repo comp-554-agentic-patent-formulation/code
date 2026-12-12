@@ -1,9 +1,8 @@
 # Sourced by every NOTS script. Keeps everything large off $HOME.
 #
-# NOTS rules (kb.rice.edu/147979): $HOME and $PROJECTS have small quotas, and jobs doing I/O on
-# them "are subject to termination without notice". $SHARED_SCRATCH has no quota but may be purged,
-# so the repository, environments, model weights and caches live there, and only the small result
-# files are copied back to $HOME at the end of each job (see apo_backup_results).
+# Rice scratch guidance: https://kb.rice.edu/147979
+# Keep active jobs and model caches on scratch. Back up the smaller outputs
+# separately because scratch can be purged.
 
 : "${SHARED_SCRATCH:?SHARED_SCRATCH is not set; are you on NOTS?}"
 export APO_WORK=${APO_WORK:-$SHARED_SCRATCH/$USER/apo}
@@ -20,7 +19,10 @@ export PATH="$HOME/.local/bin:$PATH"             # the uv binary itself (~40 MB)
 APO_BACKUP=${APO_BACKUP:-$HOME/apo_results}
 apo_backup_results() {
   mkdir -p "$APO_BACKUP"
-  rsync -a --exclude 'cache/' results/ "$APO_BACKUP/" 2>/dev/null || cp -r results/. "$APO_BACKUP/" || true
+  if ! rsync -a --exclude 'cache/' results/ "$APO_BACKUP/"; then
+    echo "Backup failed. Copy results from $PWD/results before scratch is purged." >&2
+    return 1
+  fi
   echo "results copied to $APO_BACKUP ($(du -sh "$APO_BACKUP" | cut -f1))"
 }
 
