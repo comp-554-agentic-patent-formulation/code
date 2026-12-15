@@ -1,0 +1,1732 @@
+{
+ "patent_id": "14989575",
+ "condition": "no_compliance",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": false,
+ "initial": {
+  "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices in synchronization with the processor clock PCLK, wherein two or more of the memory devices generate their respective internal clocks at different times; and performing peak current generation operations in the memory devices at different times according to their respective internal clocks.",
+  "U": 0.8044771848105797,
+  "U_all": 0.8044771848105797,
+  "scores": {
+   "B": 0.77643,
+   "N": 0.89552,
+   "F": 0.92575,
+   "D": 0.41667,
+   "A": 0.1875,
+   "K": 0.0
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+ "final_U": 0.8826024043589112,
+ "final_U_all": 0.8826024043589112,
+ "iterations": 40,
+ "converged_at": 31,
+ "usage": {
+  "calls": 40,
+  "prompt_tokens": 52236,
+  "completion_tokens": 4799,
+  "total_tokens": 57035,
+  "cached_calls": 39,
+  "seconds": 134.93
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "D",
+   "priorities": {
+    "B": 0.2236,
+    "N": 0.1045,
+    "F": 0.0743,
+    "D": 0.5833,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; activating the internal clock InCLK in each of the memory devices at a time determined by the controller CNT in synchronization with the processor clock PCLK, wherein two or more of the memory devices activate their respective internal clocks at different times; and initiating peak current generation operations in the memory devices at different times according to their respective internal clocks.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74971,
+    "B": 0.76435,
+    "N": 0.87856,
+    "F": 0.93315,
+    "D": 0.41667,
+    "A": 0.1875,
+    "K": 0.30696
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices in synchronization with the processor clock PCLK, wherein two or more of the memory devices generate their respective internal clocks at different times; and performing peak current generation operations in the memory devices at different times according to their respective internal clocks.",
+   "U": 0.8044771848105797,
+   "U_all": 0.8044771848105797,
+   "scores": {
+    "B": 0.77643,
+    "N": 0.89552,
+    "F": 0.92575,
+    "D": 0.41667,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1315,
+    "completion_tokens": 93,
+    "total_tokens": 1408,
+    "cached_calls": 1,
+    "seconds": 2.67
+   }
+  },
+  {
+   "iter": 2,
+   "target": "D",
+   "priorities": {
+    "B": 0.2236,
+    "N": 0.1045,
+    "F": 0.0743,
+    "D": 0.2917,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; and performing peak current generation operations in the memory devices at different times according to their respective internal clocks.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.82011,
+    "B": 0.8042,
+    "N": 0.86451,
+    "F": 0.92063,
+    "D": 0.58333,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; and performing peak current generation operations in the memory devices at different times according to their respective internal clocks.",
+   "U": 0.8201129858914951,
+   "U_all": 0.8201129858914951,
+   "scores": {
+    "B": 0.8042,
+    "N": 0.86451,
+    "F": 0.92063,
+    "D": 0.58333,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2630,
+    "completion_tokens": 187,
+    "total_tokens": 2817,
+    "cached_calls": 2,
+    "seconds": 5.14
+   }
+  },
+  {
+   "iter": 3,
+   "target": "D",
+   "priorities": {
+    "B": 0.1958,
+    "N": 0.1355,
+    "F": 0.0794,
+    "D": 0.4167,
+    "A": 0.1875,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; and generating a peak signal PM in response to the start time of the internal clock InCLK, and performing peak current generation operations in the memory devices at different times according to their respective internal clocks in response to the peak signal PM.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.84387,
+    "B": 0.75973,
+    "N": 0.85105,
+    "F": 0.95444,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; and generating a peak signal PM in response to the start time of the internal clock InCLK, and performing peak current generation operations in the memory devices at different times according to their respective internal clocks in response to the peak signal PM.",
+   "U": 0.8438710457604698,
+   "U_all": 0.8438710457604698,
+   "scores": {
+    "B": 0.75973,
+    "N": 0.85105,
+    "F": 0.95444,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 3915,
+    "completion_tokens": 307,
+    "total_tokens": 4222,
+    "cached_calls": 3,
+    "seconds": 8.27
+   }
+  },
+  {
+   "iter": 4,
+   "target": "D",
+   "priorities": {
+    "B": 0.2403,
+    "N": 0.149,
+    "F": 0.0456,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices via a processor clock bus CLBUS; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; and generating a peak signal PM in response to the start time of the internal clock InCLK, and performing peak current generation operations in the memory devices at different times according to their respective internal clocks in response to the peak signal PM, wherein the peak signal PM is transmitted via a peak signal bus PMBUS.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80286,
+    "B": 0.67448,
+    "N": 0.84978,
+    "F": 0.95161,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.2212
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; and generating a peak signal PM in response to the start time of the internal clock InCLK, and performing peak current generation operations in the memory devices at different times according to their respective internal clocks in response to the peak signal PM.",
+   "U": 0.8438710457604698,
+   "U_all": 0.8438710457604698,
+   "scores": {
+    "B": 0.75973,
+    "N": 0.85105,
+    "F": 0.95444,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5208,
+    "completion_tokens": 449,
+    "total_tokens": 5657,
+    "cached_calls": 4,
+    "seconds": 12.16
+   }
+  },
+  {
+   "iter": 5,
+   "target": "B",
+   "priorities": {
+    "B": 0.2403,
+    "N": 0.149,
+    "F": 0.0456,
+    "D": 0.125,
+    "A": 0.1875,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock from a controller to a plurality of memory devices; setting a start time of an internal clock in each memory device in synchronization with the processor clock according to operational characteristics of the memory device, and generating a peak signal in response to the start time of the internal clock, and performing peak current generation operations in the memory devices at different times according to their respective internal clocks in response to the peak signal.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79285,
+    "B": 0.89624,
+    "N": 0.72266,
+    "F": 0.92733,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.35166
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; and generating a peak signal PM in response to the start time of the internal clock InCLK, and performing peak current generation operations in the memory devices at different times according to their respective internal clocks in response to the peak signal PM.",
+   "U": 0.8438710457604698,
+   "U_all": 0.8438710457604698,
+   "scores": {
+    "B": 0.75973,
+    "N": 0.85105,
+    "F": 0.95444,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 5,
+    "prompt_tokens": 6572,
+    "completion_tokens": 540,
+    "total_tokens": 7112,
+    "cached_calls": 5,
+    "seconds": 14.52
+   }
+  },
+  {
+   "iter": 6,
+   "target": "A",
+   "priorities": {
+    "B": 0.1201,
+    "N": 0.149,
+    "F": 0.0456,
+    "D": 0.125,
+    "A": 0.1875,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices via a processor clock bus CLBUS; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device using control logic CTNU, wherein two or more of the memory devices set their respective start times at different times via the internal clock generators IGEN; and generating a peak signal PM in response to the start time of the internal clock InCLK, and performing peak current generation operations in the memory devices at different times according to their respective internal clocks in synchronization with the internal clock InCLK in response to the peak signal PM, thereby preventing overlapping peak currents in the memory system MSYS.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74621,
+    "B": 0.68371,
+    "N": 0.92702,
+    "F": 0.92999,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.62594
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; and generating a peak signal PM in response to the start time of the internal clock InCLK, and performing peak current generation operations in the memory devices at different times according to their respective internal clocks in response to the peak signal PM.",
+   "U": 0.8438710457604698,
+   "U_all": 0.8438710457604698,
+   "scores": {
+    "B": 0.75973,
+    "N": 0.85105,
+    "F": 0.95444,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7879,
+    "completion_tokens": 699,
+    "total_tokens": 8578,
+    "cached_calls": 6,
+    "seconds": 18.76
+   }
+  },
+  {
+   "iter": 7,
+   "target": "N",
+   "priorities": {
+    "B": 0.1201,
+    "N": 0.149,
+    "F": 0.0456,
+    "D": 0.125,
+    "A": 0.0938,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and controlling peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.84877,
+    "B": 0.76587,
+    "N": 0.88052,
+    "F": 0.94823,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and controlling peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8487708246235192,
+   "U_all": 0.8487708246235192,
+   "scores": {
+    "B": 0.76587,
+    "N": 0.88052,
+    "F": 0.94823,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9171,
+    "completion_tokens": 816,
+    "total_tokens": 9987,
+    "cached_calls": 7,
+    "seconds": 22.63
+   }
+  },
+  {
+   "iter": 8,
+   "target": "D",
+   "priorities": {
+    "B": 0.1171,
+    "N": 0.1195,
+    "F": 0.0518,
+    "D": 0.125,
+    "A": 0.0938,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85078,
+    "B": 0.76587,
+    "N": 0.89048,
+    "F": 0.95034,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8507827379193821,
+   "U_all": 0.8507827379193821,
+   "scores": {
+    "B": 0.76587,
+    "N": 0.89048,
+    "F": 0.95034,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10461,
+    "completion_tokens": 933,
+    "total_tokens": 11394,
+    "cached_calls": 8,
+    "seconds": 26.1
+   }
+  },
+  {
+   "iter": 9,
+   "target": "D",
+   "priorities": {
+    "B": 0.1171,
+    "N": 0.1095,
+    "F": 0.0497,
+    "D": 0.25,
+    "A": 0.0938,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents; wherein the controller CNT monitors the logic level of the peak signal PM in a short cycle to ensure proper timing of peak current generation.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79874,
+    "B": 0.6349,
+    "N": 0.87131,
+    "F": 0.95781,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.23407
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8507827379193821,
+   "U_all": 0.8507827379193821,
+   "scores": {
+    "B": 0.76587,
+    "N": 0.89048,
+    "F": 0.95034,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 11751,
+    "completion_tokens": 1077,
+    "total_tokens": 12828,
+    "cached_calls": 9,
+    "seconds": 30.21
+   }
+  },
+  {
+   "iter": 10,
+   "target": "D",
+   "priorities": {
+    "B": 0.1171,
+    "N": 0.1095,
+    "F": 0.0497,
+    "D": 0.125,
+    "A": 0.0938,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating, in response to the processor clock PCLK, an internal clock InCLK in each memory device, wherein two or more of the memory devices generate their respective internal clocks at different times; and activating peak current generation operations in the memory devices at different times according to their respective internal clocks, wherein the activation is indicated by a change in the logic level of a peak signal PM monitored by the controller CNT.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76268,
+    "B": 0.74392,
+    "N": 0.82391,
+    "F": 0.93236,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8507827379193821,
+   "U_all": 0.8507827379193821,
+   "scores": {
+    "B": 0.76587,
+    "N": 0.89048,
+    "F": 0.95034,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13041,
+    "completion_tokens": 1185,
+    "total_tokens": 14226,
+    "cached_calls": 10,
+    "seconds": 33.4
+   }
+  },
+  {
+   "iter": 11,
+   "target": "B",
+   "priorities": {
+    "B": 0.1171,
+    "N": 0.1095,
+    "F": 0.0497,
+    "D": 0.0625,
+    "A": 0.0938,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock from a controller to a plurality of memory devices; setting a start time of an internal clock in each memory device in synchronization with the processor clock according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84989,
+    "B": 0.77767,
+    "N": 0.8267,
+    "F": 0.96525,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8507827379193821,
+   "U_all": 0.8507827379193821,
+   "scores": {
+    "B": 0.76587,
+    "N": 0.89048,
+    "F": 0.95034,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 11,
+    "prompt_tokens": 14402,
+    "completion_tokens": 1291,
+    "total_tokens": 15693,
+    "cached_calls": 11,
+    "seconds": 36.5
+   }
+  },
+  {
+   "iter": 12,
+   "target": "N",
+   "priorities": {
+    "B": 0.0585,
+    "N": 0.1095,
+    "F": 0.0497,
+    "D": 0.0625,
+    "A": 0.0938,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein at least two of the memory devices set their respective start times at different times based on their individual operational characteristics; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.827,
+    "B": 0.71037,
+    "N": 0.89502,
+    "F": 0.9476,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.15352
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8507827379193821,
+   "U_all": 0.8507827379193821,
+   "scores": {
+    "B": 0.76587,
+    "N": 0.89048,
+    "F": 0.95034,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15686,
+    "completion_tokens": 1414,
+    "total_tokens": 17100,
+    "cached_calls": 12,
+    "seconds": 39.81
+   }
+  },
+  {
+   "iter": 13,
+   "target": "A",
+   "priorities": {
+    "B": 0.0585,
+    "N": 0.0548,
+    "F": 0.0497,
+    "D": 0.0625,
+    "A": 0.0938,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices MDEV1 through MDEVn; setting a start time of an internal clock InCLK in each memory device MDEV1 through MDEVn in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84038,
+    "B": 0.75344,
+    "N": 0.8898,
+    "F": 0.94665,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.11012
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8507827379193821,
+   "U_all": 0.8507827379193821,
+   "scores": {
+    "B": 0.76587,
+    "N": 0.89048,
+    "F": 0.95034,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 16990,
+    "completion_tokens": 1545,
+    "total_tokens": 18535,
+    "cached_calls": 13,
+    "seconds": 43.27
+   }
+  },
+  {
+   "iter": 14,
+   "target": "K",
+   "priorities": {
+    "B": 0.0585,
+    "N": 0.0548,
+    "F": 0.0497,
+    "D": 0.0625,
+    "A": 0.0469,
+    "K": 0.0645
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK in each memory device; and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82332,
+    "B": 0.72516,
+    "N": 0.89094,
+    "F": 0.95081,
+    "D": 0.625,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8507827379193821,
+   "U_all": 0.8507827379193821,
+   "scores": {
+    "B": 0.76587,
+    "N": 0.89048,
+    "F": 0.95034,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18300,
+    "completion_tokens": 1666,
+    "total_tokens": 19966,
+    "cached_calls": 14,
+    "seconds": 47.26
+   }
+  },
+  {
+   "iter": 15,
+   "target": "D",
+   "priorities": {
+    "B": 0.0585,
+    "N": 0.0548,
+    "F": 0.0497,
+    "D": 0.0625,
+    "A": 0.0469,
+    "K": 0.0322
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and changing the logic level of a peak current enable signal PCE in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85039,
+    "B": 0.75344,
+    "N": 0.94801,
+    "F": 0.93357,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.09516
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; setting a start time of an internal clock InCLK in each memory device in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices set their respective start times at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8507827379193821,
+   "U_all": 0.8507827379193821,
+   "scores": {
+    "B": 0.76587,
+    "N": 0.89048,
+    "F": 0.95034,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 19590,
+    "completion_tokens": 1790,
+    "total_tokens": 21380,
+    "cached_calls": 15,
+    "seconds": 50.93
+   }
+  },
+  {
+   "iter": 16,
+   "target": "B",
+   "priorities": {
+    "B": 0.0585,
+    "N": 0.0548,
+    "F": 0.0497,
+    "D": 0.0312,
+    "A": 0.0469,
+    "K": 0.0322
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the processor clock according to operational characteristics of the memory device, wherein two or more of the memory devices generate their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85472,
+    "B": 0.78516,
+    "N": 0.81465,
+    "F": 0.966,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the processor clock according to operational characteristics of the memory device, wherein two or more of the memory devices generate their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8547184634412041,
+   "U_all": 0.8547184634412041,
+   "scores": {
+    "B": 0.78516,
+    "N": 0.81465,
+    "F": 0.966,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 20951,
+    "completion_tokens": 1892,
+    "total_tokens": 22843,
+    "cached_calls": 16,
+    "seconds": 54.3
+   }
+  },
+  {
+   "iter": 17,
+   "target": "B",
+   "priorities": {
+    "B": 0.2148,
+    "N": 0.0927,
+    "F": 0.034,
+    "D": 0.0312,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the processor clock according to operational characteristics of the memory device, and wherein two or more of the memory devices generate their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85559,
+    "B": 0.78331,
+    "N": 0.82175,
+    "F": 0.966,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the processor clock according to operational characteristics of the memory device, and wherein two or more of the memory devices generate their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8555935579268819,
+   "U_all": 0.8555935579268819,
+   "scores": {
+    "B": 0.78331,
+    "N": 0.82175,
+    "F": 0.966,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 17,
+    "prompt_tokens": 22296,
+    "completion_tokens": 1995,
+    "total_tokens": 24291,
+    "cached_calls": 17,
+    "seconds": 56.98
+   }
+  },
+  {
+   "iter": 18,
+   "target": "B",
+   "priorities": {
+    "B": 0.2167,
+    "N": 0.0891,
+    "F": 0.034,
+    "D": 0.0312,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the processor clock according to operational characteristics of the memory device, and two or more of the memory devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.8641,
+    "B": 0.84046,
+    "N": 0.81563,
+    "F": 0.966,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the processor clock according to operational characteristics of the memory device, and two or more of the memory devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8640983813076355,
+   "U_all": 0.8640983813076355,
+   "scores": {
+    "B": 0.84046,
+    "N": 0.81563,
+    "F": 0.966,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 23642,
+    "completion_tokens": 2097,
+    "total_tokens": 25739,
+    "cached_calls": 18,
+    "seconds": 60.7
+   }
+  },
+  {
+   "iter": 19,
+   "target": "B",
+   "priorities": {
+    "B": 0.1595,
+    "N": 0.0922,
+    "F": 0.034,
+    "D": 0.0312,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the clock signal according to operational characteristics of the memory device, and two or more of the memory devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86409,
+    "B": 0.84046,
+    "N": 0.81431,
+    "F": 0.96725,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the processor clock according to operational characteristics of the memory device, and two or more of the memory devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8640983813076355,
+   "U_all": 0.8640983813076355,
+   "scores": {
+    "B": 0.84046,
+    "N": 0.81563,
+    "F": 0.966,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 24986,
+    "completion_tokens": 2199,
+    "total_tokens": 27185,
+    "cached_calls": 19,
+    "seconds": 63.07
+   }
+  },
+  {
+   "iter": 20,
+   "target": "N",
+   "priorities": {
+    "B": 0.0798,
+    "N": 0.0922,
+    "F": 0.034,
+    "D": 0.0312,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the processor clock according to operational characteristics of the memory device, wherein two or more of the memory devices generate their respective internal clocks at different start times; generating a peak signal in response to the start time of the internal clock in each memory device, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks and the peak signal to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83474,
+    "B": 0.76788,
+    "N": 0.81843,
+    "F": 0.95481,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.09516
+   },
+   "claim": "A computer-implemented method comprising: transmitting a processor clock from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the processor clock according to operational characteristics of the memory device, and two or more of the memory devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8640983813076355,
+   "U_all": 0.8640983813076355,
+   "scores": {
+    "B": 0.84046,
+    "N": 0.81563,
+    "F": 0.966,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 26255,
+    "completion_tokens": 2310,
+    "total_tokens": 28565,
+    "cached_calls": 20,
+    "seconds": 66.51
+   }
+  },
+  {
+   "iter": 21,
+   "target": "B",
+   "priorities": {
+    "B": 0.0798,
+    "N": 0.0461,
+    "F": 0.034,
+    "D": 0.0312,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.8826,
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 27599,
+    "completion_tokens": 2407,
+    "total_tokens": 30006,
+    "cached_calls": 20,
+    "seconds": 68.74
+   }
+  },
+  {
+   "iter": 22,
+   "target": "B",
+   "priorities": {
+    "B": 0.1506,
+    "N": 0.0375,
+    "F": 0.0496,
+    "D": 0.0208,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8826,
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 28938,
+    "completion_tokens": 2504,
+    "total_tokens": 31442,
+    "cached_calls": 21,
+    "seconds": 71.84
+   }
+  },
+  {
+   "iter": 23,
+   "target": "B",
+   "priorities": {
+    "B": 0.0753,
+    "N": 0.0375,
+    "F": 0.0496,
+    "D": 0.0208,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8826,
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 23,
+    "prompt_tokens": 30277,
+    "completion_tokens": 2601,
+    "total_tokens": 32878,
+    "cached_calls": 22,
+    "seconds": 74.77
+   }
+  },
+  {
+   "iter": 24,
+   "target": "F",
+   "priorities": {
+    "B": 0.0376,
+    "N": 0.0375,
+    "F": 0.0496,
+    "D": 0.0208,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices MDEV1 through MDEVn; generating an internal clock InCLK in each memory device MDEV1 through MDEVn in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein two or more of the memory devices MDEV1 through MDEVn generate their respective internal clocks InCLK at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices MDEV1 through MDEVn at different times according to their respective internal clocks InCLK to prevent overlapping peak currents; Controller CNT monitors the logic level of peak signal PM in a short cycle and activates processor clock PCLK in response to peak signal PM.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75955,
+    "B": 0.65369,
+    "N": 0.85728,
+    "F": 0.96181,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.47795
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 31578,
+    "completion_tokens": 2774,
+    "total_tokens": 34352,
+    "cached_calls": 23,
+    "seconds": 79.46
+   }
+  },
+  {
+   "iter": 25,
+   "target": "A",
+   "priorities": {
+    "B": 0.0376,
+    "N": 0.0375,
+    "F": 0.0248,
+    "D": 0.0208,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller CNT to a plurality of memory devices MDEV1 through MDEVn; generating an internal clock InCLK in each memory device MDEV1 through MDEVn in synchronization with the clock signal according to operational characteristics of the memory device, wherein two or more of the memory devices generate their respective internal clocks at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85646,
+    "B": 0.76587,
+    "N": 0.89189,
+    "F": 0.9513,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 32862,
+    "completion_tokens": 2897,
+    "total_tokens": 35759,
+    "cached_calls": 24,
+    "seconds": 83.52
+   }
+  },
+  {
+   "iter": 26,
+   "target": "B",
+   "priorities": {
+    "B": 0.0376,
+    "N": 0.0375,
+    "F": 0.0248,
+    "D": 0.0208,
+    "A": 0.0234,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8826,
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 34201,
+    "completion_tokens": 2994,
+    "total_tokens": 37195,
+    "cached_calls": 25,
+    "seconds": 86.58
+   }
+  },
+  {
+   "iter": 27,
+   "target": "N",
+   "priorities": {
+    "B": 0.0188,
+    "N": 0.0375,
+    "F": 0.0248,
+    "D": 0.0208,
+    "A": 0.0234,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the clock signal according to operational characteristics of the device, wherein at least two of the memory devices generate their respective internal clocks at different times; generating a peak signal in response to the start time set by control logic in each memory device, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83763,
+    "B": 0.7365,
+    "N": 0.80436,
+    "F": 0.95521,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 35465,
+    "completion_tokens": 3099,
+    "total_tokens": 38564,
+    "cached_calls": 26,
+    "seconds": 89.39
+   }
+  },
+  {
+   "iter": 28,
+   "target": "F",
+   "priorities": {
+    "B": 0.0188,
+    "N": 0.0188,
+    "F": 0.0248,
+    "D": 0.0208,
+    "A": 0.0234,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices MDEV1 through MDEVn; generating an internal clock InCLK in each memory device MDEVi in synchronization with the processor clock PCLK according to operational characteristics of the memory device MDEVi, and two or more of the memory devices MDEVi generating their respective internal clocks InCLK at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices MDEVi at different times according to their respective internal clocks InCLK to prevent overlapping peak currents; Controller CNT activates processor clock PCLK in response to peak signal PM; Controller CNT monitors the logic level of peak signal PM in a short cycle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76757,
+    "B": 0.69129,
+    "N": 0.87282,
+    "F": 0.93,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.45119
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 36766,
+    "completion_tokens": 3266,
+    "total_tokens": 40032,
+    "cached_calls": 27,
+    "seconds": 93.48
+   }
+  },
+  {
+   "iter": 29,
+   "target": "A",
+   "priorities": {
+    "B": 0.0188,
+    "N": 0.0188,
+    "F": 0.0124,
+    "D": 0.0208,
+    "A": 0.0234,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of memory devices via a processor clock bus; generating an internal clock in each memory device in synchronization with the clock signal according to operational characteristics of the memory device, wherein at least two of the memory devices generate their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock in each memory device, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83562,
+    "B": 0.72481,
+    "N": 0.80908,
+    "F": 0.95012,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 29,
+    "prompt_tokens": 38050,
+    "completion_tokens": 3377,
+    "total_tokens": 41427,
+    "cached_calls": 28,
+    "seconds": 96.62
+   }
+  },
+  {
+   "iter": 30,
+   "target": "D",
+   "priorities": {
+    "B": 0.0188,
+    "N": 0.0188,
+    "F": 0.0124,
+    "D": 0.0208,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices MDEV1 through MDEVn; generating an internal clock InCLK in each memory device MDEV1 through MDEVn in synchronization with the processor clock PCLK according to operational characteristics of the memory device, wherein at least two of the memory devices generate their respective internal clocks at different times; and activating peak current generation operations in the memory devices at different times according to their respective internal clocks, wherein a peak signal PM is generated in response to the start time of the internal clock and changes the logic level of the peak signal PM to indicate the activation of peak current generation operations in the memory devices.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.748,
+    "B": 0.64329,
+    "N": 0.80622,
+    "F": 0.94516,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.46918
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 39320,
+    "completion_tokens": 3522,
+    "total_tokens": 42842,
+    "cached_calls": 29,
+    "seconds": 100.48
+   }
+  },
+  {
+   "iter": 31,
+   "target": "B",
+   "priorities": {
+    "B": 0.0188,
+    "N": 0.0188,
+    "F": 0.0124,
+    "D": 0.0104,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8826,
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 40659,
+    "completion_tokens": 3619,
+    "total_tokens": 44278,
+    "cached_calls": 30,
+    "seconds": 103.33
+   }
+  },
+  {
+   "iter": 32,
+   "target": "N",
+   "priorities": {
+    "B": 0.0094,
+    "N": 0.0188,
+    "F": 0.0124,
+    "D": 0.0104,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices MDEV1 through MDEVn; generating an internal clock InCLK in each memory device MDEVi in synchronization with the processor clock PCLK according to operational characteristics of the memory device MDEVi, wherein at least two of the memory devices MDEVi generate their respective internal clocks InCLK at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices MDEVi at different times according to their respective internal clocks InCLK to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83395,
+    "B": 0.71249,
+    "N": 0.89457,
+    "F": 0.89866,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 41923,
+    "completion_tokens": 3755,
+    "total_tokens": 45678,
+    "cached_calls": 31,
+    "seconds": 107.25
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {
+    "B": 0.0094,
+    "N": 0.0094,
+    "F": 0.0124,
+    "D": 0.0104,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices MDEV1 through MDEVn; generating an internal clock InCLK in each memory device MDEVi in synchronization with the processor clock PCLK according to operational characteristics of the memory device MDEVi, and two or more of the memory devices MDEVi generating their respective internal clocks InCLK at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices MDEVi at different times according to their respective internal clocks InCLK to prevent overlapping peak currents; and Controller CNT monitors the logic level of peak signal PM in a short cycle and activates processor clock PCLK in response to peak signal PM.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77162,
+    "B": 0.71879,
+    "N": 0.87202,
+    "F": 0.9276,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.45119
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 43224,
+    "completion_tokens": 3920,
+    "total_tokens": 47144,
+    "cached_calls": 32,
+    "seconds": 111.36
+   }
+  },
+  {
+   "iter": 34,
+   "target": "A",
+   "priorities": {
+    "B": 0.0094,
+    "N": 0.0094,
+    "F": 0.0062,
+    "D": 0.0104,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, wherein at least two of the devices generate their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock in each device, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86331,
+    "B": 0.74573,
+    "N": 0.85251,
+    "F": 0.93578,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 44508,
+    "completion_tokens": 4020,
+    "total_tokens": 48528,
+    "cached_calls": 33,
+    "seconds": 113.79
+   }
+  },
+  {
+   "iter": 35,
+   "target": "D",
+   "priorities": {
+    "B": 0.0094,
+    "N": 0.0094,
+    "F": 0.0062,
+    "D": 0.0104,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices MDEV1 through MDEVn; generating an internal clock InCLK in each memory device MDEVi in synchronization with the processor clock PCLK according to operational characteristics of the memory device MDEVi, and wherein two or more of the memory devices MDEVi generate their respective internal clocks InCLK at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices MDEVi at different times according to their respective internal clocks InCLK to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83838,
+    "B": 0.75344,
+    "N": 0.89383,
+    "F": 0.90045,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.07996
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 35,
+    "prompt_tokens": 45778,
+    "completion_tokens": 4157,
+    "total_tokens": 49935,
+    "cached_calls": 34,
+    "seconds": 117.86
+   }
+  },
+  {
+   "iter": 36,
+   "target": "B",
+   "priorities": {
+    "B": 0.0094,
+    "N": 0.0094,
+    "F": 0.0062,
+    "D": 0.0052,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8826,
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 47117,
+    "completion_tokens": 4254,
+    "total_tokens": 51371,
+    "cached_calls": 35,
+    "seconds": 120.25
+   }
+  },
+  {
+   "iter": 37,
+   "target": "N",
+   "priorities": {
+    "B": 0.0047,
+    "N": 0.0094,
+    "F": 0.0062,
+    "D": 0.0052,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices MDEV1 through MDEVn; generating an internal clock InCLK in each memory device MDEVi in synchronization with the processor clock PCLK, wherein two or more of the memory devices MDEVi generate their respective internal clocks InCLK at different start times according to operational characteristics of the memory devices MDEVi; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices MDEVi at different times according to their respective internal clocks InCLK to prevent overlapping peak currents PCur.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83645,
+    "B": 0.75131,
+    "N": 0.89207,
+    "F": 0.89279,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.07996
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 48381,
+    "completion_tokens": 4393,
+    "total_tokens": 52774,
+    "cached_calls": 36,
+    "seconds": 123.66
+   }
+  },
+  {
+   "iter": 38,
+   "target": "F",
+   "priorities": {
+    "B": 0.0047,
+    "N": 0.0047,
+    "F": 0.0062,
+    "D": 0.0052,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices MDEV1 through MDEVn; generating an internal clock InCLK in each memory device MDEVi in synchronization with the processor clock PCLK according to operational characteristics of the memory device MDEVi, and two or more of the memory devices MDEVi generating their respective internal clocks InCLK at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current PCur generation operations in the memory devices MDEVi at different times according to their respective internal clocks InCLK to prevent overlapping peak currents; Controller CNT activates processor clock PCLK in response to peak signal PM; Controller CNT monitors the logic level of peak signal PM in a short cycle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7679,
+    "B": 0.68885,
+    "N": 0.87394,
+    "F": 0.93329,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.45119
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 49682,
+    "completion_tokens": 4562,
+    "total_tokens": 54244,
+    "cached_calls": 37,
+    "seconds": 128.1
+   }
+  },
+  {
+   "iter": 39,
+   "target": "A",
+   "priorities": {
+    "B": 0.0047,
+    "N": 0.0047,
+    "F": 0.0031,
+    "D": 0.0052,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of memory devices; generating an internal clock in each memory device in synchronization with the clock signal according to operational characteristics of the device, wherein at least two of the memory devices generate their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the memory devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8498,
+    "B": 0.74392,
+    "N": 0.8251,
+    "F": 0.96725,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 50966,
+    "completion_tokens": 4663,
+    "total_tokens": 55629,
+    "cached_calls": 38,
+    "seconds": 131.09
+   }
+  },
+  {
+   "iter": 40,
+   "target": "D",
+   "priorities": {
+    "B": 0.0047,
+    "N": 0.0047,
+    "F": 0.0031,
+    "D": 0.0052,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices MDEV1 through MDEVn; generating an internal clock InCLK in each memory device MDEVi in synchronization with the processor clock PCLK according to operational characteristics of the memory device MDEVi, and two or more of the memory devices MDEVi generating their respective internal clocks InCLK at different times; generating a peak signal PM in response to the start time of the internal clock InCLK, and activating peak current generation operations in the memory devices MDEVi at different times according to their respective internal clocks InCLK to prevent overlapping peak currents.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80701,
+    "B": 0.81085,
+    "N": 0.89381,
+    "F": 0.90457,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: transmitting a clock signal from a controller to a plurality of devices; generating an internal clock in each device in synchronization with the clock signal according to operational characteristics of the device, and two or more of the devices generating their respective internal clocks at different times; generating a peak signal in response to the start time of the internal clock, and activating peak current generation operations in the devices at different times according to their respective internal clocks to prevent overlapping peak currents.",
+   "U": 0.8826024043589112,
+   "U_all": 0.8826024043589112,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.84999,
+    "F": 0.95039,
+    "D": 0.83333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 52236,
+    "completion_tokens": 4799,
+    "total_tokens": 57035,
+    "cached_calls": 39,
+    "seconds": 134.93
+   }
+  }
+ ],
+ "wall_seconds": 6.0,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1821,
+  "completion_tokens": 84,
+  "total_tokens": 1905,
+  "cached_calls": 0,
+  "seconds": 6.58
+ }
+}

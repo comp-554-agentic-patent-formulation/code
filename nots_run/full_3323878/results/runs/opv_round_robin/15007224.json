@@ -1,0 +1,1527 @@
+{
+ "patent_id": "15007224",
+ "condition": "opv_round_robin",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "round_robin",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation, the preamble carrying a coded modulation indicator; demodulating the preamble in accordance with the first modulation; decoding the coded modulation indicator; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+  "U": 0.7917609656404291,
+  "U_all": 0.7917609656404291,
+  "scores": {
+   "B": 0.82308,
+   "N": 0.79882,
+   "F": 0.95963,
+   "D": 0.79,
+   "A": 0.3375,
+   "K": 0.28347
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving a preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+ "final_U": 0.8648510940377389,
+ "final_U_all": 0.8648510940377389,
+ "iterations": 40,
+ "converged_at": 17,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 62134,
+  "completion_tokens": 5392,
+  "total_tokens": 67526,
+  "cached_calls": 2,
+  "seconds": 166.22
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator; demodulating the preamble in accordance with the default modulation; decoding the coded modulation indicator; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.79193,
+    "B": 0.82308,
+    "N": 0.80211,
+    "F": 0.95735,
+    "D": 0.79,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator; demodulating the preamble in accordance with the default modulation; decoding the coded modulation indicator; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.7919294913388312,
+   "U_all": 0.7919294913388312,
+   "scores": {
+    "B": 0.82308,
+    "N": 0.80211,
+    "F": 0.95735,
+    "D": 0.79,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1523,
+    "completion_tokens": 80,
+    "total_tokens": 1603,
+    "cached_calls": 0,
+    "seconds": 2.69
+   }
+  },
+  {
+   "iter": 2,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) that is uniquely associated with each modulation available for the payload; demodulating the preamble in accordance with the default modulation; decoding the CMI to determine the modulation used for the payload; demodulating the payload and the remainder of the header in accordance with the modulation indicated by the decoded CMI; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73057,
+    "B": 0.7859,
+    "N": 0.86406,
+    "F": 0.94757,
+    "D": 0.61,
+    "A": 0.3375,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator; demodulating the preamble in accordance with the default modulation; decoding the coded modulation indicator; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.7919294913388312,
+   "U_all": 0.7919294913388312,
+   "scores": {
+    "B": 0.82308,
+    "N": 0.80211,
+    "F": 0.95735,
+    "D": 0.79,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2924,
+    "completion_tokens": 190,
+    "total_tokens": 3114,
+    "cached_calls": 0,
+    "seconds": 6.17
+   }
+  },
+  {
+   "iter": 3,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator; receiving the preamble by a receiver; demodulating the preamble in accordance with the default modulation by the receiver; decoding the coded modulation indicator by the receiver; transmitting a payload and a remainder of the header by a transmitter using a modulation indicated by the decoded coded modulation indicator; and demodulating the payload and the remainder of the header in accordance with the indicated modulation by the receiver; and adjusting a modulation hopping schedule based on the number of active neighbors by the transmitter.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76562,
+    "B": 0.7222,
+    "N": 0.77321,
+    "F": 0.98354,
+    "D": 0.73571,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator; demodulating the preamble in accordance with the default modulation; decoding the coded modulation indicator; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.7919294913388312,
+   "U_all": 0.7919294913388312,
+   "scores": {
+    "B": 0.82308,
+    "N": 0.80211,
+    "F": 0.95735,
+    "D": 0.79,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4337,
+    "completion_tokens": 307,
+    "total_tokens": 4644,
+    "cached_calls": 0,
+    "seconds": 9.66
+   }
+  },
+  {
+   "iter": 4,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, wherein the preamble is modulated with a highest available modulation and carries a coded modulation indicator (CMI); receiving the preamble at a receiver, demodulating the preamble in accordance with the highest available modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.82971,
+    "B": 0.79583,
+    "N": 0.86626,
+    "F": 0.92034,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, wherein the preamble is modulated with a highest available modulation and carries a coded modulation indicator (CMI); receiving the preamble at a receiver, demodulating the preamble in accordance with the highest available modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8297102095311345,
+   "U_all": 0.8297102095311345,
+   "scores": {
+    "B": 0.79583,
+    "N": 0.86626,
+    "F": 0.92034,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5744,
+    "completion_tokens": 415,
+    "total_tokens": 6159,
+    "cached_calls": 0,
+    "seconds": 13.29
+   }
+  },
+  {
+   "iter": 5,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, wherein the preamble carries a coded modulation indicator (CMI) and is modulated with the default modulation; receiving the preamble at a receiver, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82777,
+    "B": 0.78516,
+    "N": 0.86955,
+    "F": 0.91608,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, wherein the preamble is modulated with a highest available modulation and carries a coded modulation indicator (CMI); receiving a preamble at a receiver, demodulating the preamble in accordance with the highest available modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8290755863413622,
+   "U_all": 0.8290755863413622,
+   "scores": {
+    "B": 0.79583,
+    "N": 0.86157,
+    "F": 0.92122,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7709,
+    "completion_tokens": 694,
+    "total_tokens": 8403,
+    "cached_calls": 0,
+    "seconds": 22.46
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble'",
+     "missing article before 'highest available modulation'",
+     "missing article before 'payload'",
+     "missing article before 'header'",
+     "rephrasing needed for clarity"
+    ],
+    "applied": true,
+    "U_before": 0.82971,
+    "U_after": 0.82908
+   }
+  },
+  {
+   "iter": 6,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, wherein the preamble carries a coded modulation indicator (CMI) modulated with the highest available modulation; receiving the preamble at a receiver, demodulating the preamble in accordance with the highest available modulation to decode the CMI, determining a payload modulation based on the decoded CMI, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79332,
+    "B": 0.83762,
+    "N": 0.82166,
+    "F": 0.90955,
+    "D": 0.8,
+    "A": 0.3375,
+    "K": 0.27143
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, wherein the preamble is modulated with a highest available modulation and carries a coded modulation indicator (CMI); receiving a preamble at a receiver, demodulating the preamble in accordance with the highest available modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8290755863413622,
+   "U_all": 0.8290755863413622,
+   "scores": {
+    "B": 0.79583,
+    "N": 0.86157,
+    "F": 0.92122,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9164,
+    "completion_tokens": 800,
+    "total_tokens": 9964,
+    "cached_calls": 0,
+    "seconds": 25.71
+   }
+  },
+  {
+   "iter": 7,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85583,
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8558329229133892,
+   "U_all": 0.8558329229133892,
+   "scores": {
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10716,
+    "completion_tokens": 897,
+    "total_tokens": 11613,
+    "cached_calls": 0,
+    "seconds": 28.21
+   }
+  },
+  {
+   "iter": 8,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) that uniquely identifies the modulation used for the payload; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine the modulation used for the payload, and adjusting a modulation hopping schedule based on the number of active neighbors; and demodulating a payload and a remainder of a header in accordance with the modulation indicated by the decoded CMI.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80659,
+    "B": 0.83675,
+    "N": 0.82741,
+    "F": 0.92966,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8558329229133892,
+   "U_all": 0.8558329229133892,
+   "scores": {
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 12134,
+    "completion_tokens": 1013,
+    "total_tokens": 13147,
+    "cached_calls": 0,
+    "seconds": 31.63
+   }
+  },
+  {
+   "iter": 9,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI), and transmitting a payload and a remainder of a header with a modulation associated with the CMI; receiving the preamble at a receiver, demodulating the preamble in accordance with the default modulation, decoding the CMI, determining a payload modulation based on the decoded CMI, and demodulating the payload and the remainder of the header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81893,
+    "B": 0.84046,
+    "N": 0.82574,
+    "F": 0.91606,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8558329229133892,
+   "U_all": 0.8558329229133892,
+   "scores": {
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13571,
+    "completion_tokens": 1128,
+    "total_tokens": 14699,
+    "cached_calls": 0,
+    "seconds": 34.97
+   }
+  },
+  {
+   "iter": 10,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation (FSK), the preamble carrying a coded modulation indicator (CMI) that uniquely identifies the modulation used for the payload; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine the modulation used for the payload, and demodulating the payload and the remainder of a header in accordance with the determined modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81577,
+    "B": 0.85621,
+    "N": 0.91268,
+    "F": 0.9035,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.30696
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8558329229133892,
+   "U_all": 0.8558329229133892,
+   "scores": {
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15499,
+    "completion_tokens": 1375,
+    "total_tokens": 16874,
+    "cached_calls": 0,
+    "seconds": 42.21
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble' in preamble with a default modulation",
+     "missing article before 'CMI' in decoding the CMI"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI) and being modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver, demodulating the preamble in accordance with the default modulation, decoding the CMI, determining a payload modulation based on the decoded CMI, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80893,
+    "B": 0.88247,
+    "N": 0.84126,
+    "F": 0.91405,
+    "D": 0.8,
+    "A": 0.3375,
+    "K": 0.24673
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8558329229133892,
+   "U_all": 0.8558329229133892,
+   "scores": {
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 16938,
+    "completion_tokens": 1489,
+    "total_tokens": 18427,
+    "cached_calls": 0,
+    "seconds": 45.44
+   }
+  },
+  {
+   "iter": 12,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, determining a payload modulation based on the decoded CMI, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83756,
+    "B": 0.90729,
+    "N": 0.79948,
+    "F": 0.90279,
+    "D": 1.0,
+    "A": 0.3375,
+    "K": 0.24673
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8558329229133892,
+   "U_all": 0.8558329229133892,
+   "scores": {
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18382,
+    "completion_tokens": 1585,
+    "total_tokens": 19967,
+    "cached_calls": 0,
+    "seconds": 48.07
+   }
+  },
+  {
+   "iter": 13,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator; receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the coded modulation indicator, and determining a payload modulation based on the decoded coded modulation indicator; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85178,
+    "B": 0.86271,
+    "N": 0.79865,
+    "F": 0.92012,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8558329229133892,
+   "U_all": 0.8558329229133892,
+   "scores": {
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 19922,
+    "completion_tokens": 1681,
+    "total_tokens": 21603,
+    "cached_calls": 0,
+    "seconds": 51.07
+   }
+  },
+  {
+   "iter": 14,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) uniquely corresponding to each available modulation for the payload; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine the modulation for the payload, and adjusting a modulation hopping schedule based on the number of active neighbors; and demodulating the payload and the remainder of the header in accordance with the determined modulation.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77891,
+    "B": 0.84588,
+    "N": 0.84528,
+    "F": 0.93973,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8558329229133892,
+   "U_all": 0.8558329229133892,
+   "scores": {
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 21340,
+    "completion_tokens": 1791,
+    "total_tokens": 23131,
+    "cached_calls": 0,
+    "seconds": 53.93
+   }
+  },
+  {
+   "iter": 15,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a receiver, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8351,
+    "B": 0.86739,
+    "N": 0.83394,
+    "F": 0.91345,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8558329229133892,
+   "U_all": 0.8558329229133892,
+   "scores": {
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 23281,
+    "completion_tokens": 2030,
+    "total_tokens": 25311,
+    "cached_calls": 1,
+    "seconds": 61.18
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble' in preamble with a default modulation",
+     "missing article before 'CMI' in decoding the CMI"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI) and being detectable by a receiver; receiving the preamble at a device, detecting the CMI, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85548,
+    "B": 0.8748,
+    "N": 0.80771,
+    "F": 0.92123,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8558329229133892,
+   "U_all": 0.8558329229133892,
+   "scores": {
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 24705,
+    "completion_tokens": 2121,
+    "total_tokens": 26826,
+    "cached_calls": 1,
+    "seconds": 64.14
+   }
+  },
+  {
+   "iter": 17,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI) and being modulated with a default modulation that is the highest of the available modulations; receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, determining a payload modulation based on the decoded CMI, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84133,
+    "B": 0.88247,
+    "N": 0.83719,
+    "F": 0.91257,
+    "D": 1.0,
+    "A": 0.3375,
+    "K": 0.24673
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving a preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI, and determining a payload modulation based on the decoded CMI; and demodulating a payload and a remainder of a header in accordance with the determined payload modulation, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8558329229133892,
+   "U_all": 0.8558329229133892,
+   "scores": {
+    "B": 0.86739,
+    "N": 0.83703,
+    "F": 0.90141,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 26144,
+    "completion_tokens": 2235,
+    "total_tokens": 28379,
+    "cached_calls": 1,
+    "seconds": 67.99
+   }
+  },
+  {
+   "iter": 18,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85888,
+    "B": 0.8748,
+    "N": 0.8459,
+    "F": 0.90338,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.858875046822216,
+   "U_all": 0.858875046822216,
+   "scores": {
+    "B": 0.8748,
+    "N": 0.8459,
+    "F": 0.90338,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 27588,
+    "completion_tokens": 2325,
+    "total_tokens": 29913,
+    "cached_calls": 1,
+    "seconds": 70.41
+   }
+  },
+  {
+   "iter": 19,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the coded modulation indicator to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84824,
+    "B": 0.87335,
+    "N": 0.8024,
+    "F": 0.91728,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator (CMI); receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.858875046822216,
+   "U_all": 0.858875046822216,
+   "scores": {
+    "B": 0.8748,
+    "N": 0.8459,
+    "F": 0.90338,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 29121,
+    "completion_tokens": 2413,
+    "total_tokens": 31534,
+    "cached_calls": 1,
+    "seconds": 73.07
+   }
+  },
+  {
+   "iter": 20,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) that is uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85947,
+    "B": 0.8494,
+    "N": 0.86212,
+    "F": 0.91613,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) that is uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8594693265900332,
+   "U_all": 0.8594693265900332,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.86212,
+    "F": 0.91613,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 31045,
+    "completion_tokens": 2660,
+    "total_tokens": 33705,
+    "cached_calls": 1,
+    "seconds": 80.29
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'default'",
+     "missing article before 'highest'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) that is uniquely assigned to each respective modulation; receiving the preamble at a receiver, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83735,
+    "B": 0.8494,
+    "N": 0.86126,
+    "F": 0.91761,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) that is uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8594693265900332,
+   "U_all": 0.8594693265900332,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.86212,
+    "F": 0.91613,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 32489,
+    "completion_tokens": 2768,
+    "total_tokens": 35257,
+    "cached_calls": 1,
+    "seconds": 83.13
+   }
+  },
+  {
+   "iter": 22,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) that is uniquely assigned to each respective modulation; receiving the preamble at a device, detecting the CMI, determining a payload modulation based on the detected CMI, and demodulating the payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80929,
+    "B": 0.85787,
+    "N": 0.83078,
+    "F": 0.9214,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) that is uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8594693265900332,
+   "U_all": 0.8594693265900332,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.86212,
+    "F": 0.91613,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 33924,
+    "completion_tokens": 2870,
+    "total_tokens": 36794,
+    "cached_calls": 1,
+    "seconds": 87.36
+   }
+  },
+  {
+   "iter": 23,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations using a modulator, the preamble carrying a coded modulation indicator (CMI) that is uniquely assigned to each respective modulation; receiving the preamble at a receiver, demodulating the preamble in accordance with the default modulation using a demodulator, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82352,
+    "B": 0.82715,
+    "N": 0.87372,
+    "F": 0.93958,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.09516
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) that is uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8594693265900332,
+   "U_all": 0.8594693265900332,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.86212,
+    "F": 0.91613,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 35374,
+    "completion_tokens": 2995,
+    "total_tokens": 38369,
+    "cached_calls": 1,
+    "seconds": 91.36
+   }
+  },
+  {
+   "iter": 24,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85982,
+    "B": 0.85285,
+    "N": 0.86265,
+    "F": 0.91425,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8598192511646224,
+   "U_all": 0.8598192511646224,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.86265,
+    "F": 0.91425,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 36829,
+    "completion_tokens": 3101,
+    "total_tokens": 39930,
+    "cached_calls": 1,
+    "seconds": 94.96
+   }
+  },
+  {
+   "iter": 25,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85982,
+    "B": 0.85285,
+    "N": 0.86265,
+    "F": 0.91425,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8598192511646224,
+   "U_all": 0.8598192511646224,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.86265,
+    "F": 0.91425,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 38891,
+    "completion_tokens": 3362,
+    "total_tokens": 42253,
+    "cached_calls": 1,
+    "seconds": 102.53
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble' in preamble with a default modulation",
+     "missing article before 'CMI' in Coded modulation indicator (CMI)"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, wherein the preamble carries a coded modulation indicator (CMI) uniquely assigned to each respective modulation and modulated with the default modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8487,
+    "B": 0.78516,
+    "N": 0.8679,
+    "F": 0.91,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8598192511646224,
+   "U_all": 0.8598192511646224,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.86265,
+    "F": 0.91425,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 40318,
+    "completion_tokens": 3476,
+    "total_tokens": 43794,
+    "cached_calls": 1,
+    "seconds": 105.47
+   }
+  },
+  {
+   "iter": 27,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each respective modulation; receiving the preamble at a receiver, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83799,
+    "B": 0.85285,
+    "N": 0.86276,
+    "F": 0.91648,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8598192511646224,
+   "U_all": 0.8598192511646224,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.86265,
+    "F": 0.91425,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 41760,
+    "completion_tokens": 3582,
+    "total_tokens": 45342,
+    "cached_calls": 1,
+    "seconds": 108.77
+   }
+  },
+  {
+   "iter": 28,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each respective modulation, wherein the CMI is modulated using the default modulation; receiving the preamble at a device, detecting the CMI, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84679,
+    "B": 0.79235,
+    "N": 0.84599,
+    "F": 0.91322,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8598192511646224,
+   "U_all": 0.8598192511646224,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.86265,
+    "F": 0.91425,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 43193,
+    "completion_tokens": 3693,
+    "total_tokens": 46886,
+    "cached_calls": 1,
+    "seconds": 112.65
+   }
+  },
+  {
+   "iter": 29,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations using a modulator, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each respective modulation; receiving the preamble at a device using an antenna arrangement and a demodulator, demodulating the preamble in accordance with the default modulation using the demodulator, decoding the CMI using a decoder to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83177,
+    "B": 0.81085,
+    "N": 0.88497,
+    "F": 0.93721,
+    "D": 0.86667,
+    "A": 0.275,
+    "K": 0.23407
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each respective modulation; receiving the preamble at a device, demodulating the preamble in accordance with the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header in accordance with the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8598192511646224,
+   "U_all": 0.8598192511646224,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.86265,
+    "F": 0.91425,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 44641,
+    "completion_tokens": 3828,
+    "total_tokens": 48469,
+    "cached_calls": 1,
+    "seconds": 117.84
+   }
+  },
+  {
+   "iter": 30,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving the preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.86527,
+    "B": 0.86429,
+    "N": 0.87558,
+    "F": 0.92259,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving a preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8648510940377389,
+   "U_all": 0.8648510940377389,
+   "scores": {
+    "B": 0.86429,
+    "N": 0.87336,
+    "F": 0.92229,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 46599,
+    "completion_tokens": 4068,
+    "total_tokens": 50667,
+    "cached_calls": 1,
+    "seconds": 125.94
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble'",
+     "missing article before 'payload' and 'header'",
+     "missing article before 'modulation'"
+    ],
+    "applied": true,
+    "U_before": 0.86527,
+    "U_after": 0.86485
+   }
+  },
+  {
+   "iter": 31,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving a preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86485,
+    "B": 0.86429,
+    "N": 0.87336,
+    "F": 0.92229,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving a preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8648510940377389,
+   "U_all": 0.8648510940377389,
+   "scores": {
+    "B": 0.86429,
+    "N": 0.87336,
+    "F": 0.92229,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 48140,
+    "completion_tokens": 4166,
+    "total_tokens": 52306,
+    "cached_calls": 1,
+    "seconds": 128.3
+   }
+  },
+  {
+   "iter": 32,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation level; receiving a preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation level, and demodulating a payload and a remainder of a header using the determined payload modulation level; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86063,
+    "B": 0.8595,
+    "N": 0.87726,
+    "F": 0.89786,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving a preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8648510940377389,
+   "U_all": 0.8648510940377389,
+   "scores": {
+    "B": 0.86429,
+    "N": 0.87336,
+    "F": 0.92229,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 49559,
+    "completion_tokens": 4267,
+    "total_tokens": 53826,
+    "cached_calls": 1,
+    "seconds": 131.35
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving a preamble at a receiver, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8432,
+    "B": 0.86429,
+    "N": 0.87175,
+    "F": 0.92731,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving a preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8648510940377389,
+   "U_all": 0.8648510940377389,
+   "scores": {
+    "B": 0.86429,
+    "N": 0.87336,
+    "F": 0.92229,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 50994,
+    "completion_tokens": 4365,
+    "total_tokens": 55359,
+    "cached_calls": 1,
+    "seconds": 134.76
+   }
+  },
+  {
+   "iter": 34,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation, wherein the transmitting is performed by a transmitter; receiving the preamble at a receiver, demodulating the preamble using the default modulation to detect the CMI, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors by a scheduler.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77606,
+    "B": 0.78331,
+    "N": 0.83993,
+    "F": 0.92075,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving a preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8648510940377389,
+   "U_all": 0.8648510940377389,
+   "scores": {
+    "B": 0.86429,
+    "N": 0.87336,
+    "F": 0.92229,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 52419,
+    "completion_tokens": 4480,
+    "total_tokens": 56899,
+    "cached_calls": 1,
+    "seconds": 137.7
+   }
+  },
+  {
+   "iter": 35,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation, the preamble being modulated using a modulator; receiving a preamble at a receiver, demodulating the preamble using the default modulation in accordance with a demodulator, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation in accordance with the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82714,
+    "B": 0.82911,
+    "N": 0.88187,
+    "F": 0.95118,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.09516
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving a preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8648510940377389,
+   "U_all": 0.8648510940377389,
+   "scores": {
+    "B": 0.86429,
+    "N": 0.87336,
+    "F": 0.92229,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 54364,
+    "completion_tokens": 4749,
+    "total_tokens": 59113,
+    "cached_calls": 1,
+    "seconds": 145.43
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble' in preamble with a default modulation",
+     "missing article before 'CMI' in uniquely assigned to each modulation"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving the preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.86527,
+    "B": 0.86429,
+    "N": 0.87558,
+    "F": 0.92259,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving the preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.865269969260571,
+   "U_all": 0.865269969260571,
+   "scores": {
+    "B": 0.86429,
+    "N": 0.87558,
+    "F": 0.92259,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 55809,
+    "completion_tokens": 4847,
+    "total_tokens": 60656,
+    "cached_calls": 1,
+    "seconds": 148.3
+   }
+  },
+  {
+   "iter": 37,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving the preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86527,
+    "B": 0.86429,
+    "N": 0.87558,
+    "F": 0.92259,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving the preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.865269969260571,
+   "U_all": 0.865269969260571,
+   "scores": {
+    "B": 0.86429,
+    "N": 0.87558,
+    "F": 0.92259,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 57350,
+    "completion_tokens": 4945,
+    "total_tokens": 62295,
+    "cached_calls": 1,
+    "seconds": 150.89
+   }
+  },
+  {
+   "iter": 38,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation, the CMI being encoded with a high coding rate to ensure reliable detection; receiving the preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating the payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78609,
+    "B": 0.84229,
+    "N": 0.84923,
+    "F": 0.90919,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving the preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.865269969260571,
+   "U_all": 0.865269969260571,
+   "scores": {
+    "B": 0.86429,
+    "N": 0.87558,
+    "F": 0.92259,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 58769,
+    "completion_tokens": 5058,
+    "total_tokens": 63827,
+    "cached_calls": 1,
+    "seconds": 153.94
+   }
+  },
+  {
+   "iter": 39,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving the preamble at a receiver, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84332,
+    "B": 0.86429,
+    "N": 0.87525,
+    "F": 0.92452,
+    "D": 0.73333,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving the preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.865269969260571,
+   "U_all": 0.865269969260571,
+   "scores": {
+    "B": 0.86429,
+    "N": 0.87558,
+    "F": 0.92259,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 60204,
+    "completion_tokens": 5156,
+    "total_tokens": 65360,
+    "cached_calls": 1,
+    "seconds": 157.26
+   }
+  },
+  {
+   "iter": 40,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving the preamble at a device, detecting the CMI, determining a payload modulation based on the detected CMI, and demodulating the payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81347,
+    "B": 0.86891,
+    "N": 0.83902,
+    "F": 0.92717,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest available modulation, the preamble carrying a coded modulation indicator (CMI) uniquely assigned to each modulation; receiving a preamble at a device, demodulating the preamble using the default modulation, decoding the CMI to determine a payload modulation, and demodulating a payload and a remainder of a header using the determined payload modulation; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.8648510940377389,
+   "U_all": 0.8648510940377389,
+   "scores": {
+    "B": 0.86429,
+    "N": 0.87336,
+    "F": 0.92229,
+    "D": 0.86667,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 62134,
+    "completion_tokens": 5392,
+    "total_tokens": 67526,
+    "cached_calls": 2,
+    "seconds": 166.22
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble'",
+     "missing article before 'payload' and 'header'",
+     "missing article before 'modulation'"
+    ],
+    "applied": true,
+    "U_before": 0.86527,
+    "U_after": 0.86485
+   }
+  }
+ ],
+ "wall_seconds": 398.9,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1952,
+  "completion_tokens": 80,
+  "total_tokens": 2032,
+  "cached_calls": 0,
+  "seconds": 3.98
+ }
+}

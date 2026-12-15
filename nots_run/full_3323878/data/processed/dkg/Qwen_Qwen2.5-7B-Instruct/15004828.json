@@ -1,0 +1,138 @@
+{
+ "problem": "To ensure safe and accurate administration of infusates, especially in portable settings, by preventing infusion under unsafe conditions.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "infusion device",
+   "type": "device",
+   "essential": true,
+   "genus": "infusion pump"
+  },
+  {
+   "id": "E2",
+   "name": "driving element",
+   "type": "component",
+   "essential": true,
+   "genus": "infusion pump component"
+  },
+  {
+   "id": "E3",
+   "name": "infusate",
+   "type": "material",
+   "essential": true,
+   "genus": "fluid"
+  },
+  {
+   "id": "E4",
+   "name": "patient",
+   "type": "actor",
+   "essential": false,
+   "genus": "person"
+  },
+  {
+   "id": "E5",
+   "name": "cellular telephone",
+   "type": "device",
+   "essential": false,
+   "genus": "smartphone"
+  },
+  {
+   "id": "E6",
+   "name": "touch screen",
+   "type": "component",
+   "essential": false,
+   "genus": "display"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "includes",
+   "subject": null,
+   "object": "E1",
+   "description": "The infusion device includes a driving element.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "engages",
+   "subject": "E1",
+   "object": "E2",
+   "description": "The infusion device engages the driving element to displace fluid.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "detects",
+   "subject": "E1",
+   "object": "E3",
+   "description": "The infusion device detects the state of the infusate.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "identifies",
+   "subject": "E1",
+   "object": "E4",
+   "description": "The infusion device identifies the patient.",
+   "essential": false
+  },
+  {
+   "id": "A5",
+   "verb": "transmits",
+   "subject": "E1",
+   "object": "external device",
+   "description": "The infusion device transmits data to an external device.",
+   "essential": false
+  },
+  {
+   "id": "A6",
+   "verb": "prevents",
+   "subject": "E1",
+   "object": "infusion",
+   "description": "The infusion device prevents infusion if conditions are unsafe.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "engages",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "identifies",
+   "target": "E4"
+  },
+  {
+   "source": "E1",
+   "relation": "transmits",
+   "target": "external device"
+  },
+  {
+   "source": "E1",
+   "relation": "prevents",
+   "target": "infusion"
+  }
+ ],
+ "inventive_features": [
+  "Integrated infusion pump in a portable handheld form factor",
+  "Use of smart modules and sensors for monitoring and controlling infusion",
+  "Facial recognition and fingerprint authentication for user identification",
+  "Communication capabilities for transmitting data to external devices"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3207,
+  "completion_tokens": 712,
+  "total_tokens": 3919,
+  "cached_calls": 0,
+  "seconds": 34.87
+ }
+}

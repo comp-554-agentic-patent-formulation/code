@@ -1,0 +1,130 @@
+{
+ "problem": "To provide improved traction and impact absorption in footwear.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "sole",
+   "type": "component",
+   "essential": true,
+   "genus": "structure"
+  },
+  {
+   "id": "E2",
+   "name": "auxetic structure",
+   "type": "component",
+   "essential": true,
+   "genus": "structure"
+  },
+  {
+   "id": "E3",
+   "name": "tristar-shaped void",
+   "type": "component",
+   "essential": false,
+   "genus": "void"
+  },
+  {
+   "id": "E4",
+   "name": "radial segment",
+   "type": "component",
+   "essential": false,
+   "genus": "segment"
+  },
+  {
+   "id": "E5",
+   "name": "ground contacting surface",
+   "type": "data",
+   "essential": true,
+   "genus": "surface"
+  },
+  {
+   "id": "E6",
+   "name": "base surface",
+   "type": "component",
+   "essential": true,
+   "genus": "surface"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "includes",
+   "subject": null,
+   "object": "E1",
+   "description": "The article of footwear includes a sole.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "integrally forms",
+   "subject": "E2",
+   "object": "into E6",
+   "description": "An auxetic structure is integrally formed into the base surface.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "increases",
+   "subject": "E2",
+   "object": "E5",
+   "description": "When under tension, the auxetic structure increases the dimensions of the ground contacting surface.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "absorbs",
+   "subject": "E2",
+   "object": "impact",
+   "description": "The auxetic structure absorbs some of the impact with the playing surface.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "increases",
+   "subject": "E2",
+   "object": "E6",
+   "description": "The auxetic structure increases the surface area of the base surface.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "has",
+   "target": "E2"
+  },
+  {
+   "source": "E2",
+   "relation": "is formed into",
+   "target": "E6"
+  },
+  {
+   "source": "E2",
+   "relation": "increases",
+   "target": "E5"
+  },
+  {
+   "source": "E2",
+   "relation": "absorbs",
+   "target": "impact"
+  },
+  {
+   "source": "E2",
+   "relation": "increases",
+   "target": "E6"
+  }
+ ],
+ "inventive_features": [
+  "Auxetic structure with tristar-shaped pattern",
+  "Radial segments of tristar-shaped voids are substantially equal in length",
+  "First radial segment is substantially aligned with a radial segment of another tristar-shaped void",
+  "Auxetic structure increases surface area by at least five percent in response to a compressive force"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3344,
+  "completion_tokens": 683,
+  "total_tokens": 4027,
+  "cached_calls": 0,
+  "seconds": 18.52
+ }
+}

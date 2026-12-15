@@ -1,0 +1,131 @@
+{
+ "problem": "To address the challenge of removing bacterial films from polished tooth surfaces more effectively.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "tooth surface",
+   "type": "material",
+   "essential": true,
+   "genus": "surface"
+  },
+  {
+   "id": "E2",
+   "name": "bacterial film",
+   "type": "material",
+   "essential": true,
+   "genus": "film"
+  },
+  {
+   "id": "E3",
+   "name": "toothpaste",
+   "type": "component",
+   "essential": true,
+   "genus": "paste"
+  },
+  {
+   "id": "E4",
+   "name": "slurry",
+   "type": "component",
+   "essential": true,
+   "genus": "slurry"
+  },
+  {
+   "id": "E5",
+   "name": "abrasive nanoparticles",
+   "type": "component",
+   "essential": true,
+   "genus": "nanoparticle"
+  },
+  {
+   "id": "E6",
+   "name": "polyurethane polishing pad",
+   "type": "component",
+   "essential": false,
+   "genus": "polishing pad"
+  },
+  {
+   "id": "E7",
+   "name": "atomic force microscope",
+   "type": "actor",
+   "essential": false,
+   "genus": "microscope"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "providing",
+   "subject": null,
+   "object": "E3",
+   "description": "providing a toothpaste or slurry",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "containing",
+   "subject": "E3",
+   "object": "E5",
+   "description": "containing a plurality of inorganic abrasive particles",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "polishing",
+   "subject": "E1",
+   "object": "E3",
+   "description": "polishing a tooth surface with the toothpaste or slurry",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "measuring",
+   "subject": "E7",
+   "object": "E1",
+   "description": "using atomic force microscopy to measure the roughness of the tooth surface",
+   "essential": false
+  },
+  {
+   "id": "A5",
+   "verb": "detecting",
+   "subject": "E7",
+   "object": "E2",
+   "description": "detecting the removal of bacteria from dental surfaces",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "has",
+   "target": "E2"
+  },
+  {
+   "source": "E3",
+   "relation": "contains",
+   "target": "E5"
+  },
+  {
+   "source": "E5",
+   "relation": "is",
+   "target": "E4"
+  },
+  {
+   "source": "E7",
+   "relation": "uses",
+   "target": "E1"
+  }
+ ],
+ "inventive_features": [
+  "use of abrasive nanoparticles",
+  "attaining nanometer-scale roughness of polished tooth surfaces",
+  "protecting teeth against damaging by cariogenic bacteria"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3679,
+  "completion_tokens": 663,
+  "total_tokens": 4342,
+  "cached_calls": 0,
+  "seconds": 30.15
+ }
+}

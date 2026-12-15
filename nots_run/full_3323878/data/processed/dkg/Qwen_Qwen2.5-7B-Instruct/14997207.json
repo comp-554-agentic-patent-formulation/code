@@ -1,0 +1,97 @@
+{
+ "problem": "To provide a stable, crystalline form of (R)-3-(6-(4-methylphenyl)-pyridin-3-yloxy)-1-aza-bicyclo[2.2.2]octane with improved solubility, stability, and oral bioavailability.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "mono-fumarate salt",
+   "type": "material",
+   "essential": true,
+   "genus": "salt"
+  },
+  {
+   "id": "E2",
+   "name": "(R)-3-(6-(4-methylphenyl)-pyridin-3-yloxy)-1-aza-bicyclo[2.2.2]octane",
+   "type": "material",
+   "essential": true,
+   "genus": "compound"
+  },
+  {
+   "id": "E3",
+   "name": "XRPD pattern",
+   "type": "data",
+   "essential": true,
+   "genus": "pattern"
+  },
+  {
+   "id": "E4",
+   "name": "acetonitrile",
+   "type": "material",
+   "essential": false,
+   "genus": "solvent"
+  },
+  {
+   "id": "E5",
+   "name": "isopropyl alcohol",
+   "type": "material",
+   "essential": false,
+   "genus": "solvent"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "producing",
+   "subject": "E1",
+   "object": "E2",
+   "description": "The mono-fumarate salt is produced from isopropyl alcohol using one equivalent fumaric acid.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "measuring",
+   "subject": null,
+   "object": "E3",
+   "description": "An XRPD pattern is measured for the mono-fumarate salt.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "characterizing",
+   "subject": "E1",
+   "object": "E3",
+   "description": "The mono-fumarate salt is characterized by its XRPD pattern.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "has XRPD pattern",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "is converted to",
+   "target": "E1"
+  },
+  {
+   "source": "E4",
+   "relation": "used in",
+   "target": "E1 production"
+  }
+ ],
+ "inventive_features": [
+  "Crystalline form of the mono-fumarate salt",
+  "Specific XRPD pattern characteristics",
+  "Good solubility in aqueous media",
+  "Stability in many buffer solutions and at various pH values"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 6564,
+  "completion_tokens": 593,
+  "total_tokens": 7157,
+  "cached_calls": 0,
+  "seconds": 23.2
+ }
+}

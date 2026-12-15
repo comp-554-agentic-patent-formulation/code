@@ -1,0 +1,149 @@
+{
+ "problem": "To address the issue of cancer resistance to receptor tyrosine kinase inhibitors (RTKIs) and to provide an effective treatment for various types of cancer.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "gliadin peptide",
+   "type": "component",
+   "essential": true,
+   "genus": "peptide"
+  },
+  {
+   "id": "E2",
+   "name": "chemotherapeutic agent",
+   "type": "component",
+   "essential": true,
+   "genus": "agent"
+  },
+  {
+   "id": "E3",
+   "name": "pharmaceutical composition",
+   "type": "component",
+   "essential": true,
+   "genus": "composition"
+  },
+  {
+   "id": "E4",
+   "name": "patient",
+   "type": "actor",
+   "essential": true,
+   "genus": "person"
+  },
+  {
+   "id": "E5",
+   "name": "RTKI",
+   "type": "component",
+   "essential": true,
+   "genus": "agent"
+  },
+  {
+   "id": "E6",
+   "name": "alpha-gliadin peptide p31-43",
+   "type": "component",
+   "essential": true,
+   "genus": "peptide"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "administering",
+   "subject": "E4",
+   "object": "E1",
+   "description": "Administering a gliadin peptide to a patient.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "co-administering",
+   "subject": "E4",
+   "object": "E2",
+   "description": "Co-administering a chemotherapeutic agent with a gliadin peptide to a patient.",
+   "essential": false
+  },
+  {
+   "id": "A3",
+   "verb": "comprising",
+   "subject": "E3",
+   "object": "E1",
+   "description": "Pharmaceutical composition comprising a gliadin peptide.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "comprising",
+   "subject": "E3",
+   "object": "E2",
+   "description": "Pharmaceutical composition comprising a chemotherapeutic agent.",
+   "essential": false
+  },
+  {
+   "id": "A5",
+   "verb": "comprising",
+   "subject": "E3",
+   "object": "E1 E2",
+   "description": "Pharmaceutical composition comprising a gliadin peptide and a chemotherapeutic agent.",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "interferes with",
+   "target": "E5"
+  },
+  {
+   "source": "E1",
+   "relation": "increases",
+   "target": "E4"
+  },
+  {
+   "source": "E1",
+   "relation": "decreases",
+   "target": "E5"
+  },
+  {
+   "source": "E1",
+   "relation": "competes with",
+   "target": "E5"
+  },
+  {
+   "source": "E1",
+   "relation": "prevents",
+   "target": "E5 degradation"
+  },
+  {
+   "source": "E1",
+   "relation": "retains",
+   "target": "cargo"
+  },
+  {
+   "source": "E1",
+   "relation": "increases",
+   "target": "E4 viability"
+  },
+  {
+   "source": "E2",
+   "relation": "inhibits",
+   "target": "E5"
+  },
+  {
+   "source": "E2",
+   "relation": "decreases",
+   "target": "E4 viability"
+  }
+ ],
+ "inventive_features": [
+  "Combining gliadin peptides with RTKIs to decrease or prevent resistance of cancer to RTKIs",
+  "Using alpha-gliadin peptide p31-43 for cancer treatment",
+  "Providing kits containing pharmaceutical compositions of gliadin peptides and chemotherapeutic agents"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 4231,
+  "completion_tokens": 809,
+  "total_tokens": 5040,
+  "cached_calls": 0,
+  "seconds": 28.11
+ }
+}

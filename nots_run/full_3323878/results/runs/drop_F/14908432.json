@@ -1,0 +1,1738 @@
+{
+ "patent_id": "14908432",
+ "condition": "drop_F",
+ "active": [
+  "B",
+  "N",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+  "U": 0.6971648812579858,
+  "U_all": 0.7457855491964697,
+  "scores": {
+   "B": 0.71412,
+   "N": 0.73553,
+   "F": 0.98889,
+   "D": 0.67857,
+   "A": 0.35893,
+   "K": 0.28347
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+ "final_U": 0.8206076722926656,
+ "final_U_all": 0.8484861915570194,
+ "iterations": 40,
+ "converged_at": 24,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 60607,
+  "completion_tokens": 5050,
+  "total_tokens": 65657,
+  "cached_calls": 37,
+  "seconds": 145.63
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "A",
+   "priorities": {
+    "B": 0.2859,
+    "N": 0.2645,
+    "D": 0.3214,
+    "A": 0.3589,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network by generating a broadcasting network program descriptor (UHD program descriptor) containing said metadata, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network by generating an IP network program descriptor (enhancement program descriptor) containing said metadata; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66113,
+    "B": 0.65559,
+    "N": 0.84203,
+    "F": 0.99111,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.51162
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "U": 0.6971648812579858,
+   "U_all": 0.7457855491964697,
+   "scores": {
+    "B": 0.71412,
+    "N": 0.73553,
+    "F": 0.98889,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1450,
+    "completion_tokens": 154,
+    "total_tokens": 1604,
+    "cached_calls": 1,
+    "seconds": 5.07
+   }
+  },
+  {
+   "iter": 2,
+   "target": "D",
+   "priorities": {
+    "B": 0.2859,
+    "N": 0.2645,
+    "D": 0.3214,
+    "A": 0.1795,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: receiving advanced UHD broadcasting content; encoding the received advanced UHD broadcasting content into a base layer and one or more enhancement layers; generating broadcast network program metadata including information on the advanced UHD broadcasting content transmitted through a broadcast network and IP network program metadata including information on the advanced UHD broadcasting content transmitted through an IP network; packetizing the encoded base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68421,
+    "B": 0.70577,
+    "N": 0.74653,
+    "F": 0.97729,
+    "D": 0.72857,
+    "A": 0.27321,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "U": 0.6971648812579858,
+   "U_all": 0.7457855491964697,
+   "scores": {
+    "B": 0.71412,
+    "N": 0.73553,
+    "F": 0.98889,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2894,
+    "completion_tokens": 281,
+    "total_tokens": 3175,
+    "cached_calls": 2,
+    "seconds": 8.47
+   }
+  },
+  {
+   "iter": 3,
+   "target": "B",
+   "priorities": {
+    "B": 0.2859,
+    "N": 0.2645,
+    "D": 0.1607,
+    "A": 0.1795,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding metadata including information on an advanced UHD broadcast program transmitted through a network, and encoding metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a network; and transmitting the IP packet through the IP network.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.70299,
+    "B": 0.72999,
+    "N": 0.7488,
+    "F": 0.98889,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding metadata including information on an advanced UHD broadcast program transmitted through a network, and encoding metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a network; and transmitting the IP packet through the IP network.",
+   "U": 0.7029944050790433,
+   "U_all": 0.7506434857140176,
+   "scores": {
+    "B": 0.72999,
+    "N": 0.7488,
+    "F": 0.98889,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4369,
+    "completion_tokens": 395,
+    "total_tokens": 4764,
+    "cached_calls": 3,
+    "seconds": 11.43
+   }
+  },
+  {
+   "iter": 4,
+   "target": "K",
+   "priorities": {
+    "B": 0.27,
+    "N": 0.2512,
+    "D": 0.1607,
+    "A": 0.1795,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69716,
+    "B": 0.71412,
+    "N": 0.73553,
+    "F": 0.98889,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding metadata including information on an advanced UHD broadcast program transmitted through a network, and encoding metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a network; and transmitting the IP packet through the IP network.",
+   "U": 0.7029944050790433,
+   "U_all": 0.7506434857140176,
+   "scores": {
+    "B": 0.72999,
+    "N": 0.7488,
+    "F": 0.98889,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5769,
+    "completion_tokens": 517,
+    "total_tokens": 6286,
+    "cached_calls": 4,
+    "seconds": 15.13
+   }
+  },
+  {
+   "iter": 5,
+   "target": "B",
+   "priorities": {
+    "B": 0.27,
+    "N": 0.2512,
+    "D": 0.1607,
+    "A": 0.1795,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a layer; encoding data of one or more layers; encoding metadata including information on advanced UHD broadcasting content transmitted through a network, and encoding metadata including information on advanced UHD broadcasting content transmitted through an IP network; packetizing the encoded data of the layer and/or the data of a first layer into a broadcasting packet; packetizing the encoded data of a second layer into an IP packet; transmitting the broadcasting packet through the network; and transmitting the IP packet through the IP network.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.70763,
+    "B": 0.74291,
+    "N": 0.75909,
+    "F": 0.97652,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a layer; encoding data of one or more enhancement layers; encoding metadata including information on advanced UHD broadcasting content transmitted through a network and metadata including information on advanced UHD broadcasting content transmitted through an IP network; packetizing the encoded data of the layer and/or the data of a first layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the network; and transmitting the IP packet through the IP network.",
+   "U": 0.7076928433457014,
+   "U_all": 0.7538123041556112,
+   "scores": {
+    "B": 0.74112,
+    "N": 0.76117,
+    "F": 0.98441,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7762,
+    "completion_tokens": 792,
+    "total_tokens": 8554,
+    "cached_calls": 6,
+    "seconds": 22.58
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "redundant 'and' before 'encoding metadata'",
+     "imprecise 'one or more layers'",
+     "missing antecedent for 'second layer'",
+     "missing antecedent for 'second enhancement layer'"
+    ],
+    "applied": true,
+    "U_before": 0.70763,
+    "U_after": 0.70769
+   }
+  },
+  {
+   "iter": 6,
+   "target": "B",
+   "priorities": {
+    "B": 0.2589,
+    "N": 0.2388,
+    "D": 0.1607,
+    "A": 0.1795,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a layer; encoding data of one or more enhancement layers; encoding metadata including information on content transmitted through a network and metadata including information on content transmitted through an IP network; packetizing the encoded data of the layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the network; and transmitting the IP packet through the IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.6948,
+    "B": 0.74987,
+    "N": 0.68795,
+    "F": 0.98065,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a layer; encoding data of one or more enhancement layers; encoding metadata including information on advanced UHD broadcasting content transmitted through a network and metadata including information on advanced UHD broadcasting content transmitted through an IP network; packetizing the encoded data of the layer and/or the data of a first layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the network; and transmitting the IP packet through the IP network.",
+   "U": 0.7076928433457014,
+   "U_all": 0.7538123041556112,
+   "scores": {
+    "B": 0.74112,
+    "N": 0.76117,
+    "F": 0.98441,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9221,
+    "completion_tokens": 892,
+    "total_tokens": 10113,
+    "cached_calls": 7,
+    "seconds": 25.59
+   }
+  },
+  {
+   "iter": 7,
+   "target": "N",
+   "priorities": {
+    "B": 0.1294,
+    "N": 0.2388,
+    "D": 0.1607,
+    "A": 0.1795,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network, wherein the broadcast network program metadata includes at least a Program Map Table (PMT), a Service Description Table (SDT), an Event Information Table (EIT), a Television Capability Table (TVCT), and a Content Version Capability Table (CVCT).",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.65434,
+    "B": 0.5352,
+    "N": 0.86794,
+    "F": 0.97905,
+    "D": 0.64286,
+    "A": 0.44464,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a layer; encoding data of one or more enhancement layers; encoding metadata including information on advanced UHD broadcasting content transmitted through a network and metadata including information on advanced UHD broadcasting content transmitted through an IP network; packetizing the encoded data of the layer and/or the data of a first layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the network; and transmitting the IP packet through the IP network.",
+   "U": 0.7076928433457014,
+   "U_all": 0.7538123041556112,
+   "scores": {
+    "B": 0.74112,
+    "N": 0.76117,
+    "F": 0.98441,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10587,
+    "completion_tokens": 1063,
+    "total_tokens": 11650,
+    "cached_calls": 8,
+    "seconds": 30.13
+   }
+  },
+  {
+   "iter": 8,
+   "target": "A",
+   "priorities": {
+    "B": 0.1294,
+    "N": 0.1194,
+    "D": 0.1607,
+    "A": 0.1795,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including information on advanced UHD broadcasting content transmitted through a broadcast network and IP network program metadata including information on advanced UHD broadcasting content transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.73142,
+    "B": 0.73992,
+    "N": 0.73817,
+    "F": 0.98889,
+    "D": 0.75,
+    "A": 0.2875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including information on advanced UHD broadcasting content transmitted through a broadcast network and IP network program metadata including information on advanced UHD broadcasting content transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "U": 0.7314238714593415,
+   "U_all": 0.7743347076975994,
+   "scores": {
+    "B": 0.73992,
+    "N": 0.73817,
+    "F": 0.98889,
+    "D": 0.75,
+    "A": 0.2875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 12011,
+    "completion_tokens": 1180,
+    "total_tokens": 13191,
+    "cached_calls": 9,
+    "seconds": 33.79
+   }
+  },
+  {
+   "iter": 9,
+   "target": "A",
+   "priorities": {
+    "B": 0.13,
+    "N": 0.1309,
+    "D": 0.125,
+    "A": 0.2875,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network, wherein the metadata is encoded using signaling techniques such as PMT, SDT, EIT, TVCT, and CVCT; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.6707,
+    "B": 0.64588,
+    "N": 0.82479,
+    "F": 0.97849,
+    "D": 0.75,
+    "A": 0.2875,
+    "K": 0.57965
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including information on advanced UHD broadcasting content transmitted through a broadcast network and IP network program metadata including information on advanced UHD broadcasting content transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "U": 0.7314238714593415,
+   "U_all": 0.7743347076975994,
+   "scores": {
+    "B": 0.73992,
+    "N": 0.73817,
+    "F": 0.98889,
+    "D": 0.75,
+    "A": 0.2875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13442,
+    "completion_tokens": 1325,
+    "total_tokens": 14767,
+    "cached_calls": 10,
+    "seconds": 37.98
+   }
+  },
+  {
+   "iter": 10,
+   "target": "A",
+   "priorities": {
+    "B": 0.13,
+    "N": 0.1309,
+    "D": 0.125,
+    "A": 0.1437,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including information on advanced UHD broadcasting content transmitted through a broadcast network and IP network program metadata including information on advanced UHD broadcasting content transmitted through an IP network, wherein said encoding includes generating a broadcasting network program descriptor (UHD program descriptor) and an IP network program descriptor (enhancement program descriptor) that signal the metadata; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.6975,
+    "B": 0.62718,
+    "N": 0.80107,
+    "F": 0.99111,
+    "D": 0.83333,
+    "A": 0.2875,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including information on advanced UHD broadcasting content transmitted through a broadcast network and IP network program metadata including information on advanced UHD broadcasting content transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "U": 0.7314238714593415,
+   "U_all": 0.7743347076975994,
+   "scores": {
+    "B": 0.73992,
+    "N": 0.73817,
+    "F": 0.98889,
+    "D": 0.75,
+    "A": 0.2875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15410,
+    "completion_tokens": 1493,
+    "total_tokens": 16903,
+    "cached_calls": 12,
+    "seconds": 42.92
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "K",
+   "priorities": {
+    "B": 0.13,
+    "N": 0.1309,
+    "D": 0.125,
+    "A": 0.0719,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.76146,
+    "B": 0.78258,
+    "N": 0.74571,
+    "F": 0.9829,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.7614647270946453,
+   "U_all": 0.7983702705908957,
+   "scores": {
+    "B": 0.78258,
+    "N": 0.74571,
+    "F": 0.9829,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 16813,
+    "completion_tokens": 1584,
+    "total_tokens": 18397,
+    "cached_calls": 13,
+    "seconds": 45.64
+   }
+  },
+  {
+   "iter": 12,
+   "target": "K",
+   "priorities": {
+    "B": 0.1087,
+    "N": 0.1271,
+    "D": 0.125,
+    "A": 0.0469,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76146,
+    "B": 0.78258,
+    "N": 0.74571,
+    "F": 0.9829,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.7614647270946453,
+   "U_all": 0.7983702705908957,
+   "scores": {
+    "B": 0.78258,
+    "N": 0.74571,
+    "F": 0.9829,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18190,
+    "completion_tokens": 1675,
+    "total_tokens": 19865,
+    "cached_calls": 14,
+    "seconds": 48.53
+   }
+  },
+  {
+   "iter": 13,
+   "target": "K",
+   "priorities": {
+    "B": 0.1087,
+    "N": 0.1271,
+    "D": 0.125,
+    "A": 0.0469,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76146,
+    "B": 0.78258,
+    "N": 0.74571,
+    "F": 0.9829,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.7614647270946453,
+   "U_all": 0.7983702705908957,
+   "scores": {
+    "B": 0.78258,
+    "N": 0.74571,
+    "F": 0.9829,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 19567,
+    "completion_tokens": 1766,
+    "total_tokens": 21333,
+    "cached_calls": 15,
+    "seconds": 51.15
+   }
+  },
+  {
+   "iter": 14,
+   "target": "N",
+   "priorities": {
+    "B": 0.1087,
+    "N": 0.1271,
+    "D": 0.125,
+    "A": 0.0469,
+    "K": 0.0709
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.82061,
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 20916,
+    "completion_tokens": 1872,
+    "total_tokens": 22788,
+    "cached_calls": 16,
+    "seconds": 53.87
+   }
+  },
+  {
+   "iter": 15,
+   "target": "N",
+   "priorities": {
+    "B": 0.1214,
+    "N": 0.2167,
+    "D": 0.125,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor such as a PMT, SDT, EIT, TVCT, or CVCT, and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73999,
+    "B": 0.7497,
+    "N": 0.87436,
+    "F": 0.98667,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 22807,
+    "completion_tokens": 2011,
+    "total_tokens": 24818,
+    "cached_calls": 18,
+    "seconds": 57.64
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "D",
+   "priorities": {
+    "B": 0.1214,
+    "N": 0.1083,
+    "D": 0.125,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving data of a base layer and data of one or more enhancement layers; receiving broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; encoding the received data of the base layer and the received data of the one or more enhancement layers; encoding the received broadcast network program metadata and the received IP network program metadata; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79084,
+    "B": 0.65084,
+    "N": 0.77837,
+    "F": 0.99048,
+    "D": 0.7125,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 24214,
+    "completion_tokens": 2152,
+    "total_tokens": 26366,
+    "cached_calls": 19,
+    "seconds": 61.58
+   }
+  },
+  {
+   "iter": 17,
+   "target": "B",
+   "priorities": {
+    "B": 0.1214,
+    "N": 0.1083,
+    "D": 0.0625,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a layer and data of one or more layers; encoding metadata including information on advanced content transmitted through a network, and metadata including information on advanced content transmitted through an IP network; packetizing the encoded data of the layer into a broadcasting packet and the encoded data of a layer into an IP packet; transmitting the broadcasting packet through a network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77847,
+    "B": 0.8074,
+    "N": 0.69247,
+    "F": 0.96111,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 25672,
+    "completion_tokens": 2240,
+    "total_tokens": 27912,
+    "cached_calls": 20,
+    "seconds": 64.21
+   }
+  },
+  {
+   "iter": 18,
+   "target": "N",
+   "priorities": {
+    "B": 0.0607,
+    "N": 0.1083,
+    "D": 0.0625,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer and the data of a first enhancement layer into a broadcasting packet; packetizing the data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network, wherein the method further includes signaling advanced UHD broadcasting content through both a Program Map Table (PMT) and a Service Description Table (SDT) in the broadcast network program metadata, and through a Conditional Access System (CAS) message in the IP network program metadata.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76001,
+    "B": 0.57933,
+    "N": 0.86741,
+    "F": 0.98044,
+    "D": 0.70833,
+    "A": 0.1875,
+    "K": 0.16751
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 27037,
+    "completion_tokens": 2394,
+    "total_tokens": 29431,
+    "cached_calls": 21,
+    "seconds": 67.97
+   }
+  },
+  {
+   "iter": 19,
+   "target": "D",
+   "priorities": {
+    "B": 0.0607,
+    "N": 0.0542,
+    "D": 0.0625,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving data of a base layer and data of one or more enhancement layers; receiving broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; encoding the received data of the base layer and the received data of the one or more enhancement layers; encoding the received broadcast network program metadata and the received IP network program metadata; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79084,
+    "B": 0.65084,
+    "N": 0.77837,
+    "F": 0.99048,
+    "D": 0.7125,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 28444,
+    "completion_tokens": 2535,
+    "total_tokens": 30979,
+    "cached_calls": 22,
+    "seconds": 72.78
+   }
+  },
+  {
+   "iter": 20,
+   "target": "B",
+   "priorities": {
+    "B": 0.0607,
+    "N": 0.0542,
+    "D": 0.0312,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a layer and data of one or more layers; encoding metadata including program descriptor information for advanced content transmitted through a network; packetizing the encoded data of the layer into a packet; packetizing the encoded data of a layer into an IP packet; transmitting the packet through a network; and transmitting the IP packet through an IP network; wherein the method supports layered transmission and reception of advanced content and use of both a terrestrial broadcasting network and an IP network for content delivery.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76492,
+    "B": 0.64276,
+    "N": 0.70504,
+    "F": 0.9452,
+    "D": 0.75,
+    "A": 0.27321,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 30428,
+    "completion_tokens": 2657,
+    "total_tokens": 33085,
+    "cached_calls": 24,
+    "seconds": 76.61
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "N",
+   "priorities": {
+    "B": 0.0304,
+    "N": 0.0542,
+    "D": 0.0312,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer and the encoded data of a first enhancement layer into broadcasting packets; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network, wherein the method enables layered transmission and reception of advanced UHD broadcasting content and utilizes both a terrestrial broadcasting network and an IP network for content delivery.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78256,
+    "B": 0.61408,
+    "N": 0.8029,
+    "F": 0.96905,
+    "D": 0.68333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 31793,
+    "completion_tokens": 2787,
+    "total_tokens": 34580,
+    "cached_calls": 25,
+    "seconds": 80.85
+   }
+  },
+  {
+   "iter": 22,
+   "target": "A",
+   "priorities": {
+    "B": 0.0304,
+    "N": 0.0271,
+    "D": 0.0312,
+    "A": 0.0469,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network, thereby enabling the transmission and reception of advanced UHD broadcasting content through both terrestrial and IP networks and providing metadata signaling for advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74193,
+    "B": 0.64816,
+    "N": 0.78245,
+    "F": 0.97619,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 33178,
+    "completion_tokens": 2922,
+    "total_tokens": 36100,
+    "cached_calls": 26,
+    "seconds": 84.52
+   }
+  },
+  {
+   "iter": 23,
+   "target": "D",
+   "priorities": {
+    "B": 0.0304,
+    "N": 0.0271,
+    "D": 0.0312,
+    "A": 0.0234,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; generating a broadcast packet by packetizing the encoded data of the base layer and/or the data of a first enhancement layer; generating an IP packet by packetizing the encoded data of a second enhancement layer; transmitting the broadcast packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75127,
+    "B": 0.76262,
+    "N": 0.79805,
+    "F": 0.9873,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 34585,
+    "completion_tokens": 3026,
+    "total_tokens": 37611,
+    "cached_calls": 27,
+    "seconds": 87.87
+   }
+  },
+  {
+   "iter": 24,
+   "target": "B",
+   "priorities": {
+    "B": 0.0304,
+    "N": 0.0271,
+    "D": 0.0156,
+    "A": 0.0234,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a layer and data of one or more layers; encoding metadata including information on an advanced UHD broadcast program transmitted through a network, and metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the layer into a broadcasting packet and the encoded data of a first layer into a broadcasting packet; packetizing the encoded data of a second layer into an IP packet; transmitting the broadcasting packets through a network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79685,
+    "B": 0.7516,
+    "N": 0.77017,
+    "F": 0.96663,
+    "D": 0.75,
+    "A": 0.2875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 36043,
+    "completion_tokens": 3137,
+    "total_tokens": 39180,
+    "cached_calls": 28,
+    "seconds": 91.18
+   }
+  },
+  {
+   "iter": 25,
+   "target": "N",
+   "priorities": {
+    "B": 0.0152,
+    "N": 0.0271,
+    "D": 0.0156,
+    "A": 0.0234,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer and the encoded data of a first enhancement layer into broadcasting packets; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a terrestrial broadcast network; and transmitting the IP packet through an IP network, wherein the broadcast network program metadata and the IP network program metadata are signaled using PMT, SDT, EIT, TVCT, and CVCT descriptors for advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79797,
+    "B": 0.65492,
+    "N": 0.8391,
+    "F": 0.99048,
+    "D": 0.68333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 37934,
+    "completion_tokens": 3295,
+    "total_tokens": 41229,
+    "cached_calls": 30,
+    "seconds": 95.91
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "A",
+   "priorities": {
+    "B": 0.0152,
+    "N": 0.0135,
+    "D": 0.0156,
+    "A": 0.0234,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network, wherein the broadcasting packet and the IP packet include metadata necessary for decoding the advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79142,
+    "B": 0.63663,
+    "N": 0.75796,
+    "F": 0.99259,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 39319,
+    "completion_tokens": 3435,
+    "total_tokens": 42754,
+    "cached_calls": 31,
+    "seconds": 100.6
+   }
+  },
+  {
+   "iter": 27,
+   "target": "D",
+   "priorities": {
+    "B": 0.0152,
+    "N": 0.0135,
+    "D": 0.0156,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving data of a base layer and data of one or more enhancement layers; receiving broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; encoding the received data of the base layer and the received data of the one or more enhancement layers; encoding the received broadcast network program metadata and the received IP network program metadata; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79084,
+    "B": 0.65084,
+    "N": 0.77837,
+    "F": 0.99048,
+    "D": 0.7125,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 40726,
+    "completion_tokens": 3576,
+    "total_tokens": 44302,
+    "cached_calls": 32,
+    "seconds": 104.22
+   }
+  },
+  {
+   "iter": 28,
+   "target": "B",
+   "priorities": {
+    "B": 0.0152,
+    "N": 0.0135,
+    "D": 0.0078,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a layer and data of one or more layers; encoding metadata including information on advanced UHD broadcasting content for a broadcast network and metadata including information on advanced UHD broadcasting content for an IP network; packetizing the encoded data of the layer into a broadcasting packet; packetizing the encoded data of a layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80029,
+    "B": 0.77785,
+    "N": 0.76112,
+    "F": 0.96571,
+    "D": 0.75,
+    "A": 0.2875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 42184,
+    "completion_tokens": 3671,
+    "total_tokens": 45855,
+    "cached_calls": 33,
+    "seconds": 106.51
+   }
+  },
+  {
+   "iter": 29,
+   "target": "N",
+   "priorities": {
+    "B": 0.0076,
+    "N": 0.0135,
+    "D": 0.0078,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor such as a PMT, SDT, EIT, TVCT, or CVCT, and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77646,
+    "B": 0.73992,
+    "N": 0.86334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 43549,
+    "completion_tokens": 3796,
+    "total_tokens": 47345,
+    "cached_calls": 34,
+    "seconds": 110.38
+   }
+  },
+  {
+   "iter": 30,
+   "target": "A",
+   "priorities": {
+    "B": 0.0076,
+    "N": 0.0068,
+    "D": 0.0078,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network, wherein the method achieves efficient transmission and reception of advanced UHD broadcasting content by leveraging both terrestrial and IP networks.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75974,
+    "B": 0.61848,
+    "N": 0.79899,
+    "F": 0.9679,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 45460,
+    "completion_tokens": 3942,
+    "total_tokens": 49402,
+    "cached_calls": 35,
+    "seconds": 114.48
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "D",
+   "priorities": {
+    "B": 0.0076,
+    "N": 0.0068,
+    "D": 0.0078,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; generating a broadcast packet from the encoded data of the base layer and/or the data of a first enhancement layer; generating an IP packet from the encoded data of a second enhancement layer; transmitting the broadcast packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74644,
+    "B": 0.76614,
+    "N": 0.77036,
+    "F": 0.9873,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 46867,
+    "completion_tokens": 4042,
+    "total_tokens": 50909,
+    "cached_calls": 35,
+    "seconds": 117.96
+   }
+  },
+  {
+   "iter": 32,
+   "target": "B",
+   "priorities": {
+    "B": 0.0076,
+    "N": 0.0068,
+    "D": 0.0039,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a layer and data of one or more layers; encoding metadata including information on an advanced UHD broadcast program transmitted through a network, and IP network metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the layer into a broadcasting packet and the encoded data of a first layer into a broadcasting packet; packetizing the encoded data of a second layer into an IP packet; transmitting the broadcasting packets through a network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79898,
+    "B": 0.74778,
+    "N": 0.78464,
+    "F": 0.96704,
+    "D": 0.75,
+    "A": 0.2875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 48325,
+    "completion_tokens": 4155,
+    "total_tokens": 52480,
+    "cached_calls": 35,
+    "seconds": 121.14
+   }
+  },
+  {
+   "iter": 33,
+   "target": "N",
+   "priorities": {
+    "B": 0.0038,
+    "N": 0.0068,
+    "D": 0.0039,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer and the encoded data of a first enhancement layer into broadcasting packets; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a terrestrial broadcasting network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81219,
+    "B": 0.76439,
+    "N": 0.80072,
+    "F": 0.9873,
+    "D": 0.68333,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 49690,
+    "completion_tokens": 4257,
+    "total_tokens": 53947,
+    "cached_calls": 35,
+    "seconds": 124.18
+   }
+  },
+  {
+   "iter": 34,
+   "target": "A",
+   "priorities": {
+    "B": 0.0038,
+    "N": 0.0034,
+    "D": 0.0039,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network, wherein the packetizing step generates a hierarchical structure that enables efficient transmission and reception of advanced UHD broadcasting content across both terrestrial and IP networks.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76104,
+    "B": 0.60736,
+    "N": 0.8166,
+    "F": 0.96905,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 51075,
+    "completion_tokens": 4391,
+    "total_tokens": 55466,
+    "cached_calls": 35,
+    "seconds": 128.21
+   }
+  },
+  {
+   "iter": 35,
+   "target": "D",
+   "priorities": {
+    "B": 0.0038,
+    "N": 0.0034,
+    "D": 0.0039,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers into respective bitstreams; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor into respective descriptors; generating a broadcasting packet containing the bitstream of the base layer and a broadcasting packet containing the bitstream of a first enhancement layer; generating an IP packet containing the bitstream of a second enhancement layer; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79779,
+    "B": 0.7516,
+    "N": 0.75819,
+    "F": 0.92139,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 53008,
+    "completion_tokens": 4520,
+    "total_tokens": 57528,
+    "cached_calls": 36,
+    "seconds": 131.66
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "B",
+   "priorities": {
+    "B": 0.0038,
+    "N": 0.0034,
+    "D": 0.002,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a layer and data of one or more layers; encoding metadata including information on an advanced UHD broadcast program transmitted through a network, and metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the layer into a packet; packetizing the encoded data of a second layer into an IP packet; transmitting the packet through a network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80283,
+    "B": 0.77623,
+    "N": 0.77544,
+    "F": 0.96518,
+    "D": 0.75,
+    "A": 0.2875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 54466,
+    "completion_tokens": 4617,
+    "total_tokens": 59083,
+    "cached_calls": 36,
+    "seconds": 134.3
+   }
+  },
+  {
+   "iter": 37,
+   "target": "N",
+   "priorities": {
+    "B": 0.0019,
+    "N": 0.0034,
+    "D": 0.002,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor such as a PMT, SDT, EIT, TVCT, or CVCT, and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73999,
+    "B": 0.7497,
+    "N": 0.87436,
+    "F": 0.98667,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 55831,
+    "completion_tokens": 4738,
+    "total_tokens": 60569,
+    "cached_calls": 36,
+    "seconds": 137.42
+   }
+  },
+  {
+   "iter": 38,
+   "target": "A",
+   "priorities": {
+    "B": 0.0019,
+    "N": 0.0017,
+    "D": 0.002,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network, wherein the method results in the efficient transmission and reception of advanced UHD broadcasting content via both terrestrial and IP networks.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71169,
+    "B": 0.61629,
+    "N": 0.79302,
+    "F": 0.9679,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 57216,
+    "completion_tokens": 4867,
+    "total_tokens": 62083,
+    "cached_calls": 36,
+    "seconds": 140.74
+   }
+  },
+  {
+   "iter": 39,
+   "target": "D",
+   "priorities": {
+    "B": 0.0019,
+    "N": 0.0017,
+    "D": 0.002,
+    "A": 0.0015,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers into respective broadcasting packets and IP packets; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; transmitting the broadcasting packets through a broadcast network and the IP packets through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79828,
+    "B": 0.88947,
+    "N": 0.78943,
+    "F": 0.96833,
+    "D": 0.5,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 58623,
+    "completion_tokens": 4936,
+    "total_tokens": 63559,
+    "cached_calls": 36,
+    "seconds": 142.56
+   }
+  },
+  {
+   "iter": 40,
+   "target": "B",
+   "priorities": {
+    "B": 0.0019,
+    "N": 0.0017,
+    "D": 0.001,
+    "A": 0.0015,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a layer and data of one or more layers; encoding metadata including information on an advanced UHD broadcast program transmitted through a network, and metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the layer into a packet; packetizing the encoded data of a layer into an IP packet; transmitting the packet through a network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80329,
+    "B": 0.77785,
+    "N": 0.7761,
+    "F": 0.96518,
+    "D": 0.75,
+    "A": 0.2875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer and data of one or more enhancement layers; encoding broadcast network program metadata including a UHD program descriptor and IP network program metadata including an enhancement program descriptor; packetizing the encoded data of the base layer into a broadcasting packet and the encoded data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packets through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.8206076722926656,
+   "U_all": 0.8484861915570194,
+   "scores": {
+    "B": 0.75719,
+    "N": 0.78334,
+    "F": 0.98788,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 60607,
+    "completion_tokens": 5050,
+    "total_tokens": 65657,
+    "cached_calls": 37,
+    "seconds": 145.63
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 91.4,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1850,
+  "completion_tokens": 122,
+  "total_tokens": 1972,
+  "cached_calls": 0,
+  "seconds": 4.1
+ }
+}

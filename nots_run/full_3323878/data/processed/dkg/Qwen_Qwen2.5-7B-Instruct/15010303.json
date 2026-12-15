@@ -1,0 +1,112 @@
+{
+ "problem": "Tracking objects within a dynamic environment for improved localization when sensor data becomes degraded.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "sensor data",
+   "type": "data",
+   "essential": true,
+   "genus": "data"
+  },
+  {
+   "id": "E2",
+   "name": "vehicle computer system",
+   "type": "component",
+   "essential": true,
+   "genus": "system"
+  },
+  {
+   "id": "E3",
+   "name": "moving objects",
+   "type": "data",
+   "essential": true,
+   "genus": "objects"
+  },
+  {
+   "id": "E4",
+   "name": "lane lines",
+   "type": "data",
+   "essential": false,
+   "genus": "data"
+  },
+  {
+   "id": "E5",
+   "name": "position interface module",
+   "type": "component",
+   "essential": false,
+   "genus": "module"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "gather",
+   "subject": null,
+   "object": "E1",
+   "description": "Sensing devices gather data about the vehicle's environment.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "estimate",
+   "subject": "E2",
+   "object": "E3.speed",
+   "description": "The vehicle computer system estimates the speed of moving objects.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "estimate",
+   "subject": "E2",
+   "object": "E3.direction",
+   "description": "The vehicle computer system estimates the direction of travel of moving objects.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "propagate",
+   "subject": "E2",
+   "object": "E3.location",
+   "description": "The vehicle computer system estimates the location of moving objects after a specified period of time.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "localize",
+   "subject": "E2",
+   "object": "vehicle",
+   "description": "The vehicle computer system localizes the vehicle within the dynamic environment.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "indicates",
+   "target": "degraded conditions"
+  },
+  {
+   "source": "E2",
+   "relation": "uses",
+   "target": "E1"
+  },
+  {
+   "source": "E3",
+   "relation": "estimated",
+   "target": "by E2"
+  }
+ ],
+ "inventive_features": [
+  "Estimating the speed and direction of travel of moving objects using previously detected sensor data.",
+  "Propagating the location of moving objects after a specified period of time based on the estimated speed and direction.",
+  "Utilizing the estimated trajectories of dynamic objects for more accurate position reckoning."
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3671,
+  "completion_tokens": 599,
+  "total_tokens": 4270,
+  "cached_calls": 0,
+  "seconds": 28.01
+ }
+}

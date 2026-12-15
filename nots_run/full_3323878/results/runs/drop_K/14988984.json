@@ -1,0 +1,1777 @@
+{
+ "patent_id": "14988984",
+ "condition": "drop_K",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+  "U": 0.795604504072605,
+  "U_all": 0.6989729339602858,
+  "scores": {
+   "B": 0.75711,
+   "N": 0.74213,
+   "F": 0.96879,
+   "D": 1.0,
+   "A": 0.49,
+   "K": 0.78418
+  }
+ },
+ "final_claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input of the evaluation means, thereby controlling the trigger means to ensure reliable function monitoring of the safety switch and enabling universal function testing by manipulating electrical signals.",
+ "final_U": 0.8564092618359286,
+ "final_U_all": 0.7295692452325321,
+ "iterations": 40,
+ "converged_at": 29,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 61971,
+  "completion_tokens": 7626,
+  "total_tokens": 69597,
+  "cached_calls": 1,
+  "seconds": 218.71
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "A",
+   "priorities": {
+    "B": 0.2429,
+    "N": 0.2579,
+    "F": 0.0312,
+    "D": 0.0,
+    "A": 0.49
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, thereby enabling reliable monitoring of the function status of the safety switch means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.81274,
+    "B": 0.72901,
+    "N": 0.85728,
+    "F": 0.9674,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.8892
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, thereby enabling reliable monitoring of the function status of the safety switch means.",
+   "U": 0.8127373011803878,
+   "U_all": 0.6957482773773789,
+   "scores": {
+    "B": 0.72901,
+    "N": 0.85728,
+    "F": 0.9674,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.8892
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1389,
+    "completion_tokens": 128,
+    "total_tokens": 1517,
+    "cached_calls": 0,
+    "seconds": 3.6
+   }
+  },
+  {
+   "iter": 2,
+   "target": "A",
+   "priorities": {
+    "B": 0.271,
+    "N": 0.1427,
+    "F": 0.0326,
+    "D": 0.0,
+    "A": 0.49
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, thereby enabling reliable monitoring of the function status of the safety switch means by controlling the trigger means in response to changes in the switching output.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80969,
+    "B": 0.69615,
+    "N": 0.8757,
+    "F": 0.9666,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.90463
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, thereby enabling reliable monitoring of the function status of the safety switch means.",
+   "U": 0.8127373011803878,
+   "U_all": 0.6957482773773789,
+   "scores": {
+    "B": 0.72901,
+    "N": 0.85728,
+    "F": 0.9674,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.8892
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2806,
+    "completion_tokens": 270,
+    "total_tokens": 3076,
+    "cached_calls": 0,
+    "seconds": 7.29
+   }
+  },
+  {
+   "iter": 3,
+   "target": "B",
+   "priorities": {
+    "B": 0.271,
+    "N": 0.1427,
+    "F": 0.0326,
+    "D": 0.0,
+    "A": 0.245
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input, thereby enabling reliable monitoring of the function status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79617,
+    "B": 0.71521,
+    "N": 0.78495,
+    "F": 0.9707,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.57965
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, thereby enabling reliable monitoring of the function status of the safety switch means.",
+   "U": 0.8127373011803878,
+   "U_all": 0.6957482773773789,
+   "scores": {
+    "B": 0.72901,
+    "N": 0.85728,
+    "F": 0.9674,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.8892
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4310,
+    "completion_tokens": 404,
+    "total_tokens": 4714,
+    "cached_calls": 0,
+    "seconds": 11.63
+   }
+  },
+  {
+   "iter": 4,
+   "target": "A",
+   "priorities": {
+    "B": 0.1355,
+    "N": 0.1427,
+    "F": 0.0326,
+    "D": 0.0,
+    "A": 0.245
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, thereby enabling reliable monitoring of the function status of the safety switch means by controlling the trigger means in response to the evaluated signal changes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80705,
+    "B": 0.70098,
+    "N": 0.86182,
+    "F": 0.96244,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.9014
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, thereby enabling reliable monitoring of the function status of the safety switch means.",
+   "U": 0.8127373011803878,
+   "U_all": 0.6957482773773789,
+   "scores": {
+    "B": 0.72901,
+    "N": 0.85728,
+    "F": 0.9674,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.8892
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5727,
+    "completion_tokens": 544,
+    "total_tokens": 6271,
+    "cached_calls": 0,
+    "seconds": 15.25
+   }
+  },
+  {
+   "iter": 5,
+   "target": "N",
+   "priorities": {
+    "B": 0.1355,
+    "N": 0.1427,
+    "F": 0.0326,
+    "D": 0.0,
+    "A": 0.1225
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input of the trigger means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.82256,
+    "B": 0.69129,
+    "N": 0.94042,
+    "F": 0.9711,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.91226
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input of the trigger means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "U": 0.8225647283694404,
+   "U_all": 0.7000945844785827,
+   "scores": {
+    "B": 0.69129,
+    "N": 0.94042,
+    "F": 0.9711,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.91226
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7665,
+    "completion_tokens": 874,
+    "total_tokens": 8539,
+    "cached_calls": 0,
+    "seconds": 23.68
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch'",
+     "missing article before 'trigger'",
+     "missing article before 'evaluation'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "B",
+   "priorities": {
+    "B": 0.1544,
+    "N": 0.0596,
+    "F": 0.0289,
+    "D": 0.0,
+    "A": 0.1225
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.84571,
+    "B": 0.70098,
+    "N": 0.93888,
+    "F": 0.95872,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.90928
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "U": 0.8457144514802035,
+   "U_all": 0.7198817017817384,
+   "scores": {
+    "B": 0.70098,
+    "N": 0.93888,
+    "F": 0.95872,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.90928
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9186,
+    "completion_tokens": 1015,
+    "total_tokens": 10201,
+    "cached_calls": 0,
+    "seconds": 27.89
+   }
+  },
+  {
+   "iter": 7,
+   "target": "B",
+   "priorities": {
+    "B": 0.299,
+    "N": 0.0611,
+    "F": 0.0413,
+    "D": 0.0,
+    "A": 0.0925
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84335,
+    "B": 0.69857,
+    "N": 0.92534,
+    "F": 0.96284,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "U": 0.8457144514802035,
+   "U_all": 0.7198817017817384,
+   "scores": {
+    "B": 0.70098,
+    "N": 0.93888,
+    "F": 0.95872,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.90928
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10703,
+    "completion_tokens": 1157,
+    "total_tokens": 11860,
+    "cached_calls": 0,
+    "seconds": 31.92
+   }
+  },
+  {
+   "iter": 8,
+   "target": "B",
+   "priorities": {
+    "B": 0.1495,
+    "N": 0.0611,
+    "F": 0.0413,
+    "D": 0.0,
+    "A": 0.0925
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8424,
+    "B": 0.68885,
+    "N": 0.93036,
+    "F": 0.96279,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.82331
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "U": 0.8457144514802035,
+   "U_all": 0.7198817017817384,
+   "scores": {
+    "B": 0.70098,
+    "N": 0.93888,
+    "F": 0.95872,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.90928
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 12220,
+    "completion_tokens": 1303,
+    "total_tokens": 13523,
+    "cached_calls": 0,
+    "seconds": 36.76
+   }
+  },
+  {
+   "iter": 9,
+   "target": "A",
+   "priorities": {
+    "B": 0.0748,
+    "N": 0.0611,
+    "F": 0.0413,
+    "D": 0.0,
+    "A": 0.0925
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84571,
+    "B": 0.70098,
+    "N": 0.93888,
+    "F": 0.95872,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.90928
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "U": 0.8457144514802035,
+   "U_all": 0.7198817017817384,
+   "scores": {
+    "B": 0.70098,
+    "N": 0.93888,
+    "F": 0.95872,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.90928
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13610,
+    "completion_tokens": 1444,
+    "total_tokens": 15054,
+    "cached_calls": 0,
+    "seconds": 41.4
+   }
+  },
+  {
+   "iter": 10,
+   "target": "B",
+   "priorities": {
+    "B": 0.0748,
+    "N": 0.0611,
+    "F": 0.0413,
+    "D": 0.0,
+    "A": 0.0462
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and test input; detecting a change in a signal at a switching output via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84362,
+    "B": 0.70098,
+    "N": 0.92502,
+    "F": 0.96213,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.82331
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "U": 0.8561408906448753,
+   "U_all": 0.7242844511979017,
+   "scores": {
+    "B": 0.70337,
+    "N": 0.92444,
+    "F": 0.96039,
+    "D": 1.0,
+    "A": 0.3075,
+    "K": 0.935
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15733,
+    "completion_tokens": 1782,
+    "total_tokens": 17515,
+    "cached_calls": 0,
+    "seconds": 50.71
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "incorrect term 'trigger means' used twice",
+     "incorrect term 'evaluation means' used twice",
+     "missing article before 'monitoring input'"
+    ],
+    "applied": true,
+    "U_before": 0.84571,
+    "U_after": 0.85614
+   }
+  },
+  {
+   "iter": 11,
+   "target": "N",
+   "priorities": {
+    "B": 0.0371,
+    "N": 0.0756,
+    "F": 0.0396,
+    "D": 0.0,
+    "A": 0.0384
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.86841,
+    "B": 0.63168,
+    "N": 0.99084,
+    "F": 0.96453,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.95855
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period, thereby enabling reliable and cost-effective monitoring of the function status of the safety switch means.",
+   "U": 0.8684088802651541,
+   "U_all": 0.7305819447285783,
+   "scores": {
+    "B": 0.63168,
+    "N": 0.99084,
+    "F": 0.96453,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.95855
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 17104,
+    "completion_tokens": 1954,
+    "total_tokens": 19058,
+    "cached_calls": 0,
+    "seconds": 56.63
+   }
+  },
+  {
+   "iter": 12,
+   "target": "B",
+   "priorities": {
+    "B": 0.046,
+    "N": 0.0092,
+    "F": 0.0355,
+    "D": 0.0,
+    "A": 0.0306
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.86916,
+    "B": 0.6691,
+    "N": 0.95586,
+    "F": 0.96582,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.935
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "U": 0.8691558349185382,
+   "U_all": 0.7351302380926209,
+   "scores": {
+    "B": 0.6691,
+    "N": 0.95586,
+    "F": 0.96582,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.935
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18652,
+    "completion_tokens": 2109,
+    "total_tokens": 20761,
+    "cached_calls": 0,
+    "seconds": 60.39
+   }
+  },
+  {
+   "iter": 13,
+   "target": "B",
+   "priorities": {
+    "B": 0.3309,
+    "N": 0.0441,
+    "F": 0.0342,
+    "D": 0.0,
+    "A": 0.0306
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86916,
+    "B": 0.6691,
+    "N": 0.95586,
+    "F": 0.96582,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.935
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "U": 0.8691558349185382,
+   "U_all": 0.7351302380926209,
+   "scores": {
+    "B": 0.6691,
+    "N": 0.95586,
+    "F": 0.96582,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.935
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 20183,
+    "completion_tokens": 2264,
+    "total_tokens": 22447,
+    "cached_calls": 0,
+    "seconds": 65.09
+   }
+  },
+  {
+   "iter": 14,
+   "target": "B",
+   "priorities": {
+    "B": 0.1654,
+    "N": 0.0441,
+    "F": 0.0342,
+    "D": 0.0,
+    "A": 0.0306
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using bi-stable latch circuits in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81409,
+    "B": 0.65413,
+    "N": 0.93802,
+    "F": 0.96832,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.82034
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "U": 0.8691558349185382,
+   "U_all": 0.7351302380926209,
+   "scores": {
+    "B": 0.6691,
+    "N": 0.95586,
+    "F": 0.96582,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.935
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 21714,
+    "completion_tokens": 2424,
+    "total_tokens": 24138,
+    "cached_calls": 0,
+    "seconds": 69.23
+   }
+  },
+  {
+   "iter": 15,
+   "target": "B",
+   "priorities": {
+    "B": 0.0827,
+    "N": 0.0441,
+    "F": 0.0342,
+    "D": 0.0,
+    "A": 0.0306
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8496,
+    "B": 0.65163,
+    "N": 0.93555,
+    "F": 0.96832,
+    "D": 1.0,
+    "A": 0.3075,
+    "K": 0.82331
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "U": 0.8691558349185382,
+   "U_all": 0.7351302380926209,
+   "scores": {
+    "B": 0.6691,
+    "N": 0.95586,
+    "F": 0.96582,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.935
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 23865,
+    "completion_tokens": 2777,
+    "total_tokens": 26642,
+    "cached_calls": 0,
+    "seconds": 79.8
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "incorrect verb tense in 'immediately reversing'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "N",
+   "priorities": {
+    "B": 0.0414,
+    "N": 0.0441,
+    "F": 0.0342,
+    "D": 0.0,
+    "A": 0.0306
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means, wherein the elements causing the switch on are separated from those starting the function test and processing the result, allowing the use of low-cost programmable logic.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8457,
+    "B": 0.58135,
+    "N": 0.98614,
+    "F": 0.9685,
+    "D": 1.0,
+    "A": 0.3075,
+    "K": 0.93279
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "U": 0.8691558349185382,
+   "U_all": 0.7351302380926209,
+   "scores": {
+    "B": 0.6691,
+    "N": 0.95586,
+    "F": 0.96582,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.935
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 25248,
+    "completion_tokens": 2948,
+    "total_tokens": 28196,
+    "cached_calls": 0,
+    "seconds": 84.92
+   }
+  },
+  {
+   "iter": 17,
+   "target": "B",
+   "priorities": {
+    "B": 0.0414,
+    "N": 0.0221,
+    "F": 0.0342,
+    "D": 0.0,
+    "A": 0.0306
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of a trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of an evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85536,
+    "B": 0.66661,
+    "N": 0.95374,
+    "F": 0.96393,
+    "D": 1.0,
+    "A": 0.3075,
+    "K": 0.87339
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "U": 0.8691558349185382,
+   "U_all": 0.7351302380926209,
+   "scores": {
+    "B": 0.6691,
+    "N": 0.95586,
+    "F": 0.96582,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.935
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 26779,
+    "completion_tokens": 3103,
+    "total_tokens": 29882,
+    "cached_calls": 0,
+    "seconds": 89.12
+   }
+  },
+  {
+   "iter": 18,
+   "target": "F",
+   "priorities": {
+    "B": 0.0207,
+    "N": 0.0221,
+    "F": 0.0342,
+    "D": 0.0,
+    "A": 0.0306
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82583,
+    "B": 0.68149,
+    "N": 0.96449,
+    "F": 0.97318,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.9014
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "U": 0.8691558349185382,
+   "U_all": 0.7351302380926209,
+   "scores": {
+    "B": 0.6691,
+    "N": 0.95586,
+    "F": 0.96582,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.935
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 28151,
+    "completion_tokens": 3248,
+    "total_tokens": 31399,
+    "cached_calls": 0,
+    "seconds": 93.96
+   }
+  },
+  {
+   "iter": 19,
+   "target": "A",
+   "priorities": {
+    "B": 0.0207,
+    "N": 0.0221,
+    "F": 0.0171,
+    "D": 0.0,
+    "A": 0.0306
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.88091,
+    "B": 0.67159,
+    "N": 0.95421,
+    "F": 0.96124,
+    "D": 1.0,
+    "A": 0.1825,
+    "K": 0.93391
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "U": 0.8809065347566601,
+   "U_all": 0.7451045628503817,
+   "scores": {
+    "B": 0.67159,
+    "N": 0.95421,
+    "F": 0.96124,
+    "D": 1.0,
+    "A": 0.1825,
+    "K": 0.93391
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 29560,
+    "completion_tokens": 3402,
+    "total_tokens": 32962,
+    "cached_calls": 0,
+    "seconds": 98.41
+   }
+  },
+  {
+   "iter": 20,
+   "target": "A",
+   "priorities": {
+    "B": 0.0205,
+    "N": 0.0229,
+    "F": 0.0194,
+    "D": 0.0,
+    "A": 0.1825
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88091,
+    "B": 0.67159,
+    "N": 0.95421,
+    "F": 0.96124,
+    "D": 1.0,
+    "A": 0.1825,
+    "K": 0.93391
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising steps of: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "U": 0.876525946282141,
+   "U_all": 0.7414540724549491,
+   "scores": {
+    "B": 0.64334,
+    "N": 0.95082,
+    "F": 0.95098,
+    "D": 1.0,
+    "A": 0.1625,
+    "K": 0.93391
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 31590,
+    "completion_tokens": 3762,
+    "total_tokens": 35352,
+    "cached_calls": 0,
+    "seconds": 107.83
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "Missing article before 'safety switch means'",
+     "Incorrect order of elements in the last step",
+     "Transition 'comprising' should be 'comprising steps'"
+    ],
+    "applied": true,
+    "U_before": 0.88091,
+    "U_after": 0.87653
+   }
+  },
+  {
+   "iter": 21,
+   "target": "A",
+   "priorities": {
+    "B": 0.0223,
+    "N": 0.0246,
+    "F": 0.0245,
+    "D": 0.0,
+    "A": 0.0812
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising steps of: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85799,
+    "B": 0.62585,
+    "N": 0.935,
+    "F": 0.95408,
+    "D": 1.0,
+    "A": 0.225,
+    "K": 0.74926
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising steps of: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "U": 0.876525946282141,
+   "U_all": 0.7414540724549491,
+   "scores": {
+    "B": 0.64334,
+    "N": 0.95082,
+    "F": 0.95098,
+    "D": 1.0,
+    "A": 0.1625,
+    "K": 0.93391
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 33003,
+    "completion_tokens": 3924,
+    "total_tokens": 36927,
+    "cached_calls": 0,
+    "seconds": 112.36
+   }
+  },
+  {
+   "iter": 22,
+   "target": "A",
+   "priorities": {
+    "B": 0.0223,
+    "N": 0.0246,
+    "F": 0.0245,
+    "D": 0.0,
+    "A": 0.0406
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising steps of: receiving a signal at the control input of a trigger means; changing a signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85969,
+    "B": 0.62835,
+    "N": 0.94455,
+    "F": 0.95057,
+    "D": 1.0,
+    "A": 0.225,
+    "K": 0.87127
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising steps of: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "U": 0.876525946282141,
+   "U_all": 0.7414540724549491,
+   "scores": {
+    "B": 0.64334,
+    "N": 0.95082,
+    "F": 0.95098,
+    "D": 1.0,
+    "A": 0.1625,
+    "K": 0.93391
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 34416,
+    "completion_tokens": 4085,
+    "total_tokens": 38501,
+    "cached_calls": 0,
+    "seconds": 116.38
+   }
+  },
+  {
+   "iter": 23,
+   "target": "N",
+   "priorities": {
+    "B": 0.0223,
+    "N": 0.0246,
+    "F": 0.0245,
+    "D": 0.0,
+    "A": 0.0203
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising steps of: receiving a signal at the control input of the actuator by the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means, wherein the elements causing the switch on from the trigger means are separated from those starting the function test and processing the result, allowing the use of low-cost programmable logic.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85702,
+    "B": 0.50483,
+    "N": 0.99182,
+    "F": 0.95093,
+    "D": 1.0,
+    "A": 0.1625,
+    "K": 0.99135
+   },
+   "claim": "A computer-implemented method for monitoring the function of a safety switch means comprising steps of: receiving a signal at the control input of the actuator; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "U": 0.876525946282141,
+   "U_all": 0.7414540724549491,
+   "scores": {
+    "B": 0.64334,
+    "N": 0.95082,
+    "F": 0.95098,
+    "D": 1.0,
+    "A": 0.1625,
+    "K": 0.93391
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 35800,
+    "completion_tokens": 4279,
+    "total_tokens": 40079,
+    "cached_calls": 0,
+    "seconds": 121.9
+   }
+  },
+  {
+   "iter": 24,
+   "target": "F",
+   "priorities": {
+    "B": 0.0223,
+    "N": 0.0123,
+    "F": 0.0245,
+    "D": 0.0,
+    "A": 0.0203
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.87768,
+    "B": 0.67159,
+    "N": 0.99668,
+    "F": 0.96511,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.90776
+   },
+   "claim": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "U": 0.8776758714130247,
+   "U_all": 0.7467703243749139,
+   "scores": {
+    "B": 0.67159,
+    "N": 0.99668,
+    "F": 0.96511,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.90776
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 37182,
+    "completion_tokens": 4430,
+    "total_tokens": 41612,
+    "cached_calls": 0,
+    "seconds": 126.86
+   }
+  },
+  {
+   "iter": 25,
+   "target": "F",
+   "priorities": {
+    "B": 0.0205,
+    "N": 0.0008,
+    "F": 0.0349,
+    "D": 0.0,
+    "A": 0.0306
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon reception of a signal with information regarding the change at the feedback input of the trigger means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87588,
+    "B": 0.66163,
+    "N": 0.99685,
+    "F": 0.96589,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.91371
+   },
+   "claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch.",
+   "U": 0.873875041973144,
+   "U_all": 0.7396183667760589,
+   "scores": {
+    "B": 0.67902,
+    "N": 0.97394,
+    "F": 0.96141,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.93167
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 39165,
+    "completion_tokens": 4795,
+    "total_tokens": 43960,
+    "cached_calls": 0,
+    "seconds": 137.02
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "incorrect term 'means' after 'safety switch'",
+     "redundant 'using a bi-stable latch circuit'",
+     "improper capitalization of 'trigger'"
+    ],
+    "applied": true,
+    "U_before": 0.87768,
+    "U_after": 0.87388
+   }
+  },
+  {
+   "iter": 26,
+   "target": "A",
+   "priorities": {
+    "B": 0.0201,
+    "N": 0.0065,
+    "F": 0.0193,
+    "D": 0.0,
+    "A": 0.0306
+   },
+   "candidate": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87388,
+    "B": 0.67902,
+    "N": 0.97394,
+    "F": 0.96141,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.93167
+   },
+   "claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch.",
+   "U": 0.873875041973144,
+   "U_all": 0.7396183667760589,
+   "scores": {
+    "B": 0.67902,
+    "N": 0.97394,
+    "F": 0.96141,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.93167
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 40566,
+    "completion_tokens": 4943,
+    "total_tokens": 45509,
+    "cached_calls": 0,
+    "seconds": 141.48
+   }
+  },
+  {
+   "iter": 27,
+   "target": "B",
+   "priorities": {
+    "B": 0.0201,
+    "N": 0.0065,
+    "F": 0.0193,
+    "D": 0.0,
+    "A": 0.0153
+   },
+   "candidate": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of a trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of an evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87323,
+    "B": 0.67902,
+    "N": 0.97103,
+    "F": 0.9611,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.90463
+   },
+   "claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch.",
+   "U": 0.873875041973144,
+   "U_all": 0.7396183667760589,
+   "scores": {
+    "B": 0.67902,
+    "N": 0.97394,
+    "F": 0.96141,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.93167
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 42090,
+    "completion_tokens": 5091,
+    "total_tokens": 47181,
+    "cached_calls": 0,
+    "seconds": 145.09
+   }
+  },
+  {
+   "iter": 28,
+   "target": "F",
+   "priorities": {
+    "B": 0.01,
+    "N": 0.0065,
+    "F": 0.0193,
+    "D": 0.0,
+    "A": 0.0153
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.87768,
+    "B": 0.67159,
+    "N": 0.99668,
+    "F": 0.96511,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.90776
+   },
+   "claim": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "U": 0.8776758714130247,
+   "U_all": 0.7467703243749139,
+   "scores": {
+    "B": 0.67159,
+    "N": 0.99668,
+    "F": 0.96511,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.90776
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 43460,
+    "completion_tokens": 5242,
+    "total_tokens": 48702,
+    "cached_calls": 0,
+    "seconds": 150.26
+   }
+  },
+  {
+   "iter": 29,
+   "target": "F",
+   "priorities": {
+    "B": 0.0103,
+    "N": 0.0008,
+    "F": 0.0349,
+    "D": 0.0,
+    "A": 0.0153
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receipt of a signal with information regarding the change at the feedback input of the trigger means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86458,
+    "B": 0.66412,
+    "N": 0.99685,
+    "F": 0.9694,
+    "D": 1.0,
+    "A": 0.3075,
+    "K": 0.91226
+   },
+   "claim": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "U": 0.8776758714130247,
+   "U_all": 0.7467703243749139,
+   "scores": {
+    "B": 0.67159,
+    "N": 0.99668,
+    "F": 0.96511,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.90776
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 44827,
+    "completion_tokens": 5396,
+    "total_tokens": 50223,
+    "cached_calls": 0,
+    "seconds": 154.26
+   }
+  },
+  {
+   "iter": 30,
+   "target": "F",
+   "priorities": {
+    "B": 0.0103,
+    "N": 0.0008,
+    "F": 0.0174,
+    "D": 0.0,
+    "A": 0.0153
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receipt of a signal with information regarding the change at the feedback input of the trigger means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87588,
+    "B": 0.66163,
+    "N": 0.99685,
+    "F": 0.96589,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.91371
+   },
+   "claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch.",
+   "U": 0.873875041973144,
+   "U_all": 0.7396183667760589,
+   "scores": {
+    "B": 0.67902,
+    "N": 0.97394,
+    "F": 0.96141,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.93167
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 46810,
+    "completion_tokens": 5761,
+    "total_tokens": 52571,
+    "cached_calls": 1,
+    "seconds": 164.52
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "incorrect term 'means' after 'safety switch'",
+     "redundant 'using a bi-stable latch circuit'",
+     "improper capitalization of 'trigger'"
+    ],
+    "applied": true,
+    "U_before": 0.87768,
+    "U_after": 0.87388
+   }
+  },
+  {
+   "iter": 31,
+   "target": "A",
+   "priorities": {
+    "B": 0.01,
+    "N": 0.0065,
+    "F": 0.0096,
+    "D": 0.0,
+    "A": 0.0153
+   },
+   "candidate": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87388,
+    "B": 0.67902,
+    "N": 0.97394,
+    "F": 0.96141,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.93167
+   },
+   "claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch.",
+   "U": 0.873875041973144,
+   "U_all": 0.7396183667760589,
+   "scores": {
+    "B": 0.67902,
+    "N": 0.97394,
+    "F": 0.96141,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.93167
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 48211,
+    "completion_tokens": 5909,
+    "total_tokens": 54120,
+    "cached_calls": 1,
+    "seconds": 168.23
+   }
+  },
+  {
+   "iter": 32,
+   "target": "B",
+   "priorities": {
+    "B": 0.01,
+    "N": 0.0065,
+    "F": 0.0096,
+    "D": 0.0,
+    "A": 0.0077
+   },
+   "candidate": "A method for monitoring the function of a safety switch comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87255,
+    "B": 0.67655,
+    "N": 0.96554,
+    "F": 0.96567,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.81425
+   },
+   "claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch.",
+   "U": 0.873875041973144,
+   "U_all": 0.7396183667760589,
+   "scores": {
+    "B": 0.67902,
+    "N": 0.97394,
+    "F": 0.96141,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.93167
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 49735,
+    "completion_tokens": 6058,
+    "total_tokens": 55793,
+    "cached_calls": 1,
+    "seconds": 172.4
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {
+    "B": 0.005,
+    "N": 0.0065,
+    "F": 0.0096,
+    "D": 0.0,
+    "A": 0.0077
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.87768,
+    "B": 0.67159,
+    "N": 0.99668,
+    "F": 0.96511,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.90776
+   },
+   "claim": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "U": 0.8776758714130247,
+   "U_all": 0.7467703243749139,
+   "scores": {
+    "B": 0.67159,
+    "N": 0.99668,
+    "F": 0.96511,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.90776
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 51105,
+    "completion_tokens": 6209,
+    "total_tokens": 57314,
+    "cached_calls": 1,
+    "seconds": 176.36
+   }
+  },
+  {
+   "iter": 34,
+   "target": "F",
+   "priorities": {
+    "B": 0.0051,
+    "N": 0.0008,
+    "F": 0.0349,
+    "D": 0.0,
+    "A": 0.0077
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.87833,
+    "B": 0.67407,
+    "N": 0.98385,
+    "F": 0.97874,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.90621
+   },
+   "claim": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the current switching status of the safety switch means.",
+   "U": 0.8783335112094344,
+   "U_all": 0.7475767341101748,
+   "scores": {
+    "B": 0.67407,
+    "N": 0.98385,
+    "F": 0.97874,
+    "D": 1.0,
+    "A": 0.245,
+    "K": 0.90621
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 52472,
+    "completion_tokens": 6359,
+    "total_tokens": 58831,
+    "cached_calls": 1,
+    "seconds": 180.66
+   }
+  },
+  {
+   "iter": 35,
+   "target": "F",
+   "priorities": {
+    "B": 0.0051,
+    "N": 0.004,
+    "F": 0.0213,
+    "D": 0.0,
+    "A": 0.0077
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input using a bi-stable latch circuit in the evaluation means to maintain the signal at the function status output reflecting the switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86708,
+    "B": 0.67655,
+    "N": 0.98253,
+    "F": 0.9838,
+    "D": 1.0,
+    "A": 0.3075,
+    "K": 0.90463
+   },
+   "claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input.",
+   "U": 0.832831471840716,
+   "U_all": 0.7197992706254724,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.92406,
+    "F": 0.98779,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.84536
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 54449,
+    "completion_tokens": 6678,
+    "total_tokens": 61127,
+    "cached_calls": 1,
+    "seconds": 189.86
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "incorrect term 'means' used in claim",
+     "redundant 'using a bi-stable latch circuit'"
+    ],
+    "applied": true,
+    "U_before": 0.87833,
+    "U_after": 0.83283
+   }
+  },
+  {
+   "iter": 36,
+   "target": "N",
+   "priorities": {
+    "B": 0.004,
+    "N": 0.019,
+    "F": 0.0061,
+    "D": 0.0,
+    "A": 0.0153
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input, wherein the evaluation means uses bi-stable latch circuits to provide a signal with information regarding the change of the signal at the switching output for a longer period.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81238,
+    "B": 0.60133,
+    "N": 0.9695,
+    "F": 0.98106,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.8691
+   },
+   "claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input.",
+   "U": 0.832831471840716,
+   "U_all": 0.7197992706254724,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.92406,
+    "F": 0.98779,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.84536
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 55797,
+    "completion_tokens": 6836,
+    "total_tokens": 62633,
+    "cached_calls": 1,
+    "seconds": 194.89
+   }
+  },
+  {
+   "iter": 37,
+   "target": "A",
+   "priorities": {
+    "B": 0.004,
+    "N": 0.0095,
+    "F": 0.0061,
+    "D": 0.0,
+    "A": 0.0153
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present via the feedback output of the evaluation means to the feedback input of the trigger means; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input, thereby ensuring reliable function monitoring of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82692,
+    "B": 0.67902,
+    "N": 0.95953,
+    "F": 0.98605,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.85533
+   },
+   "claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input.",
+   "U": 0.832831471840716,
+   "U_all": 0.7197992706254724,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.92406,
+    "F": 0.98779,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.84536
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 57190,
+    "completion_tokens": 6983,
+    "total_tokens": 64173,
+    "cached_calls": 1,
+    "seconds": 198.88
+   }
+  },
+  {
+   "iter": 38,
+   "target": "N",
+   "priorities": {
+    "B": 0.004,
+    "N": 0.0095,
+    "F": 0.0061,
+    "D": 0.0,
+    "A": 0.0077
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a longer period as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input using bi-stable latch circuits in the evaluation means to provide the signal with information regarding the change of the signal at the switching output for a longer period.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8209,
+    "B": 0.64663,
+    "N": 0.97801,
+    "F": 0.96988,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.8691
+   },
+   "claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input.",
+   "U": 0.832831471840716,
+   "U_all": 0.7197992706254724,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.92406,
+    "F": 0.98779,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.84536
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 58538,
+    "completion_tokens": 7144,
+    "total_tokens": 65682,
+    "cached_calls": 1,
+    "seconds": 203.36
+   }
+  },
+  {
+   "iter": 39,
+   "target": "A",
+   "priorities": {
+    "B": 0.004,
+    "N": 0.0047,
+    "F": 0.0061,
+    "D": 0.0,
+    "A": 0.0077
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input, thereby ensuring reliable function monitoring of the safety switch means and enabling universal function testing.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.83776,
+    "B": 0.70576,
+    "N": 0.99715,
+    "F": 0.97589,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.84536
+   },
+   "claim": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input, thereby ensuring reliable function monitoring of the safety switch means and enabling universal function testing.",
+   "U": 0.837759637501653,
+   "U_all": 0.72390607534292,
+   "scores": {
+    "B": 0.70576,
+    "N": 0.99715,
+    "F": 0.97589,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.84536
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 59931,
+    "completion_tokens": 7280,
+    "total_tokens": 67211,
+    "cached_calls": 1,
+    "seconds": 206.89
+   }
+  },
+  {
+   "iter": 40,
+   "target": "A",
+   "priorities": {
+    "B": 0.0046,
+    "N": 0.0002,
+    "F": 0.0121,
+    "D": 0.0,
+    "A": 0.49
+   },
+   "candidate": "A method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input of the evaluation means, thereby controlling the trigger means to ensure reliable function monitoring of the safety switch means and enabling universal function testing by manipulating electrical signals.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.86176,
+    "B": 0.67407,
+    "N": 0.97181,
+    "F": 0.9704,
+    "D": 1.0,
+    "A": 0.3075,
+    "K": 0.8691
+   },
+   "claim": "A method for monitoring the function of a safety switch comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output upon receiving a signal with information regarding the change at the feedback input of the evaluation means, thereby controlling the trigger means to ensure reliable function monitoring of the safety switch and enabling universal function testing by manipulating electrical signals.",
+   "U": 0.8564092618359286,
+   "U_all": 0.7295692452325321,
+   "scores": {
+    "B": 0.67902,
+    "N": 0.94393,
+    "F": 0.9666,
+    "D": 1.0,
+    "A": 0.3075,
+    "K": 0.90463
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 61971,
+    "completion_tokens": 7626,
+    "total_tokens": 69597,
+    "cached_calls": 1,
+    "seconds": 218.71
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "incorrect term 'means' used in claim",
+     "redundant 'the' before 'trigger output'"
+    ],
+    "applied": true,
+    "U_before": 0.86176,
+    "U_after": 0.85641
+   }
+  }
+ ],
+ "wall_seconds": 424.0,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1769,
+  "completion_tokens": 114,
+  "total_tokens": 1883,
+  "cached_calls": 0,
+  "seconds": 2.43
+ }
+}

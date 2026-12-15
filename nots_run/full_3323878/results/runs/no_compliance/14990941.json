@@ -1,0 +1,1732 @@
+{
+ "patent_id": "14990941",
+ "condition": "no_compliance",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": false,
+ "initial": {
+  "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer; the plurality of nanowire structures being composed of a high thermal conductivity material; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode.",
+  "U": 0.8107714365411572,
+  "U_all": 0.8107714365411572,
+  "scores": {
+   "B": 0.72203,
+   "N": 0.71878,
+   "F": 1.0,
+   "D": 1.0,
+   "A": 0.125,
+   "K": 0.45119
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+ "final_U": 0.928545074931815,
+ "final_U_all": 0.928545074931815,
+ "iterations": 40,
+ "converged_at": 19,
+ "usage": {
+  "calls": 40,
+  "prompt_tokens": 56909,
+  "completion_tokens": 4414,
+  "total_tokens": 61323,
+  "cached_calls": 40,
+  "seconds": 127.3
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "K",
+   "priorities": {
+    "B": 0.278,
+    "N": 0.2812,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.125,
+    "K": 0.4512
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures having high thermal conductivity; and applying a potential of 1 V to 5 V between a first electrode and a second electrode.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.88286,
+    "B": 0.75611,
+    "N": 0.78485,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures having high thermal conductivity; and applying a potential of 1 V to 5 V between a first electrode and a second electrode.",
+   "U": 0.8828646638436464,
+   "U_all": 0.8828646638436464,
+   "scores": {
+    "B": 0.75611,
+    "N": 0.78485,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1386,
+    "completion_tokens": 84,
+    "total_tokens": 1470,
+    "cached_calls": 1,
+    "seconds": 2.86
+   }
+  },
+  {
+   "iter": 2,
+   "target": "B",
+   "priorities": {
+    "B": 0.2439,
+    "N": 0.2152,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.1813
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures comprising high thermal conductivity material and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8752,
+    "B": 0.85821,
+    "N": 0.66431,
+    "F": 0.97243,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures having high thermal conductivity; and applying a potential of 1 V to 5 V between a first electrode and a second electrode.",
+   "U": 0.8828646638436464,
+   "U_all": 0.8828646638436464,
+   "scores": {
+    "B": 0.75611,
+    "N": 0.78485,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2836,
+    "completion_tokens": 159,
+    "total_tokens": 2995,
+    "cached_calls": 2,
+    "seconds": 5.07
+   }
+  },
+  {
+   "iter": 3,
+   "target": "N",
+   "priorities": {
+    "B": 0.1219,
+    "N": 0.2152,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.1813
+   },
+   "candidate": "A computer-implemented method comprising: forming an electrically insulating and thermally conducting isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion away from the electrically conductive feature; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85911,
+    "B": 0.72028,
+    "N": 0.76406,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures having high thermal conductivity; and applying a potential of 1 V to 5 V between a first electrode and a second electrode.",
+   "U": 0.8828646638436464,
+   "U_all": 0.8828646638436464,
+   "scores": {
+    "B": 0.75611,
+    "N": 0.78485,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4184,
+    "completion_tokens": 275,
+    "total_tokens": 4459,
+    "cached_calls": 3,
+    "seconds": 8.61
+   }
+  },
+  {
+   "iter": 4,
+   "target": "K",
+   "priorities": {
+    "B": 0.1219,
+    "N": 0.1076,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.1813
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures having high thermal conductivity; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83903,
+    "B": 0.75483,
+    "N": 0.79304,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.45119
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures having high thermal conductivity; and applying a potential of 1 V to 5 V between a first electrode and a second electrode.",
+   "U": 0.8828646638436464,
+   "U_all": 0.8828646638436464,
+   "scores": {
+    "B": 0.75611,
+    "N": 0.78485,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5559,
+    "completion_tokens": 360,
+    "total_tokens": 5919,
+    "cached_calls": 4,
+    "seconds": 10.77
+   }
+  },
+  {
+   "iter": 5,
+   "target": "B",
+   "priorities": {
+    "B": 0.1219,
+    "N": 0.1076,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.0906
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures comprising high thermal conductivity material and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8752,
+    "B": 0.85821,
+    "N": 0.66431,
+    "F": 0.97243,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures having high thermal conductivity; and applying a potential of 1 V to 5 V between a first electrode and a second electrode.",
+   "U": 0.8828646638436464,
+   "U_all": 0.8828646638436464,
+   "scores": {
+    "B": 0.75611,
+    "N": 0.78485,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 5,
+    "prompt_tokens": 7009,
+    "completion_tokens": 435,
+    "total_tokens": 7444,
+    "cached_calls": 5,
+    "seconds": 13.01
+   }
+  },
+  {
+   "iter": 6,
+   "target": "N",
+   "priorities": {
+    "B": 0.061,
+    "N": 0.1076,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.0906
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device, the isolation layer being electrically insulating and thermally conducting; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion away from the electrically conductive feature; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85873,
+    "B": 0.71324,
+    "N": 0.76881,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures having high thermal conductivity; and applying a potential of 1 V to 5 V between a first electrode and a second electrode.",
+   "U": 0.8828646638436464,
+   "U_all": 0.8828646638436464,
+   "scores": {
+    "B": 0.75611,
+    "N": 0.78485,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 8357,
+    "completion_tokens": 556,
+    "total_tokens": 8913,
+    "cached_calls": 6,
+    "seconds": 16.33
+   }
+  },
+  {
+   "iter": 7,
+   "target": "K",
+   "priorities": {
+    "B": 0.061,
+    "N": 0.0538,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.0906
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures having a high thermal conductivity; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8382,
+    "B": 0.75353,
+    "N": 0.78934,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.45119
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures having high thermal conductivity; and applying a potential of 1 V to 5 V between a first electrode and a second electrode.",
+   "U": 0.8828646638436464,
+   "U_all": 0.8828646638436464,
+   "scores": {
+    "B": 0.75611,
+    "N": 0.78485,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9732,
+    "completion_tokens": 642,
+    "total_tokens": 10374,
+    "cached_calls": 7,
+    "seconds": 18.89
+   }
+  },
+  {
+   "iter": 8,
+   "target": "A",
+   "priorities": {
+    "B": 0.061,
+    "N": 0.0538,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.0453
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing a high thermal conductivity path for heat dissipation; and applying a potential of 1 V to 5 V between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.88529,
+    "B": 0.73026,
+    "N": 0.76275,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of zinc oxide nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing a high thermal conductivity path for heat dissipation; and applying a potential of 1 V to 5 V between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.8852903281009598,
+   "U_all": 0.8852903281009598,
+   "scores": {
+    "B": 0.73026,
+    "N": 0.76275,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 11109,
+    "completion_tokens": 747,
+    "total_tokens": 11856,
+    "cached_calls": 8,
+    "seconds": 21.7
+   }
+  },
+  {
+   "iter": 9,
+   "target": "B",
+   "priorities": {
+    "B": 0.0674,
+    "N": 0.0593,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0453
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.91602,
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 12580,
+    "completion_tokens": 858,
+    "total_tokens": 13438,
+    "cached_calls": 9,
+    "seconds": 25.27
+   }
+  },
+  {
+   "iter": 10,
+   "target": "B",
+   "priorities": {
+    "B": 0.2316,
+    "N": 0.0681,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of a high thermal conductivity material, and the high thermal conductivity material comprises zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86322,
+    "B": 0.7545,
+    "N": 0.77022,
+    "F": 0.98431,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 14053,
+    "completion_tokens": 970,
+    "total_tokens": 15023,
+    "cached_calls": 10,
+    "seconds": 28.59
+   }
+  },
+  {
+   "iter": 11,
+   "target": "B",
+   "priorities": {
+    "B": 0.1158,
+    "N": 0.0681,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of a high thermal conductivity material, and the high thermal conductivity material comprises zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86322,
+    "B": 0.7545,
+    "N": 0.77022,
+    "F": 0.98431,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 11,
+    "prompt_tokens": 15526,
+    "completion_tokens": 1082,
+    "total_tokens": 16608,
+    "cached_calls": 11,
+    "seconds": 32.06
+   }
+  },
+  {
+   "iter": 12,
+   "target": "N",
+   "priorities": {
+    "B": 0.0579,
+    "N": 0.0681,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device, wherein the isolation layer is thermally conducting and electrically insulating; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, wherein the nanowire structures are composed of zinc oxide and provide a high thermal conductivity path for heat diffusion away from the electrically conductive feature; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode disposed on the electrically conductive layer to facilitate heat transfer through the nanowire structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82013,
+    "B": 0.61822,
+    "N": 0.75374,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.45119
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 16902,
+    "completion_tokens": 1222,
+    "total_tokens": 18124,
+    "cached_calls": 12,
+    "seconds": 36.6
+   }
+  },
+  {
+   "iter": 13,
+   "target": "B",
+   "priorities": {
+    "B": 0.0579,
+    "N": 0.034,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of a high thermal conductivity material, and wherein the high thermal conductivity material is zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85602,
+    "B": 0.70961,
+    "N": 0.77237,
+    "F": 0.98379,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 18375,
+    "completion_tokens": 1335,
+    "total_tokens": 19710,
+    "cached_calls": 13,
+    "seconds": 39.59
+   }
+  },
+  {
+   "iter": 14,
+   "target": "N",
+   "priorities": {
+    "B": 0.0289,
+    "N": 0.034,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device, wherein the isolation layer is thermally conducting and electrically insulating; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, wherein the nanowire structures are composed of zinc oxide and provide a high thermal conductivity path for heat diffusion away from the electrically conductive feature; and applying a potential between a first electrode and a second electrode disposed on the electrically conductive layer to facilitate heat transfer through the nanowire structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8757,
+    "B": 0.69233,
+    "N": 0.74316,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 19751,
+    "completion_tokens": 1466,
+    "total_tokens": 21217,
+    "cached_calls": 14,
+    "seconds": 42.97
+   }
+  },
+  {
+   "iter": 15,
+   "target": "B",
+   "priorities": {
+    "B": 0.0289,
+    "N": 0.017,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of a high thermal conductivity material, and the high thermal conductivity material is zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86403,
+    "B": 0.7545,
+    "N": 0.77652,
+    "F": 0.98282,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 21224,
+    "completion_tokens": 1578,
+    "total_tokens": 22802,
+    "cached_calls": 15,
+    "seconds": 45.81
+   }
+  },
+  {
+   "iter": 16,
+   "target": "N",
+   "priorities": {
+    "B": 0.0145,
+    "N": 0.017,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device, the isolation layer being electrically insulating and thermally conducting; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures being composed of zinc oxide and providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85721,
+    "B": 0.70211,
+    "N": 0.77081,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 22600,
+    "completion_tokens": 1705,
+    "total_tokens": 24305,
+    "cached_calls": 16,
+    "seconds": 49.3
+   }
+  },
+  {
+   "iter": 17,
+   "target": "B",
+   "priorities": {
+    "B": 0.0145,
+    "N": 0.0085,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of a high thermal conductivity material, and the material is zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88739,
+    "B": 0.75986,
+    "N": 0.76033,
+    "F": 0.98544,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 17,
+    "prompt_tokens": 24073,
+    "completion_tokens": 1814,
+    "total_tokens": 25887,
+    "cached_calls": 17,
+    "seconds": 52.74
+   }
+  },
+  {
+   "iter": 18,
+   "target": "N",
+   "priorities": {
+    "B": 0.0072,
+    "N": 0.0085,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device, wherein the isolation layer is electrically insulating and thermally conducting; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures composed of zinc oxide and providing an electrically isolated but thermally conductive path for heat diffusion away from the electrically conductive feature; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84968,
+    "B": 0.65677,
+    "N": 0.77099,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 25449,
+    "completion_tokens": 1949,
+    "total_tokens": 27398,
+    "cached_calls": 18,
+    "seconds": 56.07
+   }
+  },
+  {
+   "iter": 19,
+   "target": "B",
+   "priorities": {
+    "B": 0.0072,
+    "N": 0.0043,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of zinc oxide and provide high thermal conductivity nanowires for heat dissipation.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.89066,
+    "B": 0.75986,
+    "N": 0.76539,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 26922,
+    "completion_tokens": 2060,
+    "total_tokens": 28982,
+    "cached_calls": 19,
+    "seconds": 59.57
+   }
+  },
+  {
+   "iter": 20,
+   "target": "N",
+   "priorities": {
+    "B": 0.0036,
+    "N": 0.0043,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device, wherein the isolation layer is thermally conducting and electrically insulating; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, wherein the nanowire structures are composed of zinc oxide and provide a high thermal conductivity path for heat diffusion away from the electrically conductive feature; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87834,
+    "B": 0.70401,
+    "N": 0.74732,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "U": 0.9160238957426593,
+   "U_all": 0.9160238957426593,
+   "scores": {
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 28298,
+    "completion_tokens": 2183,
+    "total_tokens": 30481,
+    "cached_calls": 20,
+    "seconds": 63.0
+   }
+  },
+  {
+   "iter": 21,
+   "target": "B",
+   "priorities": {
+    "B": 0.0036,
+    "N": 0.0021,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of zinc oxide.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.91899,
+    "B": 0.77492,
+    "N": 0.75227,
+    "F": 0.98676,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of zinc oxide.",
+   "U": 0.9189923169600546,
+   "U_all": 0.9189923169600546,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.75227,
+    "F": 0.98676,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 29771,
+    "completion_tokens": 2282,
+    "total_tokens": 32053,
+    "cached_calls": 21,
+    "seconds": 66.32
+   }
+  },
+  {
+   "iter": 22,
+   "target": "B",
+   "priorities": {
+    "B": 0.2251,
+    "N": 0.0019,
+    "F": 0.0132,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of a high thermal conductivity material, and the material is zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88739,
+    "B": 0.75986,
+    "N": 0.76033,
+    "F": 0.98544,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of zinc oxide.",
+   "U": 0.9189923169600546,
+   "U_all": 0.9189923169600546,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.75227,
+    "F": 0.98676,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 31232,
+    "completion_tokens": 2391,
+    "total_tokens": 33623,
+    "cached_calls": 22,
+    "seconds": 69.53
+   }
+  },
+  {
+   "iter": 23,
+   "target": "B",
+   "priorities": {
+    "B": 0.1125,
+    "N": 0.0019,
+    "F": 0.0132,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of a high thermal conductivity material, and the material is zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88739,
+    "B": 0.75986,
+    "N": 0.76033,
+    "F": 0.98544,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of zinc oxide.",
+   "U": 0.9189923169600546,
+   "U_all": 0.9189923169600546,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.75227,
+    "F": 0.98676,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 23,
+    "prompt_tokens": 32693,
+    "completion_tokens": 2500,
+    "total_tokens": 35193,
+    "cached_calls": 23,
+    "seconds": 72.57
+   }
+  },
+  {
+   "iter": 24,
+   "target": "B",
+   "priorities": {
+    "B": 0.0563,
+    "N": 0.0019,
+    "F": 0.0132,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of a high thermal conductivity material, and the material is zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88739,
+    "B": 0.75986,
+    "N": 0.76033,
+    "F": 0.98544,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of zinc oxide.",
+   "U": 0.9189923169600546,
+   "U_all": 0.9189923169600546,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.75227,
+    "F": 0.98676,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 34154,
+    "completion_tokens": 2609,
+    "total_tokens": 36763,
+    "cached_calls": 24,
+    "seconds": 76.05
+   }
+  },
+  {
+   "iter": 25,
+   "target": "B",
+   "priorities": {
+    "B": 0.0281,
+    "N": 0.0019,
+    "F": 0.0132,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of a high thermal conductivity material, and the material is zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88739,
+    "B": 0.75986,
+    "N": 0.76033,
+    "F": 0.98544,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of zinc oxide.",
+   "U": 0.9189923169600546,
+   "U_all": 0.9189923169600546,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.75227,
+    "F": 0.98676,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 35615,
+    "completion_tokens": 2718,
+    "total_tokens": 38333,
+    "cached_calls": 25,
+    "seconds": 79.2
+   }
+  },
+  {
+   "iter": 26,
+   "target": "B",
+   "priorities": {
+    "B": 0.0141,
+    "N": 0.0019,
+    "F": 0.0132,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of a high thermal conductivity material, and the material is zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88739,
+    "B": 0.75986,
+    "N": 0.76033,
+    "F": 0.98544,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of zinc oxide.",
+   "U": 0.9189923169600546,
+   "U_all": 0.9189923169600546,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.75227,
+    "F": 0.98676,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 37076,
+    "completion_tokens": 2827,
+    "total_tokens": 39903,
+    "cached_calls": 26,
+    "seconds": 82.56
+   }
+  },
+  {
+   "iter": 27,
+   "target": "F",
+   "priorities": {
+    "B": 0.007,
+    "N": 0.0019,
+    "F": 0.0132,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures, wherein the nanowire structures are composed of zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.91602,
+    "B": 0.76842,
+    "N": 0.72772,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of zinc oxide.",
+   "U": 0.9189923169600546,
+   "U_all": 0.9189923169600546,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.75227,
+    "F": 0.98676,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 38439,
+    "completion_tokens": 2938,
+    "total_tokens": 41377,
+    "cached_calls": 27,
+    "seconds": 85.9
+   }
+  },
+  {
+   "iter": 28,
+   "target": "B",
+   "priorities": {
+    "B": 0.007,
+    "N": 0.0019,
+    "F": 0.0066,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of a high thermal conductivity material, and the material is zinc oxide.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88739,
+    "B": 0.75986,
+    "N": 0.76033,
+    "F": 0.98544,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures, wherein the structures are composed of zinc oxide.",
+   "U": 0.9189923169600546,
+   "U_all": 0.9189923169600546,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.75227,
+    "F": 0.98676,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 39900,
+    "completion_tokens": 3047,
+    "total_tokens": 42947,
+    "cached_calls": 28,
+    "seconds": 88.94
+   }
+  },
+  {
+   "iter": 29,
+   "target": "F",
+   "priorities": {
+    "B": 0.0035,
+    "N": 0.0019,
+    "F": 0.0066,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.92855,
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 29,
+    "prompt_tokens": 41263,
+    "completion_tokens": 3152,
+    "total_tokens": 44415,
+    "cached_calls": 29,
+    "seconds": 91.83
+   }
+  },
+  {
+   "iter": 30,
+   "target": "B",
+   "priorities": {
+    "B": 0.0027,
+    "N": 0.002,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of a high thermal conductivity material; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88242,
+    "B": 0.82863,
+    "N": 0.66941,
+    "F": 0.97777,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 42729,
+    "completion_tokens": 3251,
+    "total_tokens": 45980,
+    "cached_calls": 30,
+    "seconds": 95.29
+   }
+  },
+  {
+   "iter": 31,
+   "target": "N",
+   "priorities": {
+    "B": 0.0013,
+    "N": 0.002,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device, wherein the isolation layer is thermally conducting and electrically insulating; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, wherein the nanowire structures are composed of zinc oxide and provide an electrically isolated but thermally conductive path for heat diffusion away from the electrically conductive feature; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode disposed on the electrically conductive layer to facilitate heat transfer through the nanowire structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83939,
+    "B": 0.61394,
+    "N": 0.76318,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.34076
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 44099,
+    "completion_tokens": 3396,
+    "total_tokens": 47495,
+    "cached_calls": 31,
+    "seconds": 99.73
+   }
+  },
+  {
+   "iter": 32,
+   "target": "B",
+   "priorities": {
+    "B": 0.0013,
+    "N": 0.001,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.92407,
+    "B": 0.83336,
+    "N": 0.72605,
+    "F": 0.98499,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 45565,
+    "completion_tokens": 3492,
+    "total_tokens": 49057,
+    "cached_calls": 32,
+    "seconds": 102.2
+   }
+  },
+  {
+   "iter": 33,
+   "target": "N",
+   "priorities": {
+    "B": 0.0007,
+    "N": 0.001,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device, the isolation layer being electrically insulating and thermally conducting; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures being composed of zinc oxide and providing an electrically isolated but thermally conductive path for heat diffusion; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85721,
+    "B": 0.70211,
+    "N": 0.77081,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 46935,
+    "completion_tokens": 3619,
+    "total_tokens": 50554,
+    "cached_calls": 33,
+    "seconds": 105.89
+   }
+  },
+  {
+   "iter": 34,
+   "target": "B",
+   "priorities": {
+    "B": 0.0007,
+    "N": 0.0005,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of a high thermal conductivity material; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88242,
+    "B": 0.82863,
+    "N": 0.66941,
+    "F": 0.97777,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 48401,
+    "completion_tokens": 3718,
+    "total_tokens": 52119,
+    "cached_calls": 34,
+    "seconds": 108.65
+   }
+  },
+  {
+   "iter": 35,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0005,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device, wherein the isolation layer is electrically insulating and thermally conducting; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, wherein the nanowire structures are composed of zinc oxide and provide an electrically isolated but thermally conductive path for heat diffusion; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.91164,
+    "B": 0.71143,
+    "N": 0.75838,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 35,
+    "prompt_tokens": 49771,
+    "completion_tokens": 3838,
+    "total_tokens": 53609,
+    "cached_calls": 35,
+    "seconds": 111.94
+   }
+  },
+  {
+   "iter": 36,
+   "target": "B",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0003,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of a high thermal conductivity material; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88242,
+    "B": 0.82863,
+    "N": 0.66941,
+    "F": 0.97777,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 51237,
+    "completion_tokens": 3937,
+    "total_tokens": 55174,
+    "cached_calls": 36,
+    "seconds": 114.25
+   }
+  },
+  {
+   "iter": 37,
+   "target": "N",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0003,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device, wherein the isolation layer is thermally conducting and electrically insulating; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, wherein the nanowire structures are composed of zinc oxide and provide an electrically isolated but thermally conductive path for heat diffusion away from the electrically conductive feature; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode disposed on the electrically conductive layer to facilitate heat transfer through the nanowire structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83939,
+    "B": 0.61394,
+    "N": 0.76318,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.34076
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 52607,
+    "completion_tokens": 4082,
+    "total_tokens": 56689,
+    "cached_calls": 37,
+    "seconds": 118.21
+   }
+  },
+  {
+   "iter": 38,
+   "target": "B",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0001,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of a high thermal conductivity material; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88242,
+    "B": 0.82863,
+    "N": 0.66941,
+    "F": 0.97777,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 54073,
+    "completion_tokens": 4181,
+    "total_tokens": 58254,
+    "cached_calls": 38,
+    "seconds": 121.08
+   }
+  },
+  {
+   "iter": 39,
+   "target": "N",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device, wherein the isolation layer is thermally conducting and electrically insulating; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, wherein the nanowire structures are composed of zinc oxide and provide an electrically isolated but thermally conductive path for heat diffusion away from the electrically conductive feature; and applying a potential of about 1 V to 5 V between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84217,
+    "B": 0.62658,
+    "N": 0.7672,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.34076
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 55443,
+    "completion_tokens": 4318,
+    "total_tokens": 59761,
+    "cached_calls": 39,
+    "seconds": 124.9
+   }
+  },
+  {
+   "iter": 40,
+   "target": "B",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of structures on a surface of the electrically conductive layer, the structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the structures.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.92407,
+    "B": 0.83336,
+    "N": 0.72605,
+    "F": 0.98499,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: forming an isolation layer on an electrically conductive feature of an integrated circuit device; forming an electrically conductive layer on the isolation layer; forming a plurality of nanowire structures on a surface of the electrically conductive layer, the nanowire structures providing an electrically isolated but thermally conductive path for heat diffusion and being composed of zinc oxide; and applying a potential between a first electrode and a second electrode to facilitate heat transfer through the nanowire structures.",
+   "U": 0.928545074931815,
+   "U_all": 0.928545074931815,
+   "scores": {
+    "B": 0.82863,
+    "N": 0.74264,
+    "F": 1.0,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 56909,
+    "completion_tokens": 4414,
+    "total_tokens": 61323,
+    "cached_calls": 40,
+    "seconds": 127.3
+   }
+  }
+ ],
+ "wall_seconds": 3.5,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1963,
+  "completion_tokens": 89,
+  "total_tokens": 2052,
+  "cached_calls": 0,
+  "seconds": 5.65
+ }
+}

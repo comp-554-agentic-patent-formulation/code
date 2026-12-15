@@ -1,0 +1,1731 @@
+{
+ "patent_id": "14907596",
+ "condition": "drop_B",
+ "active": [
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: determining the phase error in an oscillator signal in comparison with an external time base; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal.",
+  "U": 0.7500140305480754,
+  "U_all": 0.7636453647646725,
+  "scores": {
+   "B": 0.8318,
+   "N": 0.89738,
+   "F": 0.96116,
+   "D": 0.875,
+   "A": 0.7,
+   "K": 0.28347
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+ "final_U": 0.923197866564552,
+ "final_U_all": 0.8930498107742387,
+ "iterations": 40,
+ "converged_at": 18,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 62810,
+  "completion_tokens": 5866,
+  "total_tokens": 68676,
+  "cached_calls": 10,
+  "seconds": 160.51
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "A",
+   "priorities": {
+    "N": 0.1026,
+    "F": 0.0388,
+    "D": 0.125,
+    "A": 0.7,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: determining the phase error in an oscillator signal in comparison with an external time base using a phase detector; delta-sigma modulating the phase error to generate a delta-sigma error bitstream using a delta-sigma modulator; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using a phase accumulator; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in a crystal oscillator used in a numerically-controlled oscillator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.79441,
+    "B": 0.78461,
+    "N": 0.90174,
+    "F": 0.97114,
+    "D": 0.875,
+    "A": 0.3625,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: determining the phase error in an oscillator signal in comparison with an external time base using a phase detector; delta-sigma modulating the phase error to generate a delta-sigma error bitstream using a delta-sigma modulator; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using a phase accumulator; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in a crystal oscillator used in a numerically-controlled oscillator.",
+   "U": 0.7944056548955734,
+   "U_all": 0.7927726422389694,
+   "scores": {
+    "B": 0.78461,
+    "N": 0.90174,
+    "F": 0.97114,
+    "D": 0.875,
+    "A": 0.3625,
+    "K": 0.41335
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1501,
+    "completion_tokens": 137,
+    "total_tokens": 1638,
+    "cached_calls": 1,
+    "seconds": 3.7
+   }
+  },
+  {
+   "iter": 2,
+   "target": "K",
+   "priorities": {
+    "N": 0.0983,
+    "F": 0.0289,
+    "D": 0.125,
+    "A": 0.3625,
+    "K": 0.4134
+   },
+   "candidate": "A computer-implemented method comprising: determining the phase error in an oscillator signal in comparison with an external time base using a phase detector; delta-sigma modulating the phase error to generate a delta-sigma error bitstream using a delta-sigma modulator; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream to create a modulated phase increment value using a phase accumulator; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in a crystal oscillator used in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79351,
+    "B": 0.78461,
+    "N": 0.89726,
+    "F": 0.97114,
+    "D": 0.875,
+    "A": 0.3625,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: determining the phase error in an oscillator signal in comparison with an external time base using a phase detector; delta-sigma modulating the phase error to generate a delta-sigma error bitstream using a delta-sigma modulator; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using a phase accumulator; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in a crystal oscillator used in a numerically-controlled oscillator.",
+   "U": 0.7944056548955734,
+   "U_all": 0.7927726422389694,
+   "scores": {
+    "B": 0.78461,
+    "N": 0.90174,
+    "F": 0.97114,
+    "D": 0.875,
+    "A": 0.3625,
+    "K": 0.41335
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2965,
+    "completion_tokens": 273,
+    "total_tokens": 3238,
+    "cached_calls": 2,
+    "seconds": 7.72
+   }
+  },
+  {
+   "iter": 3,
+   "target": "A",
+   "priorities": {
+    "N": 0.0983,
+    "F": 0.0289,
+    "D": 0.125,
+    "A": 0.3625,
+    "K": 0.2067
+   },
+   "candidate": "A computer-implemented method comprising: determining the phase error in an oscillator signal in comparison with an external time base using a phase detector in a crystal oscillator used in a numerically-controlled oscillator; delta-sigma modulating the phase error to generate a delta-sigma error bitstream using a delta-sigma modulator; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using a phase accumulator; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.82469,
+    "B": 0.76544,
+    "N": 0.89823,
+    "F": 0.97607,
+    "D": 0.875,
+    "A": 0.2125,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: determining the phase error in an oscillator signal in comparison with an external time base using a phase detector in a crystal oscillator used in a numerically-controlled oscillator; delta-sigma modulating the phase error to generate a delta-sigma error bitstream using a delta-sigma modulator; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using a phase accumulator; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.8246895405147295,
+   "U_all": 0.8148140064584958,
+   "scores": {
+    "B": 0.76544,
+    "N": 0.89823,
+    "F": 0.97607,
+    "D": 0.875,
+    "A": 0.2125,
+    "K": 0.41335
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4485,
+    "completion_tokens": 421,
+    "total_tokens": 4906,
+    "cached_calls": 3,
+    "seconds": 11.51
+   }
+  },
+  {
+   "iter": 4,
+   "target": "A",
+   "priorities": {
+    "N": 0.1018,
+    "F": 0.0239,
+    "D": 0.125,
+    "A": 0.2125,
+    "K": 0.2067
+   },
+   "candidate": "A computer-implemented method comprising: determining the phase error in an oscillator signal in comparison with an external time base using a phase detector in a crystal oscillator used in a numerically-controlled oscillator; delta-sigma modulating the phase error to generate a delta-sigma error bitstream using a delta-sigma modulator; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using a phase accumulator in the numerically-controlled oscillator; and adding the modulated phase increment value to a phase accumulator in the numerically-controlled oscillator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82439,
+    "B": 0.74736,
+    "N": 0.89187,
+    "F": 0.98096,
+    "D": 0.875,
+    "A": 0.2125,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: determining the phase error in an oscillator signal in comparison with an external time base using a phase detector in a crystal oscillator used in a numerically-controlled oscillator; delta-sigma modulating the phase error to generate a delta-sigma error bitstream using a delta-sigma modulator; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using a phase accumulator; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.8246895405147295,
+   "U_all": 0.8148140064584958,
+   "scores": {
+    "B": 0.76544,
+    "N": 0.89823,
+    "F": 0.97607,
+    "D": 0.875,
+    "A": 0.2125,
+    "K": 0.41335
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5993,
+    "completion_tokens": 581,
+    "total_tokens": 6574,
+    "cached_calls": 3,
+    "seconds": 15.75
+   }
+  },
+  {
+   "iter": 5,
+   "target": "K",
+   "priorities": {
+    "N": 0.1018,
+    "F": 0.0239,
+    "D": 0.125,
+    "A": 0.1063,
+    "K": 0.2067
+   },
+   "candidate": "A computer-implemented method comprising: determining the phase error between an oscillator signal and an external time base using a phase detector in a crystal oscillator of a numerically-controlled oscillator; delta-sigma modulating the phase error to generate a delta-sigma error bitstream using a delta-sigma modulator; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using a phase accumulator; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator of the numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82134,
+    "B": 0.77412,
+    "N": 0.88304,
+    "F": 0.97454,
+    "D": 0.875,
+    "A": 0.2125,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: determining the phase error in an oscillator signal in comparison with an external time base using a phase detector in a crystal oscillator used in a numerically-controlled oscillator; delta-sigma modulating the phase error to generate a delta-sigma error bitstream using a delta-sigma modulator; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using a phase accumulator; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.8246895405147295,
+   "U_all": 0.8148140064584958,
+   "scores": {
+    "B": 0.76544,
+    "N": 0.89823,
+    "F": 0.97607,
+    "D": 0.875,
+    "A": 0.2125,
+    "K": 0.41335
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 8025,
+    "completion_tokens": 743,
+    "total_tokens": 8768,
+    "cached_calls": 4,
+    "seconds": 20.26
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "D",
+   "priorities": {
+    "N": 0.1018,
+    "F": 0.0239,
+    "D": 0.125,
+    "A": 0.1063,
+    "K": 0.1033
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from an external time base; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.89685,
+    "B": 0.75711,
+    "N": 0.8652,
+    "F": 0.98282,
+    "D": 1.0,
+    "A": 0.1825,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from an external time base; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.8968489314040813,
+   "U_all": 0.8735586788768445,
+   "scores": {
+    "B": 0.75711,
+    "N": 0.8652,
+    "F": 0.98282,
+    "D": 1.0,
+    "A": 0.1825,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9478,
+    "completion_tokens": 878,
+    "total_tokens": 10356,
+    "cached_calls": 4,
+    "seconds": 23.97
+   }
+  },
+  {
+   "iter": 7,
+   "target": "N",
+   "priorities": {
+    "N": 0.1348,
+    "F": 0.0172,
+    "D": 0.0,
+    "A": 0.0912,
+    "K": 0.0453
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from an external time base; determining the phase error in an oscillator signal from a crystal oscillator in comparison with the reference clock signal; delta-sigma modulating the determined phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83727,
+    "B": 0.75087,
+    "N": 0.89015,
+    "F": 0.97541,
+    "D": 0.91667,
+    "A": 0.1825,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from an external time base; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.8968489314040813,
+   "U_all": 0.8735586788768445,
+   "scores": {
+    "B": 0.75711,
+    "N": 0.8652,
+    "F": 0.98282,
+    "D": 1.0,
+    "A": 0.1825,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10911,
+    "completion_tokens": 1015,
+    "total_tokens": 11926,
+    "cached_calls": 4,
+    "seconds": 27.86
+   }
+  },
+  {
+   "iter": 8,
+   "target": "A",
+   "priorities": {
+    "N": 0.0674,
+    "F": 0.0172,
+    "D": 0.0,
+    "A": 0.0912,
+    "K": 0.0453
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.9232,
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 12402,
+    "completion_tokens": 1157,
+    "total_tokens": 13559,
+    "cached_calls": 4,
+    "seconds": 31.91
+   }
+  },
+  {
+   "iter": 9,
+   "target": "N",
+   "priorities": {
+    "N": 0.0634,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.0453
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in a numerically-controlled oscillator driven by the crystal oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90871,
+    "B": 0.74231,
+    "N": 0.884,
+    "F": 0.98665,
+    "D": 0.91667,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13843,
+    "completion_tokens": 1299,
+    "total_tokens": 15142,
+    "cached_calls": 4,
+    "seconds": 35.99
+   }
+  },
+  {
+   "iter": 10,
+   "target": "A",
+   "priorities": {
+    "N": 0.0317,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.0453
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in a numerically-controlled oscillator, wherein the delta-sigma-based error correction method avoids the use of multipliers and allows for fine phase increment adjustments.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86755,
+    "B": 0.66456,
+    "N": 0.91134,
+    "F": 0.98758,
+    "D": 0.91667,
+    "A": 0.1825,
+    "K": 0.29531
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15856,
+    "completion_tokens": 1474,
+    "total_tokens": 17330,
+    "cached_calls": 4,
+    "seconds": 40.46
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "K",
+   "priorities": {
+    "N": 0.0317,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0312,
+    "K": 0.0453
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8749,
+    "B": 0.76912,
+    "N": 0.87334,
+    "F": 0.98491,
+    "D": 1.0,
+    "A": 0.3025,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 17323,
+    "completion_tokens": 1603,
+    "total_tokens": 18926,
+    "cached_calls": 4,
+    "seconds": 43.93
+   }
+  },
+  {
+   "iter": 12,
+   "target": "N",
+   "priorities": {
+    "N": 0.0317,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0312,
+    "K": 0.0227
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining the phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83913,
+    "B": 0.75915,
+    "N": 0.88927,
+    "F": 0.98555,
+    "D": 0.91667,
+    "A": 0.1825,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18764,
+    "completion_tokens": 1737,
+    "total_tokens": 20501,
+    "cached_calls": 4,
+    "seconds": 48.01
+   }
+  },
+  {
+   "iter": 13,
+   "target": "A",
+   "priorities": {
+    "N": 0.0159,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0312,
+    "K": 0.0227
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator, wherein the delta-sigma-based error correction method avoids the use of multipliers and the same delta-sigma error signal can be used in multiple numerically-controlled oscillators configured to different output frequencies if driven by the same reference oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82582,
+    "B": 0.60133,
+    "N": 0.91152,
+    "F": 0.98936,
+    "D": 0.91667,
+    "A": 0.0625,
+    "K": 0.62594
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 20226,
+    "completion_tokens": 1925,
+    "total_tokens": 22151,
+    "cached_calls": 4,
+    "seconds": 53.7
+   }
+  },
+  {
+   "iter": 14,
+   "target": "K",
+   "priorities": {
+    "N": 0.0159,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0156,
+    "K": 0.0227
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88546,
+    "B": 0.75915,
+    "N": 0.88886,
+    "F": 0.98555,
+    "D": 0.91667,
+    "A": 0.1825,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 21693,
+    "completion_tokens": 2058,
+    "total_tokens": 23751,
+    "cached_calls": 4,
+    "seconds": 56.94
+   }
+  },
+  {
+   "iter": 15,
+   "target": "N",
+   "priorities": {
+    "N": 0.0159,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0156,
+    "K": 0.0113
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining the phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in a numerically-controlled oscillator used in a direct digital synthesizer.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81371,
+    "B": 0.75711,
+    "N": 0.88218,
+    "F": 0.98555,
+    "D": 0.91667,
+    "A": 0.3025,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 23685,
+    "completion_tokens": 2212,
+    "total_tokens": 25897,
+    "cached_calls": 5,
+    "seconds": 61.34
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "A",
+   "priorities": {
+    "N": 0.0079,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0156,
+    "K": 0.0113
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator, wherein the delta-sigma-based error correction method avoids the use of multipliers and the same delta-sigma error signal can be used in multiple numerically-controlled oscillators configured to different output frequencies if driven by the same reference oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82582,
+    "B": 0.60133,
+    "N": 0.91152,
+    "F": 0.98936,
+    "D": 0.91667,
+    "A": 0.0625,
+    "K": 0.62594
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 25147,
+    "completion_tokens": 2400,
+    "total_tokens": 27547,
+    "cached_calls": 5,
+    "seconds": 66.54
+   }
+  },
+  {
+   "iter": 17,
+   "target": "F",
+   "priorities": {
+    "N": 0.0079,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0078,
+    "K": 0.0113
+   },
+   "candidate": "A method for correcting long-term phase drift in a numerically-controlled oscillator (NCO), comprising: receiving a reference clock signal from a crystal oscillator; determining the phase error in an oscillator signal in comparison with the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77724,
+    "B": 0.77298,
+    "N": 0.93039,
+    "F": 1.0,
+    "D": 0.91667,
+    "A": 0.5475,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 26595,
+    "completion_tokens": 2527,
+    "total_tokens": 29122,
+    "cached_calls": 5,
+    "seconds": 70.16
+   }
+  },
+  {
+   "iter": 18,
+   "target": "K",
+   "priorities": {
+    "N": 0.0079,
+    "F": 0.0067,
+    "D": 0.0,
+    "A": 0.0078,
+    "K": 0.0113
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8749,
+    "B": 0.76912,
+    "N": 0.87334,
+    "F": 0.98491,
+    "D": 1.0,
+    "A": 0.3025,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 28062,
+    "completion_tokens": 2656,
+    "total_tokens": 30718,
+    "cached_calls": 5,
+    "seconds": 73.34
+   }
+  },
+  {
+   "iter": 19,
+   "target": "N",
+   "priorities": {
+    "N": 0.0079,
+    "F": 0.0067,
+    "D": 0.0,
+    "A": 0.0078,
+    "K": 0.0057
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining the phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in a numerically-controlled oscillator driven by the crystal oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.74231,
+    "N": 0.88345,
+    "F": 0.98665,
+    "D": 0.91667,
+    "A": 0.0625,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 29503,
+    "completion_tokens": 2798,
+    "total_tokens": 32301,
+    "cached_calls": 5,
+    "seconds": 77.33
+   }
+  },
+  {
+   "iter": 20,
+   "target": "A",
+   "priorities": {
+    "N": 0.004,
+    "F": 0.0067,
+    "D": 0.0,
+    "A": 0.0078,
+    "K": 0.0057
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in a numerically-controlled oscillator, wherein the delta-sigma-based error correction method avoids the use of multipliers and allows fine phase increment adjustments.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86997,
+    "B": 0.66687,
+    "N": 0.91159,
+    "F": 0.98758,
+    "D": 0.91667,
+    "A": 0.1825,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 31516,
+    "completion_tokens": 2972,
+    "total_tokens": 34488,
+    "cached_calls": 6,
+    "seconds": 82.28
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "F",
+   "priorities": {
+    "N": 0.004,
+    "F": 0.0067,
+    "D": 0.0,
+    "A": 0.0039,
+    "K": 0.0057
+   },
+   "candidate": "A method for correcting long-term phase drift in a numerically-controlled oscillator (NCO), comprising: receiving a reference clock signal from a crystal oscillator; determining the phase error in an oscillator signal from the crystal oscillator in comparison with an external time base; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80276,
+    "B": 0.76519,
+    "N": 0.93799,
+    "F": 1.0,
+    "D": 0.91667,
+    "A": 0.4275,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 32964,
+    "completion_tokens": 3103,
+    "total_tokens": 36067,
+    "cached_calls": 6,
+    "seconds": 86.16
+   }
+  },
+  {
+   "iter": 22,
+   "target": "K",
+   "priorities": {
+    "N": 0.004,
+    "F": 0.0033,
+    "D": 0.0,
+    "A": 0.0039,
+    "K": 0.0057
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88546,
+    "B": 0.75915,
+    "N": 0.88886,
+    "F": 0.98555,
+    "D": 0.91667,
+    "A": 0.1825,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 34431,
+    "completion_tokens": 3236,
+    "total_tokens": 37667,
+    "cached_calls": 6,
+    "seconds": 89.55
+   }
+  },
+  {
+   "iter": 23,
+   "target": "N",
+   "priorities": {
+    "N": 0.004,
+    "F": 0.0033,
+    "D": 0.0,
+    "A": 0.0039,
+    "K": 0.0028
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88603,
+    "B": 0.75915,
+    "N": 0.89169,
+    "F": 0.98555,
+    "D": 0.91667,
+    "A": 0.1825,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 35872,
+    "completion_tokens": 3370,
+    "total_tokens": 39242,
+    "cached_calls": 6,
+    "seconds": 92.77
+   }
+  },
+  {
+   "iter": 24,
+   "target": "A",
+   "priorities": {
+    "N": 0.002,
+    "F": 0.0033,
+    "D": 0.0,
+    "A": 0.0039,
+    "K": 0.0028
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in a numerically-controlled oscillator, wherein the modulated phase increment value is applied to adjust the phase of the output digital signal generated by the numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84207,
+    "B": 0.63599,
+    "N": 0.89543,
+    "F": 0.98837,
+    "D": 0.91667,
+    "A": 0.0625,
+    "K": 0.52763
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 37334,
+    "completion_tokens": 3538,
+    "total_tokens": 40872,
+    "cached_calls": 6,
+    "seconds": 97.73
+   }
+  },
+  {
+   "iter": 25,
+   "target": "F",
+   "priorities": {
+    "N": 0.002,
+    "F": 0.0033,
+    "D": 0.0,
+    "A": 0.002,
+    "K": 0.0028
+   },
+   "candidate": "A method for correcting long-term phase drift in a numerically-controlled oscillator (NCO), comprising: receiving a reference clock signal from a crystal oscillator; determining the phase error in an oscillator signal in comparison with the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77724,
+    "B": 0.77298,
+    "N": 0.93039,
+    "F": 1.0,
+    "D": 0.91667,
+    "A": 0.5475,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 39333,
+    "completion_tokens": 3683,
+    "total_tokens": 43016,
+    "cached_calls": 7,
+    "seconds": 101.47
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "K",
+   "priorities": {
+    "N": 0.002,
+    "F": 0.0017,
+    "D": 0.0,
+    "A": 0.002,
+    "K": 0.0028
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8749,
+    "B": 0.76912,
+    "N": 0.87334,
+    "F": 0.98491,
+    "D": 1.0,
+    "A": 0.3025,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 40800,
+    "completion_tokens": 3812,
+    "total_tokens": 44612,
+    "cached_calls": 7,
+    "seconds": 105.28
+   }
+  },
+  {
+   "iter": 27,
+   "target": "N",
+   "priorities": {
+    "N": 0.002,
+    "F": 0.0017,
+    "D": 0.0,
+    "A": 0.002,
+    "K": 0.0014
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator, wherein the delta-sigma-based error correction method avoids the use of multipliers and allows for fine phase increment adjustments without requiring multiplications.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8885,
+    "B": 0.63843,
+    "N": 0.9293,
+    "F": 0.98872,
+    "D": 0.91667,
+    "A": 0.0625,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 42241,
+    "completion_tokens": 3981,
+    "total_tokens": 46222,
+    "cached_calls": 7,
+    "seconds": 109.83
+   }
+  },
+  {
+   "iter": 28,
+   "target": "A",
+   "priorities": {
+    "N": 0.001,
+    "F": 0.0017,
+    "D": 0.0,
+    "A": 0.002,
+    "K": 0.0014
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in a numerically-controlled oscillator and improving the accuracy of the output signal.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8373,
+    "B": 0.74231,
+    "N": 0.87901,
+    "F": 0.98665,
+    "D": 0.91667,
+    "A": 0.1825,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 43703,
+    "completion_tokens": 4123,
+    "total_tokens": 47826,
+    "cached_calls": 7,
+    "seconds": 114.17
+   }
+  },
+  {
+   "iter": 29,
+   "target": "F",
+   "priorities": {
+    "N": 0.001,
+    "F": 0.0017,
+    "D": 0.0,
+    "A": 0.001,
+    "K": 0.0014
+   },
+   "candidate": "A method for correcting long-term phase drift in a numerically-controlled oscillator (NCO), comprising: receiving a reference clock signal from a crystal oscillator; determining the phase error in an oscillator signal in comparison with the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77724,
+    "B": 0.77298,
+    "N": 0.93039,
+    "F": 1.0,
+    "D": 0.91667,
+    "A": 0.5475,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 45151,
+    "completion_tokens": 4250,
+    "total_tokens": 49401,
+    "cached_calls": 7,
+    "seconds": 117.33
+   }
+  },
+  {
+   "iter": 30,
+   "target": "K",
+   "priorities": {
+    "N": 0.001,
+    "F": 0.0008,
+    "D": 0.0,
+    "A": 0.001,
+    "K": 0.0014
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87452,
+    "B": 0.76912,
+    "N": 0.87148,
+    "F": 0.98491,
+    "D": 1.0,
+    "A": 0.3025,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 47169,
+    "completion_tokens": 4397,
+    "total_tokens": 51566,
+    "cached_calls": 8,
+    "seconds": 120.8
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "N",
+   "priorities": {
+    "N": 0.001,
+    "F": 0.0008,
+    "D": 0.0,
+    "A": 0.001,
+    "K": 0.0007
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining the phase error in an oscillator signal from the crystal oscillator in comparison with the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86348,
+    "B": 0.73794,
+    "N": 0.88947,
+    "F": 0.98714,
+    "D": 0.91667,
+    "A": 0.0625,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 48610,
+    "completion_tokens": 4541,
+    "total_tokens": 53151,
+    "cached_calls": 8,
+    "seconds": 124.96
+   }
+  },
+  {
+   "iter": 32,
+   "target": "A",
+   "priorities": {
+    "N": 0.0005,
+    "F": 0.0008,
+    "D": 0.0,
+    "A": 0.001,
+    "K": 0.0007
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator and improving the accuracy of the output signal.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86139,
+    "B": 0.72446,
+    "N": 0.87854,
+    "F": 0.98758,
+    "D": 0.91667,
+    "A": 0.0625,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 50072,
+    "completion_tokens": 4691,
+    "total_tokens": 54763,
+    "cached_calls": 8,
+    "seconds": 128.45
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {
+    "N": 0.0005,
+    "F": 0.0008,
+    "D": 0.0,
+    "A": 0.0005,
+    "K": 0.0007
+   },
+   "candidate": "A method for correcting long-term phase drift in a numerically-controlled oscillator (NCO), comprising: receiving a reference clock signal from a crystal oscillator; determining the phase error in an oscillator signal in comparison with the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77724,
+    "B": 0.77298,
+    "N": 0.93039,
+    "F": 1.0,
+    "D": 0.91667,
+    "A": 0.5475,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 51520,
+    "completion_tokens": 4818,
+    "total_tokens": 56338,
+    "cached_calls": 8,
+    "seconds": 132.35
+   }
+  },
+  {
+   "iter": 34,
+   "target": "K",
+   "priorities": {
+    "N": 0.0005,
+    "F": 0.0004,
+    "D": 0.0,
+    "A": 0.0005,
+    "K": 0.0007
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88548,
+    "B": 0.75915,
+    "N": 0.88895,
+    "F": 0.98555,
+    "D": 0.91667,
+    "A": 0.1825,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 52987,
+    "completion_tokens": 4952,
+    "total_tokens": 57939,
+    "cached_calls": 8,
+    "seconds": 135.58
+   }
+  },
+  {
+   "iter": 35,
+   "target": "N",
+   "priorities": {
+    "N": 0.0005,
+    "F": 0.0004,
+    "D": 0.0,
+    "A": 0.0005,
+    "K": 0.0004
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining the phase error in an oscillator signal from the crystal oscillator in comparison with the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83959,
+    "B": 0.75504,
+    "N": 0.89103,
+    "F": 0.98613,
+    "D": 0.91667,
+    "A": 0.1825,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 54979,
+    "completion_tokens": 5106,
+    "total_tokens": 60085,
+    "cached_calls": 9,
+    "seconds": 139.72
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "A",
+   "priorities": {
+    "N": 0.0002,
+    "F": 0.0004,
+    "D": 0.0,
+    "A": 0.0005,
+    "K": 0.0004
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator, wherein the delta-sigma-based error correction method avoids the use of multipliers and the same delta-sigma error signal can be used in multiple numerically-controlled oscillators configured to different output frequencies if driven by the same reference oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80216,
+    "B": 0.62125,
+    "N": 0.91384,
+    "F": 0.98872,
+    "D": 0.91667,
+    "A": 0.1825,
+    "K": 0.62594
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 56441,
+    "completion_tokens": 5286,
+    "total_tokens": 61727,
+    "cached_calls": 9,
+    "seconds": 144.93
+   }
+  },
+  {
+   "iter": 37,
+   "target": "F",
+   "priorities": {
+    "N": 0.0002,
+    "F": 0.0004,
+    "D": 0.0,
+    "A": 0.0002,
+    "K": 0.0004
+   },
+   "candidate": "A method for correcting long-term phase drift of a crystal oscillator in a numerically-controlled oscillator (NCO), comprising: determining the phase error in an oscillator signal in comparison with an external time base; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75257,
+    "B": 0.8098,
+    "N": 0.94582,
+    "F": 0.99286,
+    "D": 0.875,
+    "A": 0.6375,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 57889,
+    "completion_tokens": 5407,
+    "total_tokens": 63296,
+    "cached_calls": 9,
+    "seconds": 148.1
+   }
+  },
+  {
+   "iter": 38,
+   "target": "K",
+   "priorities": {
+    "N": 0.0002,
+    "F": 0.0002,
+    "D": 0.0,
+    "A": 0.0002,
+    "K": 0.0004
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from the crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in a numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.9003,
+    "B": 0.75915,
+    "N": 0.87972,
+    "F": 0.98555,
+    "D": 1.0,
+    "A": 0.1825,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 59356,
+    "completion_tokens": 5541,
+    "total_tokens": 64897,
+    "cached_calls": 9,
+    "seconds": 151.34
+   }
+  },
+  {
+   "iter": 39,
+   "target": "N",
+   "priorities": {
+    "N": 0.0002,
+    "F": 0.0002,
+    "D": 0.0,
+    "A": 0.0002,
+    "K": 0.0002
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining the phase error in an oscillator signal from the crystal oscillator in comparison with the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86298,
+    "B": 0.73794,
+    "N": 0.88697,
+    "F": 0.98714,
+    "D": 0.91667,
+    "A": 0.0625,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 60797,
+    "completion_tokens": 5685,
+    "total_tokens": 66482,
+    "cached_calls": 9,
+    "seconds": 155.72
+   }
+  },
+  {
+   "iter": 40,
+   "target": "A",
+   "priorities": {
+    "N": 0.0001,
+    "F": 0.0002,
+    "D": 0.0,
+    "A": 0.0002,
+    "K": 0.0002
+   },
+   "candidate": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; determining a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator, wherein the phase accumulator accumulates phase increments to generate a continuous phase signal for the numerically-controlled oscillator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88991,
+    "B": 0.64807,
+    "N": 0.89543,
+    "F": 0.98343,
+    "D": 0.91667,
+    "A": 0.0625,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a reference clock signal from a crystal oscillator; measuring a phase error between an oscillator signal from a crystal oscillator and the reference clock signal; delta-sigma modulating the phase error to generate a delta-sigma error bitstream; conditionally adding or subtracting an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream, to create a modulated phase increment value using the crystal oscillator as a timing reference; and adding the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal, thereby reducing long-term phase drift in the crystal oscillator used in the numerically-controlled oscillator.",
+   "U": 0.923197866564552,
+   "U_all": 0.8930498107742387,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.87311,
+    "F": 0.98665,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 62810,
+    "completion_tokens": 5866,
+    "total_tokens": 68676,
+    "cached_calls": 10,
+    "seconds": 160.51
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 279.1,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1910,
+  "completion_tokens": 104,
+  "total_tokens": 2014,
+  "cached_calls": 0,
+  "seconds": 9.2
+ }
+}

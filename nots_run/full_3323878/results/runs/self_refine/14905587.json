@@ -1,0 +1,226 @@
+{
+ "patent_id": "14905587",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving, by a user equipment, a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points; creating at least one local database storing information received in the list of base station sites and the list of Wi-Fi access points; sending, by an information distribution server, a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points to the user equipment; sending, by the information distribution server, a list of emergency network access points comprising locations and geographical signal coverage of the emergency network access points to the user equipment; switching, by the user equipment, to ad hoc emergency mode based on information stored in the at least one local database.",
+  "U": 0.5573799771130518,
+  "U_all": 0.5573799771130518,
+  "scores": {
+   "B": 0.52341,
+   "N": 0.7075,
+   "F": 0.92332,
+   "D": 0.0,
+   "A": 0.73,
+   "K": 0.07996
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites and a list of Wi-Fi access points from a localised information distribution server (LIDS); creating, by the UE, a local database storing the received information; and switching, by the UE, to ad hoc emergency mode automatically based on information stored in the local database, wherein the UE switches to ad hoc emergency mode when the signal strength of base station sites and Wi-Fi access points falls below a predetermined threshold, and wherein ad hoc emergency mode is a mode of operation enabling communication among UEs without relying on traditional network infrastructure, thereby facilitating direct device-to-device (D2D) communication to establish a temporary communication network.",
+ "final_U": 0.4911719645592876,
+ "final_U_all": 0.4911719645592876,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 9148,
+  "completion_tokens": 3811,
+  "total_tokens": 12959,
+  "cached_calls": 16,
+  "seconds": 89.81
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is broader than the disclosure supports. The invention summary indicates that the automatic switching to ad hoc emergency mode is a key feature, but the draft claim does not explicitly mention this. Additionally, the claim should be more specific about the role of the local database in facilitating the switching process.\n\nClarity and Definiteness: The claim is clear and definite, but it could be improved by specifying how the local database is used to switch to ad hoc emergency mode.\n\nAntecedent Basis: The term \"at least one local database\" lacks antecedent basis. It should be clear which local database is being referred to in the context of the switching action.\n\nSupport in the Disclosure: The claim includes elements that are not fully supported by the invention summary, such as the sending of lists by the information distribution server. The summary focuses on the UE receiving and creating the database, and the UE switching to ad hoc mode based on the local database.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and is likely patent-eligible under 35 U.S.C. \u00a7 101, assuming the claims are not overly abstract.\n\nFeedback:\n1. Narrow the scope to focus on the key inventive features, particularly the automatic switching to ad hoc emergency mode.\n2. Specify how the local database is used to facilitate the switching.\n3. Clarify the antecedent basis for \"at least one local database.\"\n4. Remove or clarify the reference to the inform",
+   "claim": "A computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points; creating, by the UE, at least one local database storing information received in the list of base station sites and the list of Wi-Fi access points; switching, by the UE, to ad hoc emergency mode automatically based on information stored in the at least one local database.",
+   "U": 0.6416015945476186,
+   "U_all": 0.6416015945476186,
+   "scores": {
+    "B": 0.74392,
+    "N": 0.62882,
+    "F": 0.94339,
+    "D": 0.2,
+    "A": 0.65,
+    "K": 0.01653
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 1327,
+    "completion_tokens": 538,
+    "total_tokens": 1865,
+    "cached_calls": 2,
+    "seconds": 20.82
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is broader than necessary. It should be limited to the inventive features mentioned in the summary, such as automatic switching to ad hoc emergency mode based on local database information. Consider narrowing the scope to include only these features.\n\nClarity and Definiteness: The term \"at least one local database\" is clear but could be more specific about what information is stored. Ensure that the information stored in the local database is clearly defined.\n\nAntecedent Basis: The term \"at least one local database\" lacks antecedent basis. It should refer back to a previously introduced element, such as \"the local database.\"\n\nSupport in the Disclosure: The claim should align closely with the disclosed inventive features. The disclosure mentions automatic switching to ad hoc emergency mode, but does not explicitly mention the UE switching based on information stored in a local database. Clarify this relationship.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and is likely eligible under 35 U.S.C. \u00a7 101. However, ensure that the claim does not preempt all possible implementations of the invention.\n\nRevised Claim:\nA computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points; creating, by th",
+   "claim": "A computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points; creating, by the UE, a local database storing information received in the list of base station sites and the list of Wi-Fi access points; and switching, by the UE, to ad hoc emergency mode automatically based on information stored in the local database.",
+   "U": 0.6541356426950096,
+   "U_all": 0.6541356426950096,
+   "scores": {
+    "B": 0.8494,
+    "N": 0.59853,
+    "F": 0.94341,
+    "D": 0.2,
+    "A": 0.65,
+    "K": 0.01653
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 2410,
+    "completion_tokens": 978,
+    "total_tokens": 3388,
+    "cached_calls": 4,
+    "seconds": 30.35
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is broader than necessary. It should be limited to the inventive features mentioned in the summary, such as automatic switching to ad hoc emergency mode based on local database information. Consider removing the step involving the creation of a local database if it is not essential to the inventive concept.\n\nClarity and Definiteness: The term \"automatically\" is vague. Clarify what triggers the automatic switching. Also, define \"ad hoc emergency mode\" to ensure clarity.\n\nAntecedent Basis: Ensure that \"local database\" has proper antecedent basis. The claim currently does not clearly link the database creation step to the subsequent use of the database.\n\nSupport in the Disclosure: The claim should align closely with the disclosed inventive features. The current claim includes steps not explicitly mentioned in the summary, such as the creation of a local database.\n\nPatent-Eligibility: The claim appears to be directed to an abstract idea without significantly more. Ensure that the claim includes additional elements that integrate the abstract idea into a practical application or provide an improvement over the prior art.\n\nRevised Claim:\nA computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points; and switching, by the UE, to ",
+   "claim": "A computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points; and switching, by the UE, to ad hoc emergency mode automatically based on information stored in a local database, wherein the local database stores the received information and the UE switches to ad hoc emergency mode when the signal strength of nearby base stations and Wi-Fi access points falls below a predetermined threshold.",
+   "U": 0.6073796270918049,
+   "U_all": 0.6073796270918049,
+   "scores": {
+    "B": 0.81413,
+    "N": 0.51728,
+    "F": 0.86752,
+    "D": 0.575,
+    "A": 0.55,
+    "K": 0.57965
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 3456,
+    "completion_tokens": 1397,
+    "total_tokens": 4853,
+    "cached_calls": 6,
+    "seconds": 38.98
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is somewhat broad but could be more specific. It should include the role of the Localised Information Distribution Server (LIDS) mentioned in the summary, and the automatic switching should be more clearly tied to the inventive feature of mass switching.\n\nClarity and Definiteness: The claim is clear but could benefit from specifying that the \"nearby\" base stations and Wi-Fi access points are those within the geographical signal coverage range. Also, the term \"ad hoc emergency mode\" should be defined or at least more contextually explained.\n\nAntecedent Basis: The claim lacks antecedent basis for \"emergency network access points.\" This should be removed or clarified.\n\nSupport in the Disclosure: The claim should reference the LIDS and its role in sending information to the UE, as this is an essential part of the invention.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. However, ensure that the claim does not overly focus on well-understood, routine, conventional activities.\n\nRevised Claim:\nA computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points from a localised information distribution server (LIDS); creating, by",
+   "claim": "A computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points from a localised information distribution server (LIDS); creating, by the UE, a local database storing the received information; and switching, by the UE, to ad hoc emergency mode automatically based on information stored in the local database, wherein the UE switches to ad hoc emergency mode when the signal strength of nearby base stations and Wi-Fi access points falls below a predetermined threshold, and wherein the UE performs mass switching to ad hoc emergency mode for all affected devices.",
+   "U": 0.5041806553700517,
+   "U_all": 0.5041806553700517,
+   "scores": {
+    "B": 0.67683,
+    "N": 0.67546,
+    "F": 0.93825,
+    "D": 0.21667,
+    "A": 0.85,
+    "K": 0.63212
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 4582,
+    "completion_tokens": 1913,
+    "total_tokens": 6495,
+    "cached_calls": 8,
+    "seconds": 50.01
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is broader than necessary. It should be limited to automatic switching and exclude the mass switching feature unless explicitly supported in the disclosure.\n\nClarity and Definiteness: The term \"ad hoc emergency mode\" is not clearly defined. Define what actions are taken in this mode.\n\nAntecedent Basis: \"Localised Information Distribution Server (LIDS)\" is not properly referenced in the claim. Change to \"localised information distribution server (LIDS)\".\n\nSupport in the Disclosure: The claim includes \"mass switching to ad hoc emergency mode for all affected devices,\" which is not mentioned in the summary. Remove this feature.\n\nPatent-Eligibility: The claim appears to be directed to an abstract idea without significantly more. Ensure there is enough inventive concept beyond mere data collection and processing.\n\nRevised Claim:\nA computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points from a localised information distribution server (LIDS); creating, by the UE, a local database storing the received information; and switching, by the UE, to ad hoc emergency mode automatically based on information stored in the local database, wherein the UE switches to ad hoc emergency mode when the signal strength of nearby base stations a",
+   "claim": "A computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points from a localised information distribution server (LIDS); creating, by the UE, a local database storing the received information; and switching, by the UE, to ad hoc emergency mode automatically based on information stored in the local database, wherein the UE switches to ad hoc emergency mode when the signal strength of nearby base stations and Wi-Fi access points falls below a predetermined threshold, and wherein the UE performs actions such as prioritizing communication with emergency services and broadcasting emergency alerts within a specified range.",
+   "U": 0.46708764341560244,
+   "U_all": 0.46708764341560244,
+   "scores": {
+    "B": 0.66499,
+    "N": 0.61799,
+    "F": 0.91035,
+    "D": 0.21667,
+    "A": 0.85,
+    "K": 0.75748
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 5699,
+    "completion_tokens": 2360,
+    "total_tokens": 8059,
+    "cached_calls": 10,
+    "seconds": 59.37
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broader than necessary. It should be limited to the inventive features mentioned in the summary, such as automatic switching to ad hoc emergency mode and using local databases to store network information. Consider removing the reference to \"nearby base stations\" and \"specified range\" to avoid unnecessary limitations.\n\nClarity and Definiteness: The term \"specified range\" is vague. Remove it or define it more clearly. Also, clarify what constitutes \"nearby base stations.\"\n\nAntecedent Basis: Ensure that \"local database\" has been properly introduced and is clear. The term \"specified range\" lacks antecedent basis.\n\nSupport in the Disclosure: The claim should align closely with the disclosed inventive features. The current claim includes elements not explicitly supported in the summary, such as \"broadcasting emergency alerts within a specified range.\"\n\nPatent-Eligibility: The claim appears to be directed to an abstract idea without significantly more. Ensure that the claim includes additional elements that integrate the abstract idea into a practical application or provide an improvement over the prior art.\n\nRevised Claim:\nA computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites and a list of Wi-Fi access points from a localised information distribution server (LIDS); creating, by the UE, a local database storing the received information; and switching, by the UE, to ad hoc emergency mode automatically based on",
+   "claim": "A computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites and a list of Wi-Fi access points from a localised information distribution server (LIDS); creating, by the UE, a local database storing the received information; and switching, by the UE, to ad hoc emergency mode automatically based on information stored in the local database, wherein the UE switches to ad hoc emergency mode when the signal strength of nearby base stations and Wi-Fi access points falls below a predetermined threshold, and wherein the UE prioritizes communication with emergency services.",
+   "U": 0.49361105871994854,
+   "U_all": 0.49361105871994854,
+   "scores": {
+    "B": 0.73838,
+    "N": 0.64048,
+    "F": 0.93607,
+    "D": 0.08333,
+    "A": 0.85,
+    "K": 0.5866
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 6868,
+    "completion_tokens": 2812,
+    "total_tokens": 9680,
+    "cached_calls": 12,
+    "seconds": 68.84
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is broader than necessary. It should be limited to the inventive features mentioned in the summary, such as automatic switching to ad hoc emergency mode and using a local database. Remove the requirement for prioritizing communication with emergency services unless explicitly supported by the disclosure.\n\nClarity and Definiteness: The term \"ad hoc emergency mode\" is not clearly defined. Define what actions constitute this mode. Also, specify what constitutes \"nearby base stations and Wi-Fi access points.\"\n\nAntecedent Basis: Add \"LIDS\" before \"localised information distribution server\" to provide clear antecedent basis.\n\nSupport in the Disclosure: Ensure that the requirement for prioritizing communication with emergency services is supported by the disclosure. If not, remove it.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim is not overly broad and includes specific limitations that are not conventional activities.\n\nRevised Claim:\nA computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites and a list of Wi-Fi access points from a localised information distribution server (LIDS); creating, by the UE, a local database storing the received information; and switching, by the UE, to ad hoc emergency mode automatically based on information stored in the local database, wherein the UE switches to ad h",
+   "claim": "A computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites and a list of Wi-Fi access points from a localised information distribution server (LIDS); creating, by the UE, a local database storing the received information; and switching, by the UE, to ad hoc emergency mode automatically based on information stored in the local database, wherein the UE switches to ad hoc emergency mode when the signal strength of nearby base stations and Wi-Fi access points falls below a predetermined threshold, and wherein ad hoc emergency mode includes initiating direct device-to-device (D2D) communication with other UEs to establish a temporary communication network.",
+   "U": 0.5027985200629298,
+   "U_all": 0.5027985200629298,
+   "scores": {
+    "B": 0.71458,
+    "N": 0.79865,
+    "F": 0.93176,
+    "D": 0.08333,
+    "A": 0.85,
+    "K": 0.66153
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 7943,
+    "completion_tokens": 3258,
+    "total_tokens": 11201,
+    "cached_calls": 14,
+    "seconds": 78.58
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "**Scope:** The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features, such as the automatic switching to ad hoc emergency mode and the use of local databases. Consider removing the reference to \"nearby\" base stations and Wi-Fi access points to avoid limiting the scope unnecessarily.\n\n**Clarity and Definiteness:** The claim is clear and definite. However, the term \"ad hoc emergency mode\" could be defined more precisely to avoid ambiguity.\n\n**Antecedent Basis:** The claim has good antecedent basis, with \"local database\" and \"predetermined threshold\" clearly referenced.\n\n**Support in the Disclosure:** The claim is well-supported by the disclosure, which describes the essential entities and actions.\n\n**Patent-Eligibility:** The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the invention.\n\n**Actionable Feedback:**\n1. Narrow the scope slightly to focus on the inventive features.\n2. Define \"ad hoc emergency mode\" more precisely.\n3. Ensure the term \"nearby\" is removed or defined.\n\n**Revised Claim:**\nA computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites and a list of Wi-Fi access points from a localised information distribution server (LIDS); creating, by the UE, a local database storing the received information; and switching,",
+   "claim": "A computer-implemented method comprising: receiving, by a user equipment (UE), a list of base station sites and a list of Wi-Fi access points from a localised information distribution server (LIDS); creating, by the UE, a local database storing the received information; and switching, by the UE, to ad hoc emergency mode automatically based on information stored in the local database, wherein the UE switches to ad hoc emergency mode when the signal strength of base station sites and Wi-Fi access points falls below a predetermined threshold, and wherein ad hoc emergency mode is a mode of operation enabling communication among UEs without relying on traditional network infrastructure, thereby facilitating direct device-to-device (D2D) communication to establish a temporary communication network.",
+   "U": 0.4911719645592876,
+   "U_all": 0.4911719645592876,
+   "scores": {
+    "B": 0.68836,
+    "N": 0.81305,
+    "F": 0.93518,
+    "D": 0.08333,
+    "A": 0.85,
+    "K": 0.72289
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 9148,
+    "completion_tokens": 3811,
+    "total_tokens": 12959,
+    "cached_calls": 16,
+    "seconds": 89.81
+   }
+  }
+ ],
+ "wall_seconds": 48.4,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1691,
+  "completion_tokens": 184,
+  "total_tokens": 1875,
+  "cached_calls": 0,
+  "seconds": 8.72
+ }
+}

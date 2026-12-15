@@ -1,0 +1,4413 @@
+{
+ "patent_id": "14907454",
+ "condition": "full",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; transmitting, from the cloud server, the email message to the printer for printing the document; transmitting, from the cloud server, the email message to the additional recipient; and printing, at the printer, the document upon receipt of the email message.",
+  "U": 0.874112506853419,
+  "U_all": 0.874112506853419,
+  "scores": {
+   "B": 0.78112,
+   "N": 0.74787,
+   "F": 0.96569,
+   "D": 1.0,
+   "A": 0.25,
+   "K": 0.0
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+ "final_U": 0.9092638685604021,
+ "final_U_all": 0.9092638685604021,
+ "iterations": 100,
+ "converged_at": 18,
+ "usage": {
+  "calls": 120,
+  "prompt_tokens": 137121,
+  "completion_tokens": 12785,
+  "total_tokens": 149906,
+  "cached_calls": 18,
+  "seconds": 353.75
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "N",
+   "priorities": {
+    "B": 0.2189,
+    "N": 0.2521,
+    "F": 0.0343,
+    "D": 0.0,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient; and initiating, at the printer, the printing of the document upon receipt of the email message.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.87824,
+    "B": 0.81805,
+    "N": 0.75086,
+    "F": 0.95053,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient; and initiating, at the printer, the printing of the document upon receipt of the email message.",
+   "U": 0.878239235167042,
+   "U_all": 0.878239235167042,
+   "scores": {
+    "B": 0.81805,
+    "N": 0.75086,
+    "F": 0.95053,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1255,
+    "completion_tokens": 87,
+    "total_tokens": 1342,
+    "cached_calls": 0,
+    "seconds": 2.56
+   }
+  },
+  {
+   "iter": 2,
+   "target": "A",
+   "priorities": {
+    "B": 0.1819,
+    "N": 0.2491,
+    "F": 0.0495,
+    "D": 0.0,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.89873,
+    "B": 0.79058,
+    "N": 0.78279,
+    "F": 0.94403,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.8987338547336091,
+   "U_all": 0.8987338547336091,
+   "scores": {
+    "B": 0.79058,
+    "N": 0.78279,
+    "F": 0.94403,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2524,
+    "completion_tokens": 192,
+    "total_tokens": 2716,
+    "cached_calls": 0,
+    "seconds": 5.13
+   }
+  },
+  {
+   "iter": 3,
+   "target": "N",
+   "priorities": {
+    "B": 0.2094,
+    "N": 0.2172,
+    "F": 0.056,
+    "D": 0.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and one or more email addresses of additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying each of the one or more additional recipients via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes, wherein the printer is configured to automatically start printing the document upon receiving the email message without requiring user intervention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83176,
+    "B": 0.66158,
+    "N": 0.80632,
+    "F": 0.93697,
+    "D": 0.85,
+    "A": 0.125,
+    "K": 0.13929
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.8987338547336091,
+   "U_all": 0.8987338547336091,
+   "scores": {
+    "B": 0.79058,
+    "N": 0.78279,
+    "F": 0.94403,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 3791,
+    "completion_tokens": 324,
+    "total_tokens": 4115,
+    "cached_calls": 0,
+    "seconds": 8.96
+   }
+  },
+  {
+   "iter": 4,
+   "target": "B",
+   "priorities": {
+    "B": 0.2094,
+    "N": 0.1086,
+    "F": 0.056,
+    "D": 0.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87906,
+    "B": 0.81361,
+    "N": 0.76161,
+    "F": 0.94917,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.8987338547336091,
+   "U_all": 0.8987338547336091,
+   "scores": {
+    "B": 0.79058,
+    "N": 0.78279,
+    "F": 0.94403,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5129,
+    "completion_tokens": 414,
+    "total_tokens": 5543,
+    "cached_calls": 0,
+    "seconds": 11.61
+   }
+  },
+  {
+   "iter": 5,
+   "target": "A",
+   "priorities": {
+    "B": 0.1047,
+    "N": 0.1086,
+    "F": 0.056,
+    "D": 0.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes, wherein the cloud server and printer are configured to execute software instructions for receiving, transmitting, and printing the document, and the method results in automated document distribution and printing without user intervention beyond sending the email.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77307,
+    "B": 0.67213,
+    "N": 0.83303,
+    "F": 0.93589,
+    "D": 0.85,
+    "A": 0.125,
+    "K": 0.52763
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.8987338547336091,
+   "U_all": 0.8987338547336091,
+   "scores": {
+    "B": 0.79058,
+    "N": 0.78279,
+    "F": 0.94403,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 6846,
+    "completion_tokens": 734,
+    "total_tokens": 7580,
+    "cached_calls": 0,
+    "seconds": 20.44
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in 'receiving, on a cloud server'",
+     "missing article before 'printer' in 'notifying the additional recipient via an email notification'",
+     "missing article before 'printer' in 'initiating, at the printer'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "N",
+   "priorities": {
+    "B": 0.1047,
+    "N": 0.1086,
+    "F": 0.056,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes, wherein the cloud server tracks the printing of the document by the printer and sends a confirmation notification to the sender and the additional recipient indicating that the document has been printed.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77755,
+    "B": 0.68148,
+    "N": 0.81113,
+    "F": 0.93589,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.6382
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.8987338547336091,
+   "U_all": 0.8987338547336091,
+   "scores": {
+    "B": 0.79058,
+    "N": 0.78279,
+    "F": 0.94403,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 8113,
+    "completion_tokens": 872,
+    "total_tokens": 8985,
+    "cached_calls": 0,
+    "seconds": 24.56
+   }
+  },
+  {
+   "iter": 7,
+   "target": "B",
+   "priorities": {
+    "B": 0.1047,
+    "N": 0.0543,
+    "F": 0.056,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and one or more additional recipients' email addresses; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83088,
+    "B": 0.81055,
+    "N": 0.75705,
+    "F": 0.95115,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, wherein the email message includes an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.8987338547336091,
+   "U_all": 0.8987338547336091,
+   "scores": {
+    "B": 0.79058,
+    "N": 0.78279,
+    "F": 0.94403,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 9451,
+    "completion_tokens": 965,
+    "total_tokens": 10416,
+    "cached_calls": 0,
+    "seconds": 27.03
+   }
+  },
+  {
+   "iter": 8,
+   "target": "A",
+   "priorities": {
+    "B": 0.0524,
+    "N": 0.0543,
+    "F": 0.056,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.90926,
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 10738,
+    "completion_tokens": 1065,
+    "total_tokens": 11803,
+    "cached_calls": 0,
+    "seconds": 30.07
+   }
+  },
+  {
+   "iter": 9,
+   "target": "A",
+   "priorities": {
+    "B": 0.0368,
+    "N": 0.0548,
+    "F": 0.0531,
+    "D": 0.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90867,
+    "B": 0.85454,
+    "N": 0.77521,
+    "F": 0.94727,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 12020,
+    "completion_tokens": 1164,
+    "total_tokens": 13184,
+    "cached_calls": 0,
+    "seconds": 33.08
+   }
+  },
+  {
+   "iter": 10,
+   "target": "A",
+   "priorities": {
+    "B": 0.0368,
+    "N": 0.0548,
+    "F": 0.0531,
+    "D": 0.0,
+    "A": 0.0625,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 13727,
+    "completion_tokens": 1400,
+    "total_tokens": 15127,
+    "cached_calls": 0,
+    "seconds": 40.16
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "N",
+   "priorities": {
+    "B": 0.0368,
+    "N": 0.0548,
+    "F": 0.0531,
+    "D": 0.0,
+    "A": 0.0312,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby enabling automatic printing and real-time notifications to recipients without requiring manual intervention or access to computers.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83622,
+    "B": 0.8494,
+    "N": 0.77588,
+    "F": 0.9255,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 14989,
+    "completion_tokens": 1503,
+    "total_tokens": 16492,
+    "cached_calls": 0,
+    "seconds": 42.68
+   }
+  },
+  {
+   "iter": 12,
+   "target": "F",
+   "priorities": {
+    "B": 0.0368,
+    "N": 0.0274,
+    "F": 0.0531,
+    "D": 0.0,
+    "A": 0.0312,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 16259,
+    "completion_tokens": 1598,
+    "total_tokens": 17857,
+    "cached_calls": 0,
+    "seconds": 45.73
+   }
+  },
+  {
+   "iter": 13,
+   "target": "B",
+   "priorities": {
+    "B": 0.0368,
+    "N": 0.0274,
+    "F": 0.0265,
+    "D": 0.0,
+    "A": 0.0312,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 17591,
+    "completion_tokens": 1697,
+    "total_tokens": 19288,
+    "cached_calls": 0,
+    "seconds": 48.87
+   }
+  },
+  {
+   "iter": 14,
+   "target": "A",
+   "priorities": {
+    "B": 0.0184,
+    "N": 0.0274,
+    "F": 0.0265,
+    "D": 0.0,
+    "A": 0.0312,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes by leveraging automated email-based document distribution and printer activation.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90877,
+    "B": 0.83675,
+    "N": 0.80059,
+    "F": 0.94027,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 18873,
+    "completion_tokens": 1807,
+    "total_tokens": 20680,
+    "cached_calls": 0,
+    "seconds": 51.98
+   }
+  },
+  {
+   "iter": 15,
+   "target": "N",
+   "priorities": {
+    "B": 0.0184,
+    "N": 0.0274,
+    "F": 0.0265,
+    "D": 0.0,
+    "A": 0.0156,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via separate email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86086,
+    "B": 0.85285,
+    "N": 0.78082,
+    "F": 0.93996,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 20560,
+    "completion_tokens": 2048,
+    "total_tokens": 22608,
+    "cached_calls": 1,
+    "seconds": 58.64
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "F",
+   "priorities": {
+    "B": 0.0184,
+    "N": 0.0137,
+    "F": 0.0265,
+    "D": 0.0,
+    "A": 0.0156,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 21830,
+    "completion_tokens": 2143,
+    "total_tokens": 23973,
+    "cached_calls": 1,
+    "seconds": 61.64
+   }
+  },
+  {
+   "iter": 17,
+   "target": "B",
+   "priorities": {
+    "B": 0.0184,
+    "N": 0.0137,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0156,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 23162,
+    "completion_tokens": 2242,
+    "total_tokens": 25404,
+    "cached_calls": 1,
+    "seconds": 64.37
+   }
+  },
+  {
+   "iter": 18,
+   "target": "A",
+   "priorities": {
+    "B": 0.0092,
+    "N": 0.0137,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0156,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90867,
+    "B": 0.85454,
+    "N": 0.77521,
+    "F": 0.94727,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 24444,
+    "completion_tokens": 2341,
+    "total_tokens": 26785,
+    "cached_calls": 1,
+    "seconds": 66.61
+   }
+  },
+  {
+   "iter": 19,
+   "target": "N",
+   "priorities": {
+    "B": 0.0092,
+    "N": 0.0137,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0078,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and to the one or more additional recipients via separate email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby streamlining document distribution and printing without requiring users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84007,
+    "B": 0.84765,
+    "N": 0.78213,
+    "F": 0.94412,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 25706,
+    "completion_tokens": 2445,
+    "total_tokens": 28151,
+    "cached_calls": 1,
+    "seconds": 69.17
+   }
+  },
+  {
+   "iter": 20,
+   "target": "F",
+   "priorities": {
+    "B": 0.0092,
+    "N": 0.0068,
+    "F": 0.0133,
+    "D": 0.0,
+    "A": 0.0078,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90926,
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 27401,
+    "completion_tokens": 2686,
+    "total_tokens": 30087,
+    "cached_calls": 2,
+    "seconds": 76.17
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "B",
+   "priorities": {
+    "B": 0.0092,
+    "N": 0.0068,
+    "F": 0.0066,
+    "D": 0.0,
+    "A": 0.0078,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84114,
+    "B": 0.87622,
+    "N": 0.75126,
+    "F": 0.95285,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 28733,
+    "completion_tokens": 2770,
+    "total_tokens": 31503,
+    "cached_calls": 2,
+    "seconds": 78.71
+   }
+  },
+  {
+   "iter": 22,
+   "target": "A",
+   "priorities": {
+    "B": 0.0046,
+    "N": 0.0068,
+    "F": 0.0066,
+    "D": 0.0,
+    "A": 0.0078,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, an email address of a printer, and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90883,
+    "B": 0.85454,
+    "N": 0.78384,
+    "F": 0.93961,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 30015,
+    "completion_tokens": 2871,
+    "total_tokens": 32886,
+    "cached_calls": 2,
+    "seconds": 81.35
+   }
+  },
+  {
+   "iter": 23,
+   "target": "N",
+   "priorities": {
+    "B": 0.0046,
+    "N": 0.0068,
+    "F": 0.0066,
+    "D": 0.0,
+    "A": 0.0039,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and to the one or more additional recipients for notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86188,
+    "B": 0.85621,
+    "N": 0.77751,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 31277,
+    "completion_tokens": 2969,
+    "total_tokens": 34246,
+    "cached_calls": 2,
+    "seconds": 83.78
+   }
+  },
+  {
+   "iter": 24,
+   "target": "F",
+   "priorities": {
+    "B": 0.0046,
+    "N": 0.0034,
+    "F": 0.0066,
+    "D": 0.0,
+    "A": 0.0039,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90926,
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 32547,
+    "completion_tokens": 3069,
+    "total_tokens": 35616,
+    "cached_calls": 2,
+    "seconds": 86.24
+   }
+  },
+  {
+   "iter": 25,
+   "target": "B",
+   "priorities": {
+    "B": 0.0046,
+    "N": 0.0034,
+    "F": 0.0033,
+    "D": 0.0,
+    "A": 0.0039,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 34304,
+    "completion_tokens": 3309,
+    "total_tokens": 37613,
+    "cached_calls": 3,
+    "seconds": 92.84
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "A",
+   "priorities": {
+    "B": 0.0023,
+    "N": 0.0034,
+    "F": 0.0033,
+    "D": 0.0,
+    "A": 0.0039,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 35586,
+    "completion_tokens": 3404,
+    "total_tokens": 38990,
+    "cached_calls": 3,
+    "seconds": 95.61
+   }
+  },
+  {
+   "iter": 27,
+   "target": "N",
+   "priorities": {
+    "B": 0.0023,
+    "N": 0.0034,
+    "F": 0.0033,
+    "D": 0.0,
+    "A": 0.002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via separate email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby eliminating the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84038,
+    "B": 0.85285,
+    "N": 0.78203,
+    "F": 0.94086,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 36848,
+    "completion_tokens": 3504,
+    "total_tokens": 40352,
+    "cached_calls": 3,
+    "seconds": 98.66
+   }
+  },
+  {
+   "iter": 28,
+   "target": "F",
+   "priorities": {
+    "B": 0.0023,
+    "N": 0.0017,
+    "F": 0.0033,
+    "D": 0.0,
+    "A": 0.002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8887,
+    "B": 0.8748,
+    "N": 0.75362,
+    "F": 0.95376,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 38118,
+    "completion_tokens": 3589,
+    "total_tokens": 41707,
+    "cached_calls": 3,
+    "seconds": 100.97
+   }
+  },
+  {
+   "iter": 29,
+   "target": "B",
+   "priorities": {
+    "B": 0.0023,
+    "N": 0.0017,
+    "F": 0.0017,
+    "D": 0.0,
+    "A": 0.002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84114,
+    "B": 0.87622,
+    "N": 0.75126,
+    "F": 0.95285,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 39450,
+    "completion_tokens": 3673,
+    "total_tokens": 43123,
+    "cached_calls": 3,
+    "seconds": 103.29
+   }
+  },
+  {
+   "iter": 30,
+   "target": "A",
+   "priorities": {
+    "B": 0.0011,
+    "N": 0.0017,
+    "F": 0.0017,
+    "D": 0.0,
+    "A": 0.002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86231,
+    "B": 0.86271,
+    "N": 0.77619,
+    "F": 0.94345,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 41157,
+    "completion_tokens": 3908,
+    "total_tokens": 45065,
+    "cached_calls": 4,
+    "seconds": 109.84
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "N",
+   "priorities": {
+    "B": 0.0011,
+    "N": 0.0017,
+    "F": 0.0017,
+    "D": 0.0,
+    "A": 0.001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and the email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and sending an email notification to the additional recipient; initiating, at the printer, the printing of the document upon receipt of the email message, thereby streamlining document distribution and printing without requiring users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84167,
+    "B": 0.85454,
+    "N": 0.78045,
+    "F": 0.94849,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 42419,
+    "completion_tokens": 4008,
+    "total_tokens": 46427,
+    "cached_calls": 4,
+    "seconds": 112.4
+   }
+  },
+  {
+   "iter": 32,
+   "target": "F",
+   "priorities": {
+    "B": 0.0011,
+    "N": 0.0009,
+    "F": 0.0017,
+    "D": 0.0,
+    "A": 0.001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 43689,
+    "completion_tokens": 4103,
+    "total_tokens": 47792,
+    "cached_calls": 4,
+    "seconds": 115.33
+   }
+  },
+  {
+   "iter": 33,
+   "target": "B",
+   "priorities": {
+    "B": 0.0011,
+    "N": 0.0009,
+    "F": 0.0008,
+    "D": 0.0,
+    "A": 0.001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 45021,
+    "completion_tokens": 4202,
+    "total_tokens": 49223,
+    "cached_calls": 4,
+    "seconds": 118.23
+   }
+  },
+  {
+   "iter": 34,
+   "target": "A",
+   "priorities": {
+    "B": 0.0006,
+    "N": 0.0009,
+    "F": 0.0008,
+    "D": 0.0,
+    "A": 0.001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 46303,
+    "completion_tokens": 4297,
+    "total_tokens": 50600,
+    "cached_calls": 4,
+    "seconds": 120.69
+   }
+  },
+  {
+   "iter": 35,
+   "target": "N",
+   "priorities": {
+    "B": 0.0006,
+    "N": 0.0009,
+    "F": 0.0008,
+    "D": 0.0,
+    "A": 0.0005,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 47990,
+    "completion_tokens": 4537,
+    "total_tokens": 52527,
+    "cached_calls": 5,
+    "seconds": 127.27
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "F",
+   "priorities": {
+    "B": 0.0006,
+    "N": 0.0004,
+    "F": 0.0008,
+    "D": 0.0,
+    "A": 0.0005,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 49260,
+    "completion_tokens": 4632,
+    "total_tokens": 53892,
+    "cached_calls": 5,
+    "seconds": 129.59
+   }
+  },
+  {
+   "iter": 37,
+   "target": "B",
+   "priorities": {
+    "B": 0.0006,
+    "N": 0.0004,
+    "F": 0.0004,
+    "D": 0.0,
+    "A": 0.0005,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84114,
+    "B": 0.87622,
+    "N": 0.75126,
+    "F": 0.95285,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 50592,
+    "completion_tokens": 4716,
+    "total_tokens": 55308,
+    "cached_calls": 5,
+    "seconds": 131.61
+   }
+  },
+  {
+   "iter": 38,
+   "target": "A",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0004,
+    "F": 0.0004,
+    "D": 0.0,
+    "A": 0.0005,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 51874,
+    "completion_tokens": 4811,
+    "total_tokens": 56685,
+    "cached_calls": 5,
+    "seconds": 134.08
+   }
+  },
+  {
+   "iter": 39,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0004,
+    "F": 0.0004,
+    "D": 0.0,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via separate email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby streamlining document distribution and printing without requiring users to access computers or manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8399,
+    "B": 0.84765,
+    "N": 0.78048,
+    "F": 0.94475,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 53136,
+    "completion_tokens": 4915,
+    "total_tokens": 58051,
+    "cached_calls": 5,
+    "seconds": 136.92
+   }
+  },
+  {
+   "iter": 40,
+   "target": "F",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0002,
+    "F": 0.0004,
+    "D": 0.0,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 54831,
+    "completion_tokens": 5151,
+    "total_tokens": 59982,
+    "cached_calls": 6,
+    "seconds": 143.67
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 41,
+   "target": "B",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0002,
+    "F": 0.0002,
+    "D": 0.0,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86252,
+    "B": 0.8595,
+    "N": 0.78197,
+    "F": 0.9421,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 49,
+    "prompt_tokens": 56163,
+    "completion_tokens": 5247,
+    "total_tokens": 61410,
+    "cached_calls": 6,
+    "seconds": 146.18
+   }
+  },
+  {
+   "iter": 42,
+   "target": "A",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0002,
+    "F": 0.0002,
+    "D": 0.0,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 50,
+    "prompt_tokens": 57445,
+    "completion_tokens": 5342,
+    "total_tokens": 62787,
+    "cached_calls": 6,
+    "seconds": 148.96
+   }
+  },
+  {
+   "iter": 43,
+   "target": "N",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0002,
+    "F": 0.0002,
+    "D": 0.0,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby enhancing document print relevance and encouraging additional recipients to print the document, while reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83618,
+    "B": 0.83861,
+    "N": 0.79322,
+    "F": 0.9422,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.30696
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 51,
+    "prompt_tokens": 58707,
+    "completion_tokens": 5451,
+    "total_tokens": 64158,
+    "cached_calls": 6,
+    "seconds": 151.7
+   }
+  },
+  {
+   "iter": 44,
+   "target": "F",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0002,
+    "D": 0.0,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 52,
+    "prompt_tokens": 59977,
+    "completion_tokens": 5546,
+    "total_tokens": 65523,
+    "cached_calls": 6,
+    "seconds": 153.96
+   }
+  },
+  {
+   "iter": 45,
+   "target": "B",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86252,
+    "B": 0.8595,
+    "N": 0.78197,
+    "F": 0.9421,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 54,
+    "prompt_tokens": 61734,
+    "completion_tokens": 5783,
+    "total_tokens": 67517,
+    "cached_calls": 7,
+    "seconds": 160.6
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 46,
+   "target": "A",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86231,
+    "B": 0.86271,
+    "N": 0.77619,
+    "F": 0.94345,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 55,
+    "prompt_tokens": 63016,
+    "completion_tokens": 5877,
+    "total_tokens": 68893,
+    "cached_calls": 7,
+    "seconds": 163.19
+   }
+  },
+  {
+   "iter": 47,
+   "target": "N",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby streamlining document distribution and printing without requiring users to access computers and manually initiate the printing process.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84081,
+    "B": 0.84765,
+    "N": 0.77847,
+    "F": 0.95218,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 56,
+    "prompt_tokens": 64278,
+    "completion_tokens": 5981,
+    "total_tokens": 70259,
+    "cached_calls": 7,
+    "seconds": 165.81
+   }
+  },
+  {
+   "iter": 48,
+   "target": "F",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 57,
+    "prompt_tokens": 65548,
+    "completion_tokens": 6076,
+    "total_tokens": 71624,
+    "cached_calls": 7,
+    "seconds": 168.71
+   }
+  },
+  {
+   "iter": 49,
+   "target": "B",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84114,
+    "B": 0.87622,
+    "N": 0.75126,
+    "F": 0.95285,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 58,
+    "prompt_tokens": 66880,
+    "completion_tokens": 6160,
+    "total_tokens": 73040,
+    "cached_calls": 7,
+    "seconds": 171.17
+   }
+  },
+  {
+   "iter": 50,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0001,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86231,
+    "B": 0.86271,
+    "N": 0.77619,
+    "F": 0.94345,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 60,
+    "prompt_tokens": 68587,
+    "completion_tokens": 6395,
+    "total_tokens": 74982,
+    "cached_calls": 8,
+    "seconds": 178.19
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 51,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0001,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to manually initiate printing processes and ensuring all recipients are aware of the document's importance by observing the sender's immediate action of printing.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79463,
+    "B": 0.83487,
+    "N": 0.77733,
+    "F": 0.93645,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.65585
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 61,
+    "prompt_tokens": 69849,
+    "completion_tokens": 6507,
+    "total_tokens": 76356,
+    "cached_calls": 8,
+    "seconds": 180.94
+   }
+  },
+  {
+   "iter": 52,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90926,
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 62,
+    "prompt_tokens": 71119,
+    "completion_tokens": 6607,
+    "total_tokens": 77726,
+    "cached_calls": 8,
+    "seconds": 183.43
+   }
+  },
+  {
+   "iter": 53,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 63,
+    "prompt_tokens": 72451,
+    "completion_tokens": 6706,
+    "total_tokens": 79157,
+    "cached_calls": 8,
+    "seconds": 185.94
+   }
+  },
+  {
+   "iter": 54,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90867,
+    "B": 0.85454,
+    "N": 0.77521,
+    "F": 0.94727,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 64,
+    "prompt_tokens": 73733,
+    "completion_tokens": 6805,
+    "total_tokens": 80538,
+    "cached_calls": 8,
+    "seconds": 188.7
+   }
+  },
+  {
+   "iter": 55,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and to the additional recipient for notification of the document's availability for printing; initiating, at the printer, the printing of the document upon receipt of the email message, thereby streamlining the document distribution and printing process without requiring users to access computers individually.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80452,
+    "B": 0.85285,
+    "N": 0.77047,
+    "F": 0.9404,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 66,
+    "prompt_tokens": 75420,
+    "completion_tokens": 7048,
+    "total_tokens": 82468,
+    "cached_calls": 9,
+    "seconds": 195.41
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 56,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 67,
+    "prompt_tokens": 76690,
+    "completion_tokens": 7143,
+    "total_tokens": 83833,
+    "cached_calls": 9,
+    "seconds": 197.88
+   }
+  },
+  {
+   "iter": 57,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 68,
+    "prompt_tokens": 78022,
+    "completion_tokens": 7242,
+    "total_tokens": 85264,
+    "cached_calls": 9,
+    "seconds": 200.38
+   }
+  },
+  {
+   "iter": 58,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes by leveraging a cloud server to manage and execute the printing task.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85578,
+    "B": 0.83105,
+    "N": 0.79202,
+    "F": 0.93195,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.29531
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 69,
+    "prompt_tokens": 79304,
+    "completion_tokens": 7354,
+    "total_tokens": 86658,
+    "cached_calls": 9,
+    "seconds": 203.12
+   }
+  },
+  {
+   "iter": 59,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and the email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes, wherein the cloud server manages the entire document printing process from receipt to completion without requiring any user intervention beyond the initial email composition.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77847,
+    "B": 0.75973,
+    "N": 0.80545,
+    "F": 0.90474,
+    "D": 0.85,
+    "A": 0.0625,
+    "K": 0.5866
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 70,
+    "prompt_tokens": 80566,
+    "completion_tokens": 7475,
+    "total_tokens": 88041,
+    "cached_calls": 9,
+    "seconds": 206.37
+   }
+  },
+  {
+   "iter": 60,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 72,
+    "prompt_tokens": 82261,
+    "completion_tokens": 7711,
+    "total_tokens": 89972,
+    "cached_calls": 10,
+    "seconds": 212.97
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 61,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84114,
+    "B": 0.87622,
+    "N": 0.75126,
+    "F": 0.95285,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 73,
+    "prompt_tokens": 83593,
+    "completion_tokens": 7795,
+    "total_tokens": 91388,
+    "cached_calls": 10,
+    "seconds": 215.19
+   }
+  },
+  {
+   "iter": 62,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86231,
+    "B": 0.86271,
+    "N": 0.77619,
+    "F": 0.94345,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 74,
+    "prompt_tokens": 84875,
+    "completion_tokens": 7889,
+    "total_tokens": 92764,
+    "cached_calls": 10,
+    "seconds": 217.38
+   }
+  },
+  {
+   "iter": 63,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to manually initiate printing processes and ensuring all recipients are notified simultaneously of the document's availability for printing.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82443,
+    "B": 0.84409,
+    "N": 0.77801,
+    "F": 0.93608,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 75,
+    "prompt_tokens": 86137,
+    "completion_tokens": 7995,
+    "total_tokens": 94132,
+    "cached_calls": 10,
+    "seconds": 219.99
+   }
+  },
+  {
+   "iter": 64,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90926,
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 76,
+    "prompt_tokens": 87407,
+    "completion_tokens": 8095,
+    "total_tokens": 95502,
+    "cached_calls": 10,
+    "seconds": 222.42
+   }
+  },
+  {
+   "iter": 65,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86252,
+    "B": 0.8595,
+    "N": 0.78197,
+    "F": 0.9421,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 78,
+    "prompt_tokens": 89164,
+    "completion_tokens": 8332,
+    "total_tokens": 97496,
+    "cached_calls": 11,
+    "seconds": 229.0
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 66,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, an email address of a printer, and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90883,
+    "B": 0.85454,
+    "N": 0.78384,
+    "F": 0.93961,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 79,
+    "prompt_tokens": 90446,
+    "completion_tokens": 8433,
+    "total_tokens": 98879,
+    "cached_calls": 11,
+    "seconds": 231.84
+   }
+  },
+  {
+   "iter": 67,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby streamlining document distribution and printing without requiring users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84077,
+    "B": 0.8494,
+    "N": 0.77876,
+    "F": 0.94992,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 80,
+    "prompt_tokens": 91708,
+    "completion_tokens": 8536,
+    "total_tokens": 100244,
+    "cached_calls": 11,
+    "seconds": 235.41
+   }
+  },
+  {
+   "iter": 68,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 81,
+    "prompt_tokens": 92978,
+    "completion_tokens": 8631,
+    "total_tokens": 101609,
+    "cached_calls": 11,
+    "seconds": 238.38
+   }
+  },
+  {
+   "iter": 69,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 82,
+    "prompt_tokens": 94310,
+    "completion_tokens": 8730,
+    "total_tokens": 103040,
+    "cached_calls": 11,
+    "seconds": 241.1
+   }
+  },
+  {
+   "iter": 70,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90867,
+    "B": 0.85454,
+    "N": 0.77521,
+    "F": 0.94727,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 84,
+    "prompt_tokens": 96017,
+    "completion_tokens": 8970,
+    "total_tokens": 104987,
+    "cached_calls": 12,
+    "seconds": 248.11
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 71,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via separate email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby streamlining document sharing and printing without requiring users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83921,
+    "B": 0.84765,
+    "N": 0.77704,
+    "F": 0.94401,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 85,
+    "prompt_tokens": 97279,
+    "completion_tokens": 9074,
+    "total_tokens": 106353,
+    "cached_calls": 12,
+    "seconds": 251.34
+   }
+  },
+  {
+   "iter": 72,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 86,
+    "prompt_tokens": 98549,
+    "completion_tokens": 9169,
+    "total_tokens": 107718,
+    "cached_calls": 12,
+    "seconds": 253.73
+   }
+  },
+  {
+   "iter": 73,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 87,
+    "prompt_tokens": 99881,
+    "completion_tokens": 9268,
+    "total_tokens": 109149,
+    "cached_calls": 12,
+    "seconds": 256.42
+   }
+  },
+  {
+   "iter": 74,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes by leveraging the cloud server to manage the document printing workflow.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90658,
+    "B": 0.83297,
+    "N": 0.80654,
+    "F": 0.92496,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 88,
+    "prompt_tokens": 101163,
+    "completion_tokens": 9379,
+    "total_tokens": 110542,
+    "cached_calls": 12,
+    "seconds": 259.54
+   }
+  },
+  {
+   "iter": 75,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby enabling automatic printing without requiring users to access computers and manually initiate the printing process.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.842,
+    "B": 0.85787,
+    "N": 0.79083,
+    "F": 0.93676,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 90,
+    "prompt_tokens": 102850,
+    "completion_tokens": 9617,
+    "total_tokens": 112467,
+    "cached_calls": 13,
+    "seconds": 266.48
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 76,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 91,
+    "prompt_tokens": 104120,
+    "completion_tokens": 9712,
+    "total_tokens": 113832,
+    "cached_calls": 13,
+    "seconds": 268.96
+   }
+  },
+  {
+   "iter": 77,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 92,
+    "prompt_tokens": 105452,
+    "completion_tokens": 9811,
+    "total_tokens": 115263,
+    "cached_calls": 13,
+    "seconds": 271.51
+   }
+  },
+  {
+   "iter": 78,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes, wherein the cloud server manages the document printing process and the printer is configured to execute print commands received via email.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86789,
+    "B": 0.75765,
+    "N": 0.79269,
+    "F": 0.93555,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.15352
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 93,
+    "prompt_tokens": 106734,
+    "completion_tokens": 9933,
+    "total_tokens": 116667,
+    "cached_calls": 13,
+    "seconds": 274.62
+   }
+  },
+  {
+   "iter": 79,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and the email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby enabling automatic document printing and real-time notification to recipients, reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83961,
+    "B": 0.84409,
+    "N": 0.79267,
+    "F": 0.93435,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 94,
+    "prompt_tokens": 107996,
+    "completion_tokens": 10040,
+    "total_tokens": 118036,
+    "cached_calls": 13,
+    "seconds": 277.24
+   }
+  },
+  {
+   "iter": 80,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90926,
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 96,
+    "prompt_tokens": 109691,
+    "completion_tokens": 10281,
+    "total_tokens": 119972,
+    "cached_calls": 14,
+    "seconds": 284.13
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 81,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 97,
+    "prompt_tokens": 111023,
+    "completion_tokens": 10380,
+    "total_tokens": 121403,
+    "cached_calls": 14,
+    "seconds": 287.01
+   }
+  },
+  {
+   "iter": 82,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 98,
+    "prompt_tokens": 112305,
+    "completion_tokens": 10475,
+    "total_tokens": 122780,
+    "cached_calls": 14,
+    "seconds": 289.63
+   }
+  },
+  {
+   "iter": 83,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 99,
+    "prompt_tokens": 113567,
+    "completion_tokens": 10570,
+    "total_tokens": 124137,
+    "cached_calls": 14,
+    "seconds": 291.86
+   }
+  },
+  {
+   "iter": 84,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 100,
+    "prompt_tokens": 114837,
+    "completion_tokens": 10665,
+    "total_tokens": 125502,
+    "cached_calls": 14,
+    "seconds": 294.48
+   }
+  },
+  {
+   "iter": 85,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 102,
+    "prompt_tokens": 116594,
+    "completion_tokens": 10905,
+    "total_tokens": 127499,
+    "cached_calls": 15,
+    "seconds": 301.66
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 86,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, an email address of a printer, and an email address of an additional recipient; transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90847,
+    "B": 0.85621,
+    "N": 0.77968,
+    "F": 0.93995,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 103,
+    "prompt_tokens": 117876,
+    "completion_tokens": 11005,
+    "total_tokens": 128881,
+    "cached_calls": 15,
+    "seconds": 304.16
+   }
+  },
+  {
+   "iter": 87,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and to the additional recipients for notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86337,
+    "B": 0.86112,
+    "N": 0.78155,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 104,
+    "prompt_tokens": 119138,
+    "completion_tokens": 11100,
+    "total_tokens": 130238,
+    "cached_calls": 15,
+    "seconds": 306.45
+   }
+  },
+  {
+   "iter": 88,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 105,
+    "prompt_tokens": 120408,
+    "completion_tokens": 11195,
+    "total_tokens": 131603,
+    "cached_calls": 15,
+    "seconds": 309.6
+   }
+  },
+  {
+   "iter": 89,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84114,
+    "B": 0.87622,
+    "N": 0.75126,
+    "F": 0.95285,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 106,
+    "prompt_tokens": 121740,
+    "completion_tokens": 11279,
+    "total_tokens": 133019,
+    "cached_calls": 15,
+    "seconds": 311.96
+   }
+  },
+  {
+   "iter": 90,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 108,
+    "prompt_tokens": 123447,
+    "completion_tokens": 11515,
+    "total_tokens": 134962,
+    "cached_calls": 16,
+    "seconds": 318.35
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 91,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and to the additional recipient for notification of the document's printing initiation; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to manually access computers and initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82801,
+    "B": 0.85621,
+    "N": 0.7875,
+    "F": 0.93592,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 109,
+    "prompt_tokens": 124709,
+    "completion_tokens": 11614,
+    "total_tokens": 136323,
+    "cached_calls": 16,
+    "seconds": 320.83
+   }
+  },
+  {
+   "iter": 92,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 110,
+    "prompt_tokens": 125979,
+    "completion_tokens": 11709,
+    "total_tokens": 137688,
+    "cached_calls": 16,
+    "seconds": 323.59
+   }
+  },
+  {
+   "iter": 93,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86218,
+    "B": 0.85454,
+    "N": 0.78102,
+    "F": 0.94602,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 111,
+    "prompt_tokens": 127311,
+    "completion_tokens": 11808,
+    "total_tokens": 139119,
+    "cached_calls": 16,
+    "seconds": 326.49
+   }
+  },
+  {
+   "iter": 94,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing, an email address of a printer, and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90883,
+    "B": 0.85454,
+    "N": 0.78384,
+    "F": 0.93961,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 112,
+    "prompt_tokens": 128593,
+    "completion_tokens": 11909,
+    "total_tokens": 140502,
+    "cached_calls": 16,
+    "seconds": 329.45
+   }
+  },
+  {
+   "iter": 95,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby eliminating the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84167,
+    "B": 0.85454,
+    "N": 0.782,
+    "F": 0.94692,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 114,
+    "prompt_tokens": 130280,
+    "completion_tokens": 12149,
+    "total_tokens": 142429,
+    "cached_calls": 17,
+    "seconds": 335.92
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 96,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 115,
+    "prompt_tokens": 131550,
+    "completion_tokens": 12244,
+    "total_tokens": 143794,
+    "cached_calls": 17,
+    "seconds": 338.47
+   }
+  },
+  {
+   "iter": 97,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and one or more additional recipients; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the one or more additional recipients via email notifications; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86252,
+    "B": 0.8595,
+    "N": 0.78197,
+    "F": 0.9421,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 116,
+    "prompt_tokens": 132882,
+    "completion_tokens": 12340,
+    "total_tokens": 145222,
+    "cached_calls": 17,
+    "seconds": 341.53
+   }
+  },
+  {
+   "iter": 98,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90867,
+    "B": 0.85454,
+    "N": 0.77521,
+    "F": 0.94727,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 117,
+    "prompt_tokens": 134164,
+    "completion_tokens": 12439,
+    "total_tokens": 146603,
+    "cached_calls": 17,
+    "seconds": 344.49
+   }
+  },
+  {
+   "iter": 99,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and the email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby enhancing print relevance and motivating additional recipients to also print the document, while reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83653,
+    "B": 0.83675,
+    "N": 0.79628,
+    "F": 0.94308,
+    "D": 1.0,
+    "A": 0.25,
+    "K": 0.30696
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 118,
+    "prompt_tokens": 135426,
+    "completion_tokens": 12549,
+    "total_tokens": 147975,
+    "cached_calls": 17,
+    "seconds": 347.28
+   }
+  },
+  {
+   "iter": 100,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and email addresses of a printer and an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86225,
+    "B": 0.86112,
+    "N": 0.77772,
+    "F": 0.94311,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, on a cloud server, an email message comprising a document for printing and an email address of a printer and an email address of an additional recipient; automatically transmitting, from the cloud server, the email message to the printer for printing the document and notifying the additional recipient via an email notification; initiating, at the printer, the printing of the document upon receipt of the email message, thereby reducing the need for users to access computers and manually initiate printing processes.",
+   "U": 0.9092638685604021,
+   "U_all": 0.9092638685604021,
+   "scores": {
+    "B": 0.85285,
+    "N": 0.7808,
+    "F": 0.94693,
+    "D": 1.0,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 120,
+    "prompt_tokens": 137121,
+    "completion_tokens": 12785,
+    "total_tokens": 149906,
+    "cached_calls": 18,
+    "seconds": 353.75
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'cloud server' in the first step",
+     "missing article before 'printer' in the third step"
+    ],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 514.6,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1807,
+  "completion_tokens": 93,
+  "total_tokens": 1900,
+  "cached_calls": 0,
+  "seconds": 2.75
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "problem": "Identify and select soybean plants with resistance to soybean cyst nematode.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "soybean plant",
+   "type": "component",
+   "essential": true,
+   "genus": "plant"
+  },
+  {
+   "id": "E2",
+   "name": "soybean germplasm",
+   "type": "component",
+   "essential": true,
+   "genus": "germplasm"
+  },
+  {
+   "id": "E3",
+   "name": "soybean cyst nematode",
+   "type": "actor",
+   "essential": true,
+   "genus": "nematode"
+  },
+  {
+   "id": "E4",
+   "name": "marker locus",
+   "type": "component",
+   "essential": true,
+   "genus": "locus"
+  },
+  {
+   "id": "E5",
+   "name": "marker profile",
+   "type": "component",
+   "essential": true,
+   "genus": "profile"
+  },
+  {
+   "id": "E6",
+   "name": "primer",
+   "type": "component",
+   "essential": false,
+   "genus": "molecule"
+  },
+  {
+   "id": "E7",
+   "name": "haplotype",
+   "type": "component",
+   "essential": true,
+   "genus": "profile"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "detecting",
+   "subject": "E4",
+   "object": "E1",
+   "description": "Detect at least one marker locus associated with resistance to soybean cyst nematode.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "detecting",
+   "subject": "E5",
+   "object": "E1",
+   "description": "Detect at least one marker profile or haplotype associated with resistance to soybean cyst nematode.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "crossing",
+   "subject": "null",
+   "object": "E1",
+   "description": "Cross a selected soybean plant with a second soybean plant.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E4",
+   "relation": "associated with",
+   "target": "E3"
+  },
+  {
+   "source": "E5",
+   "relation": "associated with",
+   "target": "E3"
+  },
+  {
+   "source": "E6",
+   "relation": "used for",
+   "target": "E4"
+  },
+  {
+   "source": "E7",
+   "relation": "defined by",
+   "target": "E4"
+  }
+ ],
+ "inventive_features": [
+  "Detection of marker profiles or haplotypes",
+  "Use of marker-assisted selection for resistance",
+  "Crossing selected soybean plants"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3747,
+  "completion_tokens": 587,
+  "total_tokens": 4334,
+  "cached_calls": 0,
+  "seconds": 28.52
+ }
+}

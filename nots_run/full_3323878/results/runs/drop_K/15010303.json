@@ -1,0 +1,1767 @@
+{
+ "patent_id": "15010303",
+ "condition": "drop_K",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed of moving objects using previously detected sensor data; estimating the direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects.",
+  "U": 0.7653120709620013,
+  "U_all": 0.6672091334277672,
+  "scores": {
+   "B": 0.81903,
+   "N": 0.6734,
+   "F": 0.99913,
+   "D": 0.46,
+   "A": 0.125,
+   "K": 0.82331
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects via a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+ "final_U": 0.8559356224405965,
+ "final_U_all": 0.7543791793574314,
+ "iterations": 40,
+ "converged_at": 23,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 57444,
+  "completion_tokens": 5462,
+  "total_tokens": 62906,
+  "cached_calls": 4,
+  "seconds": 162.89
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "D",
+   "priorities": {
+    "B": 0.181,
+    "N": 0.3266,
+    "F": 0.0009,
+    "D": 0.54,
+    "A": 0.125
+   },
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; determining the speed of moving objects based on previously detected sensor data; determining the direction of travel of moving objects based on previously detected sensor data; estimating the location of moving objects after a specified period of time based on the determined speed and direction; and localizing the vehicle within the dynamic environment using the estimated locations of the moving objects.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72302,
+    "B": 0.81481,
+    "N": 0.66668,
+    "F": 0.98861,
+    "D": 0.39,
+    "A": 0.245,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed of moving objects using previously detected sensor data; estimating the direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects.",
+   "U": 0.7653120709620013,
+   "U_all": 0.6672091334277672,
+   "scores": {
+    "B": 0.81903,
+    "N": 0.6734,
+    "F": 0.99913,
+    "D": 0.46,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1324,
+    "completion_tokens": 83,
+    "total_tokens": 1407,
+    "cached_calls": 0,
+    "seconds": 2.29
+   }
+  },
+  {
+   "iter": 2,
+   "target": "N",
+   "priorities": {
+    "B": 0.181,
+    "N": 0.3266,
+    "F": 0.0009,
+    "D": 0.27,
+    "A": 0.125
+   },
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using previously detected sensor data by the vehicle computer system; propagating the location of moving objects after a specified period of time based on the estimated speed and direction by the vehicle computer system; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects by the vehicle computer system.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.77893,
+    "B": 0.83336,
+    "N": 0.68691,
+    "F": 0.98686,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.87339
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using previously detected sensor data by the vehicle computer system; propagating the location of moving objects after a specified period of time based on the estimated speed and direction by the vehicle computer system; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects by the vehicle computer system.",
+   "U": 0.778926451334207,
+   "U_all": 0.6702065599100199,
+   "scores": {
+    "B": 0.83336,
+    "N": 0.68691,
+    "F": 0.98686,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.87339
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2615,
+    "completion_tokens": 172,
+    "total_tokens": 2787,
+    "cached_calls": 0,
+    "seconds": 4.98
+   }
+  },
+  {
+   "iter": 3,
+   "target": "N",
+   "priorities": {
+    "B": 0.1666,
+    "N": 0.3131,
+    "F": 0.0131,
+    "D": 0.2438,
+    "A": 0.125
+   },
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using previously detected sensor data by the vehicle computer system; propagating the location of moving objects after a specified period of time based on the estimated speed and direction by the vehicle computer system; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects by the vehicle computer system, wherein the propagation step further refines the location estimates by integrating lane line information when available, and wherein the localization step further improves the vehicle's position reckoning by dynamically adjusting the confidence level based on the consistency of the estimated trajectories.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74989,
+    "B": 0.65587,
+    "N": 0.76748,
+    "F": 0.93859,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.96663
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using previously detected sensor data by the vehicle computer system; propagating the location of moving objects after a specified period of time based on the estimated speed and direction by the vehicle computer system; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects by the vehicle computer system.",
+   "U": 0.778926451334207,
+   "U_all": 0.6702065599100199,
+   "scores": {
+    "B": 0.83336,
+    "N": 0.68691,
+    "F": 0.98686,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.87339
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 3913,
+    "completion_tokens": 307,
+    "total_tokens": 4220,
+    "cached_calls": 0,
+    "seconds": 8.46
+   }
+  },
+  {
+   "iter": 4,
+   "target": "D",
+   "priorities": {
+    "B": 0.1666,
+    "N": 0.1565,
+    "F": 0.0131,
+    "D": 0.2438,
+    "A": 0.125
+   },
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects by the vehicle computer system based on previously detected sensor data; determining the future position of moving objects by the vehicle computer system based on the estimated speed and direction; and localizing the vehicle within the dynamic environment by the vehicle computer system using the estimated trajectories of dynamic objects.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7615,
+    "B": 0.8394,
+    "N": 0.68525,
+    "F": 0.98282,
+    "D": 0.425,
+    "A": 0.125,
+    "K": 0.87339
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using previously detected sensor data by the vehicle computer system; propagating the location of moving objects after a specified period of time based on the estimated speed and direction by the vehicle computer system; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects by the vehicle computer system.",
+   "U": 0.778926451334207,
+   "U_all": 0.6702065599100199,
+   "scores": {
+    "B": 0.83336,
+    "N": 0.68691,
+    "F": 0.98686,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.87339
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5238,
+    "completion_tokens": 391,
+    "total_tokens": 5629,
+    "cached_calls": 0,
+    "seconds": 11.04
+   }
+  },
+  {
+   "iter": 5,
+   "target": "B",
+   "priorities": {
+    "B": 0.1666,
+    "N": 0.1565,
+    "F": 0.0131,
+    "D": 0.1219,
+    "A": 0.125
+   },
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78435,
+    "B": 0.85448,
+    "N": 0.67975,
+    "F": 1.0,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects.",
+   "U": 0.7843452684725701,
+   "U_all": 0.6830701313532411,
+   "scores": {
+    "B": 0.85448,
+    "N": 0.67975,
+    "F": 1.0,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7090,
+    "completion_tokens": 572,
+    "total_tokens": 7662,
+    "cached_calls": 0,
+    "seconds": 17.51
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'vehicle'",
+     "missing article before 'sensing devices'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "N",
+   "priorities": {
+    "B": 0.1455,
+    "N": 0.1601,
+    "F": 0.0,
+    "D": 0.1219,
+    "A": 0.125
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using previously detected sensor data when current sensor data indicates degraded lane lines; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.79674,
+    "B": 0.82701,
+    "N": 0.71881,
+    "F": 0.98788,
+    "D": 0.5125,
+    "A": 0.0625,
+    "K": 0.82331
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using previously detected sensor data when current sensor data indicates degraded lane lines; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.7967412484902403,
+   "U_all": 0.6934001147012997,
+   "scores": {
+    "B": 0.82701,
+    "N": 0.71881,
+    "F": 0.98788,
+    "D": 0.5125,
+    "A": 0.0625,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 8374,
+    "completion_tokens": 666,
+    "total_tokens": 9040,
+    "cached_calls": 0,
+    "seconds": 20.45
+   }
+  },
+  {
+   "iter": 7,
+   "target": "N",
+   "priorities": {
+    "B": 0.173,
+    "N": 0.2812,
+    "F": 0.0121,
+    "D": 0.1219,
+    "A": 0.0625
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.81515,
+    "B": 0.82701,
+    "N": 0.72338,
+    "F": 0.98788,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.82331
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.8151542624045955,
+   "U_all": 0.7087442929632625,
+   "scores": {
+    "B": 0.82701,
+    "N": 0.72338,
+    "F": 0.98788,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 9678,
+    "completion_tokens": 761,
+    "total_tokens": 10439,
+    "cached_calls": 0,
+    "seconds": 23.63
+   }
+  },
+  {
+   "iter": 8,
+   "target": "N",
+   "priorities": {
+    "B": 0.173,
+    "N": 0.2766,
+    "F": 0.0121,
+    "D": 0.1,
+    "A": 0.0625
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.81695,
+    "B": 0.81691,
+    "N": 0.74192,
+    "F": 0.98841,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.82331
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.8169477652984016,
+   "U_all": 0.7102388787081009,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.74192,
+    "F": 0.98841,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 10983,
+    "completion_tokens": 862,
+    "total_tokens": 11845,
+    "cached_calls": 0,
+    "seconds": 26.35
+   }
+  },
+  {
+   "iter": 9,
+   "target": "N",
+   "priorities": {
+    "B": 0.1831,
+    "N": 0.2581,
+    "F": 0.0116,
+    "D": 0.1,
+    "A": 0.0625
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects for more accurate position reckoning, wherein the propagation step further comprises predicting the location of moving objects based on historical movement patterns and the estimated speed and direction.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79721,
+    "B": 0.71667,
+    "N": 0.76742,
+    "F": 0.96444,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.8291
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.8169477652984016,
+   "U_all": 0.7102388787081009,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.74192,
+    "F": 0.98841,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 12294,
+    "completion_tokens": 987,
+    "total_tokens": 13281,
+    "cached_calls": 0,
+    "seconds": 30.49
+   }
+  },
+  {
+   "iter": 10,
+   "target": "B",
+   "priorities": {
+    "B": 0.1831,
+    "N": 0.129,
+    "F": 0.0116,
+    "D": 0.1,
+    "A": 0.0625
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a system to gather data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of objects using previously detected sensor data; propagating the location of objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78061,
+    "B": 0.8532,
+    "N": 0.67652,
+    "F": 0.98584,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.8169477652984016,
+   "U_all": 0.7102388787081009,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.74192,
+    "F": 0.98841,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 14185,
+    "completion_tokens": 1195,
+    "total_tokens": 15380,
+    "cached_calls": 0,
+    "seconds": 37.07
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'vehicle'",
+     "missing article before 'sensing'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "N",
+   "priorities": {
+    "B": 0.0915,
+    "N": 0.129,
+    "F": 0.0116,
+    "D": 0.1,
+    "A": 0.0625
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects for more accurate position reckoning, wherein the propagation step further comprises updating the location estimates using real-time sensor data when available.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8005,
+    "B": 0.73135,
+    "N": 0.75836,
+    "F": 0.97531,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.87339
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.8169477652984016,
+   "U_all": 0.7102388787081009,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.74192,
+    "F": 0.98841,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 15496,
+    "completion_tokens": 1314,
+    "total_tokens": 16810,
+    "cached_calls": 0,
+    "seconds": 40.1
+   }
+  },
+  {
+   "iter": 12,
+   "target": "D",
+   "priorities": {
+    "B": 0.0915,
+    "N": 0.0645,
+    "F": 0.0116,
+    "D": 0.1,
+    "A": 0.0625
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and localizing the vehicle within the dynamic environment using the updated positions of the moving objects for more accurate position reckoning.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.81938,
+    "B": 0.8134,
+    "N": 0.75759,
+    "F": 0.98841,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and localizing the vehicle within the dynamic environment using the updated positions of the moving objects for more accurate position reckoning.",
+   "U": 0.8193779667947192,
+   "U_all": 0.7239144663192004,
+   "scores": {
+    "B": 0.8134,
+    "N": 0.75759,
+    "F": 0.98841,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 16813,
+    "completion_tokens": 1417,
+    "total_tokens": 18230,
+    "cached_calls": 0,
+    "seconds": 43.05
+   }
+  },
+  {
+   "iter": 13,
+   "target": "D",
+   "priorities": {
+    "B": 0.0933,
+    "N": 0.0606,
+    "F": 0.0116,
+    "D": 0.4,
+    "A": 0.0625
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85572,
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 18132,
+    "completion_tokens": 1528,
+    "total_tokens": 19660,
+    "cached_calls": 0,
+    "seconds": 45.74
+   }
+  },
+  {
+   "iter": 14,
+   "target": "D",
+   "priorities": {
+    "B": 0.0988,
+    "N": 0.0587,
+    "F": 0.0267,
+    "D": 0.2,
+    "A": 0.0625
+   },
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85474,
+    "B": 0.8134,
+    "N": 0.74601,
+    "F": 0.97681,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 19459,
+    "completion_tokens": 1633,
+    "total_tokens": 21092,
+    "cached_calls": 0,
+    "seconds": 48.72
+   }
+  },
+  {
+   "iter": 15,
+   "target": "D",
+   "priorities": {
+    "B": 0.0988,
+    "N": 0.0587,
+    "F": 0.0267,
+    "D": 0.1,
+    "A": 0.0625
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time by predicting their future locations; and outputting visual indicators of the updated positions of the moving objects on a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81793,
+    "B": 0.78461,
+    "N": 0.76446,
+    "F": 0.95309,
+    "D": 0.8,
+    "A": 0.2125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 21268,
+    "completion_tokens": 1938,
+    "total_tokens": 23206,
+    "cached_calls": 0,
+    "seconds": 56.9
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'vehicle'",
+     "missing article before 'sensor' in 'gather sensor data'",
+     "missing article before 'moving' in 'estimating the speed and direction of travel of moving objects'",
+     "missing article before 'specified' in 'over a specified period of time'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "B",
+   "priorities": {
+    "B": 0.0988,
+    "N": 0.0587,
+    "F": 0.0267,
+    "D": 0.05,
+    "A": 0.0625
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a system to gather data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of objects using previously detected sensor data; propagating the location of the objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79058,
+    "B": 0.85448,
+    "N": 0.72099,
+    "F": 0.98993,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 22697,
+    "completion_tokens": 2012,
+    "total_tokens": 24709,
+    "cached_calls": 0,
+    "seconds": 58.95
+   }
+  },
+  {
+   "iter": 17,
+   "target": "A",
+   "priorities": {
+    "B": 0.0494,
+    "N": 0.0587,
+    "F": 0.0267,
+    "D": 0.05,
+    "A": 0.0625
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, propagating the positions of the moving objects over a specified period of time using the vehicle computer system; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85004,
+    "B": 0.79269,
+    "N": 0.7565,
+    "F": 0.96349,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 24044,
+    "completion_tokens": 2129,
+    "total_tokens": 26173,
+    "cached_calls": 0,
+    "seconds": 62.63
+   }
+  },
+  {
+   "iter": 18,
+   "target": "N",
+   "priorities": {
+    "B": 0.0494,
+    "N": 0.0587,
+    "F": 0.0267,
+    "D": 0.05,
+    "A": 0.0312
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the estimated positions of the moving objects over a specified period of time based on the estimated speed and direction; and outputting the propagated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83783,
+    "B": 0.79856,
+    "N": 0.74642,
+    "F": 0.97333,
+    "D": 0.73333,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 25364,
+    "completion_tokens": 2242,
+    "total_tokens": 27606,
+    "cached_calls": 0,
+    "seconds": 65.89
+   }
+  },
+  {
+   "iter": 19,
+   "target": "D",
+   "priorities": {
+    "B": 0.0494,
+    "N": 0.0293,
+    "F": 0.0267,
+    "D": 0.05,
+    "A": 0.0312
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, propagating the location of the moving objects after a specified period of time; and outputting updated locations of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8543,
+    "B": 0.80238,
+    "N": 0.75826,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 26691,
+    "completion_tokens": 2354,
+    "total_tokens": 29045,
+    "cached_calls": 0,
+    "seconds": 68.98
+   }
+  },
+  {
+   "iter": 20,
+   "target": "B",
+   "priorities": {
+    "B": 0.0494,
+    "N": 0.0293,
+    "F": 0.0267,
+    "D": 0.025,
+    "A": 0.0312
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a system to gather data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of objects using previously detected sensor data; propagating the location of the objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of the objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78914,
+    "B": 0.85448,
+    "N": 0.71378,
+    "F": 0.98993,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 28602,
+    "completion_tokens": 2613,
+    "total_tokens": 31215,
+    "cached_calls": 1,
+    "seconds": 76.17
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'vehicle'",
+     "missing article before 'sensor' in 'gather sensor data'",
+     "missing article before 'moving' in 'estimating the speed and direction of travel of moving objects'",
+     "missing article before 'specified' in 'over a specified period of time'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "A",
+   "priorities": {
+    "B": 0.0247,
+    "N": 0.0293,
+    "F": 0.0267,
+    "D": 0.025,
+    "A": 0.0312
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, propagating the positions of the moving objects over a specified period of time using the vehicle computer system; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85004,
+    "B": 0.79269,
+    "N": 0.7565,
+    "F": 0.96349,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 29949,
+    "completion_tokens": 2730,
+    "total_tokens": 32679,
+    "cached_calls": 1,
+    "seconds": 79.62
+   }
+  },
+  {
+   "iter": 22,
+   "target": "N",
+   "priorities": {
+    "B": 0.0247,
+    "N": 0.0293,
+    "F": 0.0267,
+    "D": 0.025,
+    "A": 0.0156
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the positions of the moving objects over a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the propagated positions of the moving objects, thereby enhancing position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81727,
+    "B": 0.81516,
+    "N": 0.74479,
+    "F": 0.98889,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 31269,
+    "completion_tokens": 2833,
+    "total_tokens": 34102,
+    "cached_calls": 1,
+    "seconds": 82.71
+   }
+  },
+  {
+   "iter": 23,
+   "target": "F",
+   "priorities": {
+    "B": 0.0247,
+    "N": 0.0147,
+    "F": 0.0267,
+    "D": 0.025,
+    "A": 0.0156
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when degraded lane lines are indicated by the sensor data, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, propagating the positions of the moving objects over a specified period of time; and localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80943,
+    "B": 0.82372,
+    "N": 0.75477,
+    "F": 0.99365,
+    "D": 0.6,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 32600,
+    "completion_tokens": 2931,
+    "total_tokens": 35531,
+    "cached_calls": 1,
+    "seconds": 86.15
+   }
+  },
+  {
+   "iter": 24,
+   "target": "D",
+   "priorities": {
+    "B": 0.0247,
+    "N": 0.0147,
+    "F": 0.0133,
+    "D": 0.025,
+    "A": 0.0156
+   },
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, propagating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85207,
+    "B": 0.8134,
+    "N": 0.73263,
+    "F": 0.97681,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 33927,
+    "completion_tokens": 3037,
+    "total_tokens": 36964,
+    "cached_calls": 1,
+    "seconds": 89.51
+   }
+  },
+  {
+   "iter": 25,
+   "target": "B",
+   "priorities": {
+    "B": 0.0247,
+    "N": 0.0147,
+    "F": 0.0133,
+    "D": 0.0125,
+    "A": 0.0156
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a system to gather data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of objects using previously detected sensor data; propagating the location of the objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79058,
+    "B": 0.85448,
+    "N": 0.72099,
+    "F": 0.98993,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 35838,
+    "completion_tokens": 3296,
+    "total_tokens": 39134,
+    "cached_calls": 2,
+    "seconds": 96.8
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'vehicle'",
+     "missing article before 'sensor' in 'gather sensor data'",
+     "missing article before 'moving' in 'estimating the speed and direction of travel of moving objects'",
+     "missing article before 'specified' in 'over a specified period of time'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "A",
+   "priorities": {
+    "B": 0.0124,
+    "N": 0.0147,
+    "F": 0.0133,
+    "D": 0.0125,
+    "A": 0.0156
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time using the vehicle computer system; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning using the vehicle computer system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85209,
+    "B": 0.78254,
+    "N": 0.76923,
+    "F": 0.97118,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 37185,
+    "completion_tokens": 3417,
+    "total_tokens": 40602,
+    "cached_calls": 2,
+    "seconds": 100.46
+   }
+  },
+  {
+   "iter": 27,
+   "target": "N",
+   "priorities": {
+    "B": 0.0124,
+    "N": 0.0147,
+    "F": 0.0133,
+    "D": 0.0125,
+    "A": 0.0078
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the positions of the moving objects over a specified period of time based on the estimated speed and direction; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8398,
+    "B": 0.80238,
+    "N": 0.75245,
+    "F": 0.97333,
+    "D": 0.73333,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 38505,
+    "completion_tokens": 3528,
+    "total_tokens": 42033,
+    "cached_calls": 2,
+    "seconds": 104.29
+   }
+  },
+  {
+   "iter": 28,
+   "target": "F",
+   "priorities": {
+    "B": 0.0124,
+    "N": 0.0073,
+    "F": 0.0133,
+    "D": 0.0125,
+    "A": 0.0078
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81314,
+    "B": 0.82863,
+    "N": 0.76844,
+    "F": 0.99365,
+    "D": 0.6,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 39836,
+    "completion_tokens": 3622,
+    "total_tokens": 43458,
+    "cached_calls": 2,
+    "seconds": 107.08
+   }
+  },
+  {
+   "iter": 29,
+   "target": "D",
+   "priorities": {
+    "B": 0.0124,
+    "N": 0.0073,
+    "F": 0.0067,
+    "D": 0.0125,
+    "A": 0.0078
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, the vehicle computer system estimating the speed and direction of travel of moving objects based on previously detected sensor data stored in a position interface module; the vehicle computer system propagating the location of the moving objects after a specified period of time based on the estimated speed and direction; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85102,
+    "B": 0.78461,
+    "N": 0.76852,
+    "F": 0.96448,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 41163,
+    "completion_tokens": 3742,
+    "total_tokens": 44905,
+    "cached_calls": 2,
+    "seconds": 110.3
+   }
+  },
+  {
+   "iter": 30,
+   "target": "B",
+   "priorities": {
+    "B": 0.0124,
+    "N": 0.0073,
+    "F": 0.0067,
+    "D": 0.0062,
+    "A": 0.0078
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a system to gather data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of objects using previously detected sensor data; propagating the location of objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79003,
+    "B": 0.85574,
+    "N": 0.72182,
+    "F": 0.9851,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 43074,
+    "completion_tokens": 4000,
+    "total_tokens": 47074,
+    "cached_calls": 3,
+    "seconds": 118.15
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'vehicle'",
+     "missing article before 'sensor' in 'gather sensor data'",
+     "missing article before 'moving' in 'estimating the speed and direction of travel of moving objects'",
+     "missing article before 'specified' in 'over a specified period of time'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "A",
+   "priorities": {
+    "B": 0.0062,
+    "N": 0.0073,
+    "F": 0.0067,
+    "D": 0.0062,
+    "A": 0.0078
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time using the vehicle computer system; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning using the vehicle computer system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85209,
+    "B": 0.78254,
+    "N": 0.76923,
+    "F": 0.97118,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 44421,
+    "completion_tokens": 4121,
+    "total_tokens": 48542,
+    "cached_calls": 3,
+    "seconds": 121.63
+   }
+  },
+  {
+   "iter": 32,
+   "target": "N",
+   "priorities": {
+    "B": 0.0062,
+    "N": 0.0073,
+    "F": 0.0067,
+    "D": 0.0062,
+    "A": 0.0039
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the estimated positions of the moving objects over a specified period of time based on the estimated speed and direction; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83989,
+    "B": 0.80048,
+    "N": 0.75479,
+    "F": 0.97333,
+    "D": 0.73333,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 45741,
+    "completion_tokens": 4233,
+    "total_tokens": 49974,
+    "cached_calls": 3,
+    "seconds": 124.67
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {
+    "B": 0.0062,
+    "N": 0.0037,
+    "F": 0.0067,
+    "D": 0.0062,
+    "A": 0.0039
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, propagating the positions of the moving objects over a specified period of time; and outputting propagated positions of the moving objects to a display for localization of the vehicle within the dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84622,
+    "B": 0.81691,
+    "N": 0.74454,
+    "F": 0.99467,
+    "D": 0.8,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 47072,
+    "completion_tokens": 4334,
+    "total_tokens": 51406,
+    "cached_calls": 3,
+    "seconds": 127.71
+   }
+  },
+  {
+   "iter": 34,
+   "target": "D",
+   "priorities": {
+    "B": 0.0062,
+    "N": 0.0037,
+    "F": 0.0033,
+    "D": 0.0062,
+    "A": 0.0039
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, the vehicle computer system estimating the speed and direction of travel of moving objects based on previously detected sensor data stored in a position interface module; the vehicle computer system then propagating the location of the moving objects after a specified period of time based on the estimated speed and direction; and outputting the updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84984,
+    "B": 0.78046,
+    "N": 0.76427,
+    "F": 0.96698,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.82331
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 48399,
+    "completion_tokens": 4456,
+    "total_tokens": 52855,
+    "cached_calls": 3,
+    "seconds": 130.93
+   }
+  },
+  {
+   "iter": 35,
+   "target": "B",
+   "priorities": {
+    "B": 0.0062,
+    "N": 0.0037,
+    "F": 0.0033,
+    "D": 0.0031,
+    "A": 0.0039
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a system to gather data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of objects using previously detected sensor data; propagating the location of objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78834,
+    "B": 0.85698,
+    "N": 0.71212,
+    "F": 0.9851,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 50310,
+    "completion_tokens": 4713,
+    "total_tokens": 55023,
+    "cached_calls": 4,
+    "seconds": 139.29
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'vehicle'",
+     "missing article before 'sensor' in 'gather sensor data'",
+     "missing article before 'moving' in 'estimating the speed and direction of travel of moving objects'",
+     "missing article before 'specified' in 'over a specified period of time'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "A",
+   "priorities": {
+    "B": 0.0031,
+    "N": 0.0037,
+    "F": 0.0033,
+    "D": 0.0031,
+    "A": 0.0039
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time using the vehicle computer system; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning using the vehicle computer system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85209,
+    "B": 0.78254,
+    "N": 0.76923,
+    "F": 0.97118,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 51657,
+    "completion_tokens": 4834,
+    "total_tokens": 56491,
+    "cached_calls": 4,
+    "seconds": 143.03
+   }
+  },
+  {
+   "iter": 37,
+   "target": "N",
+   "priorities": {
+    "B": 0.0031,
+    "N": 0.0037,
+    "F": 0.0033,
+    "D": 0.0031,
+    "A": 0.002
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; propagating the estimated locations of the moving objects over a specified period of time based on the estimated speed and direction; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83952,
+    "B": 0.80048,
+    "N": 0.75296,
+    "F": 0.97333,
+    "D": 0.73333,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 52977,
+    "completion_tokens": 4946,
+    "total_tokens": 57923,
+    "cached_calls": 4,
+    "seconds": 146.66
+   }
+  },
+  {
+   "iter": 38,
+   "target": "F",
+   "priorities": {
+    "B": 0.0031,
+    "N": 0.0018,
+    "F": 0.0033,
+    "D": 0.0031,
+    "A": 0.002
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when degraded lane lines are indicated by the sensor data, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for localization, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84828,
+    "B": 0.80048,
+    "N": 0.77124,
+    "F": 0.99467,
+    "D": 0.8,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects to a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8557178158067599,
+   "U_all": 0.7541976738292343,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76538,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 54308,
+    "completion_tokens": 5058,
+    "total_tokens": 59366,
+    "cached_calls": 4,
+    "seconds": 150.11
+   }
+  },
+  {
+   "iter": 39,
+   "target": "D",
+   "priorities": {
+    "B": 0.0031,
+    "N": 0.0018,
+    "F": 0.0017,
+    "D": 0.0031,
+    "A": 0.002
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects via a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85594,
+    "B": 0.80238,
+    "N": 0.76646,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects via a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8559356224405965,
+   "U_all": 0.7543791793574314,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76646,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 55635,
+    "completion_tokens": 5169,
+    "total_tokens": 60804,
+    "cached_calls": 4,
+    "seconds": 153.66
+   }
+  },
+  {
+   "iter": 40,
+   "target": "D",
+   "priorities": {
+    "B": 0.0031,
+    "N": 0.0018,
+    "F": 0.0017,
+    "D": 0.2,
+    "A": 0.002
+   },
+   "candidate": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time and providing an updated map display reflecting the positions of the moving objects, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82568,
+    "B": 0.83675,
+    "N": 0.77039,
+    "F": 0.98374,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: utilizing a vehicle computer system to gather sensor data about a vehicle's environment using sensing devices; when current sensor data indicates degraded lane lines, estimating the speed and direction of travel of moving objects using previously detected sensor data stored in a position interface module; based on the estimated speed and direction, updating the positions of the moving objects over a specified period of time; and outputting updated positions of the moving objects via a display for visual confirmation, thereby localizing the vehicle within the dynamic environment for more accurate position reckoning.",
+   "U": 0.8559356224405965,
+   "U_all": 0.7543791793574314,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.76646,
+    "F": 0.97333,
+    "D": 0.8,
+    "A": 0.0625,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 57444,
+    "completion_tokens": 5462,
+    "total_tokens": 62906,
+    "cached_calls": 4,
+    "seconds": 162.89
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'vehicle'",
+     "missing article before 'sensor' in 'gather sensor data'",
+     "missing article before 'moving' in 'estimating the speed and direction of travel of moving objects'",
+     "missing article before 'specified' in 'over a specified period of time'"
+    ],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 359.6,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1838,
+  "completion_tokens": 81,
+  "total_tokens": 1919,
+  "cached_calls": 0,
+  "seconds": 6.3
+ }
+}

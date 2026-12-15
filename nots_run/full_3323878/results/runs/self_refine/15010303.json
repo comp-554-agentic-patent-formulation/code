@@ -1,0 +1,226 @@
+{
+ "patent_id": "15010303",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed of moving objects using previously detected sensor data; estimating the direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects.",
+  "U": 0.6672091334277672,
+  "U_all": 0.6672091334277672,
+  "scores": {
+   "B": 0.81903,
+   "N": 0.6734,
+   "F": 0.99913,
+   "D": 0.46,
+   "A": 0.125,
+   "K": 0.82331
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of the moving objects after a specified interval based on both the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of the moving objects.",
+ "final_U": 0.6677185884276899,
+ "final_U_all": 0.6677185884276899,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 7231,
+  "completion_tokens": 2384,
+  "total_tokens": 9615,
+  "cached_calls": 0,
+  "seconds": 70.85
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is broadly supported by the disclosure and captures the essential inventive features. However, it could be slightly narrowed to better align with the specific inventive steps described in the summary, such as focusing on the use of previously detected sensor data for estimation.\n\nClarity and Definiteness: The claim is clear and definite, though \"specified period of time\" could be more specific if possible.\n\nAntecedent Basis: The claim has good antecedent basis, with \"moving objects\" and \"vehicle\" clearly referenced.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\nActionable Feedback: Consider specifying the \"specified period of time\" to something like \"a predefined interval.\" STOP",
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed of moving objects using previously detected sensor data; estimating the direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a predefined interval based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects.",
+   "U": 0.6637384481151368,
+   "U_all": 0.6637384481151368,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.67434,
+    "F": 0.97464,
+    "D": 0.46,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 866,
+    "completion_tokens": 253,
+    "total_tokens": 1119,
+    "cached_calls": 0,
+    "seconds": 7.9
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is broadly supported by the disclosure and captures the essential inventive features. However, it could be slightly narrowed to better align with the specific inventive steps described in the summary, such as focusing on the use of previously detected sensor data for estimation.\n\nClarity and Definiteness: The claim is clear and definite, though \"predefined interval\" could be more specific (e.g., \"specified period of time\").\n\nAntecedent Basis: The term \"predefined interval\" lacks antecedent basis. It should be replaced with \"specified period of time\" which is mentioned in the summary.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more. However, ensure that the claim does not preempt all possible implementations of the invention.\n\nRevised Claim:\nA computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed of moving objects using previously detected sensor data; estimating the direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed of moving objects using previously detected sensor data; estimating the direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects.",
+   "U": 0.6672091334277672,
+   "U_all": 0.6672091334277672,
+   "scores": {
+    "B": 0.81903,
+    "N": 0.6734,
+    "F": 0.99913,
+    "D": 0.46,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 1823,
+    "completion_tokens": 603,
+    "total_tokens": 2426,
+    "cached_calls": 0,
+    "seconds": 18.21
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is broadly supported by the disclosure and captures the essential inventive features. However, it could be slightly narrowed to better align with the specific inventive steps described in the summary, such as focusing on the use of previously detected sensor data for estimation.\n\nClarity and Definiteness: The claim is clear and definite, though \"specified period of time\" could be more specific if possible.\n\nAntecedent Basis: The claim has good antecedent basis, with \"moving objects\" and \"vehicle\" clearly referenced.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\nActionable Feedback: Consider specifying the \"specified period of time\" to something like \"a predefined interval.\" STOP",
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a predefined interval based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects.",
+   "U": 0.6779881926779195,
+   "U_all": 0.6779881926779195,
+   "scores": {
+    "B": 0.86061,
+    "N": 0.67126,
+    "F": 0.97186,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 2689,
+    "completion_tokens": 846,
+    "total_tokens": 3535,
+    "cached_calls": 0,
+    "seconds": 25.48
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to better reflect the inventive features. For example, explicitly mentioning the use of previously detected sensor data for estimation would align more closely with the disclosed inventive steps.\n\nClarity and Definiteness: The claim is clear and definite, though \"predefined interval\" could be more specific (e.g., \"specified period of time\").\n\nAntecedent Basis: The term \"moving objects\" lacks antecedent basis in the claim. It should be referred to earlier in the claim or defined.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the gathering of sensor data, estimation of speed and direction, propagation of object locations, and localization of the vehicle.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more. However, ensure that the claim does not preempt all possible implementations of the disclosed concept.\n\nRevised Claim:\nA computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objec",
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of the moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of the moving objects.",
+   "U": 0.6812508954302787,
+   "U_all": 0.6812508954302787,
+   "scores": {
+    "B": 0.85574,
+    "N": 0.66844,
+    "F": 0.99913,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 3633,
+    "completion_tokens": 1195,
+    "total_tokens": 4828,
+    "cached_calls": 0,
+    "seconds": 35.59
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is broadly supported by the disclosure and covers the essential inventive features. However, it could be slightly narrowed to better align with the specific inventive steps described in the summary, such as focusing on the use of previously detected sensor data for estimation.\n\nClarity and Definiteness: The claim is clear and definite, though \"specified period of time\" could be more specific if possible.\n\nAntecedent Basis: The term \"moving objects\" has proper antecedent basis in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\nActionable Feedback: Consider specifying the \"specified period of time\" to something like \"a predefined interval.\" STOP",
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of the moving objects after a predefined interval based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of the moving objects.",
+   "U": 0.6775842952344702,
+   "U_all": 0.6775842952344702,
+   "scores": {
+    "B": 0.85821,
+    "N": 0.66897,
+    "F": 0.97413,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 4478,
+    "completion_tokens": 1435,
+    "total_tokens": 5913,
+    "cached_calls": 0,
+    "seconds": 42.66
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to better reflect the inventive features. Consider specifying that the propagation is based on the estimated speed and direction, and that the localization uses the estimated trajectories.\n\nClarity and Definiteness: The claim is clear and definite, though \"predefined interval\" could be more specific (e.g., \"specified period of time\").\n\nAntecedent Basis: The term \"moving objects\" has proper antecedent basis.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\nRevised Claim:\nA computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of the moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of the moving objects.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of the moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of the moving objects.",
+   "U": 0.6812508954302787,
+   "U_all": 0.6812508954302787,
+   "scores": {
+    "B": 0.85574,
+    "N": 0.66844,
+    "F": 0.99913,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 5371,
+    "completion_tokens": 1729,
+    "total_tokens": 7100,
+    "cached_calls": 0,
+    "seconds": 51.66
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to better reflect the inventive features. Consider specifying that the propagation is based on both speed and direction estimates, and that the localization uses the estimated trajectories of the moving objects.\n\nClarity and Definiteness: The claim is clear and definite.\n\nAntecedent Basis: The term \"specified period of time\" lacks antecedent basis. It should be defined or clearly linked to an earlier element.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena, thus it is likely patent-eligible.\n\nFeedback: \n1. Narrow the scope by specifying that the propagation is based on both speed and direction estimates.\n2. Define or clarify \"specified period of time.\"\n\nRevised Claim:\nA computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of the moving objects after a specified interval based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of the moving objects.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of the moving objects after a specified interval based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of the moving objects.",
+   "U": 0.6774722772320941,
+   "U_all": 0.6774722772320941,
+   "scores": {
+    "B": 0.85821,
+    "N": 0.6683,
+    "F": 0.97413,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 6303,
+    "completion_tokens": 2056,
+    "total_tokens": 8359,
+    "cached_calls": 0,
+    "seconds": 61.36
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to better reflect the inventive features. Consider specifying that the propagation is based on both the estimated speed and direction, and that the localization uses the estimated trajectories of the moving objects.\n\nClarity and Definiteness: The claim is clear and definite.\n\nAntecedent Basis: The term \"specified interval\" lacks antecedent basis. It should be defined earlier in the claim or specification.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\nActionable Feedback: \n1. Add \"based on both the estimated speed and direction\" after \"propagating the location.\"\n2. Define \"specified interval\" earlier in the claim or specification.\n\nRevised Claim:\nA computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of the moving objects after a specified interval, based on both the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of the moving objects.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of the moving objects after a specified interval based on both the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of the moving objects.",
+   "U": 0.6677185884276899,
+   "U_all": 0.6677185884276899,
+   "scores": {
+    "B": 0.80168,
+    "N": 0.66687,
+    "F": 0.97357,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.82331
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 7231,
+    "completion_tokens": 2384,
+    "total_tokens": 9615,
+    "cached_calls": 0,
+    "seconds": 70.85
+   }
+  }
+ ],
+ "wall_seconds": 78.9,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1838,
+  "completion_tokens": 81,
+  "total_tokens": 1919,
+  "cached_calls": 0,
+  "seconds": 6.3
+ }
+}

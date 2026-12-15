@@ -1,0 +1,129 @@
+{
+ "problem": "Reduce malfunctions caused by overlapping peak currents in a memory system without significantly impairing performance.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "controller",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E2",
+   "name": "processor clock",
+   "type": "signal",
+   "essential": true,
+   "genus": "clock"
+  },
+  {
+   "id": "E3",
+   "name": "memory device",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E4",
+   "name": "internal clock",
+   "type": "signal",
+   "essential": true,
+   "genus": "clock"
+  },
+  {
+   "id": "E5",
+   "name": "peak current",
+   "type": "signal",
+   "essential": true,
+   "genus": "current"
+  },
+  {
+   "id": "E6",
+   "name": "peak signal",
+   "type": "signal",
+   "essential": true,
+   "genus": "signal"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "transmitting",
+   "subject": "E1",
+   "object": "E2",
+   "description": "Controller CNT transmits processor clock PCLK to memory devices.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "generating",
+   "subject": "E3",
+   "object": "E4",
+   "description": "Each memory device generates an internal clock InCLK in synchronization with the processor clock PCLK.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "changing",
+   "subject": "E3",
+   "object": "E6",
+   "description": "Memory devices change the logic level of peak signal PM when starting peak current generation operations.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "activating",
+   "subject": "E1",
+   "object": "E2",
+   "description": "Controller CNT activates processor clock PCLK in response to peak signal PM.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "monitoring",
+   "subject": "E1",
+   "object": "E6",
+   "description": "Controller CNT monitors the logic level of peak signal PM in a short cycle.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "transmits",
+   "target": "E2"
+  },
+  {
+   "source": "E3",
+   "relation": "generates",
+   "target": "E4"
+  },
+  {
+   "source": "E3",
+   "relation": "changes",
+   "target": "E6"
+  },
+  {
+   "source": "E1",
+   "relation": "activates",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "monitors",
+   "target": "E6"
+  }
+ ],
+ "inventive_features": [
+  "Generation of internal clocks at different times",
+  "Control of peak current generation based on peak signal",
+  "Prevention of overlapping peak currents"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3482,
+  "completion_tokens": 663,
+  "total_tokens": 4145,
+  "cached_calls": 0,
+  "seconds": 29.93
+ }
+}

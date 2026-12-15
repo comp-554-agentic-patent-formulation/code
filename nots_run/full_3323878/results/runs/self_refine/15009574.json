@@ -1,0 +1,226 @@
+{
+ "patent_id": "15009574",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest to determine a source location of files of the cartridge by the broker server; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+  "U": 0.7289176382532195,
+  "U_all": 0.7289176382532195,
+  "scores": {
+   "B": 0.81481,
+   "N": 0.73512,
+   "F": 0.94705,
+   "D": 0.53,
+   "A": 0.37,
+   "K": 0.28347
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest from an external source at a broker server, wherein the cartridge manifest includes version numbers, metadata necessary for deployment, and identifies a downloadable cartridge from an external source; downloading the identified cartridge manifest from the external source; parsing the downloaded cartridge manifest at the broker server to determine a source location of files of the downloadable cartridge; obtaining the downloadable cartridge from the source location; and deploying the obtained downloadable cartridge to a node within a multi-tenant Platform as a Service (PaaS) system.",
+ "final_U": 0.7626841272564846,
+ "final_U_all": 0.7626841272564846,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 7296,
+  "completion_tokens": 2351,
+  "total_tokens": 9647,
+  "cached_calls": 0,
+  "seconds": 61.25
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but can be slightly narrowed to focus more on the inventive features. Consider removing the reference to \"by the broker server\" after each step unless it is essential to the claim's novelty.\n\nClarity and Definiteness: The claim is clear and definite.\n\nAntecedent Basis: The claim has good antecedent basis for all terms used.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\nRevised Claim:\nA computer-implemented method comprising: receiving identification of a cartridge manifest; downloading the identified cartridge manifest; parsing the downloaded cartridge manifest to determine a source location of files of the cartridge; obtaining the downloadable cartridge from the source location; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest; downloading the identified cartridge manifest; parsing the downloaded cartridge manifest to determine a source location of files of the cartridge; obtaining the downloadable cartridge from the source location; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "U": 0.7313713783015979,
+   "U_all": 0.7313713783015979,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.76205,
+    "F": 0.90974,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 892,
+    "completion_tokens": 258,
+    "total_tokens": 1150,
+    "cached_calls": 0,
+    "seconds": 7.22
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly more specific to better capture the inventive features. For example, mentioning that the cartridge manifest is received from an external source and that the cartridge is obtained from a remote source would better align with the inventive aspects.\n\nClarity and Definiteness: The claim is clear and definite, though \"node of a multi-tenant PaaS system\" could be more specific to avoid ambiguity.\n\nAntecedent Basis: The term \"source location\" lacks antecedent basis. It should be introduced earlier in the claim or defined clearly.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the process of receiving, downloading, parsing, obtaining, and deploying cartridges.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena, thus it is likely patent-eligible.\n\nActionable Feedback:\n1. Add that the cartridge manifest is received from an external source.\n2. Define \"source location\" or introduce it earlier.\n3. Specify the type of nodes (e.g., \"a node within a multi-tenant PaaS system\").\n\nRevised Claim:\nA computer-implemented method comprising: receiving identification of a cartridge manifest from an external source; downloading the identified cartridge manifest; parsing the downloaded cartridge manifest to determine a source location of files of the cartridge; obtaining the downl",
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest from an external source at a broker server; downloading the identified cartridge manifest from the external source; parsing the downloaded cartridge manifest at the broker server to determine a source location of files of the cartridge; obtaining the downloadable cartridge from the source location; and deploying the obtained downloadable cartridge to a node within a multi-tenant PaaS system.",
+   "U": 0.7245107621769881,
+   "U_all": 0.7245107621769881,
+   "scores": {
+    "B": 0.8204,
+    "N": 0.73886,
+    "F": 0.91127,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 1864,
+    "completion_tokens": 652,
+    "total_tokens": 2516,
+    "cached_calls": 0,
+    "seconds": 18.07
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is broadly supported by the disclosure and covers the essential elements of the invention. However, it could be slightly broader by explicitly mentioning that the cartridge manifest can include metadata or other information necessary for deployment, which is implied but not explicitly stated in the summary.\n\nClarity and Definiteness: The claim is clear and definite. Terms like \"broker server,\" \"node,\" and \"multi-tenant PaaS system\" are well-defined in the context of the invention.\n\nAntecedent Basis: The claim has good antecedent basis. Each step refers back to the previous steps logically.\n\nSupport in the Disclosure: The claim is fully supported by the disclosure, which describes the problem and solution in detail.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas. It involves specific technical steps that solve a concrete problem in the field of PaaS systems.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest from an external source at a broker server, wherein the cartridge manifest includes metadata or other information necessary for deployment; downloading the identified cartridge manifest from the external source; parsing the downloaded cartridge manifest at the broker server to determine a source location of files of the cartridge; obtaining the downloadable cartridge from the source location; and deploying the obtained downloadable cartridge to a node within a multi-tenant PaaS system.",
+   "U": 0.6564745835469544,
+   "U_all": 0.6564745835469544,
+   "scores": {
+    "B": 0.74742,
+    "N": 0.74016,
+    "F": 0.89785,
+    "D": 0.53,
+    "A": 0.49,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 2745,
+    "completion_tokens": 936,
+    "total_tokens": 3681,
+    "cached_calls": 0,
+    "seconds": 26.01
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly more specific to better capture the inventive features. For example, mentioning that the cartridge manifest includes information for deployment and that the cartridge is downloadable from an external source would strengthen the claim.\n\nClarity and Definiteness: The claim is clear and definite. Terms like \"cartridge manifest,\" \"broker server,\" and \"node\" are well-defined in the context of the invention.\n\nAntecedent Basis: The claim has good antecedent basis. Each element is clearly linked to the previous elements.\n\nSupport in the Disclosure: The claim is fully supported by the disclosure. All steps and entities mentioned in the claim are described in the invention summary.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas. It involves specific technical steps and a particular arrangement of components, which suggests it meets the patent eligibility requirements.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest from an external source at a broker server, wherein the cartridge manifest includes information necessary for deployment and identifies a downloadable cartridge from an external source; downloading the identified cartridge manifest from the external source; parsing the downloaded cartridge manifest at the broker server to determine a source location of files of the downloadable cartridge; obtaining the downloadable cartridge from the source location; and deploying the obtained downloadable cartridge to a node within a multi-tenant PaaS system.",
+   "U": 0.7386126498295923,
+   "U_all": 0.7386126498295923,
+   "scores": {
+    "B": 0.73585,
+    "N": 0.74149,
+    "F": 0.91434,
+    "D": 0.53,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 3654,
+    "completion_tokens": 1229,
+    "total_tokens": 4883,
+    "cached_calls": 0,
+    "seconds": 33.99
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is broadly supported by the disclosure and captures the essential inventive features of downloadable cartridges that can be managed externally. However, consider specifying that the cartridge manifest includes specific types of information (e.g., metadata, version numbers) to further distinguish the invention.\n\nClarity and Definiteness: The claim is clear and definite. Terms like \"broker server,\" \"node,\" and \"multi-tenant PaaS system\" are well-defined in the context of the invention.\n\nAntecedent Basis: The claim has good antecedent basis. Each step refers back to previously introduced elements.\n\nSupport in the Disclosure: The claim is fully supported by the disclosure, which describes the problem and solution in detail.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas. It involves specific technical steps and a particular arrangement of components.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest from an external source at a broker server, wherein the cartridge manifest includes metadata and version numbers necessary for deployment and identifies a downloadable cartridge from an external source; downloading the identified cartridge manifest from the external source; parsing the downloaded cartridge manifest at the broker server to determine a source location of files of the downloadable cartridge; obtaining the downloadable cartridge from the source location; and deploying the obtained downloadable cartridge to a node within a multi-tenant PaaS system.",
+   "U": 0.7602860754556205,
+   "U_all": 0.7602860754556205,
+   "scores": {
+    "B": 0.7306,
+    "N": 0.77137,
+    "F": 0.89975,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 4567,
+    "completion_tokens": 1515,
+    "total_tokens": 6082,
+    "cached_calls": 0,
+    "seconds": 41.61
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly more specific to avoid overlap with prior art. For example, mentioning that the cartridge manifest includes version numbers and metadata that are necessary for deployment could be clearer.\n\nClarity and Definiteness: The claim is clear and definite. Terms like \"broker server,\" \"node,\" and \"multi-tenant PaaS system\" are well-defined in the context of the invention.\n\nAntecedent Basis: The claim has good antecedent basis. Each step refers back to elements previously introduced.\n\nSupport in the Disclosure: The claim is fully supported by the disclosure. All elements and steps are clearly described.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas. It involves specific technical steps and a particular arrangement of components.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest from an external source at a broker server, wherein the cartridge manifest includes version numbers and metadata necessary for deployment and identifies a downloadable cartridge from an external source; downloading the identified cartridge manifest from the external source; parsing the downloaded cartridge manifest at the broker server to determine a source location of files of the downloadable cartridge; obtaining the downloadable cartridge from the source location; and deploying the obtained downloadable cartridge to a node within a multi-tenant PaaS system.",
+   "U": 0.7588319128112332,
+   "U_all": 0.7588319128112332,
+   "scores": {
+    "B": 0.7306,
+    "N": 0.77463,
+    "F": 0.88777,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 5477,
+    "completion_tokens": 1792,
+    "total_tokens": 7269,
+    "cached_calls": 0,
+    "seconds": 48.49
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly more specific to avoid overlap with prior art. For example, mentioning that the cartridge manifest includes version numbers and metadata could be included to better distinguish the invention.\n\nClarity and Definiteness: The claim is clear and definite. Terms like \"broker server,\" \"node,\" and \"multi-tenant PaaS system\" are well-defined in the context of the invention.\n\nAntecedent Basis: The claim has good antecedent basis. Each step refers back to elements previously introduced.\n\nSupport in the Disclosure: The claim is fully supported by the disclosure, which describes the essential entities and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas. It involves specific technical steps and a particular arrangement of components.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest from an external source at a broker server, wherein the cartridge manifest includes version numbers, metadata necessary for deployment, and identifies a downloadable cartridge from an external source; downloading the identified cartridge manifest from the external source; parsing the downloaded cartridge manifest at the broker server to determine a source location of files of the downloadable cartridge; obtaining the downloadable cartridge from the source location; and deploying the obtained downloadable cartridge to a node within a multi-tenant PaaS system.",
+   "U": 0.7591285026985458,
+   "U_all": 0.7591285026985458,
+   "scores": {
+    "B": 0.73236,
+    "N": 0.77629,
+    "F": 0.88612,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 6387,
+    "completion_tokens": 2070,
+    "total_tokens": 8457,
+    "cached_calls": 0,
+    "seconds": 54.89
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly more specific to avoid overlap with prior art. For example, mentioning that the cartridge manifest includes version numbers and metadata could be more explicitly stated.\n\nClarity and Definiteness: The claim is clear and definite. Terms like \"broker server,\" \"node,\" and \"multi-tenant PaaS system\" are well-defined in the context of the invention.\n\nAntecedent Basis: The claim has good antecedent basis. Each step refers back to elements previously introduced.\n\nSupport in the Disclosure: The claim is fully supported by the disclosure. All elements and steps are clearly described.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas. It involves specific technical steps and a particular arrangement of components.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest from an external source at a broker server, wherein the cartridge manifest includes version numbers, metadata necessary for deployment, and identifies a downloadable cartridge from an external source; downloading the identified cartridge manifest from the external source; parsing the downloaded cartridge manifest at the broker server to determine a source location of files of the downloadable cartridge; obtaining the downloadable cartridge from the source location; and deploying the obtained downloadable cartridge to a node within a multi-tenant Platform as a Service (PaaS) system.",
+   "U": 0.7626841272564846,
+   "U_all": 0.7626841272564846,
+   "scores": {
+    "B": 0.72517,
+    "N": 0.80135,
+    "F": 0.88958,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 7296,
+    "completion_tokens": 2351,
+    "total_tokens": 9647,
+    "cached_calls": 0,
+    "seconds": 61.25
+   }
+  }
+ ],
+ "wall_seconds": 64.6,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 2057,
+  "completion_tokens": 84,
+  "total_tokens": 2141,
+  "cached_calls": 0,
+  "seconds": 3.06
+ }
+}

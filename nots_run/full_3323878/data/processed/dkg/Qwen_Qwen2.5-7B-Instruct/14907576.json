@@ -1,0 +1,112 @@
+{
+ "problem": "To address the burrs and imperfections left on the tooth edges of gears after chip-cutting processes, which can lead to planarity issues, potential damage, and safety hazards.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "machining tool",
+   "type": "component",
+   "essential": true,
+   "genus": "tool"
+  },
+  {
+   "id": "E2",
+   "name": "toothed workpiece",
+   "type": "material",
+   "essential": true,
+   "genus": "workpiece"
+  },
+  {
+   "id": "E3",
+   "name": "chamfer",
+   "type": "data",
+   "essential": false,
+   "genus": "shape"
+  },
+  {
+   "id": "E4",
+   "name": "crossing angle",
+   "type": "parameter",
+   "essential": true,
+   "genus": "angle"
+  },
+  {
+   "id": "E5",
+   "name": "axis-crossing angle",
+   "type": "parameter",
+   "essential": true,
+   "genus": "angle"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "rotating",
+   "subject": "E1",
+   "object": null,
+   "description": "The machining tool rotates about its axis.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "bringing into engagement",
+   "subject": "E1",
+   "object": "E2",
+   "description": "The machining tool is brought into rolling engagement with the toothed workpiece.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "setting",
+   "subject": null,
+   "object": "E4",
+   "description": "A crossing angle different from zero is set between the tool spindle axis and the workpiece spindle axis.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "controlling",
+   "subject": "controller device",
+   "object": null,
+   "description": "A controller device controls the rotary movements of the spindles.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "changing",
+   "subject": "machine axis",
+   "object": "E5",
+   "description": "An angle of inclination different from zero is set for the tool spindle axis relative to a plane orthogonal to the connecting line between the centers of the workpiece and the tool.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "has",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "engages",
+   "target": "E2"
+  },
+  {
+   "source": "E4",
+   "relation": "defines",
+   "target": "E5"
+  }
+ ],
+ "inventive_features": [
+  "Rolling engagement with a crossing angle different from zero",
+  "Setting an angle of inclination for the tool spindle axis",
+  "Controlling the rotary movements of the spindles"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3272,
+  "completion_tokens": 625,
+  "total_tokens": 3897,
+  "cached_calls": 0,
+  "seconds": 22.17
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "patent_id": "14989575",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices in synchronization with the processor clock PCLK, wherein two or more of the memory devices generate their respective internal clocks at different times; and performing peak current generation operations in the memory devices at different times according to their respective internal clocks.",
+  "U": 0.8044771848105797,
+  "U_all": 0.8044771848105797,
+  "scores": {
+   "B": 0.77643,
+   "N": 0.89552,
+   "F": 0.92575,
+   "D": 0.41667,
+   "A": 0.1875,
+   "K": 0.0
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices at different time intervals within a predefined range (e.g., \u00b110% of the period of PCLK) relative to each other, wherein each internal clock is synchronized with the processor clock PCLK; changing the logic level of a peak signal PM in each memory device at a start of peak current generation operations according to their respective internal clocks; and activating the processor clock PCLK by the controller CNT in response to the peak signal PM, wherein the controller CNT monitors the logic level of the peak signal PM in a short cycle to prevent overlapping peak currents.",
+ "final_U": 0.7191968025221391,
+ "final_U_all": 0.7191968025221391,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 8148,
+  "completion_tokens": 3059,
+  "total_tokens": 11207,
+  "cached_calls": 0,
+  "seconds": 89.26
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is somewhat broad but could be more specific. It should clearly distinguish the inventive features such as generating internal clocks at different times and controlling peak current generation based on a peak signal. Consider adding these elements explicitly.\n\nClarity and Definiteness: The claim is clear but could benefit from defining \"different times\" more precisely. For example, specify whether it means different intervals or phases.\n\nAntecedent Basis: The claim references \"processor clock PCLK\" and \"internal clock InCLK,\" which have antecedent basis. However, \"peak signal PM\" is not clearly linked to any earlier element.\n\nSupport in the Disclosure: The claim covers the essential entities and actions mentioned in the summary, but it lacks explicit mention of the peak signal PM. Ensure that the peak signal PM is adequately described in the specification.\n\nPatent-Eligibility: The claim appears to be directed to a process that improves the functioning of a computer system, which is generally patent-eligible. However, ensure that the claim does not fall into abstract idea territory by clearly linking the steps to a specific technical problem and solution.\n\nActionable Feedback:\n1. Add explicit reference to the peak signal PM.\n2. Define \"different times\" more precisely.\n3. Ensure the peak signal PM has clear antecedent basis.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices in synchronization with the processor clock PCLK, wherein two or more of the memory devices generate their respective internal clocks at different times, specifically different intervals; generating a peak signal PM in response to the internal clocks InCLK; changing the logic level of the peak signal PM in each memory device when starting peak current generation operations at different times according to their respective internal clocks; and activating the processor clock PCLK by the controller CNT in response to the peak signal PM, wherein the controller CNT monitors the logic level of the peak signal PM in a short cycle to prevent overlapping peak currents.",
+   "U": 0.7812487080237701,
+   "U_all": 0.7812487080237701,
+   "scores": {
+    "B": 0.55695,
+    "N": 0.84084,
+    "F": 0.95847,
+    "D": 0.7,
+    "A": 0.1875,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 947,
+    "completion_tokens": 420,
+    "total_tokens": 1367,
+    "cached_calls": 0,
+    "seconds": 11.47
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus on the inventive features more clearly. For example, specifying that the internal clocks are generated at different times could be emphasized.\n\nClarity and Definiteness: The claim is clear and definite, though \"different intervals\" might be better specified as \"different time periods\" for clarity.\n\nAntecedent Basis: The claim has good antecedent basis, with \"controller CNT,\" \"processor clock PCLK,\" and \"memory devices\" all properly referenced.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the essential elements and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena, thus it is likely patent-eligible.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices in synchronization with the processor clock PCLK, wherein two or more of the memory devices generate their respective internal clocks at different time periods; changing the logic level of a peak signal PM in each memory device when starting peak current generation operations at different time periods according to their respective internal clocks; and activating the processor clock PCLK by the controller CNT in response to the peak signal PM, wherein the controller CNT monitors the logic level of the peak signal PM in a short cycle to prevent overlapping peak currents.",
+   "U": 0.7888838975917206,
+   "U_all": 0.7888838975917206,
+   "scores": {
+    "B": 0.61545,
+    "N": 0.84102,
+    "F": 0.9581,
+    "D": 0.6875,
+    "A": 0.1875,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 1942,
+    "completion_tokens": 730,
+    "total_tokens": 2672,
+    "cached_calls": 0,
+    "seconds": 20.84
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus on the inventive features more clearly. For example, specifying that the internal clocks are generated at different time periods could be emphasized.\n\nClarity and Definiteness: The claim is clear and definite, though \"different time periods\" could be more precisely defined if needed.\n\nAntecedent Basis: The claim has good antecedent basis for all terms used.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. It involves specific steps and technical details that are likely to be eligible subject matter.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices in synchronization with the processor clock PCLK, wherein the internal clocks are generated at different time periods relative to each other; changing the logic level of a peak signal PM in each memory device at a start of peak current generation operations according to their respective internal clocks; and activating the processor clock PCLK by the controller CNT in response to the peak signal PM, wherein the controller CNT monitors the logic level of the peak signal PM in a short cycle to prevent overlapping peak currents.",
+   "U": 0.791996612897929,
+   "U_all": 0.791996612897929,
+   "scores": {
+    "B": 0.62685,
+    "N": 0.84872,
+    "F": 0.95767,
+    "D": 0.6875,
+    "A": 0.1875,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 2885,
+    "completion_tokens": 1015,
+    "total_tokens": 3900,
+    "cached_calls": 0,
+    "seconds": 29.53
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly more specific to avoid prior art. For example, specifying that the internal clocks are generated at different time intervals or phases might help distinguish over prior art methods where internal clocks are synchronized.\n\nClarity and Definiteness: The claim is clear and definite, though \"different time periods\" could be more precise. Consider specifying \"different time intervals\" or \"phased differently.\"\n\nAntecedent Basis: The claim has good antecedent basis for all terms used.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. However, ensure that the claim does not preempt all possible implementations of the inventive concept.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices at different time intervals relative to each other, wherein each internal clock is synchronized with the processor clock PCLK; changing the logic level of a peak signal PM in each memory device at a start of peak current generation operations according to their respective internal clocks; and activating the processor clock PCLK by the controller CNT in response to the peak signal PM, wherein the controller CNT monitors the logic level of the peak signal PM in a short cycle to prevent overlapping peak currents.",
+   "U": 0.7900719119506127,
+   "U_all": 0.7900719119506127,
+   "scores": {
+    "B": 0.63132,
+    "N": 0.83976,
+    "F": 0.95062,
+    "D": 0.6875,
+    "A": 0.1875,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 3837,
+    "completion_tokens": 1317,
+    "total_tokens": 5154,
+    "cached_calls": 0,
+    "seconds": 38.19
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features, such as the generation of internal clocks at different times and the prevention of overlapping peak currents.\n\nClarity and Definiteness: The claim is clear and definite, though \"different time intervals\" could be more specific (e.g., \"different time offsets\").\n\nAntecedent Basis: The term \"peak signal PM\" is used without clear antecedent basis in the claim. It should be clearly linked to the earlier mention of \"peak signal PM.\"\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena, thus likely meets the eligibility requirements.\n\nFeedback: Consider specifying \"different time offsets\" instead of \"different time intervals.\" Ensure \"peak signal PM\" has clear antecedent basis.\n\nDRAFT CLAIM (Revised):\nA computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices at different time offsets relative to each other, wherein each internal clock is synchronized with the processor clock PCLK; changing the logic level of a peak signal PM in each memory device at a start of peak current generation operations according to their respective internal clocks; and ",
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices at different time offsets relative to each other, wherein each internal clock is synchronized with the processor clock PCLK; changing the logic level of a peak signal PM in each memory device at a start of peak current generation operations according to their respective internal clocks; and activating the processor clock PCLK by the controller CNT in response to the peak signal PM, wherein the controller CNT monitors the logic level of the peak signal PM in a short cycle to prevent overlapping peak currents.",
+   "U": 0.790895588915209,
+   "U_all": 0.790895588915209,
+   "scores": {
+    "B": 0.63132,
+    "N": 0.84512,
+    "F": 0.9502,
+    "D": 0.6875,
+    "A": 0.1875,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 4949,
+    "completion_tokens": 1783,
+    "total_tokens": 6732,
+    "cached_calls": 0,
+    "seconds": 52.21
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features, such as the generation of internal clocks at different times and the prevention of overlapping peak currents.\n\nClarity and Definiteness: The claim is clear and definite, though \"different time offsets\" could be more specific (e.g., \"different time intervals\").\n\nAntecedent Basis: The claim adequately refers back to the elements introduced earlier.\n\nSupport in the Disclosure: The claim is well-supported by the invention summary.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena.\n\nConcise Feedback: Consider specifying \"different time intervals\" instead of \"different time offsets.\" STOP",
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices at different time intervals relative to each other, wherein each internal clock is synchronized with the processor clock PCLK; changing the logic level of a peak signal PM in each memory device at a start of peak current generation operations according to their respective internal clocks; and activating the processor clock PCLK by the controller CNT in response to the peak signal PM, wherein the controller CNT monitors the logic level of the peak signal PM in a short cycle to prevent overlapping peak currents.",
+   "U": 0.7900719119506127,
+   "U_all": 0.7900719119506127,
+   "scores": {
+    "B": 0.63132,
+    "N": 0.83976,
+    "F": 0.95062,
+    "D": 0.6875,
+    "A": 0.1875,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 5884,
+    "completion_tokens": 2072,
+    "total_tokens": 7956,
+    "cached_calls": 0,
+    "seconds": 60.87
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features, such as the generation of internal clocks at different times and the prevention of overlapping peak currents.\n\nClarity and Definiteness: The claim is clear and definite, though \"different time intervals\" could be more specific (e.g., \"different time intervals within a predefined range\").\n\nAntecedent Basis: The term \"peak signal PM\" is used without clear antecedent basis in the claim. It should be referred to as \"the peak signal PM\" or \"a peak signal PM.\"\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes all the elements and actions in detail.\n\nPatent-Eligibility: The claim appears to be directed to a process that improves the functioning of a computer system and is not directed to a judicial exception. However, ensure that the claim does not fall into any other exceptions such as abstract ideas or natural phenomena.\n\nRevised Claim:\nA computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices at different time intervals within a predefined range relative to each other, wherein each internal clock is synchronized with the processor clock PCLK; changing the logic level of a peak signal PM in each memory device at a start of peak current generation operations according to their ",
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices at different time intervals within a predefined range relative to each other, wherein each internal clock is synchronized with the processor clock PCLK; changing the logic level of a peak signal PM in each memory device at a start of peak current generation operations according to their respective internal clocks; and activating the processor clock PCLK by the controller CNT in response to the peak signal PM, wherein the controller CNT monitors the logic level of the peak signal PM in a short cycle to prevent overlapping peak currents.",
+   "U": 0.7874248891936132,
+   "U_all": 0.7874248891936132,
+   "scores": {
+    "B": 0.62233,
+    "N": 0.8466,
+    "F": 0.93689,
+    "D": 0.6875,
+    "A": 0.1875,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 7002,
+    "completion_tokens": 2548,
+    "total_tokens": 9550,
+    "cached_calls": 0,
+    "seconds": 74.6
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. Consider specifying that the internal clocks are generated at different time intervals within a predefined range relative to each other.\n\nClarity and Definiteness: The claim is clear and definite, though \"different time intervals within a predefined range relative to each other\" could be more specific.\n\nAntecedent Basis: The term \"processor clock PCLK\" is clearly antecedent to its use in the claim. However, \"peak signal PM\" should be explicitly linked back to the earlier mention of \"peak signal PM in each memory device.\"\n\nSupport in the Disclosure: The claim is well-supported by the invention summary.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena.\n\nActionable Feedback:\n1. Specify the predefined range for the time intervals.\n2. Ensure \"peak signal PM\" has proper antecedent basis.\n\nRevised Claim:\nA computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices at different time intervals within a predefined range (e.g., \u00b110% of the period of PCLK) relative to each other, wherein each internal clock is synchronized with the processor clock PCLK; changing the logic level of a peak signal PM in each memory device at ",
+   "claim": "A computer-implemented method comprising: transmitting a processor clock PCLK from a controller CNT to a plurality of memory devices; generating an internal clock InCLK in each of the memory devices at different time intervals within a predefined range (e.g., \u00b110% of the period of PCLK) relative to each other, wherein each internal clock is synchronized with the processor clock PCLK; changing the logic level of a peak signal PM in each memory device at a start of peak current generation operations according to their respective internal clocks; and activating the processor clock PCLK by the controller CNT in response to the peak signal PM, wherein the controller CNT monitors the logic level of the peak signal PM in a short cycle to prevent overlapping peak currents.",
+   "U": 0.7191968025221391,
+   "U_all": 0.7191968025221391,
+   "scores": {
+    "B": 0.6061,
+    "N": 0.86787,
+    "F": 0.92781,
+    "D": 0.6875,
+    "A": 0.1875,
+    "K": 0.5866
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 8148,
+    "completion_tokens": 3059,
+    "total_tokens": 11207,
+    "cached_calls": 0,
+    "seconds": 89.26
+   }
+  }
+ ],
+ "wall_seconds": 105.2,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1821,
+  "completion_tokens": 84,
+  "total_tokens": 1905,
+  "cached_calls": 0,
+  "seconds": 6.58
+ }
+}

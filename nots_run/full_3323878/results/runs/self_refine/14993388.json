@@ -1,0 +1,226 @@
+{
+ "patent_id": "14993388",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: presenting a plurality of available beverages on a graphical display; receiving a browse gesture input to navigate through the available beverages using a gesture capture device; adjusting a flow valve based on the browse gesture input using a controller; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling the beverage dispenser to dispense the selected beverage using the controller; and receiving a dispense gesture input to control the dispensing process using the gesture capture device.",
+  "U": 0.7336675876979032,
+  "U_all": 0.7336675876979032,
+  "scores": {
+   "B": 0.76083,
+   "N": 0.48991,
+   "F": 0.99202,
+   "D": 0.93333,
+   "A": 0.2875,
+   "K": 0.48658
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: presenting a plurality of available beverages on a graphical display using a controller; receiving a browse gesture input to navigate through the available beverages using a gesture capture device, wherein the controller adjusts a flow valve based on the browse gesture input; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling a beverage dispenser to dispense the selected beverage using the controller; receiving a dispense gesture input to control the dispensing process using the gesture capture device, wherein the controller opens the flow valve for a specified duration (e.g., in seconds) to dispense the selected beverage, and the specified duration is predefined for each beverage, thereby providing intuitive gesture-based navigation and selection of beverages to enhance user experience and reduce physical contact and contamination risks.",
+ "final_U": 0.6795055042419006,
+ "final_U_all": 0.6795055042419006,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 9605,
+  "completion_tokens": 3733,
+  "total_tokens": 13338,
+  "cached_calls": 0,
+  "seconds": 107.37
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, the claim could emphasize the gesture-based navigation and selection rather than just the general steps.\n\nClarity and Definiteness: The claim is clear and definite, though \"adjusting a flow valve based on the browse gesture input\" could be more specific about how the adjustment is made (e.g., \"proportionally adjusting the flow valve based on the direction and speed of the browse gesture input\").\n\nAntecedent Basis: The claim has good antecedent basis for all elements mentioned.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the essential components and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the invention.\n\nActionable Feedback: Consider specifying how the flow valve is adjusted based on the browse gesture input. STOP",
+   "claim": "A computer-implemented method comprising: presenting a plurality of available beverages on a graphical display; receiving a browse gesture input to navigate through the available beverages using a gesture capture device and proportionally adjusting a flow valve based on the direction and speed of the browse gesture input using a controller; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling the beverage dispenser to dispense the selected beverage using the controller; and receiving a dispense gesture input to control the dispensing process using the gesture capture device.",
+   "U": 0.760352698135217,
+   "U_all": 0.760352698135217,
+   "scores": {
+    "B": 0.77106,
+    "N": 0.50347,
+    "F": 0.95856,
+    "D": 0.92,
+    "A": 0.3075,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 1037,
+    "completion_tokens": 322,
+    "total_tokens": 1359,
+    "cached_calls": 0,
+    "seconds": 8.37
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to better align with the inventive features highlighted in the summary. For example, the claim could emphasize the intuitive gesture-based navigation and selection, which are key inventive features.\n\nClarity and Definiteness: The claim is clear and definite, though \"proportionally adjusting a flow valve\" could be more specific. For instance, it could specify that the adjustment is based on the direction and speed of the browse gesture input.\n\nAntecedent Basis: The claim has good antecedent basis, with each element clearly linked to the corresponding feature in the disclosure.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the essential elements and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the invention.\n\nRevised Claim:\nA computer-implemented method comprising: presenting a plurality of available beverages on a graphical display; receiving a browse gesture input to navigate through the available beverages using a gesture capture device, wherein the controller adjusts the flow valve based on the direction and speed of the browse gesture input; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture d",
+   "claim": "A computer-implemented method comprising: presenting a plurality of available beverages on a graphical display; receiving a browse gesture input to navigate through the available beverages using a gesture capture device, wherein the controller adjusts the flow valve proportionally based on the direction and speed of the browse gesture input; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling the beverage dispenser to dispense the selected beverage using the controller; and receiving a dispense gesture input to control the dispensing process using the gesture capture device.",
+   "U": 0.6790471456307102,
+   "U_all": 0.6790471456307102,
+   "scores": {
+    "B": 0.71768,
+    "N": 0.52722,
+    "F": 0.95329,
+    "D": 0.92,
+    "A": 0.3075,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 2184,
+    "completion_tokens": 740,
+    "total_tokens": 2924,
+    "cached_calls": 0,
+    "seconds": 20.39
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is broader than necessary. It includes steps that are not explicitly mentioned in the invention summary, such as adjusting the flow valve proportionally based on the direction and speed of the browse gesture input. The summary does not mention this specific adjustment mechanism. Restrict the claim to the essential elements.\n\nClarity and Definiteness: The claim is clear but could be more precise. For example, \"adjusting the flow valve proportionally based on the direction and speed of the browse gesture input\" should be defined more clearly. Also, \"controller opens the flow valve for a specified amount of time to dispense the selected beverage\" is missing from the claim.\n\nAntecedent Basis: The term \"dispense gesture input\" lacks antecedent basis. It should be \"dispense gesture input\" or another term that is introduced earlier in the claim.\n\nSupport in the Disclosure: The claim includes steps not supported by the summary, such as the proportional adjustment of the flow valve. Ensure the claim aligns with the disclosed invention.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and is likely eligible under 35 U.S.C. \u00a7 101. However, ensure that the claim does not fall into abstract idea categories without additional limitations.\n\nREVISION:\nA computer-implemented method comprising: presenting a plurality of available beverages on a graphical display; receiving a browse gesture input to navigate through the available beverages using ",
+   "claim": "A computer-implemented method comprising: presenting a plurality of available beverages on a graphical display; receiving a browse gesture input to navigate through the available beverages using a gesture capture device; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling the beverage dispenser to dispense the selected beverage using the controller; and receiving a dispense gesture input to control the dispensing process using the gesture capture device, wherein the controller opens the flow valve for a specified amount of time to dispense the selected beverage.",
+   "U": 0.6803502958555158,
+   "U_all": 0.6803502958555158,
+   "scores": {
+    "B": 0.71958,
+    "N": 0.50267,
+    "F": 0.98376,
+    "D": 0.92,
+    "A": 0.3075,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 3378,
+    "completion_tokens": 1204,
+    "total_tokens": 4582,
+    "cached_calls": 0,
+    "seconds": 33.87
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is somewhat broad but could be more specific to better align with the inventive features mentioned in the summary. For example, the claim should emphasize the intuitive gesture-based navigation and selection, and the reduction of physical contact and contamination risks.\n\nClarity and Definiteness: The claim is clear but could benefit from specifying that the \"specified amount of time\" is determined by the controller based on the selected beverage. Also, \"browse gesture input\" and \"dispense gesture input\" should be defined or at least more clearly linked to the actions performed.\n\nAntecedent Basis: The term \"controller\" is used without clear antecedent basis in the first sentence. It should be introduced earlier in the claim.\n\nSupport in the Disclosure: The claim lacks specific details about how the controller adjusts the flow valve based on the browse gesture input, which is an important feature according to the summary. This should be addressed.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena, so it is likely eligible.\n\nFeedback:\n1. Introduce the controller earlier in the claim.\n2. Specify that the \"specified amount of time\" is determined by the controller.\n3. Define or clarify \"browse gesture input\" and \"dispense gesture input.\"\n4. Add detail about how the controller adjusts the flow valve based on the browse gesture input.\n\nRevised Claim:\nA computer-i",
+   "claim": "A computer-implemented method comprising: presenting a plurality of available beverages on a graphical display using a controller; receiving a browse gesture input to navigate through the available beverages using a gesture capture device, wherein the controller adjusts the flow valve based on the browse gesture input; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling the beverage dispenser to dispense the selected beverage using the controller; receiving a dispense gesture input to control the dispensing process using the gesture capture device, wherein the controller opens the flow valve for a specified amount of time to dispense the selected beverage, and the specified amount of time is determined by the controller based on the selected beverage.",
+   "U": 0.672510743048908,
+   "U_all": 0.672510743048908,
+   "scores": {
+    "B": 0.60977,
+    "N": 0.51727,
+    "F": 0.97888,
+    "D": 0.92,
+    "A": 0.3075,
+    "K": 0.68336
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 4648,
+    "completion_tokens": 1779,
+    "total_tokens": 6427,
+    "cached_calls": 0,
+    "seconds": 50.56
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, the claim could emphasize the intuitive gesture-based navigation and selection, which are highlighted in the summary.\n\nClarity and Definiteness: The claim is clear and definite, though \"specified amount of time\" could be more specific, e.g., \"a predetermined duration.\"\n\nAntecedent Basis: The claim has good antecedent basis, with each element clearly linked to the previous steps.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the essential elements and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the invention.\n\nRevised Claim:\nA computer-implemented method comprising: presenting a plurality of available beverages on a graphical display using a controller; receiving a browse gesture input to navigate through the available beverages using a gesture capture device, wherein the controller adjusts the flow valve based on the browse gesture input; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling the beverage dispenser to dispense the selected beverage using the controller; receiving a dispense gesture input to control the dispens",
+   "claim": "A computer-implemented method comprising: presenting a plurality of available beverages on a graphical display using a controller; receiving a browse gesture input to navigate through the available beverages using a gesture capture device, wherein the controller adjusts the flow valve based on the browse gesture input; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling the beverage dispenser to dispense the selected beverage using the controller; receiving a dispense gesture input to control the dispensing process using the gesture capture device, wherein the controller opens the flow valve for a predetermined duration to dispense the selected beverage, and the predetermined duration is determined by the controller based on the selected beverage.",
+   "U": 0.6739954677479797,
+   "U_all": 0.6739954677479797,
+   "scores": {
+    "B": 0.61917,
+    "N": 0.51943,
+    "F": 0.95441,
+    "D": 0.92,
+    "A": 0.3075,
+    "K": 0.66153
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 5866,
+    "completion_tokens": 2232,
+    "total_tokens": 8098,
+    "cached_calls": 0,
+    "seconds": 64.19
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broader than necessary. It should focus more on the inventive features rather than including every action described in the invention summary. Specifically, the claim should emphasize the use of gestures for navigation and selection, and the automatic adjustment of the flow valve based on these gestures.\n\nClarity and Definiteness: The claim is clear but could be more precise. For example, \"adjusts the flow valve based on the browse gesture input\" and \"opens the flow valve for a predetermined duration\" need to be more specific about what constitutes a \"browse gesture\" and how the \"predetermined duration\" is determined.\n\nAntecedent Basis: The claim has good antecedent basis, but it would be clearer if the terms were explicitly linked to the earlier elements. For example, \"the controller opens the flow valve\" should reference the \"flow valve\" mentioned earlier.\n\nSupport in the Disclosure: The claim is supported by the disclosure, but it should align more closely with the inventive features highlighted in the summary.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not fall into the category of mere instructions to apply an abstract idea using generic computer components.\n\nRevised Claim:\nA computer-implemented method comprising:\npresenting a plurality of available beverages on a graphical display using a controller;\nreceiving a browse ges",
+   "claim": "A computer-implemented method comprising: presenting a plurality of available beverages on a graphical display using a controller; receiving a browse gesture input to navigate through the available beverages using a gesture capture device, wherein the controller adjusts the flow valve based on the browse gesture input; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling the beverage dispenser to dispense the selected beverage using the controller; receiving a dispense gesture input to control the dispensing process using the gesture capture device, wherein the controller opens the flow valve for a predetermined duration to dispense the selected beverage, and the predetermined duration is automatically determined by the controller based on the selected beverage.",
+   "U": 0.6728013353307479,
+   "U_all": 0.6728013353307479,
+   "scores": {
+    "B": 0.61684,
+    "N": 0.52019,
+    "F": 0.95441,
+    "D": 0.92,
+    "A": 0.3075,
+    "K": 0.66713
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 7168,
+    "completion_tokens": 2783,
+    "total_tokens": 9951,
+    "cached_calls": 0,
+    "seconds": 80.25
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is broader than necessary. It should focus more on the inventive features rather than including every action described in the invention summary. Specifically, the automatic determination of the predetermined duration based on the selected beverage is not clearly an inventive feature based on the summary.\n\nClarity and Definiteness: The claim is clear but could be more precise. For example, \"a predetermined duration\" should be defined or quantified if possible. Also, \"browse gesture input\" and \"dispense gesture input\" need to be more specific.\n\nAntecedent Basis: The claim has good antecedent basis, but \"controller\" and \"flow valve\" are used multiple times without clear reference back to them.\n\nSupport in the Disclosure: The claim covers all essential elements mentioned in the summary, but it should be more aligned with the inventive features.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena.\n\n**Revised Claim:**\nA computer-implemented method comprising: presenting a plurality of available beverages on a graphical display using a controller; receiving a browse gesture input to navigate through the available beverages using a gesture capture device, wherein the controller adjusts the flow valve based on the browse gesture input; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; ",
+   "claim": "A computer-implemented method comprising: presenting a plurality of available beverages on a graphical display using a controller; receiving a browse gesture input to navigate through the available beverages using a gesture capture device, wherein the controller adjusts a flow valve based on the browse gesture input; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling a beverage dispenser to dispense the selected beverage using the controller; receiving a dispense gesture input to control the dispensing process using the gesture capture device, wherein the controller opens the flow valve for a predetermined duration to dispense the selected beverage, and the predetermined duration is predefined for each beverage.",
+   "U": 0.7375108411212636,
+   "U_all": 0.7375108411212636,
+   "scores": {
+    "B": 0.63064,
+    "N": 0.51473,
+    "F": 0.95067,
+    "D": 0.92,
+    "A": 0.3075,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 8396,
+    "completion_tokens": 3247,
+    "total_tokens": 11643,
+    "cached_calls": 0,
+    "seconds": 93.58
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, the claim could emphasize the intuitive gesture-based navigation and selection, which are highlighted as key inventive features.\n\nClarity and Definiteness: The claim is clear and definite, though \"predetermined duration\" could be more specific. Consider specifying the unit of time (e.g., seconds).\n\nAntecedent Basis: The claim has good antecedent basis, with each element clearly linked to the corresponding feature in the disclosure.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the essential elements and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the invention.\n\nRevised Claim:\nA computer-implemented method comprising: presenting a plurality of available beverages on a graphical display using a controller; receiving a browse gesture input to navigate through the available beverages using a gesture capture device, wherein the controller adjusts a flow valve based on the browse gesture input; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling a beverage dispenser to dispense the selected beverage using the controller; receivi",
+   "claim": "A computer-implemented method comprising: presenting a plurality of available beverages on a graphical display using a controller; receiving a browse gesture input to navigate through the available beverages using a gesture capture device, wherein the controller adjusts a flow valve based on the browse gesture input; receiving a selection gesture input to select a beverage from the plurality of available beverages using the gesture capture device; controlling a beverage dispenser to dispense the selected beverage using the controller; receiving a dispense gesture input to control the dispensing process using the gesture capture device, wherein the controller opens the flow valve for a specified duration (e.g., in seconds) to dispense the selected beverage, and the specified duration is predefined for each beverage, thereby providing intuitive gesture-based navigation and selection of beverages to enhance user experience and reduce physical contact and contamination risks.",
+   "U": 0.6795055042419006,
+   "U_all": 0.6795055042419006,
+   "scores": {
+    "B": 0.5757,
+    "N": 0.53176,
+    "F": 0.94463,
+    "D": 0.92,
+    "A": 0.245,
+    "K": 0.65006
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 9605,
+    "completion_tokens": 3733,
+    "total_tokens": 13338,
+    "cached_calls": 0,
+    "seconds": 107.37
+   }
+  }
+ ],
+ "wall_seconds": 128.3,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1927,
+  "completion_tokens": 104,
+  "total_tokens": 2031,
+  "cached_calls": 0,
+  "seconds": 3.74
+ }
+}

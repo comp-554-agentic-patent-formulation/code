@@ -1,0 +1,152 @@
+{
+ "problem": "To provide an odorless and tasteless oral pharmaceutical composition of oseltamivir suitable for children and infants, and a method to prepare such a composition.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "oseltamivir",
+   "type": "component",
+   "essential": true,
+   "genus": "antiviral"
+  },
+  {
+   "id": "E2",
+   "name": "pellet core",
+   "type": "component",
+   "essential": true,
+   "genus": "pellet"
+  },
+  {
+   "id": "E3",
+   "name": "coating layer",
+   "type": "component",
+   "essential": true,
+   "genus": "coating"
+  },
+  {
+   "id": "E4",
+   "name": "polyacrylic acid resin IV",
+   "type": "component",
+   "essential": true,
+   "genus": "resin"
+  },
+  {
+   "id": "E5",
+   "name": "blank pellet",
+   "type": "component",
+   "essential": true,
+   "genus": "pellet"
+  },
+  {
+   "id": "E6",
+   "name": "filler",
+   "type": "component",
+   "essential": false,
+   "genus": "excipient"
+  },
+  {
+   "id": "E7",
+   "name": "adhesive",
+   "type": "component",
+   "essential": false,
+   "genus": "excipient"
+  },
+  {
+   "id": "E8",
+   "name": "anti-sticking agent",
+   "type": "component",
+   "essential": false,
+   "genus": "excipient"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "grinding",
+   "subject": null,
+   "object": "raw material",
+   "description": "Grind raw materials and excipients",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "sieving",
+   "subject": "raw material",
+   "object": null,
+   "description": "Sieve ground raw materials through a 120-mesh sieve",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "adding",
+   "subject": null,
+   "object": "oseltamivir, filler, and anti-sticking agent",
+   "description": "Add oseltamivir, filler, and anti-sticking agent to adhesive solution",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "forming",
+   "subject": "materials for active ingredient-loaded layer",
+   "object": null,
+   "description": "Form a suspension with materials for active ingredient-loaded layer",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "atomizing",
+   "subject": "materials for active ingredient-loaded layer",
+   "object": "blank pellets",
+   "description": "Atomize and spray materials for active ingredient-loaded layer onto blank pellets",
+   "essential": true
+  },
+  {
+   "id": "A6",
+   "verb": "coating",
+   "subject": "polyacrylic acid resin IV solution",
+   "object": "active ingredient-loaded pellet cores",
+   "description": "Coat active ingredient-loaded pellet cores with polyacrylic acid resin IV solution",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "is active ingredient of",
+   "target": "E2"
+  },
+  {
+   "source": "E4",
+   "relation": "is coating material of",
+   "target": "E3"
+  },
+  {
+   "source": "E5",
+   "relation": "is blank carrier of",
+   "target": "E2"
+  },
+  {
+   "source": "E7",
+   "relation": "is used for",
+   "target": "A3"
+  },
+  {
+   "source": "E8",
+   "relation": "is used for",
+   "target": "A3"
+  }
+ ],
+ "inventive_features": [
+  "odorless and tasteless",
+  "granularity enabling preparation into formulations suitable for children and infants",
+  "stable preparation intermediate after coating",
+  "optimized formula with specific proportions of components"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3915,
+  "completion_tokens": 840,
+  "total_tokens": 4755,
+  "cached_calls": 0,
+  "seconds": 41.99
+ }
+}

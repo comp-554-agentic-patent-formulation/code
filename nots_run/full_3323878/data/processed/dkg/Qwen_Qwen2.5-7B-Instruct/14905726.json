@@ -1,0 +1,109 @@
+{
+ "problem": "Provide new treatments for cancer, specifically targeting hyperproliferative diseases.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "Skp2 inhibitor",
+   "type": "component",
+   "essential": true,
+   "genus": "compound"
+  },
+  {
+   "id": "E2",
+   "name": "Chromenone derivative",
+   "type": "component",
+   "essential": true,
+   "genus": "compound"
+  },
+  {
+   "id": "E3",
+   "name": "Pluripotent, multipotent or totipotent cell",
+   "type": "entity",
+   "essential": true,
+   "genus": "cell"
+  },
+  {
+   "id": "E4",
+   "name": "Cancer",
+   "type": "disease",
+   "essential": true,
+   "genus": "disease"
+  },
+  {
+   "id": "E5",
+   "name": "Pharmaceutical composition",
+   "type": "component",
+   "essential": true,
+   "genus": "composition"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "administering",
+   "subject": "E5",
+   "object": "E4",
+   "description": "Administering a compound to a subject to treat cancer.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "contacting",
+   "subject": "E2",
+   "object": "E3",
+   "description": "Contacting cells with a chromenone derivative to reduce differentiation.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "selecting",
+   "subject": null,
+   "object": "E2",
+   "description": "Selecting a chromenone derivative with the capability to reduce differentiation of pluripotent, multipotent or totipotent cells.",
+   "essential": false
+  },
+  {
+   "id": "A4",
+   "verb": "formulating",
+   "subject": "E5",
+   "object": null,
+   "description": "Formulating a pharmaceutical composition for intravenous, intraperitoneal, or other administration routes.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "inhibits",
+   "target": "E4"
+  },
+  {
+   "source": "E2",
+   "relation": "is-a-type-of",
+   "target": "E1"
+  },
+  {
+   "source": "E3",
+   "relation": "is-treated-with",
+   "target": "E2"
+  },
+  {
+   "source": "E5",
+   "relation": "contains",
+   "target": "E1"
+  }
+ ],
+ "inventive_features": [
+  "Inhibitors of Skp2",
+  "Chromenone derivatives with specific substituent groups",
+  "Reduction of differentiation in pluripotent, multipotent or totipotent cells"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 4942,
+  "completion_tokens": 590,
+  "total_tokens": 5532,
+  "cached_calls": 0,
+  "seconds": 21.67
+ }
+}

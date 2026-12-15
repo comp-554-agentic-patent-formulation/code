@@ -1,0 +1,226 @@
+{
+ "patent_id": "14996628",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: obtaining lane marking image data from a roadway; processing the lane marking image data to detect lane markings on the roadway; identifying a turn-only lane and a shared turn lane in response to the detected lane markings; obtaining image data via an image apparatus, the image data comprising at least one of graphic data and text data from a roadway sign, and street light image data for an intersection on the roadway; processing the image data to detect at least one of a graphic image and text from the image data relating to the roadway sign, and to process the street light image data to determine a street light status; determining rules for turning on the intersection of the roadway, via an identification module, based on the processed image data relating to the roadway sign, wherein the identification module is further configured to determine if the turn on the roadway is allowed based on the determined street light status.",
+  "U": 0.6131346007142046,
+  "U_all": 0.6131346007142046,
+  "scores": {
+   "B": 0.43801,
+   "N": 0.7472,
+   "F": 0.97687,
+   "D": 0.75,
+   "A": 0.85,
+   "K": 0.38328
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: obtaining image data via an image apparatus, the image data comprising roadway sign image data and street light image data; processing the image data to detect visual indicia from the roadway sign and street light; identifying rules for turning on the intersection based on the processed image data, wherein the rules include identifying exit-only lanes based on visual indicia from the roadway signs; and determining if a turn on the roadway is allowed based on the identified rules and the street light status.",
+ "final_U": 0.6251616157872801,
+ "final_U_all": 0.6251616157872801,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 8934,
+  "completion_tokens": 3523,
+  "total_tokens": 12457,
+  "cached_calls": 0,
+  "seconds": 97.16
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is broader than the disclosure supports. The draft claim includes obtaining and processing \"graphic data and text data from a roadway sign\" and \"street light image data,\" which are not explicitly mentioned in the invention summary. The summary focuses on detecting a graphic image and text from the sign and processing street light image data to determine the status, but does not mention obtaining or processing additional types of data.\n\nClarity and Definiteness: The claim is clear and definite, though it could be slightly more precise by specifying that the \"image data\" obtained via the image apparatus includes only the necessary components (e.g., \"obtaining image data via an image apparatus, the image data comprising at least one of a graphic image and text from a roadway sign, and street light image data for an intersection\").\n\nAntecedent Basis: The term \"identification module\" is used without prior introduction, which may cause confusion. It should be introduced earlier in the claim or defined clearly.\n\nSupport in the Disclosure: The claim includes elements that are not supported by the invention summary, such as obtaining and processing \"graphic data and text data from a roadway sign\" and \"street light image data.\" The summary mentions detecting a graphic image and text from the sign and processing street light image data to determine the status, but does not include obtaining or processing additional types of data.\n\nPatent-Eligibility: The claim appears t",
+   "claim": "A computer-implemented method comprising: obtaining lane marking image data from a roadway; processing the lane marking image data to detect lane markings on the roadway; identifying a turn-only lane and a shared turn lane in response to the detected lane markings; obtaining image data via an image apparatus, the image data comprising at least one of a graphic image and text from a roadway sign, and street light image data for an intersection on the roadway; processing the image data to detect a graphic image and text from the image data relating to the roadway sign, and to process the street light image data to determine a street light status; determining rules for turning on the intersection of the roadway, via an identification module, based on the processed image data relating to the roadway sign, and determining if the turn on the roadway is allowed based on the determined street light status.",
+   "U": 0.6385570291191965,
+   "U_all": 0.6385570291191965,
+   "scores": {
+    "B": 0.52499,
+    "N": 0.73587,
+    "F": 0.97744,
+    "D": 0.75,
+    "A": 0.85,
+    "K": 0.30696
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 1246,
+    "completion_tokens": 537,
+    "total_tokens": 1783,
+    "cached_calls": 0,
+    "seconds": 15.65
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is broader than the disclosure supports. The draft claim includes steps that are not explicitly mentioned in the invention summary, such as processing street light image data to determine the street light status. This should be narrowed to align more closely with the disclosed inventive features.\n\nClarity and Definiteness: The claim is clear but could benefit from specifying what \"obtaining lane marking image data\" entails. Additionally, \"determining rules for turning on the intersection\" is somewhat vague and should be clarified.\n\nAntecedent Basis: The term \"identification module\" is used without prior introduction or definition, which creates antecedent basis issues.\n\nSupport in the Disclosure: The claim includes steps like processing street light image data to determine the street light status, which is not supported by the provided invention summary.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that all steps are supported by the disclosure and that the claim does not overly narrow the scope beyond what is disclosed.\n\nRevised Claim:\nA computer-implemented method comprising: obtaining lane marking image data from a roadway; processing the lane marking image data to detect lane markings on the roadway, wherein high frequency lane markings indicate an exit-only lane and solid lane markings indicate an impending exit; identifying a turn-only lane and a ",
+   "claim": "A computer-implemented method comprising: obtaining lane marking image data from a roadway, wherein high frequency lane markings indicate an exit-only lane and solid lane markings indicate an impending exit; processing the lane marking image data to detect lane markings on the roadway and identify a turn-only lane and a shared turn lane in response to the detected lane markings; obtaining image data via an image apparatus, the image data comprising at least one of a graphic image and text from a roadway sign; processing the image data to detect a graphic image and text from the image data relating to the roadway sign; determining rules for turning on the intersection of the roadway, via an identification module, based on the processed image data relating to the roadway sign; and determining if the turn on the roadway is allowed based on the determined street light status.",
+   "U": 0.5783844433606229,
+   "U_all": 0.5783844433606229,
+   "scores": {
+    "B": 0.48281,
+    "N": 0.72653,
+    "F": 0.97644,
+    "D": 0.83333,
+    "A": 0.85,
+    "K": 0.69881
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 2485,
+    "completion_tokens": 1081,
+    "total_tokens": 3566,
+    "cached_calls": 0,
+    "seconds": 31.43
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is broader than the disclosure supports. The draft claim includes steps that are not explicitly mentioned in the invention summary, such as processing lane marking image data to detect lane markings and identify specific types of lanes. This should be narrowed to align more closely with the disclosed inventive features.\n\nClarity and Definiteness: The claim is clear but could be more precise. For example, \"high frequency lane markings indicate an exit-only lane and solid lane markings indicate an impending exit\" is somewhat vague. It would be better to define these terms or provide examples.\n\nAntecedent Basis: The term \"street light status\" is used without clear antecedent basis. It should be defined earlier in the claim or clearly linked to a previous step.\n\nSupport in the Disclosure: The claim includes steps that are not supported by the invention summary, such as processing lane marking image data to detect lane markings and identify specific types of lanes. These steps need to be removed or better aligned with the disclosed features.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that all steps are supported by the disclosure and that the claim is not overly broad.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: obtaining image data from a roadway sign and street lights via an image apparatus, the image data comprising at least one of a graphic image and text from the roadway sign and street light status; processing the image data to detect a graphic image and text from the image data relating to the roadway sign and to determine the street light status; identifying rules for turning on the intersection of the roadway, via an identification module, based on the processed image data relating to the roadway sign and street light status; and determining if the turn on the roadway is allowed based on the determined street light status.",
+   "U": 0.6411025046663056,
+   "U_all": 0.6411025046663056,
+   "scores": {
+    "B": 0.71451,
+    "N": 0.81859,
+    "F": 0.98314,
+    "D": 0.8125,
+    "A": 0.85,
+    "K": 0.63212
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 3576,
+    "completion_tokens": 1455,
+    "total_tokens": 5031,
+    "cached_calls": 0,
+    "seconds": 42.26
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is broader than the disclosed invention. The draft claim includes obtaining and processing image data from both roadway signs and street lights, which is supported by the disclosure. However, the inventive features mentioned in the summary focus on lane markings and do not explicitly mention the use of signs and street lights. Consider narrowing the claim to focus more on the inventive features related to lane markings.\n\nClarity and Definiteness: The claim is clear but could be more specific about what constitutes \"graphic image and text\" and how the street light status is determined. Additionally, the term \"intersection\" is used without clear definition or context.\n\nAntecedent Basis: The term \"intersection\" lacks antecedent basis in the claim.\n\nSupport in the Disclosure: The claim is supported by the disclosure, but the focus should align more closely with the inventive features described.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. However, ensure that the claim does not preempt all possible implementations of the inventive concept.\n\nActionable Feedback: \n1. Narrow the scope to focus on lane markings and remove references to signs and street lights unless specifically supported by the disclosure.\n2. Clarify what constitutes \"graphic image and text\" and how the street light status is determined.\n3. Define \"intersection\" or remove its usage if not n",
+   "claim": "A computer-implemented method comprising: obtaining lane marking image data via an image apparatus, the lane marking image data comprising high frequency lane markings and solid lane markings; processing the lane marking image data to detect high frequency lane markings and solid lane markings indicative of exit-only lanes; identifying exit-only lanes based on the detected lane markings; and determining if a turn on the roadway is allowed based on the identified exit-only lanes.",
+   "U": 0.5916811630311759,
+   "U_all": 0.5916811630311759,
+   "scores": {
+    "B": 0.7104,
+    "N": 0.70674,
+    "F": 0.94014,
+    "D": 0.5625,
+    "A": 0.85,
+    "K": 0.51969
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 4719,
+    "completion_tokens": 1918,
+    "total_tokens": 6637,
+    "cached_calls": 0,
+    "seconds": 55.22
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is broader than the disclosure supports. The invention summary focuses on using both roadway signs and street light image data, but the claim only mentions lane marking image data. Restrict the claim to align with the disclosed inventive features.\n\nClarity and Definiteness: Clear, but could be more precise by defining \"high frequency lane markings\" and \"solid lane markings.\"\n\nAntecedent Basis: The term \"exit-only lanes\" is used without clear antecedent basis in the claim.\n\nSupport in the Disclosure: The claim includes elements not supported by the invention summary, such as determining if a turn is allowed based on street light status, which is not mentioned.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible methods of identifying exit-only lanes.\n\nFeedback: Restrict the claim to the disclosed inventive features and remove unsupported elements. Define terms like \"high frequency lane markings\" and \"solid lane markings.\" Ensure proper antecedent basis.\n\nDRAFT CLAIM (REVISION):\nA computer-implemented method comprising: obtaining lane marking image data via an image apparatus, the lane marking image data comprising high frequency lane markings and solid lane markings; processing the lane marking image data to detect high frequency lane markings and solid lane markings indicative of exit-only lanes; identifying exit-on",
+   "claim": "A computer-implemented method comprising: obtaining lane marking image data via an image apparatus, the lane marking image data comprising high frequency lane markings and solid lane markings; processing the lane marking image data to detect high frequency lane markings and solid lane markings indicative of exit-only lanes; identifying exit-only lanes based on the detected lane markings; and determining if a turn on the roadway is allowed based on the identified exit-only lanes, wherein the high frequency lane markings are characterized by a higher frequency pattern compared to solid lane markings and the solid lane markings are continuous lines or bands.",
+   "U": 0.5563849698568086,
+   "U_all": 0.5563849698568086,
+   "scores": {
+    "B": 0.63663,
+    "N": 0.78145,
+    "F": 0.90147,
+    "D": 0.5625,
+    "A": 0.85,
+    "K": 0.69374
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 5717,
+    "completion_tokens": 2343,
+    "total_tokens": 8060,
+    "cached_calls": 0,
+    "seconds": 66.96
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broader than the disclosure supports. The invention summary focuses on using both roadway signs and street lights, but the claim only mentions lane marking image data. Restrict the claim to better align with the disclosed invention.\n\nClarity and Definiteness: Clear, but could be more precise about what constitutes \"high frequency\" and \"solid lane markings.\"\n\nAntecedent Basis: Proper antecedent basis is provided for all terms used.\n\nSupport in the Disclosure: The claim lacks support for the use of street lights and signs, which are essential entities mentioned in the summary.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and is likely eligible.\n\nFeedback: Restrict the claim to lane marking image data and remove references to street lights and signs. Define \"high frequency\" and \"solid lane markings.\"\n\nRevised Claim:\nA computer-implemented method comprising: obtaining lane marking image data via an image apparatus, the lane marking image data comprising high frequency lane markings and solid lane markings; processing the lane marking image data to detect high frequency lane markings and solid lane markings indicative of exit-only lanes; identifying exit-only lanes based on the detected lane markings; and determining if a turn on the roadway is allowed based on the identified exit-only lanes, wherein the high frequency lane markings are characterized by a higher frequency pattern compared to solid lane markings and the solid ",
+   "claim": "A computer-implemented method comprising: obtaining lane marking image data via an image apparatus, the lane marking image data comprising high frequency lane markings and solid lane markings; processing the lane marking image data to detect high frequency lane markings and solid lane markings indicative of exit-only lanes; identifying exit-only lanes based on the detected lane markings; and determining if a turn on the roadway is allowed based on the identified exit-only lanes, wherein the high frequency lane markings are characterized by a higher frequency pattern compared to solid lane markings and the solid lane markings are continuous lines or bands.",
+   "U": 0.5563849698568086,
+   "U_all": 0.5563849698568086,
+   "scores": {
+    "B": 0.63663,
+    "N": 0.78145,
+    "F": 0.90147,
+    "D": 0.5625,
+    "A": 0.85,
+    "K": 0.69374
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 6759,
+    "completion_tokens": 2643,
+    "total_tokens": 9402,
+    "cached_calls": 0,
+    "seconds": 75.05
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is broader than the disclosure supports. The invention summary focuses on using both roadway signs and street lights, but the claim only mentions lane marking image data. Restrict the claim to better align with the disclosed invention.\n\nClarity and Definiteness: Clear, but could be more precise about what constitutes \"high frequency\" and \"solid lane markings.\"\n\nAntecedent Basis: Proper antecedent basis is provided for all terms used.\n\nSupport in the Disclosure: The claim lacks support for the use of street lights and signs, which are essential entities in the invention summary.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and is likely eligible under 35 U.S.C. \u00a7 101.\n\nFeedback: Restrict the claim to lane marking image data and remove references to street lights and signs. Define \"high frequency\" and \"solid lane markings.\"\n\nREVISION:\nA computer-implemented method comprising: obtaining lane marking image data via an image apparatus, the lane marking image data comprising high frequency lane markings and solid lane markings; processing the lane marking image data to detect high frequency lane markings and solid lane markings indicative of exit-only lanes; identifying exit-only lanes based on the detected lane markings; and determining if a turn on the roadway is allowed based on the identified exit-only lanes, wherein the high frequency lane markings are characterized by a higher frequency pattern compared to solid lane markin",
+   "claim": "A computer-implemented method comprising: obtaining lane marking image data and street light image data via an image apparatus, the lane marking image data comprising high frequency lane markings characterized by a higher frequency pattern compared to solid lane markings and the solid lane markings being continuous lines or bands, and the street light image data indicative of street light status; processing the lane marking image data and street light image data to detect high frequency lane markings and solid lane markings indicative of exit-only lanes and determine street light status; identifying exit-only lanes based on the detected lane markings; and determining if a turn on the roadway is allowed based on the identified exit-only lanes and the street light status.",
+   "U": 0.5763650019274141,
+   "U_all": 0.5763650019274141,
+   "scores": {
+    "B": 0.62005,
+    "N": 0.77782,
+    "F": 0.92163,
+    "D": 0.6875,
+    "A": 0.85,
+    "K": 0.69881
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 7803,
+    "completion_tokens": 3076,
+    "total_tokens": 10879,
+    "cached_calls": 0,
+    "seconds": 86.55
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is broader than the disclosure supports. The draft claim includes high frequency lane markings and solid lane markings, which are not explicitly mentioned in the invention summary as essential features. The summary focuses on using visual indicia from turn signs and street lights, and does not mention specific types of lane markings.\n\nClarity and Definiteness: The claim is clear but could be more precise. For example, \"high frequency lane markings\" and \"solid lane markings\" should be defined or described more clearly.\n\nAntecedent Basis: The term \"street light status\" is used without clear antecedent basis in the claim steps.\n\nSupport in the Disclosure: The claim steps are supported by the disclosure, but the specific use of high frequency and solid lane markings is not.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and is likely eligible under 35 U.S.C. \u00a7 101.\n\nFeedback: \n1. Narrow the scope to focus on the essential features mentioned in the summary.\n2. Define \"high frequency lane markings\" and \"solid lane markings.\"\n3. Ensure \"street light status\" has clear antecedent basis.\n4. Remove or clarify the reference to specific types of lane markings unless they are explicitly disclosed as essential.\n\nRevised Claim:\nA computer-implemented method comprising: obtaining image data via an image apparatus, the image data comprising roadway sign image data and street light image data; processing the image data to detect visual indicia ",
+   "claim": "A computer-implemented method comprising: obtaining image data via an image apparatus, the image data comprising roadway sign image data and street light image data; processing the image data to detect visual indicia from the roadway sign and street light; identifying rules for turning on the intersection based on the processed image data, wherein the rules include identifying exit-only lanes based on visual indicia from the roadway signs; and determining if a turn on the roadway is allowed based on the identified rules and the street light status.",
+   "U": 0.6251616157872801,
+   "U_all": 0.6251616157872801,
+   "scores": {
+    "B": 0.72028,
+    "N": 0.82333,
+    "F": 0.98127,
+    "D": 0.8125,
+    "A": 0.85,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 8934,
+    "completion_tokens": 3523,
+    "total_tokens": 12457,
+    "cached_calls": 0,
+    "seconds": 97.16
+   }
+  }
+ ],
+ "wall_seconds": 101.0,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1740,
+  "completion_tokens": 180,
+  "total_tokens": 1920,
+  "cached_calls": 0,
+  "seconds": 10.59
+ }
+}

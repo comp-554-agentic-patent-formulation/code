@@ -1,0 +1,134 @@
+{
+ "problem": "Mitigating sag in the forming body of a glass forming apparatus to improve the stability and service life of the forming body and the uniformity of the glass ribbon.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "forming body",
+   "type": "component",
+   "essential": true,
+   "genus": "body"
+  },
+  {
+   "id": "E2",
+   "name": "cradle assembly",
+   "type": "component",
+   "essential": true,
+   "genus": "assembly"
+  },
+  {
+   "id": "E3",
+   "name": "first forming surface",
+   "type": "component",
+   "essential": true,
+   "genus": "surface"
+  },
+  {
+   "id": "E4",
+   "name": "second forming surface",
+   "type": "component",
+   "essential": true,
+   "genus": "surface"
+  },
+  {
+   "id": "E5",
+   "name": "root",
+   "type": "component",
+   "essential": true,
+   "genus": "junction"
+  },
+  {
+   "id": "E6",
+   "name": "end block",
+   "type": "component",
+   "essential": true,
+   "genus": "block"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "engaging",
+   "subject": "E2",
+   "object": "E3",
+   "description": "The cradle assembly engages with the first forming surface.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "engaging",
+   "subject": "E2",
+   "object": "E4",
+   "description": "The cradle assembly engages with the second forming surface.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "imparting",
+   "subject": "E2",
+   "object": "E1",
+   "description": "The cradle assembly imparts a holding force to the forming body.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "engaging",
+   "subject": "null",
+   "object": "E6",
+   "description": "An end block engages with an end face of the forming body.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "imparting",
+   "subject": "E6",
+   "object": "E1",
+   "description": "The end block imparts a compression force to the forming body.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "converges at",
+   "target": "E5"
+  },
+  {
+   "source": "E2",
+   "relation": "engages with",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "engages with",
+   "target": "E4"
+  },
+  {
+   "source": "E3",
+   "relation": "converges at",
+   "target": "E5"
+  },
+  {
+   "source": "E4",
+   "relation": "converges at",
+   "target": "E5"
+  },
+  {
+   "source": "E6",
+   "relation": "engages with",
+   "target": "E1"
+  }
+ ],
+ "inventive_features": [
+  "Engaging cradle assemblies with the forming surfaces to mitigate sag",
+  "Imparting a holding force to the forming body with the cradle assemblies",
+  "Engaging end blocks with the end faces of the forming body to impart a compression force"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3600,
+  "completion_tokens": 719,
+  "total_tokens": 4319,
+  "cached_calls": 0,
+  "seconds": 24.04
+ }
+}

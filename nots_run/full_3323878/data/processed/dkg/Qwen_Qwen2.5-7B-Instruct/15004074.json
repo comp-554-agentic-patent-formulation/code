@@ -1,0 +1,177 @@
+{
+ "problem": "To provide an efficient and flexible system for launching, recovering, and handling waterborne vehicles on a ship without the need for cranes.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "track system",
+   "type": "component",
+   "essential": true,
+   "genus": "track"
+  },
+  {
+   "id": "E2",
+   "name": "stern door",
+   "type": "component",
+   "essential": true,
+   "genus": "door"
+  },
+  {
+   "id": "E3",
+   "name": "aft cradle",
+   "type": "component",
+   "essential": true,
+   "genus": "cradle"
+  },
+  {
+   "id": "E4",
+   "name": "forward cradle",
+   "type": "component",
+   "essential": true,
+   "genus": "cradle"
+  },
+  {
+   "id": "E5",
+   "name": "winches",
+   "type": "component",
+   "essential": true,
+   "genus": "mechanical device"
+  },
+  {
+   "id": "E6",
+   "name": "waterborne vehicle",
+   "type": "data",
+   "essential": true,
+   "genus": "vehicle"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "arranges",
+   "subject": null,
+   "object": "E1",
+   "description": "The track system is arranged on a deck of a ship and a stern door.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "connects",
+   "subject": "E3",
+   "object": "E1",
+   "description": "The aft cradle is connected to the track system.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "moves",
+   "subject": "E3",
+   "object": "E1",
+   "description": "The aft cradle moves along the track system.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "deploys",
+   "subject": "E6",
+   "object": null,
+   "description": "The waterborne vehicle is deployed from the aft cradle into a body of water.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "supports",
+   "subject": "E3",
+   "object": "E6",
+   "description": "The aft cradle supports the waterborne vehicle.",
+   "essential": true
+  },
+  {
+   "id": "A6",
+   "verb": "moves",
+   "subject": "E4",
+   "object": "E1",
+   "description": "The forward cradle moves along the track system.",
+   "essential": false
+  },
+  {
+   "id": "A7",
+   "verb": "transitions",
+   "subject": "E4",
+   "object": "E3",
+   "description": "The second waterborne vehicle is moved from the forward cradle to the aft cradle.",
+   "essential": false
+  },
+  {
+   "id": "A8",
+   "verb": "pivotable",
+   "subject": "E2",
+   "object": null,
+   "description": "The stern door is pivotable relative to a hull of the ship.",
+   "essential": true
+  },
+  {
+   "id": "A9",
+   "verb": "lock",
+   "subject": "E5",
+   "object": "E3",
+   "description": "The lock assembly locks the aft cradle.",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "arranged on",
+   "target": "E2"
+  },
+  {
+   "source": "E3",
+   "relation": "connected to",
+   "target": "E1"
+  },
+  {
+   "source": "E3",
+   "relation": "moves along",
+   "target": "E1"
+  },
+  {
+   "source": "E6",
+   "relation": "supported by",
+   "target": "E3"
+  },
+  {
+   "source": "E4",
+   "relation": "moves along",
+   "target": "E1"
+  },
+  {
+   "source": "E4",
+   "relation": "transitions to",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "pivotable relative to",
+   "target": "E1"
+  },
+  {
+   "source": "E5",
+   "relation": "locks",
+   "target": "E3"
+  }
+ ],
+ "inventive_features": [
+  "Combines functions of stowage and launch/recovery into one cradle",
+  "Uses winches for movement instead of cranes",
+  "Modular track system allows for flexibility in deployment",
+  "Allows vehicles to transition over or through cradles"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3598,
+  "completion_tokens": 955,
+  "total_tokens": 4553,
+  "cached_calls": 0,
+  "seconds": 46.78
+ }
+}

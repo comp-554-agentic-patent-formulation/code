@@ -1,0 +1,4379 @@
+{
+ "patent_id": "14988566",
+ "condition": "full",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with the enclosing application; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and outperforming a lock-based implementation in the presence of high contention.",
+  "U": 0.6795679763922776,
+  "U_all": 0.6795679763922776,
+  "scores": {
+   "B": 0.86847,
+   "N": 0.72793,
+   "F": 0.93186,
+   "D": 0.5125,
+   "A": 0.55,
+   "K": 0.41335
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the operations recorded in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+ "final_U": 0.787069994912769,
+ "final_U_all": 0.787069994912769,
+ "iterations": 100,
+ "converged_at": 15,
+ "usage": {
+  "calls": 120,
+  "prompt_tokens": 138528,
+  "completion_tokens": 10933,
+  "total_tokens": 149461,
+  "cached_calls": 12,
+  "seconds": 296.91
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "A",
+   "priorities": {
+    "B": 0.1315,
+    "N": 0.2721,
+    "F": 0.0681,
+    "D": 0.4875,
+    "A": 0.55,
+    "K": 0.4134
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation and can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with the enclosing application by allowing the application to treat the persistent data structure as a first-class citizen; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and outperforming a lock-based implementation in the presence of high contention by utilizing a non-blocking algorithm.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66351,
+    "B": 0.81161,
+    "N": 0.79956,
+    "F": 0.92452,
+    "D": 0.5125,
+    "A": 0.4875,
+    "K": 0.57965
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with the enclosing application; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and outperforming a lock-based implementation in the presence of high contention.",
+   "U": 0.6795679763922776,
+   "U_all": 0.6795679763922776,
+   "scores": {
+    "B": 0.86847,
+    "N": 0.72793,
+    "F": 0.93186,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.41335
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1294,
+    "completion_tokens": 107,
+    "total_tokens": 1401,
+    "cached_calls": 0,
+    "seconds": 2.6
+   }
+  },
+  {
+   "iter": 2,
+   "target": "D",
+   "priorities": {
+    "B": 0.1315,
+    "N": 0.2721,
+    "F": 0.0681,
+    "D": 0.4875,
+    "A": 0.275,
+    "K": 0.4134
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle, wherein the chronicle records each operation performed on the data structure and can be replayed to recover the current consistent state of the data structure after a failure; enabling the composability of data structure operations with the enclosing application by allowing the application to specify operations that are recorded by the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations; and outperforming a lock-based implementation in the presence of high contention by avoiding locks and providing non-blocking behavior.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.65645,
+    "B": 0.72931,
+    "N": 0.80051,
+    "F": 0.94259,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.70868
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with the enclosing application; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and outperforming a lock-based implementation in the presence of high contention.",
+   "U": 0.6795679763922776,
+   "U_all": 0.6795679763922776,
+   "scores": {
+    "B": 0.86847,
+    "N": 0.72793,
+    "F": 0.93186,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.41335
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2560,
+    "completion_tokens": 231,
+    "total_tokens": 2791,
+    "cached_calls": 0,
+    "seconds": 6.16
+   }
+  },
+  {
+   "iter": 3,
+   "target": "K",
+   "priorities": {
+    "B": 0.1315,
+    "N": 0.2721,
+    "F": 0.0681,
+    "D": 0.2438,
+    "A": 0.275,
+    "K": 0.4134
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and outperforming a lock-based implementation in the presence of contention.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.75189,
+    "B": 0.86631,
+    "N": 0.75209,
+    "F": 0.93042,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and outperforming a lock-based implementation in the presence of contention.",
+   "U": 0.7518854801905275,
+   "U_all": 0.7518854801905275,
+   "scores": {
+    "B": 0.86631,
+    "N": 0.75209,
+    "F": 0.93042,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 3833,
+    "completion_tokens": 298,
+    "total_tokens": 4131,
+    "cached_calls": 0,
+    "seconds": 8.02
+   }
+  },
+  {
+   "iter": 4,
+   "target": "A",
+   "priorities": {
+    "B": 0.1337,
+    "N": 0.2479,
+    "F": 0.0696,
+    "D": 0.2438,
+    "A": 0.275,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle, wherein the chronicle records each operation as a log entry and stores it in a non-volatile memory; enabling composability of data structure operations with an enclosing application via the chronicle, wherein the chronicle provides an interface to the application to compose operations and ensures consistent state transitions; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the log entries in the chronicle; and outperforming a lock-based implementation in the presence of contention by avoiding lock acquisitions and releases for each operation.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69784,
+    "B": 0.68829,
+    "N": 0.63991,
+    "F": 0.88385,
+    "D": 0.525,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and outperforming a lock-based implementation in the presence of contention.",
+   "U": 0.7518854801905275,
+   "U_all": 0.7518854801905275,
+   "scores": {
+    "B": 0.86631,
+    "N": 0.75209,
+    "F": 0.93042,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5134,
+    "completion_tokens": 424,
+    "total_tokens": 5558,
+    "cached_calls": 0,
+    "seconds": 11.24
+   }
+  },
+  {
+   "iter": 5,
+   "target": "N",
+   "priorities": {
+    "B": 0.1337,
+    "N": 0.2479,
+    "F": 0.0696,
+    "D": 0.2438,
+    "A": 0.1375,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.77228,
+    "B": 0.86294,
+    "N": 0.88309,
+    "F": 0.92517,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7722835858742112,
+   "U_all": 0.7722835858742112,
+   "scores": {
+    "B": 0.86294,
+    "N": 0.88309,
+    "F": 0.92517,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 6808,
+    "completion_tokens": 604,
+    "total_tokens": 7412,
+    "cached_calls": 0,
+    "seconds": 16.0
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'chronicle' in preamble",
+     "use of 'and' instead of 'and' to separate last two steps"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "D",
+   "priorities": {
+    "B": 0.1371,
+    "N": 0.1169,
+    "F": 0.0748,
+    "D": 0.2438,
+    "A": 0.1375,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure through a chronicle by recording each operation performed on the data structure, enabling composability of data structure operations with an enclosing application via the chronicle, executing a dedicated recovery handler during recovery to ensure strict failure resilience, and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.57757,
+    "B": 0.92277,
+    "N": 0.51386,
+    "F": 0.92413,
+    "D": 0.25,
+    "A": 0.85,
+    "K": 0.29531
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7722835858742112,
+   "U_all": 0.7722835858742112,
+   "scores": {
+    "B": 0.86294,
+    "N": 0.88309,
+    "F": 0.92517,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 8078,
+    "completion_tokens": 681,
+    "total_tokens": 8759,
+    "cached_calls": 0,
+    "seconds": 17.98
+   }
+  },
+  {
+   "iter": 7,
+   "target": "A",
+   "priorities": {
+    "B": 0.1371,
+    "N": 0.1169,
+    "F": 0.0748,
+    "D": 0.1219,
+    "A": 0.1375,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory and can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application by allowing the application to interact with the data structure through the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75053,
+    "B": 0.8134,
+    "N": 0.86008,
+    "F": 0.93815,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7722835858742112,
+   "U_all": 0.7722835858742112,
+   "scores": {
+    "B": 0.86294,
+    "N": 0.88309,
+    "F": 0.92517,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 9380,
+    "completion_tokens": 784,
+    "total_tokens": 10164,
+    "cached_calls": 0,
+    "seconds": 20.91
+   }
+  },
+  {
+   "iter": 8,
+   "target": "B",
+   "priorities": {
+    "B": 0.1371,
+    "N": 0.1169,
+    "F": 0.0748,
+    "D": 0.1219,
+    "A": 0.0688,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.77296,
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 10696,
+    "completion_tokens": 851,
+    "total_tokens": 11547,
+    "cached_calls": 0,
+    "seconds": 22.67
+   }
+  },
+  {
+   "iter": 9,
+   "target": "B",
+   "priorities": {
+    "B": 0.1359,
+    "N": 0.1147,
+    "F": 0.0741,
+    "D": 0.1219,
+    "A": 0.0688,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure by a chronicle; enabling composability of data structure actions with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77237,
+    "B": 0.8652,
+    "N": 0.89299,
+    "F": 0.91355,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 12011,
+    "completion_tokens": 917,
+    "total_tokens": 12928,
+    "cached_calls": 0,
+    "seconds": 24.57
+   }
+  },
+  {
+   "iter": 10,
+   "target": "D",
+   "priorities": {
+    "B": 0.068,
+    "N": 0.1147,
+    "F": 0.0741,
+    "D": 0.1219,
+    "A": 0.0688,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle that records each operation as it occurs; enabling composability of data structure operations with an enclosing application via the chronicle that provides a replayable log of operations; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations; and providing non-blocking operation execution to enhance performance in the presence of contention by allowing concurrent access to the chronicle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73014,
+    "B": 0.82863,
+    "N": 0.75953,
+    "F": 0.91765,
+    "D": 0.425,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 13706,
+    "completion_tokens": 1124,
+    "total_tokens": 14830,
+    "cached_calls": 0,
+    "seconds": 29.75
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'chronicle' in preamble",
+     "use of 'and' instead of 'and' to separate last two steps"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "N",
+   "priorities": {
+    "B": 0.068,
+    "N": 0.1147,
+    "F": 0.0741,
+    "D": 0.0609,
+    "A": 0.0688,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle that can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application via the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75715,
+    "B": 0.84087,
+    "N": 0.88054,
+    "F": 0.92994,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 14953,
+    "completion_tokens": 1210,
+    "total_tokens": 16163,
+    "cached_calls": 0,
+    "seconds": 32.01
+   }
+  },
+  {
+   "iter": 12,
+   "target": "F",
+   "priorities": {
+    "B": 0.068,
+    "N": 0.0574,
+    "F": 0.0741,
+    "D": 0.0609,
+    "A": 0.0688,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the lock-free chronicle stack outperforms a lock-based implementation in the presence of high contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69954,
+    "B": 0.76234,
+    "N": 0.89554,
+    "F": 0.93023,
+    "D": 0.5125,
+    "A": 0.49,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 16221,
+    "completion_tokens": 1298,
+    "total_tokens": 17519,
+    "cached_calls": 0,
+    "seconds": 34.49
+   }
+  },
+  {
+   "iter": 13,
+   "target": "A",
+   "priorities": {
+    "B": 0.068,
+    "N": 0.0574,
+    "F": 0.037,
+    "D": 0.0609,
+    "A": 0.0688,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle that records each operation as it is performed, enabling composability of data structure operations with an enclosing application via the chronicle by allowing the application to query the chronicle for the state of the data structure at any point in time, executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations from the chronicle, and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.51562,
+    "B": 0.86156,
+    "N": 0.54291,
+    "F": 0.90889,
+    "D": 0.25,
+    "A": 0.85,
+    "K": 0.61965
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 17522,
+    "completion_tokens": 1415,
+    "total_tokens": 18937,
+    "cached_calls": 0,
+    "seconds": 38.0
+   }
+  },
+  {
+   "iter": 14,
+   "target": "B",
+   "priorities": {
+    "B": 0.068,
+    "N": 0.0574,
+    "F": 0.037,
+    "D": 0.0609,
+    "A": 0.0344,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure by a chronicle; enabling composability of data structure actions with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77237,
+    "B": 0.8652,
+    "N": 0.89299,
+    "F": 0.91355,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 18837,
+    "completion_tokens": 1481,
+    "total_tokens": 20318,
+    "cached_calls": 0,
+    "seconds": 39.66
+   }
+  },
+  {
+   "iter": 15,
+   "target": "D",
+   "priorities": {
+    "B": 0.034,
+    "N": 0.0574,
+    "F": 0.037,
+    "D": 0.0609,
+    "A": 0.0344,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle, wherein the chronicle records each operation performed on the data structure and stores the history in persistent memory; enabling composability of data structure operations with an enclosing application via the chronicle, wherein the chronicle provides an interface to the application for managing the data structure operations; executing a recovery handler during recovery to ensure strict failure resilience, wherein the recovery handler replays the recorded operations to restore the data structure to its last consistent state; and providing non-blocking operation execution to enhance performance in the presence of contention, wherein the chronicle allows multiple operations to proceed concurrently without blocking.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70056,
+    "B": 0.60073,
+    "N": 0.89382,
+    "F": 0.9498,
+    "D": 0.6125,
+    "A": 0.7,
+    "K": 0.15352
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 20532,
+    "completion_tokens": 1729,
+    "total_tokens": 22261,
+    "cached_calls": 1,
+    "seconds": 46.2
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'chronicle' in preamble",
+     "use of 'and' instead of 'and' to separate last two steps"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "N",
+   "priorities": {
+    "B": 0.034,
+    "N": 0.0574,
+    "F": 0.037,
+    "D": 0.0305,
+    "A": 0.0344,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle that can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application via the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75715,
+    "B": 0.84087,
+    "N": 0.88054,
+    "F": 0.92994,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 21779,
+    "completion_tokens": 1815,
+    "total_tokens": 23594,
+    "cached_calls": 1,
+    "seconds": 48.44
+   }
+  },
+  {
+   "iter": 17,
+   "target": "F",
+   "priorities": {
+    "B": 0.034,
+    "N": 0.0287,
+    "F": 0.037,
+    "D": 0.0305,
+    "A": 0.0344,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the lock-free chronicle stack outperforms a lock-based implementation in the presence of high contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69954,
+    "B": 0.76234,
+    "N": 0.89554,
+    "F": 0.93023,
+    "D": 0.5125,
+    "A": 0.49,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 23047,
+    "completion_tokens": 1903,
+    "total_tokens": 24950,
+    "cached_calls": 1,
+    "seconds": 50.6
+   }
+  },
+  {
+   "iter": 18,
+   "target": "A",
+   "priorities": {
+    "B": 0.034,
+    "N": 0.0287,
+    "F": 0.0185,
+    "D": 0.0305,
+    "A": 0.0344,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation as it is performed on the data structure, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application by allowing the application to interact with the data structure through the chronicle, thereby ensuring strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70471,
+    "B": 0.79058,
+    "N": 0.76071,
+    "F": 0.92187,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.34076
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 24348,
+    "completion_tokens": 2008,
+    "total_tokens": 26356,
+    "cached_calls": 1,
+    "seconds": 53.26
+   }
+  },
+  {
+   "iter": 19,
+   "target": "B",
+   "priorities": {
+    "B": 0.034,
+    "N": 0.0287,
+    "F": 0.0185,
+    "D": 0.0305,
+    "A": 0.0172,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure by a chronicle; enabling composability of data structure actions with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77237,
+    "B": 0.8652,
+    "N": 0.89299,
+    "F": 0.91355,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 25663,
+    "completion_tokens": 2074,
+    "total_tokens": 27737,
+    "cached_calls": 1,
+    "seconds": 55.27
+   }
+  },
+  {
+   "iter": 20,
+   "target": "D",
+   "priorities": {
+    "B": 0.017,
+    "N": 0.0287,
+    "F": 0.0185,
+    "D": 0.0305,
+    "A": 0.0172,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle, wherein the chronicle records each operation performed on the persistent data structure and can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73948,
+    "B": 0.76842,
+    "N": 0.87717,
+    "F": 0.93468,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.31841
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 27358,
+    "completion_tokens": 2284,
+    "total_tokens": 29642,
+    "cached_calls": 2,
+    "seconds": 60.54
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'chronicle' in preamble",
+     "use of 'and' instead of 'and' to separate last two steps"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "N",
+   "priorities": {
+    "B": 0.017,
+    "N": 0.0287,
+    "F": 0.0185,
+    "D": 0.0152,
+    "A": 0.0172,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle that can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75727,
+    "B": 0.84231,
+    "N": 0.88022,
+    "F": 0.92955,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 28605,
+    "completion_tokens": 2369,
+    "total_tokens": 30974,
+    "cached_calls": 2,
+    "seconds": 62.68
+   }
+  },
+  {
+   "iter": 22,
+   "target": "F",
+   "priorities": {
+    "B": 0.017,
+    "N": 0.0143,
+    "F": 0.0185,
+    "D": 0.0152,
+    "A": 0.0172,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the lock-free chronicle stack outperforms a lock-based implementation in the presence of high contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69954,
+    "B": 0.76234,
+    "N": 0.89554,
+    "F": 0.93023,
+    "D": 0.5125,
+    "A": 0.49,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 29873,
+    "completion_tokens": 2457,
+    "total_tokens": 32330,
+    "cached_calls": 2,
+    "seconds": 65.09
+   }
+  },
+  {
+   "iter": 23,
+   "target": "A",
+   "priorities": {
+    "B": 0.017,
+    "N": 0.0143,
+    "F": 0.0093,
+    "D": 0.0152,
+    "A": 0.0172,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in a non-blocking manner and can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application through the chronicle, thereby allowing the application to interact with the data structure in a composable manner; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7466,
+    "B": 0.80613,
+    "N": 0.86024,
+    "F": 0.92171,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 31174,
+    "completion_tokens": 2567,
+    "total_tokens": 33741,
+    "cached_calls": 2,
+    "seconds": 68.15
+   }
+  },
+  {
+   "iter": 24,
+   "target": "B",
+   "priorities": {
+    "B": 0.017,
+    "N": 0.0143,
+    "F": 0.0093,
+    "D": 0.0152,
+    "A": 0.0086,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure by a chronicle; enabling composability of data structure actions with an enclosing application via the chronicle; executing a recovery operation during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7717,
+    "B": 0.8652,
+    "N": 0.88236,
+    "F": 0.92012,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 32489,
+    "completion_tokens": 2633,
+    "total_tokens": 35122,
+    "cached_calls": 2,
+    "seconds": 70.21
+   }
+  },
+  {
+   "iter": 25,
+   "target": "D",
+   "priorities": {
+    "B": 0.0085,
+    "N": 0.0143,
+    "F": 0.0093,
+    "D": 0.0152,
+    "A": 0.0086,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure through a chronicle by recording each operation on the data structure, enabling composability of data structure operations with an enclosing application via the chronicle, executing a recovery handler during recovery to ensure strict failure resilience, and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.58351,
+    "B": 0.92534,
+    "N": 0.52317,
+    "F": 0.92396,
+    "D": 0.25,
+    "A": 0.85,
+    "K": 0.27143
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 34184,
+    "completion_tokens": 2819,
+    "total_tokens": 37003,
+    "cached_calls": 3,
+    "seconds": 74.78
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'chronicle' in preamble",
+     "use of 'and' instead of 'and' to separate last two steps"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "N",
+   "priorities": {
+    "B": 0.0085,
+    "N": 0.0143,
+    "F": 0.0093,
+    "D": 0.0076,
+    "A": 0.0086,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience by replaying the persistent history; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76704,
+    "B": 0.85821,
+    "N": 0.85702,
+    "F": 0.92451,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 35431,
+    "completion_tokens": 2892,
+    "total_tokens": 38323,
+    "cached_calls": 3,
+    "seconds": 76.8
+   }
+  },
+  {
+   "iter": 27,
+   "target": "F",
+   "priorities": {
+    "B": 0.0085,
+    "N": 0.0072,
+    "F": 0.0093,
+    "D": 0.0076,
+    "A": 0.0086,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the lock-free chronicle stack outperforms a lock-based implementation in the presence of high contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69954,
+    "B": 0.76234,
+    "N": 0.89554,
+    "F": 0.93023,
+    "D": 0.5125,
+    "A": 0.49,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 36699,
+    "completion_tokens": 2980,
+    "total_tokens": 39679,
+    "cached_calls": 3,
+    "seconds": 79.45
+   }
+  },
+  {
+   "iter": 28,
+   "target": "A",
+   "priorities": {
+    "B": 0.0085,
+    "N": 0.0072,
+    "F": 0.0046,
+    "D": 0.0076,
+    "A": 0.0086,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle, wherein the chronicle records each operation in a manner that allows for strict failure resilience and non-blocking operation execution; enabling composability of data structure operations with an enclosing application via the chronicle, thereby allowing the application to seamlessly integrate with the persistent data structure without blocking; and executing a recovery handler during recovery to ensure strict failure resilience and non-blocking operation execution.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71539,
+    "B": 0.80741,
+    "N": 0.72392,
+    "F": 0.9277,
+    "D": 0.48333,
+    "A": 0.65,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 38000,
+    "completion_tokens": 3075,
+    "total_tokens": 41075,
+    "cached_calls": 3,
+    "seconds": 82.15
+   }
+  },
+  {
+   "iter": 29,
+   "target": "B",
+   "priorities": {
+    "B": 0.0085,
+    "N": 0.0072,
+    "F": 0.0046,
+    "D": 0.0076,
+    "A": 0.0043,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure by a chronicle; enabling composability of data structure actions with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77237,
+    "B": 0.8652,
+    "N": 0.89299,
+    "F": 0.91355,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 39315,
+    "completion_tokens": 3141,
+    "total_tokens": 42456,
+    "cached_calls": 3,
+    "seconds": 83.89
+   }
+  },
+  {
+   "iter": 30,
+   "target": "D",
+   "priorities": {
+    "B": 0.0042,
+    "N": 0.0072,
+    "F": 0.0046,
+    "D": 0.0076,
+    "A": 0.0043,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle through recording each operation performed on the data structure; enabling composability of data structure operations with an enclosing application via the chronicle by allowing the application to interact with the data structure through the chronicle; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations; and providing non-blocking operation execution to enhance performance in the presence of contention by allowing operations to proceed without waiting for others.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74811,
+    "B": 0.81161,
+    "N": 0.79307,
+    "F": 0.92146,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 41010,
+    "completion_tokens": 3357,
+    "total_tokens": 44367,
+    "cached_calls": 4,
+    "seconds": 89.52
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'chronicle' in preamble",
+     "use of 'and' instead of 'and' to separate last two steps"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "N",
+   "priorities": {
+    "B": 0.0042,
+    "N": 0.0072,
+    "F": 0.0046,
+    "D": 0.0038,
+    "A": 0.0043,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle that can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75727,
+    "B": 0.84231,
+    "N": 0.88022,
+    "F": 0.92955,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 42257,
+    "completion_tokens": 3442,
+    "total_tokens": 45699,
+    "cached_calls": 4,
+    "seconds": 91.91
+   }
+  },
+  {
+   "iter": 32,
+   "target": "F",
+   "priorities": {
+    "B": 0.0042,
+    "N": 0.0036,
+    "F": 0.0046,
+    "D": 0.0038,
+    "A": 0.0043,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the lock-free chronicle stack outperforms a lock-based implementation in the presence of high contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69954,
+    "B": 0.76234,
+    "N": 0.89554,
+    "F": 0.93023,
+    "D": 0.5125,
+    "A": 0.49,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 43525,
+    "completion_tokens": 3530,
+    "total_tokens": 47055,
+    "cached_calls": 4,
+    "seconds": 94.59
+   }
+  },
+  {
+   "iter": 33,
+   "target": "A",
+   "priorities": {
+    "B": 0.0042,
+    "N": 0.0036,
+    "F": 0.0023,
+    "D": 0.0038,
+    "A": 0.0043,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle, wherein the chronicle records each operation as a log entry that is stored in persistent memory and can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application via the chronicle, wherein the chronicle provides an interface for the application to compose operations on the data structure in a non-blocking manner; executing a recovery handler during recovery to ensure strict failure resilience, wherein the recovery handler replays the log entries to restore the data structure to its last consistent state; and providing non-blocking operation execution to enhance performance in the presence of contention, wherein the chronicle ensures that operations on the data structure can proceed without waiting for other operations to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.5922,
+    "B": 0.53359,
+    "N": 0.81188,
+    "F": 0.93349,
+    "D": 0.525,
+    "A": 0.6375,
+    "K": 0.61326
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 44826,
+    "completion_tokens": 3697,
+    "total_tokens": 48523,
+    "cached_calls": 4,
+    "seconds": 99.12
+   }
+  },
+  {
+   "iter": 34,
+   "target": "B",
+   "priorities": {
+    "B": 0.0042,
+    "N": 0.0036,
+    "F": 0.0023,
+    "D": 0.0038,
+    "A": 0.0021,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure by a chronicle; enabling composability of data structure actions with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77237,
+    "B": 0.8652,
+    "N": 0.89299,
+    "F": 0.91355,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 46141,
+    "completion_tokens": 3763,
+    "total_tokens": 49904,
+    "cached_calls": 4,
+    "seconds": 100.81
+   }
+  },
+  {
+   "iter": 35,
+   "target": "D",
+   "priorities": {
+    "B": 0.0021,
+    "N": 0.0036,
+    "F": 0.0023,
+    "D": 0.0038,
+    "A": 0.0021,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure through a chronicle that records each operation, enabling the chronicle to be replayed to recover the data structure's state after a failure, and thereby ensuring strict failure resilience; enabling composability of data structure operations with an enclosing application via the chronicle; and executing a recovery handler during recovery to ensure strict failure resilience.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72651,
+    "B": 0.88039,
+    "N": 0.70773,
+    "F": 0.93759,
+    "D": 0.48333,
+    "A": 0.65,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 47836,
+    "completion_tokens": 3957,
+    "total_tokens": 51793,
+    "cached_calls": 5,
+    "seconds": 105.53
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'chronicle' in preamble",
+     "use of 'and' instead of 'and' to separate last two steps"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "N",
+   "priorities": {
+    "B": 0.0021,
+    "N": 0.0036,
+    "F": 0.0023,
+    "D": 0.0019,
+    "A": 0.0021,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle that can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application via the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75715,
+    "B": 0.84087,
+    "N": 0.88054,
+    "F": 0.92994,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 49083,
+    "completion_tokens": 4043,
+    "total_tokens": 53126,
+    "cached_calls": 5,
+    "seconds": 107.65
+   }
+  },
+  {
+   "iter": 37,
+   "target": "F",
+   "priorities": {
+    "B": 0.0021,
+    "N": 0.0018,
+    "F": 0.0023,
+    "D": 0.0019,
+    "A": 0.0021,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the lock-free chronicle stack outperforms a lock-based implementation in the presence of high contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69954,
+    "B": 0.76234,
+    "N": 0.89554,
+    "F": 0.93023,
+    "D": 0.5125,
+    "A": 0.49,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 50351,
+    "completion_tokens": 4131,
+    "total_tokens": 54482,
+    "cached_calls": 5,
+    "seconds": 110.16
+   }
+  },
+  {
+   "iter": 38,
+   "target": "A",
+   "priorities": {
+    "B": 0.0021,
+    "N": 0.0018,
+    "F": 0.0012,
+    "D": 0.0019,
+    "A": 0.0021,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle that records each operation as a sequence of events in persistent memory; enabling composability of data structure operations with an enclosing application via the chronicle by allowing the application to interact with the data structure through the recorded events; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded events to restore the data structure to its consistent state; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for other operations to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71946,
+    "B": 0.78046,
+    "N": 0.80324,
+    "F": 0.92053,
+    "D": 0.5125,
+    "A": 0.7,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 51652,
+    "completion_tokens": 4251,
+    "total_tokens": 55903,
+    "cached_calls": 5,
+    "seconds": 113.24
+   }
+  },
+  {
+   "iter": 39,
+   "target": "B",
+   "priorities": {
+    "B": 0.0021,
+    "N": 0.0018,
+    "F": 0.0012,
+    "D": 0.0019,
+    "A": 0.0011,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure by a chronicle; enabling composability of data structure actions with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77237,
+    "B": 0.8652,
+    "N": 0.89299,
+    "F": 0.91355,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 52967,
+    "completion_tokens": 4317,
+    "total_tokens": 57284,
+    "cached_calls": 5,
+    "seconds": 114.86
+   }
+  },
+  {
+   "iter": 40,
+   "target": "D",
+   "priorities": {
+    "B": 0.0011,
+    "N": 0.0018,
+    "F": 0.0012,
+    "D": 0.0019,
+    "A": 0.0011,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle that records each operation, enabling composability of data structure operations with an enclosing application via the chronicle, executing a recovery handler during recovery to ensure strict failure resilience, and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.60114,
+    "B": 0.93028,
+    "N": 0.5611,
+    "F": 0.93668,
+    "D": 0.25,
+    "A": 0.85,
+    "K": 0.2212
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 54662,
+    "completion_tokens": 4499,
+    "total_tokens": 59161,
+    "cached_calls": 6,
+    "seconds": 119.01
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'chronicle' in preamble",
+     "use of 'and' instead of 'and' to separate last two steps"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 41,
+   "target": "N",
+   "priorities": {
+    "B": 0.0011,
+    "N": 0.0018,
+    "F": 0.0012,
+    "D": 0.001,
+    "A": 0.0011,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle that can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75727,
+    "B": 0.84231,
+    "N": 0.88022,
+    "F": 0.92955,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 49,
+    "prompt_tokens": 55909,
+    "completion_tokens": 4584,
+    "total_tokens": 60493,
+    "cached_calls": 6,
+    "seconds": 121.54
+   }
+  },
+  {
+   "iter": 42,
+   "target": "F",
+   "priorities": {
+    "B": 0.0011,
+    "N": 0.0009,
+    "F": 0.0012,
+    "D": 0.001,
+    "A": 0.0011,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the lock-free chronicle stack outperforms a lock-based implementation in the presence of high contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69954,
+    "B": 0.76234,
+    "N": 0.89554,
+    "F": 0.93023,
+    "D": 0.5125,
+    "A": 0.49,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 50,
+    "prompt_tokens": 57177,
+    "completion_tokens": 4672,
+    "total_tokens": 61849,
+    "cached_calls": 6,
+    "seconds": 124.07
+   }
+  },
+  {
+   "iter": 43,
+   "target": "A",
+   "priorities": {
+    "B": 0.0011,
+    "N": 0.0009,
+    "F": 0.0006,
+    "D": 0.001,
+    "A": 0.0011,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle, wherein the chronicle records each operation as a log entry that is stored in persistent memory; enabling composability of data structure operations with an enclosing application via the chronicle, wherein the chronicle provides an interface to the enclosing application that allows the application to compose operations on the persistent data structure; executing a recovery handler during recovery to ensure strict failure resilience, wherein the recovery handler replays the log entries to restore the data structure to a consistent state; and providing non-blocking operation execution to enhance performance in the presence of contention, wherein the chronicle uses lock-free algorithms to manage access to the persistent data structure.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.60019,
+    "B": 0.58468,
+    "N": 0.81564,
+    "F": 0.91927,
+    "D": 0.525,
+    "A": 0.85,
+    "K": 0.39347
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 51,
+    "prompt_tokens": 58478,
+    "completion_tokens": 4817,
+    "total_tokens": 63295,
+    "cached_calls": 6,
+    "seconds": 127.65
+   }
+  },
+  {
+   "iter": 44,
+   "target": "B",
+   "priorities": {
+    "B": 0.0011,
+    "N": 0.0009,
+    "F": 0.0006,
+    "D": 0.001,
+    "A": 0.0005,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure by a chronicle; enabling composability of data structure actions with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77237,
+    "B": 0.8652,
+    "N": 0.89299,
+    "F": 0.91355,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 52,
+    "prompt_tokens": 59793,
+    "completion_tokens": 4883,
+    "total_tokens": 64676,
+    "cached_calls": 6,
+    "seconds": 129.43
+   }
+  },
+  {
+   "iter": 45,
+   "target": "D",
+   "priorities": {
+    "B": 0.0005,
+    "N": 0.0009,
+    "F": 0.0006,
+    "D": 0.001,
+    "A": 0.0005,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure through a chronicle that records each operation, enabling composability of data structure operations with an enclosing application via the chronicle, executing a recovery handler during recovery to ensure strict failure resilience, and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.59991,
+    "B": 0.93028,
+    "N": 0.5628,
+    "F": 0.92759,
+    "D": 0.25,
+    "A": 0.85,
+    "K": 0.2212
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 54,
+    "prompt_tokens": 61488,
+    "completion_tokens": 5065,
+    "total_tokens": 66553,
+    "cached_calls": 7,
+    "seconds": 133.76
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'chronicle' in preamble",
+     "use of 'and' instead of 'and' to separate last two steps"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 46,
+   "target": "N",
+   "priorities": {
+    "B": 0.0005,
+    "N": 0.0009,
+    "F": 0.0006,
+    "D": 0.0005,
+    "A": 0.0005,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the persistent history; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76735,
+    "B": 0.85698,
+    "N": 0.86029,
+    "F": 0.92435,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 55,
+    "prompt_tokens": 62735,
+    "completion_tokens": 5139,
+    "total_tokens": 67874,
+    "cached_calls": 7,
+    "seconds": 135.88
+   }
+  },
+  {
+   "iter": 47,
+   "target": "F",
+   "priorities": {
+    "B": 0.0005,
+    "N": 0.0004,
+    "F": 0.0006,
+    "D": 0.0005,
+    "A": 0.0005,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the lock-free chronicle stack outperforms a lock-based implementation in the presence of high contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69954,
+    "B": 0.76234,
+    "N": 0.89554,
+    "F": 0.93023,
+    "D": 0.5125,
+    "A": 0.49,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with an enclosing application via the chronicle; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7729632292326135,
+   "U_all": 0.7729632292326135,
+   "scores": {
+    "B": 0.86408,
+    "N": 0.88526,
+    "F": 0.92594,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 56,
+    "prompt_tokens": 64003,
+    "completion_tokens": 5227,
+    "total_tokens": 69230,
+    "cached_calls": 7,
+    "seconds": 138.58
+   }
+  },
+  {
+   "iter": 48,
+   "target": "A",
+   "priorities": {
+    "B": 0.0005,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0005,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.77938,
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "U": 0.7793803467073223,
+   "U_all": 0.7793803467073223,
+   "scores": {
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 57,
+    "prompt_tokens": 65304,
+    "completion_tokens": 5336,
+    "total_tokens": 70640,
+    "cached_calls": 7,
+    "seconds": 141.43
+   }
+  },
+  {
+   "iter": 49,
+   "target": "A",
+   "priorities": {
+    "B": 0.0008,
+    "N": 0.0009,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory to enable composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76482,
+    "B": 0.83487,
+    "N": 0.67187,
+    "F": 0.92562,
+    "D": 0.48333,
+    "A": 0.1875,
+    "K": 0.13929
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "U": 0.7793803467073223,
+   "U_all": 0.7793803467073223,
+   "scores": {
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 58,
+    "prompt_tokens": 66636,
+    "completion_tokens": 5445,
+    "total_tokens": 72081,
+    "cached_calls": 7,
+    "seconds": 144.71
+   }
+  },
+  {
+   "iter": 50,
+   "target": "A",
+   "priorities": {
+    "B": 0.0008,
+    "N": 0.0009,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.1688,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory to enable composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76482,
+    "B": 0.83487,
+    "N": 0.67187,
+    "F": 0.92562,
+    "D": 0.48333,
+    "A": 0.1875,
+    "K": 0.13929
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "U": 0.7793803467073223,
+   "U_all": 0.7793803467073223,
+   "scores": {
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 60,
+    "prompt_tokens": 68436,
+    "completion_tokens": 5572,
+    "total_tokens": 74008,
+    "cached_calls": 7,
+    "seconds": 148.58
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 51,
+   "target": "A",
+   "priorities": {
+    "B": 0.0008,
+    "N": 0.0009,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0844,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory to enable composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76482,
+    "B": 0.83487,
+    "N": 0.67187,
+    "F": 0.92562,
+    "D": 0.48333,
+    "A": 0.1875,
+    "K": 0.13929
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "U": 0.7793803467073223,
+   "U_all": 0.7793803467073223,
+   "scores": {
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 61,
+    "prompt_tokens": 69768,
+    "completion_tokens": 5681,
+    "total_tokens": 75449,
+    "cached_calls": 7,
+    "seconds": 151.85
+   }
+  },
+  {
+   "iter": 52,
+   "target": "A",
+   "priorities": {
+    "B": 0.0008,
+    "N": 0.0009,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0422,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory, wherein the chronicle maintains a persistent history of operations on the persistent data structure that can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70331,
+    "B": 0.68271,
+    "N": 0.77978,
+    "F": 0.93576,
+    "D": 0.5125,
+    "A": 0.1875,
+    "K": 0.50341
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "U": 0.7793803467073223,
+   "U_all": 0.7793803467073223,
+   "scores": {
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 62,
+    "prompt_tokens": 71100,
+    "completion_tokens": 5824,
+    "total_tokens": 76924,
+    "cached_calls": 7,
+    "seconds": 156.05
+   }
+  },
+  {
+   "iter": 53,
+   "target": "A",
+   "priorities": {
+    "B": 0.0008,
+    "N": 0.0009,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0211,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory to enable composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76482,
+    "B": 0.83487,
+    "N": 0.67187,
+    "F": 0.92562,
+    "D": 0.48333,
+    "A": 0.1875,
+    "K": 0.13929
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "U": 0.7793803467073223,
+   "U_all": 0.7793803467073223,
+   "scores": {
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 63,
+    "prompt_tokens": 72432,
+    "completion_tokens": 5933,
+    "total_tokens": 78365,
+    "cached_calls": 7,
+    "seconds": 159.32
+   }
+  },
+  {
+   "iter": 54,
+   "target": "A",
+   "priorities": {
+    "B": 0.0008,
+    "N": 0.0009,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0105,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory by implementing a lock-free, non-blocking algorithm; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77401,
+    "B": 0.79269,
+    "N": 0.74883,
+    "F": 0.92756,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "U": 0.7793803467073223,
+   "U_all": 0.7793803467073223,
+   "scores": {
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 64,
+    "prompt_tokens": 73764,
+    "completion_tokens": 6051,
+    "total_tokens": 79815,
+    "cached_calls": 7,
+    "seconds": 162.4
+   }
+  },
+  {
+   "iter": 55,
+   "target": "A",
+   "priorities": {
+    "B": 0.0008,
+    "N": 0.0009,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0053,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory, wherein the chronicle maintains a persistent history of operations invoked on the persistent data structure that can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70197,
+    "B": 0.68034,
+    "N": 0.78339,
+    "F": 0.93469,
+    "D": 0.5125,
+    "A": 0.1875,
+    "K": 0.51162
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "U": 0.7793803467073223,
+   "U_all": 0.7793803467073223,
+   "scores": {
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 66,
+    "prompt_tokens": 75564,
+    "completion_tokens": 6213,
+    "total_tokens": 81777,
+    "cached_calls": 8,
+    "seconds": 166.56
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 56,
+   "target": "A",
+   "priorities": {
+    "B": 0.0008,
+    "N": 0.0009,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0026,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory to enable strict failure resilience by replaying the recorded operations in the chronicle; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76871,
+    "B": 0.84765,
+    "N": 0.74129,
+    "F": 0.92751,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "U": 0.7793803467073223,
+   "U_all": 0.7793803467073223,
+   "scores": {
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 67,
+    "prompt_tokens": 76896,
+    "completion_tokens": 6315,
+    "total_tokens": 83211,
+    "cached_calls": 8,
+    "seconds": 169.14
+   }
+  },
+  {
+   "iter": 57,
+   "target": "A",
+   "priorities": {
+    "B": 0.0008,
+    "N": 0.0009,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0013,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory by implementing a lock-free, non-blocking algorithm; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77401,
+    "B": 0.79269,
+    "N": 0.74883,
+    "F": 0.92756,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "U": 0.7793803467073223,
+   "U_all": 0.7793803467073223,
+   "scores": {
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 68,
+    "prompt_tokens": 78228,
+    "completion_tokens": 6433,
+    "total_tokens": 84661,
+    "cached_calls": 8,
+    "seconds": 172.14
+   }
+  },
+  {
+   "iter": 58,
+   "target": "N",
+   "priorities": {
+    "B": 0.0008,
+    "N": 0.0009,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle in a non-blocking manner; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77668,
+    "B": 0.79662,
+    "N": 0.76853,
+    "F": 0.91994,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention by ensuring that operations do not wait for others to complete.",
+   "U": 0.7793803467073223,
+   "U_all": 0.7793803467073223,
+   "scores": {
+    "B": 0.80426,
+    "N": 0.77161,
+    "F": 0.92541,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 69,
+    "prompt_tokens": 79520,
+    "completion_tokens": 6547,
+    "total_tokens": 86067,
+    "cached_calls": 8,
+    "seconds": 176.01
+   }
+  },
+  {
+   "iter": 59,
+   "target": "B",
+   "priorities": {
+    "B": 0.0008,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78132,
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 70,
+    "prompt_tokens": 80877,
+    "completion_tokens": 6644,
+    "total_tokens": 87521,
+    "cached_calls": 8,
+    "seconds": 178.68
+   }
+  },
+  {
+   "iter": 60,
+   "target": "B",
+   "priorities": {
+    "B": 0.1746,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75072,
+    "B": 0.85059,
+    "N": 0.78857,
+    "F": 0.90269,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 72,
+    "prompt_tokens": 82678,
+    "completion_tokens": 6741,
+    "total_tokens": 89419,
+    "cached_calls": 8,
+    "seconds": 181.61
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 61,
+   "target": "B",
+   "priorities": {
+    "B": 0.0873,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75072,
+    "B": 0.85059,
+    "N": 0.78857,
+    "F": 0.90269,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 73,
+    "prompt_tokens": 84023,
+    "completion_tokens": 6820,
+    "total_tokens": 90843,
+    "cached_calls": 8,
+    "seconds": 184.31
+   }
+  },
+  {
+   "iter": 62,
+   "target": "B",
+   "priorities": {
+    "B": 0.0437,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78132,
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 74,
+    "prompt_tokens": 85368,
+    "completion_tokens": 6917,
+    "total_tokens": 92285,
+    "cached_calls": 8,
+    "seconds": 186.8
+   }
+  },
+  {
+   "iter": 63,
+   "target": "B",
+   "priorities": {
+    "B": 0.0218,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76442,
+    "B": 0.86953,
+    "N": 0.83277,
+    "F": 0.92171,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 75,
+    "prompt_tokens": 86713,
+    "completion_tokens": 6978,
+    "total_tokens": 93691,
+    "cached_calls": 8,
+    "seconds": 188.65
+   }
+  },
+  {
+   "iter": 64,
+   "target": "B",
+   "priorities": {
+    "B": 0.0109,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78132,
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 76,
+    "prompt_tokens": 88058,
+    "completion_tokens": 7075,
+    "total_tokens": 95133,
+    "cached_calls": 8,
+    "seconds": 191.5
+   }
+  },
+  {
+   "iter": 65,
+   "target": "B",
+   "priorities": {
+    "B": 0.0055,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78132,
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 78,
+    "prompt_tokens": 89859,
+    "completion_tokens": 7190,
+    "total_tokens": 97049,
+    "cached_calls": 9,
+    "seconds": 195.09
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 66,
+   "target": "B",
+   "priorities": {
+    "B": 0.0027,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76442,
+    "B": 0.86953,
+    "N": 0.83277,
+    "F": 0.92171,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 79,
+    "prompt_tokens": 91204,
+    "completion_tokens": 7251,
+    "total_tokens": 98455,
+    "cached_calls": 9,
+    "seconds": 197.03
+   }
+  },
+  {
+   "iter": 67,
+   "target": "B",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76442,
+    "B": 0.86953,
+    "N": 0.83277,
+    "F": 0.92171,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 80,
+    "prompt_tokens": 92549,
+    "completion_tokens": 7312,
+    "total_tokens": 99861,
+    "cached_calls": 9,
+    "seconds": 198.65
+   }
+  },
+  {
+   "iter": 68,
+   "target": "B",
+   "priorities": {
+    "B": 0.0007,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application; executing a recovery handler during recovery to ensure strict failure resilience; and providing non-blocking operation execution.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76442,
+    "B": 0.86953,
+    "N": 0.83277,
+    "F": 0.92171,
+    "D": 0.5125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 81,
+    "prompt_tokens": 93894,
+    "completion_tokens": 7373,
+    "total_tokens": 101267,
+    "cached_calls": 9,
+    "seconds": 200.31
+   }
+  },
+  {
+   "iter": 69,
+   "target": "A",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory and enables composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77098,
+    "B": 0.85454,
+    "N": 0.68996,
+    "F": 0.92486,
+    "D": 0.48333,
+    "A": 0.1875,
+    "K": 0.13929
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 82,
+    "prompt_tokens": 95213,
+    "completion_tokens": 7471,
+    "total_tokens": 102684,
+    "cached_calls": 9,
+    "seconds": 202.92
+   }
+  },
+  {
+   "iter": 70,
+   "target": "D",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0005,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by recording each operation in a chronicle stored in persistent memory; enabling an enclosing application to query the chronicle to determine the current consistent state of the persistent data structure; executing a recovery handler during recovery by replaying the recorded operations in the chronicle to ensure strict failure resilience; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7728,
+    "B": 0.8349,
+    "N": 0.69497,
+    "F": 0.93191,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7813205957544084,
+   "U_all": 0.7813205957544084,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.77639,
+    "F": 0.91115,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 84,
+    "prompt_tokens": 96974,
+    "completion_tokens": 7579,
+    "total_tokens": 104553,
+    "cached_calls": 10,
+    "seconds": 205.93
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 71,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78241,
+    "B": 0.82372,
+    "N": 0.77356,
+    "F": 0.92218,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7824097829048146,
+   "U_all": 0.7824097829048146,
+   "scores": {
+    "B": 0.82372,
+    "N": 0.77356,
+    "F": 0.92218,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 85,
+    "prompt_tokens": 98252,
+    "completion_tokens": 7677,
+    "total_tokens": 105929,
+    "cached_calls": 10,
+    "seconds": 208.5
+   }
+  },
+  {
+   "iter": 72,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.2264,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the recovery handler ensures strict failure resilience by ensuring that all operations are replayed in a linearizable order.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78048,
+    "B": 0.70588,
+    "N": 0.84287,
+    "F": 0.92913,
+    "D": 0.5125,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7824097829048146,
+   "U_all": 0.7824097829048146,
+   "scores": {
+    "B": 0.82372,
+    "N": 0.77356,
+    "F": 0.92218,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 86,
+    "prompt_tokens": 99531,
+    "completion_tokens": 7797,
+    "total_tokens": 107328,
+    "cached_calls": 10,
+    "seconds": 212.1
+   }
+  },
+  {
+   "iter": 73,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.1132,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the recovery handler strictly ensures the data structure returns to a consistent state without blocking other operations.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75288,
+    "B": 0.70789,
+    "N": 0.80247,
+    "F": 0.92194,
+    "D": 0.5125,
+    "A": 0.4275,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7824097829048146,
+   "U_all": 0.7824097829048146,
+   "scores": {
+    "B": 0.82372,
+    "N": 0.77356,
+    "F": 0.92218,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 87,
+    "prompt_tokens": 100810,
+    "completion_tokens": 7914,
+    "total_tokens": 108724,
+    "cached_calls": 10,
+    "seconds": 215.2
+   }
+  },
+  {
+   "iter": 74,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0566,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle in a non-blocking manner; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77897,
+    "B": 0.81691,
+    "N": 0.76511,
+    "F": 0.9168,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7824097829048146,
+   "U_all": 0.7824097829048146,
+   "scores": {
+    "B": 0.82372,
+    "N": 0.77356,
+    "F": 0.92218,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 88,
+    "prompt_tokens": 102089,
+    "completion_tokens": 8017,
+    "total_tokens": 110106,
+    "cached_calls": 10,
+    "seconds": 217.86
+   }
+  },
+  {
+   "iter": 75,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0283,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the recovery handler strictly ensures failure resilience by replaying operations in a lock-free manner.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78026,
+    "B": 0.71382,
+    "N": 0.84229,
+    "F": 0.92045,
+    "D": 0.5125,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7824097829048146,
+   "U_all": 0.7824097829048146,
+   "scores": {
+    "B": 0.82372,
+    "N": 0.77356,
+    "F": 0.92218,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 90,
+    "prompt_tokens": 103825,
+    "completion_tokens": 8151,
+    "total_tokens": 111976,
+    "cached_calls": 10,
+    "seconds": 221.57
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 76,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0142,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the strict failure resilience ensures that the data structure returns to a consistent state upon recovery without any lost updates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76324,
+    "B": 0.70181,
+    "N": 0.852,
+    "F": 0.94063,
+    "D": 0.5125,
+    "A": 0.4275,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7824097829048146,
+   "U_all": 0.7824097829048146,
+   "scores": {
+    "B": 0.82372,
+    "N": 0.77356,
+    "F": 0.92218,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 91,
+    "prompt_tokens": 105104,
+    "completion_tokens": 8271,
+    "total_tokens": 113375,
+    "cached_calls": 10,
+    "seconds": 225.33
+   }
+  },
+  {
+   "iter": 77,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0071,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the strict failure resilience ensures that the persistent data structure is restored to a consistent state upon recovery from any failure without data loss or corruption.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75903,
+    "B": 0.68917,
+    "N": 0.84736,
+    "F": 0.93265,
+    "D": 0.5125,
+    "A": 0.4275,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7824097829048146,
+   "U_all": 0.7824097829048146,
+   "scores": {
+    "B": 0.82372,
+    "N": 0.77356,
+    "F": 0.92218,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 92,
+    "prompt_tokens": 106383,
+    "completion_tokens": 8397,
+    "total_tokens": 114780,
+    "cached_calls": 10,
+    "seconds": 228.41
+   }
+  },
+  {
+   "iter": 78,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0035,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78305,
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 93,
+    "prompt_tokens": 107662,
+    "completion_tokens": 8496,
+    "total_tokens": 116158,
+    "cached_calls": 10,
+    "seconds": 231.25
+   }
+  },
+  {
+   "iter": 79,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.2206,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78305,
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 94,
+    "prompt_tokens": 108944,
+    "completion_tokens": 8595,
+    "total_tokens": 117539,
+    "cached_calls": 10,
+    "seconds": 233.89
+   }
+  },
+  {
+   "iter": 80,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.1103,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the strict failure resilience ensures that the persistent data structure returns to a consistent state after any failure without losing any operations.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76242,
+    "B": 0.69557,
+    "N": 0.84543,
+    "F": 0.9485,
+    "D": 0.5125,
+    "A": 0.4275,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 96,
+    "prompt_tokens": 110684,
+    "completion_tokens": 8736,
+    "total_tokens": 119420,
+    "cached_calls": 10,
+    "seconds": 237.46
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 81,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0552,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the strict failure resilience ensures that the data structure returns to a consistent state upon recovery from any failure without loss of operations.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7636,
+    "B": 0.69345,
+    "N": 0.85047,
+    "F": 0.95269,
+    "D": 0.5125,
+    "A": 0.4275,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 97,
+    "prompt_tokens": 111966,
+    "completion_tokens": 8860,
+    "total_tokens": 120826,
+    "cached_calls": 10,
+    "seconds": 241.06
+   }
+  },
+  {
+   "iter": 82,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0276,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78305,
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 98,
+    "prompt_tokens": 113248,
+    "completion_tokens": 8959,
+    "total_tokens": 122207,
+    "cached_calls": 10,
+    "seconds": 243.6
+   }
+  },
+  {
+   "iter": 83,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0138,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the strict failure resilience is achieved through the use of a lock-free algorithm that ensures linearizability of operations.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76123,
+    "B": 0.70385,
+    "N": 0.8395,
+    "F": 0.93904,
+    "D": 0.5125,
+    "A": 0.4275,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 99,
+    "prompt_tokens": 114530,
+    "completion_tokens": 9081,
+    "total_tokens": 123611,
+    "cached_calls": 10,
+    "seconds": 246.43
+   }
+  },
+  {
+   "iter": 84,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0069,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78305,
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 100,
+    "prompt_tokens": 115812,
+    "completion_tokens": 9180,
+    "total_tokens": 124992,
+    "cached_calls": 10,
+    "seconds": 249.24
+   }
+  },
+  {
+   "iter": 85,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0034,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle in a non-blocking manner; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77973,
+    "B": 0.81516,
+    "N": 0.77176,
+    "F": 0.91643,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 102,
+    "prompt_tokens": 117552,
+    "completion_tokens": 9302,
+    "total_tokens": 126854,
+    "cached_calls": 11,
+    "seconds": 252.29
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 86,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0017,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78305,
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 103,
+    "prompt_tokens": 118834,
+    "completion_tokens": 9401,
+    "total_tokens": 128235,
+    "cached_calls": 11,
+    "seconds": 255.13
+   }
+  },
+  {
+   "iter": 87,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0009,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78305,
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 104,
+    "prompt_tokens": 120116,
+    "completion_tokens": 9500,
+    "total_tokens": 129616,
+    "cached_calls": 11,
+    "seconds": 258.06
+   }
+  },
+  {
+   "iter": 88,
+   "target": "N",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0004,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78305,
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 105,
+    "prompt_tokens": 121398,
+    "completion_tokens": 9599,
+    "total_tokens": 130997,
+    "cached_calls": 11,
+    "seconds": 261.09
+   }
+  },
+  {
+   "iter": 89,
+   "target": "B",
+   "priorities": {
+    "B": 0.0003,
+    "N": 0.0002,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of actions on a data structure using a chronicle that records each action in persistent memory; enabling composability of data structure actions with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded actions in the chronicle; and providing non-blocking action execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78038,
+    "B": 0.82372,
+    "N": 0.78491,
+    "F": 0.89867,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 106,
+    "prompt_tokens": 122745,
+    "completion_tokens": 9697,
+    "total_tokens": 132442,
+    "cached_calls": 11,
+    "seconds": 264.01
+   }
+  },
+  {
+   "iter": 90,
+   "target": "A",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory to enable composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76787,
+    "B": 0.85285,
+    "N": 0.6758,
+    "F": 0.92206,
+    "D": 0.48333,
+    "A": 0.1875,
+    "K": 0.13929
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7830482594826362,
+   "U_all": 0.7830482594826362,
+   "scores": {
+    "B": 0.82205,
+    "N": 0.77937,
+    "F": 0.92187,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 108,
+    "prompt_tokens": 124525,
+    "completion_tokens": 9814,
+    "total_tokens": 134339,
+    "cached_calls": 12,
+    "seconds": 267.23
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 91,
+   "target": "F",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78332,
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7833155173298952,
+   "U_all": 0.7833155173298952,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 109,
+    "prompt_tokens": 125831,
+    "completion_tokens": 9916,
+    "total_tokens": 135747,
+    "cached_calls": 12,
+    "seconds": 270.19
+   }
+  },
+  {
+   "iter": 92,
+   "target": "F",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0784,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78332,
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7833155173298952,
+   "U_all": 0.7833155173298952,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 110,
+    "prompt_tokens": 127140,
+    "completion_tokens": 10018,
+    "total_tokens": 137158,
+    "cached_calls": 12,
+    "seconds": 272.8
+   }
+  },
+  {
+   "iter": 93,
+   "target": "F",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0392,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78332,
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7833155173298952,
+   "U_all": 0.7833155173298952,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 111,
+    "prompt_tokens": 128449,
+    "completion_tokens": 10120,
+    "total_tokens": 138569,
+    "cached_calls": 12,
+    "seconds": 275.25
+   }
+  },
+  {
+   "iter": 94,
+   "target": "F",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0196,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78332,
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7833155173298952,
+   "U_all": 0.7833155173298952,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 112,
+    "prompt_tokens": 129758,
+    "completion_tokens": 10222,
+    "total_tokens": 139980,
+    "cached_calls": 12,
+    "seconds": 277.95
+   }
+  },
+  {
+   "iter": 95,
+   "target": "F",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0098,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78332,
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7833155173298952,
+   "U_all": 0.7833155173298952,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 114,
+    "prompt_tokens": 131528,
+    "completion_tokens": 10342,
+    "total_tokens": 141870,
+    "cached_calls": 12,
+    "seconds": 281.35
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 96,
+   "target": "F",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0049,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78332,
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the recorded operations in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.7833155173298952,
+   "U_all": 0.7833155173298952,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.78637,
+    "F": 0.92161,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 115,
+    "prompt_tokens": 132837,
+    "completion_tokens": 10444,
+    "total_tokens": 143281,
+    "cached_calls": 12,
+    "seconds": 283.89
+   }
+  },
+  {
+   "iter": 97,
+   "target": "F",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0024,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the operations recorded in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78707,
+    "B": 0.81691,
+    "N": 0.79996,
+    "F": 0.93055,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the operations recorded in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.787069994912769,
+   "U_all": 0.787069994912769,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.79996,
+    "F": 0.93055,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 116,
+    "prompt_tokens": 134146,
+    "completion_tokens": 10546,
+    "total_tokens": 144692,
+    "cached_calls": 12,
+    "seconds": 286.85
+   }
+  },
+  {
+   "iter": 98,
+   "target": "F",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0695,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the operations recorded in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the lock-free chronicle stack outperforms a lock-based implementation in the presence of high contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7068,
+    "B": 0.70588,
+    "N": 0.80767,
+    "F": 0.93563,
+    "D": 0.5125,
+    "A": 0.3075,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the operations recorded in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.787069994912769,
+   "U_all": 0.787069994912769,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.79996,
+    "F": 0.93055,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 117,
+    "prompt_tokens": 135453,
+    "completion_tokens": 10669,
+    "total_tokens": 146122,
+    "cached_calls": 12,
+    "seconds": 290.17
+   }
+  },
+  {
+   "iter": 99,
+   "target": "F",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0347,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the operations recorded in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the lock-free chronicle stack outperforms a lock-based implementation in the presence of high contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7068,
+    "B": 0.70588,
+    "N": 0.80767,
+    "F": 0.93563,
+    "D": 0.5125,
+    "A": 0.3075,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the operations recorded in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.787069994912769,
+   "U_all": 0.787069994912769,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.79996,
+    "F": 0.93055,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 118,
+    "prompt_tokens": 136760,
+    "completion_tokens": 10792,
+    "total_tokens": 147552,
+    "cached_calls": 12,
+    "seconds": 293.27
+   }
+  },
+  {
+   "iter": 100,
+   "target": "F",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0174,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the operations recorded in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention; wherein the lock-free chronicle stack outperforms a lock-based implementation in the presence of high contention.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7068,
+    "B": 0.70588,
+    "N": 0.80767,
+    "F": 0.93563,
+    "D": 0.5125,
+    "A": 0.3075,
+    "K": 0.41335
+   },
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle that records each operation in persistent memory; enabling composability of data structure operations with an enclosing application by allowing the application to query the chronicle for the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience by replaying the operations recorded in the chronicle; and providing non-blocking operation execution to enhance performance in the presence of contention.",
+   "U": 0.787069994912769,
+   "U_all": 0.787069994912769,
+   "scores": {
+    "B": 0.81691,
+    "N": 0.79996,
+    "F": 0.93055,
+    "D": 0.5125,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 120,
+    "prompt_tokens": 138528,
+    "completion_tokens": 10933,
+    "total_tokens": 149461,
+    "cached_calls": 12,
+    "seconds": 296.91
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 594.6,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1777,
+  "completion_tokens": 64,
+  "total_tokens": 1841,
+  "cached_calls": 0,
+  "seconds": 5.06
+ }
+}

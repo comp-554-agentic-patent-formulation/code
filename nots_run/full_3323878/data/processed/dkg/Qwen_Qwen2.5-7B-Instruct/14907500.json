@@ -1,0 +1,169 @@
+{
+ "problem": "To address the issue of maintaining the integrity of cement slurry in subterranean formations, especially when invaded by non-aqueous and aqueous fluids.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "self-sealing cement slurry",
+   "type": "component",
+   "essential": true,
+   "genus": "cement slurry"
+  },
+  {
+   "id": "E2",
+   "name": "aqueous base fluid",
+   "type": "component",
+   "essential": true,
+   "genus": "fluid"
+  },
+  {
+   "id": "E3",
+   "name": "cementitious material",
+   "type": "component",
+   "essential": true,
+   "genus": "material"
+  },
+  {
+   "id": "E4",
+   "name": "vulcanized oil and water swellable particulate composite",
+   "type": "component",
+   "essential": true,
+   "genus": "composite"
+  },
+  {
+   "id": "E5",
+   "name": "elastomer",
+   "type": "component",
+   "essential": true,
+   "genus": "polymer"
+  },
+  {
+   "id": "E6",
+   "name": "crosslinked water swellable superabsorbent polymer",
+   "type": "component",
+   "essential": true,
+   "genus": "polymer"
+  },
+  {
+   "id": "E7",
+   "name": "hydrophobically modified water-soluble polymer",
+   "type": "component",
+   "essential": true,
+   "genus": "polymer"
+  },
+  {
+   "id": "E8",
+   "name": "subterranean formation",
+   "type": "material",
+   "essential": true,
+   "genus": "formation"
+  },
+  {
+   "id": "E9",
+   "name": "non-aqueous fluid",
+   "type": "data",
+   "essential": true,
+   "genus": "fluid"
+  },
+  {
+   "id": "E10",
+   "name": "aqueous fluid",
+   "type": "data",
+   "essential": true,
+   "genus": "fluid"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "providing",
+   "subject": null,
+   "object": "E1",
+   "description": "Provide a self-sealing cement slurry.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "introducing",
+   "subject": "E1",
+   "object": "subterranean formation",
+   "description": "Introduce the self-sealing cement slurry into a subterranean formation.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "allowing",
+   "subject": "E1",
+   "object": null,
+   "description": "Allow the self-sealing cement slurry to set.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "swelling",
+   "subject": "E4",
+   "object": "E9 or E10",
+   "description": "The vulcanized oil and water swellable particulate composite swells in the presence of non-aqueous and/or aqueous fluids.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E4",
+   "relation": "comprises",
+   "target": "E5"
+  },
+  {
+   "source": "E4",
+   "relation": "comprises",
+   "target": "E6"
+  },
+  {
+   "source": "E4",
+   "relation": "comprises",
+   "target": "E7"
+  },
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E4"
+  },
+  {
+   "source": "E4",
+   "relation": "is_composed_of",
+   "target": "E5"
+  },
+  {
+   "source": "E4",
+   "relation": "is_composed_of",
+   "target": "E6"
+  },
+  {
+   "source": "E4",
+   "relation": "is_composed_of",
+   "target": "E7"
+  }
+ ],
+ "inventive_features": [
+  "Vulcanized oil and water swellable particulate composite",
+  "Capable of swelling in the presence of non-aqueous and aqueous fluids",
+  "Use of specific monomers in the elastomer"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 4308,
+  "completion_tokens": 914,
+  "total_tokens": 5222,
+  "cached_calls": 0,
+  "seconds": 44.92
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "problem": "Decrease surgery time and reduce repetitive surgical steps in pedicle screw assembly.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "pedicle screw assembly",
+   "type": "component",
+   "essential": true,
+   "genus": "medical device"
+  },
+  {
+   "id": "E2",
+   "name": "pedicle screw",
+   "type": "component",
+   "essential": true,
+   "genus": "screw"
+  },
+  {
+   "id": "E3",
+   "name": "rod holding element",
+   "type": "component",
+   "essential": true,
+   "genus": "holder"
+  },
+  {
+   "id": "E4",
+   "name": "insert",
+   "type": "component",
+   "essential": true,
+   "genus": "adapter"
+  },
+  {
+   "id": "E5",
+   "name": "rod",
+   "type": "component",
+   "essential": true,
+   "genus": "rod"
+  },
+  {
+   "id": "E6",
+   "name": "set screw",
+   "type": "component",
+   "essential": true,
+   "genus": "screw"
+  },
+  {
+   "id": "E7",
+   "name": "monoaxial insert",
+   "type": "component",
+   "essential": false,
+   "genus": "insert"
+  },
+  {
+   "id": "E8",
+   "name": "uniplanar insert",
+   "type": "component",
+   "essential": false,
+   "genus": "insert"
+  },
+  {
+   "id": "E9",
+   "name": "rod adapter",
+   "type": "component",
+   "essential": false,
+   "genus": "adapter"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "includes",
+   "subject": null,
+   "object": "E1",
+   "description": "The modular pedicle screw assembly includes various components.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "positions",
+   "subject": "E2",
+   "object": "E3",
+   "description": "The pedicle screw is positioned so that the screw shaft passes through the screw hole.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "positions",
+   "subject": "E4",
+   "object": "E3",
+   "description": "The insert is positioned within the chamber such that the insert bearing surface contacts the rod holding element insert bearing area.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "positions",
+   "subject": "E5",
+   "object": "E3",
+   "description": "The rod is positioned so as to rest on the upper surface of the insert.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "joins",
+   "subject": "E6",
+   "object": "E3",
+   "description": "The set screw, joined to the threading area of the rod holding element, secures the rod to the upper surface of the insert.",
+   "essential": true
+  },
+  {
+   "id": "A6",
+   "verb": "defines",
+   "subject": "E3",
+   "object": "E10",
+   "description": "The rod holding element defines a screw hole, an insert bearing area, a chamber, chamber walls, a saddle area including a saddle area bottom point, and a threading area.",
+   "essential": true
+  },
+  {
+   "id": "A7",
+   "verb": "defines",
+   "subject": "E4",
+   "object": "E11",
+   "description": "The insert defines a bearing surface, side walls, and a receiving area.",
+   "essential": true
+  },
+  {
+   "id": "A8",
+   "verb": "positions",
+   "subject": "E7",
+   "object": "E3",
+   "description": "The monoaxial insert may optionally have a monoaxial configuration which prevents movement of the insert.",
+   "essential": false
+  },
+  {
+   "id": "A9",
+   "verb": "positions",
+   "subject": "E8",
+   "object": "E3",
+   "description": "The uniplanar insert may have a uniplanar configuration which allows movement of the insert, prior to final attachment, in a plane of motion.",
+   "essential": false
+  },
+  {
+   "id": "A10",
+   "verb": "joins",
+   "subject": "E9",
+   "object": "E3",
+   "description": "The rod adapter is attached to the set screw wherein the rod adapter includes a cradling area disposed around the rod so as to restrict movement of the rod.",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E4"
+  },
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E5"
+  },
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E6"
+  },
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E7"
+  },
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E8"
+  },
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E9"
+  }
+ ],
+ "inventive_features": [
+  "Modular inserts allow different functionalities for the pedicle screw assembly.",
+  "Rod holding element can accommodate different sizes of rods through a rod adapter.",
+  "Inserts can be positioned in a plane of freedom before final attachment."
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3543,
+  "completion_tokens": 1175,
+  "total_tokens": 4718,
+  "cached_calls": 0,
+  "seconds": 54.13
+ }
+}

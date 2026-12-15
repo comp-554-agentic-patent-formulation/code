@@ -1,0 +1,226 @@
+{
+ "patent_id": "14994525",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to multiple NAND strings via their respective different select gates; and controlling the power and voltages supplied to the bit lines and the word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+  "U": 0.7065874648471026,
+  "U_all": 0.7065874648471026,
+  "scores": {
+   "B": 0.89657,
+   "N": 0.8668,
+   "F": 0.86691,
+   "D": 0.48333,
+   "A": 0.3875,
+   "K": 0.48658
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to each of the multiple NAND strings via their respective select gates, wherein each select gate is connected to a different select line; controlling the power and voltages supplied to both the bit lines and the word lines during concurrent programming of multiple memory cells on the multiple NAND strings by selectively activating the select gates to enable or disable the connection between the word lines and the respective NAND strings.",
+ "final_U": 0.6699214385927633,
+ "final_U_all": 0.6699214385927633,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 7210,
+  "completion_tokens": 2882,
+  "total_tokens": 10092,
+  "cached_calls": 0,
+  "seconds": 82.89
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is broadly supported by the disclosure and captures the inventive feature of concurrent programming of multiple memory cells on multiple NAND strings using select gates. However, it can be slightly narrowed to focus more on the inventive aspects without losing essential breadth.\n\nClarity and Definiteness: The claim is clear and definite, but it could benefit from specifying that the \"concurrent programming\" involves the use of select gates to connect the word lines to the NAND strings.\n\nAntecedent Basis: The term \"NAND strings\" has proper antecedent basis in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which mentions concurrent programming and the use of select gates.\n\nPatent-Eligibility: The claim appears to be directed to a process for operating a computer system, which is generally patent-eligible under Section 101. However, ensure that the claim does not fall into abstract idea territory by clearly linking the steps to a specific technical problem and solution.\n\nRevised Claim:\nA computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to multiple NAND strings via their respective different select gates; and controlling the power and voltages supplied to the bit lines and the word lines during concurrent programming of multiple memory cells on the multiple NAND strings, wherein the concurrent programming is performed by selectively activating the di",
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to multiple NAND strings via their respective different select gates; and controlling the power and voltages supplied to the bit lines and the word lines during concurrent programming of multiple memory cells on the multiple NAND strings by selectively activating the different select gates to connect the word lines to the respective NAND strings.",
+   "U": 0.7040959820394157,
+   "U_all": 0.7040959820394157,
+   "scores": {
+    "B": 0.8748,
+    "N": 0.87716,
+    "F": 0.8884,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.51162
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 876,
+    "completion_tokens": 372,
+    "total_tokens": 1248,
+    "cached_calls": 0,
+    "seconds": 9.62
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly more specific to avoid prior art. For example, mentioning the concurrent programming explicitly and the use of select gates could be clearer.\n\nClarity and Definiteness: The claim is clear and definite, though \"concurrent programming\" could be defined more precisely if needed.\n\nAntecedent Basis: The term \"different select gates\" has antecedent basis in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not fall under any other statutory exceptions.\n\nActionable Feedback: Consider specifying \"concurrent programming\" more clearly, e.g., \"simultaneously programming.\" STOP",
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to multiple NAND strings via their respective different select gates; and controlling the power and voltages supplied to the bit lines and the word lines during simultaneously programming of multiple memory cells on the multiple NAND strings by selectively activating the different select gates to connect the word lines to the respective NAND strings.",
+   "U": 0.7040682361081614,
+   "U_all": 0.7040682361081614,
+   "scores": {
+    "B": 0.8748,
+    "N": 0.86096,
+    "F": 0.90444,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.51162
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 1665,
+    "completion_tokens": 623,
+    "total_tokens": 2288,
+    "cached_calls": 0,
+    "seconds": 15.91
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly more specific to avoid prior art. For example, mentioning the concurrent programming explicitly and the role of the select gates in enabling this could strengthen the claim.\n\nClarity and Definiteness: The claim is clear and definite, though \"selectively activating the different select gates\" could be more precise. It might be clearer to specify that the activation is done to enable or disable the connection between the word lines and the respective NAND strings.\n\nAntecedent Basis: The term \"different select gates\" has antecedent basis in the claim, but it would be clearer if the claim specified which select gates are being referred to in relation to the word lines.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the essential elements and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not fall into the category of performing mental steps using generic computer components without significantly more.\n\nActionable Feedback:\n1. Consider adding \"concurrently\" before \"programming\" to emphasize the inventive feature.\n2. Specify the purpose of selectively activating the select gates (e.g., to enable or disable the connection).\n\nRevised Claim:\nA computer-implemented method comprising: connecting a common bit line to multiple NAND stri",
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to multiple NAND strings via their respective different select gates; and concurrently controlling the power and voltages supplied to the bit lines and the word lines during simultaneously programming of multiple memory cells on the multiple NAND strings by selectively activating the different select gates to enable or disable the connection between the word lines and the respective NAND strings.",
+   "U": 0.6900056152208697,
+   "U_all": 0.6900056152208697,
+   "scores": {
+    "B": 0.86585,
+    "N": 0.85606,
+    "F": 0.88899,
+    "D": 0.6,
+    "A": 0.3875,
+    "K": 0.68336
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 2637,
+    "completion_tokens": 1063,
+    "total_tokens": 3700,
+    "cached_calls": 0,
+    "seconds": 29.17
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is broadly supported by the disclosure and captures the inventive features of concurrent programming of multiple memory cells on multiple NAND strings using select gates. However, it can be slightly narrowed to focus more on the inventive aspects without losing essential breadth.\n\nClarity and Definiteness: The claim is clear and definite, but could benefit from minor rephrasing for improved readability.\n\nAntecedent Basis: The claim has good antecedent basis, but \"different select gates\" should be clearly linked to the earlier mention of \"multiple NAND strings.\"\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. It involves specific technical steps that are not merely a drafting effort designed to monopolize the abstract idea.\n\nRevised Claim:\nA computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to each of the multiple NAND strings via their respective select gates; and concurrently controlling the power and voltages supplied to the bit lines and the word lines during simultaneously programming of multiple memory cells on the multiple NAND strings by selectively activating the select gates to enable or disable the connection between the word lines and the respective NAND strings.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to each of the multiple NAND strings via their respective select gates; and concurrently controlling the power and voltages supplied to the bit lines and the word lines during simultaneous programming of multiple memory cells on the multiple NAND strings by selectively activating the select gates to enable or disable the connection between the word lines and the respective NAND strings.",
+   "U": 0.6799756985956421,
+   "U_all": 0.6799756985956421,
+   "scores": {
+    "B": 0.80899,
+    "N": 0.86162,
+    "F": 0.87478,
+    "D": 0.6,
+    "A": 0.3875,
+    "K": 0.67804
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 3531,
+    "completion_tokens": 1414,
+    "total_tokens": 4945,
+    "cached_calls": 0,
+    "seconds": 39.69
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is broadly supported by the disclosure and captures the inventive feature of concurrent programming of multiple memory cells on multiple NAND strings using select gates. However, it can be slightly narrowed to focus more on the inventive aspects without losing essential breadth.\n\nClarity and Definiteness: The claim is clear and definite, but could benefit from minor rephrasing for improved readability.\n\nAntecedent Basis: The term \"select gates\" has proper antecedent basis in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the inventive features of concurrent programming and the use of select gates.\n\nPatent-Eligibility: The claim appears to be directed to a process that is eligible subject matter under 35 U.S.C. \u00a7 101, as it is not directed to an abstract idea and includes specific technical details.\n\nRevised Claim:\nA computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to each of the multiple NAND strings via their respective select gates; and concurrently controlling the power and voltages supplied to the bit lines and the word lines during simultaneous programming of multiple memory cells on the multiple NAND strings by selectively activating the select gates to enable or disable the connection between the word lines and the respective NAND strings, wherein the concurrent programming is achieved by controlling the power and voltages ",
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to each of the multiple NAND strings via their respective select gates; and concurrently controlling the power and voltages supplied to the bit lines and the word lines during simultaneous programming of multiple memory cells on the multiple NAND strings by selectively activating the select gates to enable or disable the connection between the word lines and the respective NAND strings, thereby achieving concurrent programming of the memory cells on the multiple NAND strings.",
+   "U": 0.6622939778832044,
+   "U_all": 0.6622939778832044,
+   "scores": {
+    "B": 0.78699,
+    "N": 0.84107,
+    "F": 0.87397,
+    "D": 0.6,
+    "A": 0.3875,
+    "K": 0.74076
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 4463,
+    "completion_tokens": 1815,
+    "total_tokens": 6278,
+    "cached_calls": 0,
+    "seconds": 51.22
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broadly supported by the disclosure and covers the inventive feature of concurrent programming of multiple memory cells on multiple NAND strings using select gates. However, it can be slightly narrowed to focus more on the inventive aspect of using select gates for enabling/disabling connections between word lines and NAND strings during concurrent programming.\n\nClarity and Definiteness: The claim is clear and definite, but it could benefit from specifying that the \"concurrently controlling\" step involves adjusting the power and voltages supplied to both the bit lines and word lines simultaneously.\n\nAntecedent Basis: The term \"select gates\" has proper antecedent basis in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the problem and solution involving concurrent programming and the use of select gates.\n\nPatent-Eligibility: The claim appears to be directed to a process of manipulating data in a non-volatile memory, which is generally considered patent-eligible subject matter under Section 101.\n\nActionable Feedback:\n- Consider specifying that the \"concurrently controlling\" step involves adjusting the power and voltages supplied to both the bit lines and word lines simultaneously.\n- Slightly narrow the claim to focus on the inventive aspect of using select gates for enabling/disabling connections between word lines and NAND strings during concurrent programming.\n\nIf no further changes are needed, reply wi",
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to each of the multiple NAND strings via their respective select gates; and concurrently controlling the power and voltages supplied to both the bit lines and the word lines during simultaneous programming of multiple memory cells on the multiple NAND strings by selectively activating the select gates to enable or disable the connection between the word lines and the respective NAND strings, thereby achieving concurrent programming of the memory cells on the multiple NAND strings.",
+   "U": 0.669895801800362,
+   "U_all": 0.669895801800362,
+   "scores": {
+    "B": 0.74209,
+    "N": 0.83901,
+    "F": 0.86995,
+    "D": 0.6,
+    "A": 0.3875,
+    "K": 0.64418
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 5403,
+    "completion_tokens": 2197,
+    "total_tokens": 7600,
+    "cached_calls": 0,
+    "seconds": 62.7
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is broadly supported by the disclosure and covers the inventive feature of concurrent programming of multiple memory cells on multiple NAND strings using select gates. However, it can be slightly narrowed to focus more on the inventive aspect of using select gates for enabling/disabling connections between word lines and NAND strings during concurrent programming.\n\nClarity and Definiteness: The claim is clear and definite, but could benefit from minor rephrasing for improved readability.\n\nAntecedent Basis: The term \"select gates\" has proper antecedent basis in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the problem and solution involving concurrent programming and the use of select gates.\n\nPatent-Eligibility: The claim appears to be directed to a process that is eligible subject matter under 35 U.S.C. \u00a7 101, as it involves a specific method for improving the performance of a computer system through a technological solution.\n\nRevised Claim:\nA computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to each of the multiple NAND strings via their respective select gates; and concurrently controlling the power and voltages supplied to both the bit lines and the word lines during simultaneous programming of multiple memory cells on the multiple NAND strings by selectively activating the select gates to enable or disable the connection betwe",
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to each of the multiple NAND strings via their respective select gates; controlling the power and voltages supplied to both the bit lines and the word lines during simultaneous programming of multiple memory cells on the multiple NAND strings by selectively activating the select gates to enable or disable the connection between the word lines and the respective NAND strings, thereby achieving concurrent programming of the memory cells on the multiple NAND strings.",
+   "U": 0.6535886914144875,
+   "U_all": 0.6535886914144875,
+   "scores": {
+    "B": 0.74573,
+    "N": 0.84813,
+    "F": 0.87004,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.6382
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 6366,
+    "completion_tokens": 2598,
+    "total_tokens": 8964,
+    "cached_calls": 0,
+    "seconds": 74.54
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly more specific to avoid prior art. For example, mentioning the use of select gates connected to different select lines would align better with the inventive features.\n\nClarity and Definiteness: The claim is clear and definite, though \"simultaneous programming\" might be more appropriate than \"concurrent programming\" for consistency with the summary.\n\nAntecedent Basis: The term \"select gates\" has proper antecedent basis in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the method steps are not too generic to avoid eligibility challenges.\n\nActionable Feedback: Consider specifying the use of select gates connected to different select lines to better align with the inventive features.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to each of the multiple NAND strings via their respective select gates, wherein each select gate is connected to a different select line; controlling the power and voltages supplied to both the bit lines and the word lines during concurrent programming of multiple memory cells on the multiple NAND strings by selectively activating the select gates to enable or disable the connection between the word lines and the respective NAND strings.",
+   "U": 0.6699214385927633,
+   "U_all": 0.6699214385927633,
+   "scores": {
+    "B": 0.71574,
+    "N": 0.87806,
+    "F": 0.88056,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 7210,
+    "completion_tokens": 2882,
+    "total_tokens": 10092,
+    "cached_calls": 0,
+    "seconds": 82.89
+   }
+  }
+ ],
+ "wall_seconds": 104.4,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1857,
+  "completion_tokens": 63,
+  "total_tokens": 1920,
+  "cached_calls": 0,
+  "seconds": 5.12
+ }
+}

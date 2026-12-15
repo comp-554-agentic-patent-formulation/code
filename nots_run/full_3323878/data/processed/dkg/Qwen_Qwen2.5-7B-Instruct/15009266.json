@@ -1,0 +1,130 @@
+{
+ "problem": "To provide a stent with a removable anchoring element that can be easily attached and detached from the stent to ensure secure placement during deployment and facilitate easy removal post-treatment.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "stent",
+   "type": "component",
+   "essential": true,
+   "genus": "medical device"
+  },
+  {
+   "id": "E2",
+   "name": "removable anchoring element",
+   "type": "component",
+   "essential": true,
+   "genus": "device part"
+  },
+  {
+   "id": "E3",
+   "name": "elongate tubular support structure",
+   "type": "component",
+   "essential": true,
+   "genus": "support structure"
+  },
+  {
+   "id": "E4",
+   "name": "braided or woven open network",
+   "type": "component",
+   "essential": false,
+   "genus": "structure"
+  },
+  {
+   "id": "E5",
+   "name": "wire",
+   "type": "component",
+   "essential": false,
+   "genus": "material"
+  },
+  {
+   "id": "E6",
+   "name": "nail or staple",
+   "type": "component",
+   "essential": false,
+   "genus": "fastener"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "comprises",
+   "subject": null,
+   "object": "E1",
+   "description": "The stent comprises an elongate tubular support structure.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "disposes",
+   "subject": "E1",
+   "object": "E2",
+   "description": "An anchoring element is disposed on the stent.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "interweaves",
+   "subject": "E1",
+   "object": "E4",
+   "description": "The anchoring element is interwoven with the braided or woven open network.",
+   "essential": false
+  },
+  {
+   "id": "A4",
+   "verb": "positions",
+   "subject": "E1",
+   "object": "E5",
+   "description": "The anchoring element is positioned on the stent.",
+   "essential": false
+  },
+  {
+   "id": "A5",
+   "verb": "grasps",
+   "subject": "E1",
+   "object": "E2",
+   "description": "A removal tool grasps the removable anchoring element.",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "has",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "is formed of",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "is attached to",
+   "target": "E1"
+  },
+  {
+   "source": "E4",
+   "relation": "is interwoven with",
+   "target": "E1"
+  },
+  {
+   "source": "E5",
+   "relation": "is positioned on",
+   "target": "E1"
+  }
+ ],
+ "inventive_features": [
+  "Removable anchoring element separate from the stent",
+  "Ability to use different types of anchoring elements (wires, nails, staples)",
+  "Option for degradable anchoring elements",
+  "Versatile stent configurations (covered, flared, etc.)"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3321,
+  "completion_tokens": 713,
+  "total_tokens": 4034,
+  "cached_calls": 0,
+  "seconds": 34.01
+ }
+}

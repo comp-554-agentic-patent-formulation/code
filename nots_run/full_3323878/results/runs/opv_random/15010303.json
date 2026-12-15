@@ -1,0 +1,1508 @@
+{
+ "patent_id": "15010303",
+ "condition": "opv_random",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "random",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed of moving objects using previously detected sensor data; estimating the direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and localizing the vehicle within the dynamic environment using the estimated trajectories of dynamic objects.",
+  "U": 0.6672091334277672,
+  "U_all": 0.6672091334277672,
+  "scores": {
+   "B": 0.81903,
+   "N": 0.6734,
+   "F": 0.99913,
+   "D": 0.46,
+   "A": 0.125,
+   "K": 0.82331
+  }
+ },
+ "final_claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+ "final_U": 0.7292010753858079,
+ "final_U_all": 0.7292010753858079,
+ "iterations": 40,
+ "converged_at": 18,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 57746,
+  "completion_tokens": 5345,
+  "total_tokens": 63091,
+  "cached_calls": 9,
+  "seconds": 165.59
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.70333,
+    "B": 0.86061,
+    "N": 0.72616,
+    "F": 0.99913,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.7033334859203583,
+   "U_all": 0.7033334859203583,
+   "scores": {
+    "B": 0.86061,
+    "N": 0.72616,
+    "F": 0.99913,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1399,
+    "completion_tokens": 69,
+    "total_tokens": 1468,
+    "cached_calls": 1,
+    "seconds": 2.0
+   }
+  },
+  {
+   "iter": 2,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects based on previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate vehicle localization within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69979,
+    "B": 0.85059,
+    "N": 0.71404,
+    "F": 1.0,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.7033334859203583,
+   "U_all": 0.7033334859203583,
+   "scores": {
+    "B": 0.86061,
+    "N": 0.72616,
+    "F": 0.99913,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2677,
+    "completion_tokens": 145,
+    "total_tokens": 2822,
+    "cached_calls": 2,
+    "seconds": 4.37
+   }
+  },
+  {
+   "iter": 3,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; estimating the location of moving objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of moving objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66423,
+    "B": 0.86061,
+    "N": 0.72902,
+    "F": 0.99913,
+    "D": 0.425,
+    "A": 0.275,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.7033334859203583,
+   "U_all": 0.7033334859203583,
+   "scores": {
+    "B": 0.86061,
+    "N": 0.72616,
+    "F": 0.99913,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 3995,
+    "completion_tokens": 213,
+    "total_tokens": 4208,
+    "cached_calls": 2,
+    "seconds": 6.2
+   }
+  },
+  {
+   "iter": 4,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using a vehicle computer system; estimating the speed and direction of travel of moving objects using previously detected sensor data by the vehicle computer system; propagating the location of moving objects after a specified period of time based on the estimated speed and direction by the vehicle computer system; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by the vehicle computer system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69579,
+    "B": 0.83336,
+    "N": 0.72041,
+    "F": 0.98686,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.7033334859203583,
+   "U_all": 0.7033334859203583,
+   "scores": {
+    "B": 0.86061,
+    "N": 0.72616,
+    "F": 0.99913,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5272,
+    "completion_tokens": 302,
+    "total_tokens": 5574,
+    "cached_calls": 2,
+    "seconds": 8.55
+   }
+  },
+  {
+   "iter": 5,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; determining the updated location of moving objects based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.6667,
+    "B": 0.86631,
+    "N": 0.73817,
+    "F": 0.99913,
+    "D": 0.425,
+    "A": 0.275,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.7033334859203583,
+   "U_all": 0.7033334859203583,
+   "scores": {
+    "B": 0.86061,
+    "N": 0.72616,
+    "F": 0.99913,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7012,
+    "completion_tokens": 460,
+    "total_tokens": 7472,
+    "cached_calls": 3,
+    "seconds": 12.79
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; determining the location of moving objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66444,
+    "B": 0.86061,
+    "N": 0.73029,
+    "F": 0.99913,
+    "D": 0.425,
+    "A": 0.275,
+    "K": 0.7534
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment; estimating the speed and direction of travel of moving objects using previously detected sensor data; propagating the location of moving objects after a specified period of time based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "U": 0.7033334859203583,
+   "U_all": 0.7033334859203583,
+   "scores": {
+    "B": 0.86061,
+    "N": 0.72616,
+    "F": 0.99913,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7534
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 8330,
+    "completion_tokens": 528,
+    "total_tokens": 8858,
+    "cached_calls": 3,
+    "seconds": 15.35
+   }
+  },
+  {
+   "iter": 7,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.71531,
+    "B": 0.81865,
+    "N": 0.74552,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.87339
+   },
+   "claim": "A computer-implemented method comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7153144863873332,
+   "U_all": 0.7153144863873332,
+   "scores": {
+    "B": 0.81865,
+    "N": 0.74552,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.87339
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 9632,
+    "completion_tokens": 627,
+    "total_tokens": 10259,
+    "cached_calls": 3,
+    "seconds": 18.7
+   }
+  },
+  {
+   "iter": 8,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.7292,
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 10964,
+    "completion_tokens": 739,
+    "total_tokens": 11703,
+    "cached_calls": 3,
+    "seconds": 21.71
+   }
+  },
+  {
+   "iter": 9,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about the vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module to improve the localization of the vehicle within the dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70782,
+    "B": 0.79466,
+    "N": 0.83149,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.125,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 12333,
+    "completion_tokens": 850,
+    "total_tokens": 13183,
+    "cached_calls": 3,
+    "seconds": 24.89
+   }
+  },
+  {
+   "iter": 10,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of moving objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72633,
+    "B": 0.79466,
+    "N": 0.81752,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 14135,
+    "completion_tokens": 1100,
+    "total_tokens": 15235,
+    "cached_calls": 3,
+    "seconds": 33.3
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; estimating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within the dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7162,
+    "B": 0.79466,
+    "N": 0.84319,
+    "F": 0.98968,
+    "D": 0.525,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 15504,
+    "completion_tokens": 1211,
+    "total_tokens": 16715,
+    "cached_calls": 3,
+    "seconds": 37.06
+   }
+  },
+  {
+   "iter": 12,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment by predicting the positions of moving objects and adjusting the vehicle's localization accordingly.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72337,
+    "B": 0.76763,
+    "N": 0.82921,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85773
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 16849,
+    "completion_tokens": 1337,
+    "total_tokens": 18186,
+    "cached_calls": 3,
+    "seconds": 41.2
+   }
+  },
+  {
+   "iter": 13,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71263,
+    "B": 0.80426,
+    "N": 0.82575,
+    "F": 0.98861,
+    "D": 0.5125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 18280,
+    "completion_tokens": 1444,
+    "total_tokens": 19724,
+    "cached_calls": 3,
+    "seconds": 44.8
+   }
+  },
+  {
+   "iter": 14,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system based on previously detected sensor data; determining the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and updating the vehicle's position based on the estimated trajectories of dynamic objects, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67659,
+    "B": 0.80238,
+    "N": 0.82115,
+    "F": 0.99486,
+    "D": 0.3375,
+    "A": 0.0,
+    "K": 0.89634
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 19628,
+    "completion_tokens": 1551,
+    "total_tokens": 21179,
+    "cached_calls": 3,
+    "seconds": 48.84
+   }
+  },
+  {
+   "iter": 15,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69978,
+    "B": 0.82372,
+    "N": 0.79697,
+    "F": 0.98861,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7981
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 21542,
+    "completion_tokens": 1784,
+    "total_tokens": 23326,
+    "cached_calls": 4,
+    "seconds": 56.64
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69978,
+    "B": 0.82372,
+    "N": 0.79697,
+    "F": 0.98861,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7981
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 22973,
+    "completion_tokens": 1879,
+    "total_tokens": 24852,
+    "cached_calls": 4,
+    "seconds": 59.71
+   }
+  },
+  {
+   "iter": 17,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data, wherein the estimation is refined when current sensor data indicates degraded lane lines; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby enhancing the vehicle's localization within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70579,
+    "B": 0.71667,
+    "N": 0.83936,
+    "F": 0.98401,
+    "D": 0.6125,
+    "A": 0.0625,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 24295,
+    "completion_tokens": 2004,
+    "total_tokens": 26299,
+    "cached_calls": 4,
+    "seconds": 63.9
+   }
+  },
+  {
+   "iter": 18,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system based on previously detected sensor data; determining the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71482,
+    "B": 0.79269,
+    "N": 0.83172,
+    "F": 0.99486,
+    "D": 0.525,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 25643,
+    "completion_tokens": 2116,
+    "total_tokens": 27759,
+    "cached_calls": 4,
+    "seconds": 66.59
+   }
+  },
+  {
+   "iter": 19,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using the vehicle computer system and previously detected sensor data, even when lane lines are degraded, obscured, or nonexistent; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby enhancing the vehicle's localization within the dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70679,
+    "B": 0.78046,
+    "N": 0.83948,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.125,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 26965,
+    "completion_tokens": 2239,
+    "total_tokens": 29204,
+    "cached_calls": 4,
+    "seconds": 70.78
+   }
+  },
+  {
+   "iter": 20,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using the vehicle computer system and previously detected sensor data, including lane line data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction, even when lane line data becomes degraded; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby enhancing the vehicle's localization within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7052,
+    "B": 0.77625,
+    "N": 0.84121,
+    "F": 0.98156,
+    "D": 0.6125,
+    "A": 0.125,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 28770,
+    "completion_tokens": 2501,
+    "total_tokens": 31271,
+    "cached_calls": 5,
+    "seconds": 78.95
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment by predicting the positions of moving objects and updating the vehicle's position based on these predictions.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71827,
+    "B": 0.761,
+    "N": 0.82508,
+    "F": 0.97571,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.86466
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 30115,
+    "completion_tokens": 2630,
+    "total_tokens": 32745,
+    "cached_calls": 5,
+    "seconds": 82.88
+   }
+  },
+  {
+   "iter": 22,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment by updating the vehicle's position based on the estimated movements of nearby objects.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71265,
+    "B": 0.76763,
+    "N": 0.8252,
+    "F": 0.96861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.89806
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 31460,
+    "completion_tokens": 2756,
+    "total_tokens": 34216,
+    "cached_calls": 5,
+    "seconds": 87.14
+   }
+  },
+  {
+   "iter": 23,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment by processing sensor data and trajectory information to enhance navigation accuracy.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7209,
+    "B": 0.77197,
+    "N": 0.81455,
+    "F": 0.98171,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 32805,
+    "completion_tokens": 2879,
+    "total_tokens": 35684,
+    "cached_calls": 5,
+    "seconds": 91.03
+   }
+  },
+  {
+   "iter": 24,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of moving objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72633,
+    "B": 0.79466,
+    "N": 0.81752,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 34124,
+    "completion_tokens": 2991,
+    "total_tokens": 37115,
+    "cached_calls": 5,
+    "seconds": 93.76
+   }
+  },
+  {
+   "iter": 25,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about the vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning, thereby improving the localization of the vehicle within the dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71252,
+    "B": 0.80426,
+    "N": 0.82507,
+    "F": 0.98861,
+    "D": 0.5125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 36038,
+    "completion_tokens": 3236,
+    "total_tokens": 39274,
+    "cached_calls": 6,
+    "seconds": 101.62
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system based on previously detected sensor data; determining the new location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71189,
+    "B": 0.79069,
+    "N": 0.82473,
+    "F": 0.98625,
+    "D": 0.525,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 37386,
+    "completion_tokens": 3349,
+    "total_tokens": 40735,
+    "cached_calls": 6,
+    "seconds": 105.06
+   }
+  },
+  {
+   "iter": 27,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system based on previously detected sensor data; determining the new positions of the moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and updating the vehicle's position based on the estimated trajectories of the dynamic objects, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68,
+    "B": 0.79662,
+    "N": 0.81109,
+    "F": 0.99014,
+    "D": 0.3375,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 38734,
+    "completion_tokens": 3459,
+    "total_tokens": 42193,
+    "cached_calls": 6,
+    "seconds": 107.93
+   }
+  },
+  {
+   "iter": 28,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data, even when lane lines are degraded, obscured, or nonexistent; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby enhancing the vehicle's localization within the dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71672,
+    "B": 0.78046,
+    "N": 0.84183,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.125,
+    "K": 0.7981
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 40056,
+    "completion_tokens": 3582,
+    "total_tokens": 43638,
+    "cached_calls": 6,
+    "seconds": 111.35
+   }
+  },
+  {
+   "iter": 29,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system based on previously detected sensor data; determining the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and updating the vehicle's position based on the estimated trajectories of dynamic objects, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67659,
+    "B": 0.80238,
+    "N": 0.82115,
+    "F": 0.99486,
+    "D": 0.3375,
+    "A": 0.0,
+    "K": 0.89634
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 41404,
+    "completion_tokens": 3689,
+    "total_tokens": 45093,
+    "cached_calls": 6,
+    "seconds": 114.24
+   }
+  },
+  {
+   "iter": 30,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of moving objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72633,
+    "B": 0.79466,
+    "N": 0.81752,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 43206,
+    "completion_tokens": 3939,
+    "total_tokens": 47145,
+    "cached_calls": 7,
+    "seconds": 122.93
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment by leveraging the computational capabilities of the vehicle computer system to process sensor data and predict object movements.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70895,
+    "B": 0.75651,
+    "N": 0.82165,
+    "F": 0.96925,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.90621
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 44551,
+    "completion_tokens": 4069,
+    "total_tokens": 48620,
+    "cached_calls": 7,
+    "seconds": 126.75
+   }
+  },
+  {
+   "iter": 32,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system based on previously detected sensor data; determining the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71482,
+    "B": 0.79269,
+    "N": 0.83172,
+    "F": 0.99486,
+    "D": 0.525,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 45899,
+    "completion_tokens": 4181,
+    "total_tokens": 50080,
+    "cached_calls": 7,
+    "seconds": 130.51
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of moving objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72633,
+    "B": 0.79466,
+    "N": 0.81752,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 47218,
+    "completion_tokens": 4293,
+    "total_tokens": 51511,
+    "cached_calls": 7,
+    "seconds": 133.64
+   }
+  },
+  {
+   "iter": 34,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69978,
+    "B": 0.82372,
+    "N": 0.79697,
+    "F": 0.98861,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7981
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 48649,
+    "completion_tokens": 4388,
+    "total_tokens": 53037,
+    "cached_calls": 7,
+    "seconds": 136.26
+   }
+  },
+  {
+   "iter": 35,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about the vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; estimating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module to improve the localization of the vehicle within the dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69396,
+    "B": 0.79466,
+    "N": 0.83474,
+    "F": 0.98968,
+    "D": 0.525,
+    "A": 0.125,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 50501,
+    "completion_tokens": 4636,
+    "total_tokens": 55137,
+    "cached_calls": 8,
+    "seconds": 144.21
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using a vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment by predicting the positions of moving objects and updating the vehicle's localization accordingly.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72356,
+    "B": 0.76763,
+    "N": 0.83241,
+    "F": 0.98656,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85773
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 51846,
+    "completion_tokens": 4762,
+    "total_tokens": 56608,
+    "cached_calls": 8,
+    "seconds": 148.28
+   }
+  },
+  {
+   "iter": 37,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69978,
+    "B": 0.82372,
+    "N": 0.79697,
+    "F": 0.98861,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.7981
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 53277,
+    "completion_tokens": 4857,
+    "total_tokens": 58134,
+    "cached_calls": 8,
+    "seconds": 150.59
+   }
+  },
+  {
+   "iter": 38,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data, wherein the estimation is particularly useful when current sensor data indicates degraded lane lines; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby enhancing the vehicle's localization in challenging environmental conditions.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70346,
+    "B": 0.71451,
+    "N": 0.84137,
+    "F": 0.97022,
+    "D": 0.6125,
+    "A": 0.0625,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 54599,
+    "completion_tokens": 4983,
+    "total_tokens": 59582,
+    "cached_calls": 8,
+    "seconds": 153.91
+   }
+  },
+  {
+   "iter": 39,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects by a position interface module to improve the localization of the vehicle within a dynamic environment by adjusting the vehicle's navigation parameters.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69924,
+    "B": 0.79269,
+    "N": 0.8279,
+    "F": 0.98367,
+    "D": 0.6125,
+    "A": 0.125,
+    "K": 0.89634
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 55944,
+    "completion_tokens": 5095,
+    "total_tokens": 61039,
+    "cached_calls": 8,
+    "seconds": 157.87
+   }
+  },
+  {
+   "iter": 40,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of moving objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72633,
+    "B": 0.79466,
+    "N": 0.81752,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "claim": "A computer-implemented method for tracking objects within a dynamic environment for improved localization of a vehicle comprising: gathering sensor data about a vehicle's environment using sensing devices; estimating the speed and direction of travel of moving objects using a vehicle computer system and previously detected sensor data; propagating the location of moving objects after a specified period of time using the vehicle computer system based on the estimated speed and direction; and utilizing the estimated trajectories of dynamic objects for more accurate position reckoning by a position interface module, thereby improving the localization of the vehicle within a dynamic environment.",
+   "U": 0.7292010753858079,
+   "U_all": 0.7292010753858079,
+   "scores": {
+    "B": 0.79466,
+    "N": 0.83477,
+    "F": 0.98861,
+    "D": 0.6125,
+    "A": 0.0,
+    "K": 0.85533
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 57746,
+    "completion_tokens": 5345,
+    "total_tokens": 63091,
+    "cached_calls": 9,
+    "seconds": 165.59
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 327.9,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1838,
+  "completion_tokens": 81,
+  "total_tokens": 1919,
+  "cached_calls": 0,
+  "seconds": 6.3
+ }
+}

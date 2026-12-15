@@ -1,0 +1,1772 @@
+{
+ "patent_id": "15007224",
+ "condition": "drop_B",
+ "active": [
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation, the preamble carrying a coded modulation indicator; demodulating the preamble in accordance with the first modulation; decoding the coded modulation indicator; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+  "U": 0.7854961726714286,
+  "U_all": 0.7917609656404291,
+  "scores": {
+   "B": 0.82308,
+   "N": 0.79882,
+   "F": 0.95963,
+   "D": 0.79,
+   "A": 0.3375,
+   "K": 0.28347
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein a preamble includes a coded modulation indicator and is modulated with a default modulation that is highest of the available modulations; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+ "final_U": 0.9086548468630694,
+ "final_U_all": 0.8858311844307666,
+ "iterations": 40,
+ "converged_at": 31,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 62481,
+  "completion_tokens": 6617,
+  "total_tokens": 69098,
+  "cached_calls": 1,
+  "seconds": 192.65
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "A",
+   "priorities": {
+    "N": 0.2012,
+    "F": 0.0404,
+    "D": 0.21,
+    "A": 0.3375,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations; demodulating the preamble in accordance with the first modulation; decoding the coded modulation indicator; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator; and adjusting a modulation hopping schedule based on the number of active neighbors, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.79021,
+    "B": 0.76912,
+    "N": 0.75942,
+    "F": 0.9426,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations; demodulating the preamble in accordance with the first modulation; decoding the coded modulation indicator; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator; and adjusting a modulation hopping schedule based on the number of active neighbors, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.7902116895448931,
+   "U_all": 0.7866962353976472,
+   "scores": {
+    "B": 0.76912,
+    "N": 0.75942,
+    "F": 0.9426,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1422,
+    "completion_tokens": 116,
+    "total_tokens": 1538,
+    "cached_calls": 1,
+    "seconds": 3.52
+   }
+  },
+  {
+   "iter": 2,
+   "target": "A",
+   "priorities": {
+    "N": 0.2406,
+    "F": 0.0574,
+    "D": 0.13,
+    "A": 0.3375,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.79959,
+    "B": 0.73794,
+    "N": 0.79045,
+    "F": 0.95844,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.7995850001428833,
+   "U_all": 0.7893101956960757,
+   "scores": {
+    "B": 0.73794,
+    "N": 0.79045,
+    "F": 0.95844,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2880,
+    "completion_tokens": 252,
+    "total_tokens": 3132,
+    "cached_calls": 1,
+    "seconds": 6.92
+   }
+  },
+  {
+   "iter": 3,
+   "target": "A",
+   "priorities": {
+    "N": 0.2095,
+    "F": 0.0416,
+    "D": 0.13,
+    "A": 0.3375,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.80349,
+    "B": 0.73126,
+    "N": 0.80104,
+    "F": 0.9674,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.803493045098153,
+   "U_all": 0.7914546807741027,
+   "scores": {
+    "B": 0.73126,
+    "N": 0.80104,
+    "F": 0.9674,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4358,
+    "completion_tokens": 391,
+    "total_tokens": 4749,
+    "cached_calls": 1,
+    "seconds": 11.09
+   }
+  },
+  {
+   "iter": 4,
+   "target": "A",
+   "priorities": {
+    "N": 0.199,
+    "F": 0.0326,
+    "D": 0.13,
+    "A": 0.3375,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.80571,
+    "B": 0.71521,
+    "N": 0.80684,
+    "F": 0.9727,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.805712454099815,
+   "U_all": 0.7906281364306386,
+   "scores": {
+    "B": 0.71521,
+    "N": 0.80684,
+    "F": 0.9727,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5839,
+    "completion_tokens": 537,
+    "total_tokens": 6376,
+    "cached_calls": 1,
+    "seconds": 14.57
+   }
+  },
+  {
+   "iter": 5,
+   "target": "A",
+   "priorities": {
+    "N": 0.1932,
+    "F": 0.0273,
+    "D": 0.13,
+    "A": 0.3375,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator by leveraging specific modulation techniques and scheduling algorithms.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80095,
+    "B": 0.69615,
+    "N": 0.81023,
+    "F": 0.95732,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.29531
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving a preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8608907315603449,
+   "U_all": 0.8366100343144135,
+   "scores": {
+    "B": 0.71521,
+    "N": 0.80222,
+    "F": 0.96974,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7880,
+    "completion_tokens": 904,
+    "total_tokens": 8784,
+    "cached_calls": 1,
+    "seconds": 25.23
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble'",
+     "missing article before 'modulation' in 'default modulation'",
+     "missing article before 'payload'",
+     "missing article before 'header'",
+     "redundant 'using a' before 'demodulator'"
+    ],
+    "applied": true,
+    "U_before": 0.80571,
+    "U_after": 0.86089
+   }
+  },
+  {
+   "iter": 6,
+   "target": "N",
+   "priorities": {
+    "N": 0.1978,
+    "F": 0.0303,
+    "D": 0.13,
+    "A": 0.1688,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the coded modulation indicator, wherein the coded modulation indicator is uniquely assigned for each available modulation for the payload and the preamble is modulated with a default modulation that maximizes the Hamming distance between the coded modulation indicators.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75854,
+    "B": 0.57389,
+    "N": 0.83817,
+    "F": 0.9727,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving a preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8608907315603449,
+   "U_all": 0.8366100343144135,
+   "scores": {
+    "B": 0.71521,
+    "N": 0.80222,
+    "F": 0.96974,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9347,
+    "completion_tokens": 1089,
+    "total_tokens": 10436,
+    "cached_calls": 1,
+    "seconds": 30.06
+   }
+  },
+  {
+   "iter": 7,
+   "target": "A",
+   "priorities": {
+    "N": 0.0989,
+    "F": 0.0303,
+    "D": 0.13,
+    "A": 0.1688,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.86135,
+    "B": 0.71521,
+    "N": 0.80392,
+    "F": 0.97032,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8613467725302171,
+   "U_all": 0.8369900684559736,
+   "scores": {
+    "B": 0.71521,
+    "N": 0.80392,
+    "F": 0.97032,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10835,
+    "completion_tokens": 1235,
+    "total_tokens": 12070,
+    "cached_calls": 1,
+    "seconds": 33.86
+   }
+  },
+  {
+   "iter": 8,
+   "target": "A",
+   "priorities": {
+    "N": 0.098,
+    "F": 0.0297,
+    "D": 0.13,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator by ensuring the preamble's robustness through high-coding-rate encoding and facilitating accurate modulation selection for subsequent data.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76209,
+    "B": 0.67655,
+    "N": 0.82788,
+    "F": 0.94513,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.49507
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8613467725302171,
+   "U_all": 0.8369900684559736,
+   "scores": {
+    "B": 0.71521,
+    "N": 0.80392,
+    "F": 0.97032,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 12323,
+    "completion_tokens": 1402,
+    "total_tokens": 13725,
+    "cached_calls": 1,
+    "seconds": 38.85
+   }
+  },
+  {
+   "iter": 9,
+   "target": "A",
+   "priorities": {
+    "N": 0.098,
+    "F": 0.0297,
+    "D": 0.13,
+    "A": 0.1688,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator by leveraging the unique coded modulation indicator in the preamble and the highest default modulation for enhanced reliability.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79786,
+    "B": 0.67159,
+    "N": 0.81486,
+    "F": 0.96036,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.31841
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8613467725302171,
+   "U_all": 0.8369900684559736,
+   "scores": {
+    "B": 0.71521,
+    "N": 0.80392,
+    "F": 0.97032,
+    "D": 0.87,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13811,
+    "completion_tokens": 1566,
+    "total_tokens": 15377,
+    "cached_calls": 1,
+    "seconds": 42.85
+   }
+  },
+  {
+   "iter": 10,
+   "target": "D",
+   "priorities": {
+    "N": 0.098,
+    "F": 0.0297,
+    "D": 0.13,
+    "A": 0.0844,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations, wherein the transmitter sends the preamble via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator, wherein the receiver detects the preamble via an antenna; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.87196,
+    "B": 0.58065,
+    "N": 0.80959,
+    "F": 0.97173,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.01653
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations, wherein the transmitter sends the preamble via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator, wherein the receiver detects the preamble via an antenna; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8719592592559919,
+   "U_all": 0.8234085406149806,
+   "scores": {
+    "B": 0.58065,
+    "N": 0.80959,
+    "F": 0.97173,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.01653
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15853,
+    "completion_tokens": 1929,
+    "total_tokens": 17782,
+    "cached_calls": 1,
+    "seconds": 54.01
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble' in preamble",
+     "missing article before 'modulation' in default modulation"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "D",
+   "priorities": {
+    "N": 0.0952,
+    "F": 0.0283,
+    "D": 0.13,
+    "A": 0.0688,
+    "K": 0.0165
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations, and the preamble is sent via an antenna; receiving the preamble at a receiver, demodulating the preamble in accordance with the first modulation using a demodulator, detecting the preamble via an antenna, decoding the coded modulation indicator using a decoder, and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83984,
+    "B": 0.69109,
+    "N": 0.78124,
+    "F": 0.93969,
+    "D": 1.0,
+    "A": 0.275,
+    "K": 0.24673
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations, wherein the transmitter sends the preamble via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator, wherein the receiver detects the preamble via an antenna; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8719592592559919,
+   "U_all": 0.8234085406149806,
+   "scores": {
+    "B": 0.58065,
+    "N": 0.80959,
+    "F": 0.97173,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.01653
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 17342,
+    "completion_tokens": 2089,
+    "total_tokens": 19431,
+    "cached_calls": 1,
+    "seconds": 58.53
+   }
+  },
+  {
+   "iter": 12,
+   "target": "N",
+   "priorities": {
+    "N": 0.0952,
+    "F": 0.0283,
+    "D": 0.065,
+    "A": 0.0688,
+    "K": 0.0165
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations, wherein the transmitter sends the preamble via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator, wherein the receiver detects the preamble via an antenna; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, wherein the coded modulation indicator is uniquely configured for each available modulation scheme for the payload, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82412,
+    "B": 0.50723,
+    "N": 0.82442,
+    "F": 0.97263,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.27143
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations, wherein the transmitter sends the preamble via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator, wherein the receiver detects the preamble via an antenna; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8719592592559919,
+   "U_all": 0.8234085406149806,
+   "scores": {
+    "B": 0.58065,
+    "N": 0.80959,
+    "F": 0.97173,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.01653
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18825,
+    "completion_tokens": 2268,
+    "total_tokens": 21093,
+    "cached_calls": 1,
+    "seconds": 63.59
+   }
+  },
+  {
+   "iter": 13,
+   "target": "A",
+   "priorities": {
+    "N": 0.0476,
+    "F": 0.0283,
+    "D": 0.065,
+    "A": 0.0688,
+    "K": 0.0165
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator via an antenna; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.87508,
+    "B": 0.70814,
+    "N": 0.81219,
+    "F": 0.9682,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator via an antenna; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8750795408981744,
+   "U_all": 0.8472562429147832,
+   "scores": {
+    "B": 0.70814,
+    "N": 0.81219,
+    "F": 0.9682,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 20333,
+    "completion_tokens": 2416,
+    "total_tokens": 22749,
+    "cached_calls": 1,
+    "seconds": 67.32
+   }
+  },
+  {
+   "iter": 14,
+   "target": "A",
+   "priorities": {
+    "N": 0.047,
+    "F": 0.0318,
+    "D": 0.065,
+    "A": 0.275,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter via an antenna, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations using a modulator; receiving the preamble at a receiver via an antenna and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87434,
+    "B": 0.70098,
+    "N": 0.80937,
+    "F": 0.96734,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator via an antenna; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8750795408981744,
+   "U_all": 0.8472562429147832,
+   "scores": {
+    "B": 0.70814,
+    "N": 0.81219,
+    "F": 0.9682,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 21827,
+    "completion_tokens": 2568,
+    "total_tokens": 24395,
+    "cached_calls": 1,
+    "seconds": 71.56
+   }
+  },
+  {
+   "iter": 15,
+   "target": "A",
+   "priorities": {
+    "N": 0.047,
+    "F": 0.0318,
+    "D": 0.065,
+    "A": 0.1375,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter via an antenna, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver via an antenna and demodulating the preamble in accordance with the first modulation using a demodulator; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8743,
+    "B": 0.70814,
+    "N": 0.80953,
+    "F": 0.96696,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator via an antenna; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8750795408981744,
+   "U_all": 0.8472562429147832,
+   "scores": {
+    "B": 0.70814,
+    "N": 0.81219,
+    "F": 0.9682,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 23876,
+    "completion_tokens": 2925,
+    "total_tokens": 26801,
+    "cached_calls": 1,
+    "seconds": 81.65
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble' in preamble",
+     "missing article before 'modulation' in first modulation",
+     "missing article before 'modulation' in second modulation",
+     "missing article before 'header' in header"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "A",
+   "priorities": {
+    "N": 0.047,
+    "F": 0.0318,
+    "D": 0.065,
+    "A": 0.0688,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator via an antenna; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87508,
+    "B": 0.70814,
+    "N": 0.81219,
+    "F": 0.9682,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, the preamble carrying a coded modulation indicator and being modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation using a demodulator via an antenna; decoding the coded modulation indicator using a decoder; demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator; and adjusting a modulation hopping schedule based on the number of active neighbors using a scheduler, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8750795408981744,
+   "U_all": 0.8472562429147832,
+   "scores": {
+    "B": 0.70814,
+    "N": 0.81219,
+    "F": 0.9682,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 25370,
+    "completion_tokens": 3073,
+    "total_tokens": 28443,
+    "cached_calls": 1,
+    "seconds": 85.87
+   }
+  },
+  {
+   "iter": 17,
+   "target": "D",
+   "priorities": {
+    "N": 0.047,
+    "F": 0.0318,
+    "D": 0.065,
+    "A": 0.0344,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation to detect the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.89527,
+    "B": 0.69666,
+    "N": 0.736,
+    "F": 0.96061,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation to detect the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.895265248169674,
+   "U_all": 0.8621645695620943,
+   "scores": {
+    "B": 0.69666,
+    "N": 0.736,
+    "F": 0.96061,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 26845,
+    "completion_tokens": 3213,
+    "total_tokens": 30058,
+    "cached_calls": 1,
+    "seconds": 90.04
+   }
+  },
+  {
+   "iter": 18,
+   "target": "N",
+   "priorities": {
+    "N": 0.066,
+    "F": 0.0394,
+    "D": 0.0625,
+    "A": 0.0156,
+    "K": 0.0328
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation to detect the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; adjusting the modulation hopping schedule based on the number of active neighbors; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8675,
+    "B": 0.64085,
+    "N": 0.81301,
+    "F": 0.96228,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and demodulating the preamble in accordance with the first modulation to detect the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.895265248169674,
+   "U_all": 0.8621645695620943,
+   "scores": {
+    "B": 0.69666,
+    "N": 0.736,
+    "F": 0.96061,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 28318,
+    "completion_tokens": 3366,
+    "total_tokens": 31684,
+    "cached_calls": 1,
+    "seconds": 94.43
+   }
+  },
+  {
+   "iter": 19,
+   "target": "D",
+   "priorities": {
+    "N": 0.033,
+    "F": 0.0394,
+    "D": 0.0625,
+    "A": 0.0156,
+    "K": 0.0328
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.89828,
+    "B": 0.71882,
+    "N": 0.75313,
+    "F": 0.95854,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8982765223336914,
+   "U_all": 0.8683671459405936,
+   "scores": {
+    "B": 0.71882,
+    "N": 0.75313,
+    "F": 0.95854,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 29785,
+    "completion_tokens": 3494,
+    "total_tokens": 33279,
+    "cached_calls": 1,
+    "seconds": 98.68
+   }
+  },
+  {
+   "iter": 20,
+   "target": "D",
+   "priorities": {
+    "N": 0.0309,
+    "F": 0.0415,
+    "D": 0.0625,
+    "A": 0.0156,
+    "K": 0.0328
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.89828,
+    "B": 0.71882,
+    "N": 0.75313,
+    "F": 0.95854,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator, thereby managing multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+   "U": 0.8984361533810683,
+   "U_all": 0.8685001718134077,
+   "scores": {
+    "B": 0.71882,
+    "N": 0.75461,
+    "F": 0.95786,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 31775,
+    "completion_tokens": 3782,
+    "total_tokens": 35557,
+    "cached_calls": 1,
+    "seconds": 106.99
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble'",
+     "missing article before 'payload'"
+    ],
+    "applied": true,
+    "U_before": 0.89828,
+    "U_after": 0.89844
+   }
+  },
+  {
+   "iter": 21,
+   "target": "F",
+   "priorities": {
+    "N": 0.0307,
+    "F": 0.0421,
+    "D": 0.0312,
+    "A": 0.0156,
+    "K": 0.0328
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.91543,
+    "B": 0.7545,
+    "N": 0.78515,
+    "F": 0.97951,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator.",
+   "U": 0.915431973135927,
+   "U_all": 0.8886098744187314,
+   "scores": {
+    "B": 0.7545,
+    "N": 0.78515,
+    "F": 0.97951,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 33229,
+    "completion_tokens": 3891,
+    "total_tokens": 37120,
+    "cached_calls": 1,
+    "seconds": 110.45
+   }
+  },
+  {
+   "iter": 22,
+   "target": "D",
+   "priorities": {
+    "N": 0.0269,
+    "F": 0.0205,
+    "D": 0.0312,
+    "A": 0.0156,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.9151,
+    "B": 0.7545,
+    "N": 0.78283,
+    "F": 0.98018,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator.",
+   "U": 0.915431973135927,
+   "U_all": 0.8886098744187314,
+   "scores": {
+    "B": 0.7545,
+    "N": 0.78515,
+    "F": 0.97951,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 34665,
+    "completion_tokens": 4000,
+    "total_tokens": 38665,
+    "cached_calls": 1,
+    "seconds": 113.71
+   }
+  },
+  {
+   "iter": 23,
+   "target": "N",
+   "priorities": {
+    "N": 0.0269,
+    "F": 0.0205,
+    "D": 0.0156,
+    "A": 0.0156,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; adjusting the modulation hopping schedule based on the number of active neighbors; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88533,
+    "B": 0.70385,
+    "N": 0.85213,
+    "F": 0.97951,
+    "D": 0.87,
+    "A": 0.275,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator.",
+   "U": 0.915431973135927,
+   "U_all": 0.8886098744187314,
+   "scores": {
+    "B": 0.7545,
+    "N": 0.78515,
+    "F": 0.97951,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 36107,
+    "completion_tokens": 4122,
+    "total_tokens": 40229,
+    "cached_calls": 1,
+    "seconds": 117.04
+   }
+  },
+  {
+   "iter": 24,
+   "target": "F",
+   "priorities": {
+    "N": 0.0134,
+    "F": 0.0205,
+    "D": 0.0156,
+    "A": 0.0156,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.91543,
+    "B": 0.7545,
+    "N": 0.78515,
+    "F": 0.97951,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and demodulating a payload and a remainder of a header in accordance with a modulation indicated by the decoded coded modulation indicator using the demodulator.",
+   "U": 0.915431973135927,
+   "U_all": 0.8886098744187314,
+   "scores": {
+    "B": 0.7545,
+    "N": 0.78515,
+    "F": 0.97951,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 37540,
+    "completion_tokens": 4231,
+    "total_tokens": 41771,
+    "cached_calls": 1,
+    "seconds": 120.3
+   }
+  },
+  {
+   "iter": 25,
+   "target": "D",
+   "priorities": {
+    "N": 0.0134,
+    "F": 0.0102,
+    "D": 0.0156,
+    "A": 0.0156,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations via an antenna; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator via an antenna; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator using the demodulator.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.92356,
+    "B": 0.7545,
+    "N": 0.83696,
+    "F": 0.96834,
+    "D": 0.9375,
+    "A": 0.125,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator using the demodulator.",
+   "U": 0.9104831920382079,
+   "U_all": 0.8862456453023158,
+   "scores": {
+    "B": 0.76506,
+    "N": 0.83231,
+    "F": 0.97011,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 39492,
+    "completion_tokens": 4478,
+    "total_tokens": 43970,
+    "cached_calls": 1,
+    "seconds": 127.63
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble'",
+     "redundant 'via an antenna'"
+    ],
+    "applied": true,
+    "U_before": 0.92356,
+    "U_after": 0.91048
+   }
+  },
+  {
+   "iter": 26,
+   "target": "D",
+   "priorities": {
+    "N": 0.0105,
+    "F": 0.0149,
+    "D": 0.0625,
+    "A": 0.0234,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator using the demodulator, wherein the payload and the remainder of the header are modulated with a modulation indicated by the coded modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.89357,
+    "B": 0.68418,
+    "N": 0.80094,
+    "F": 0.98142,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator using the demodulator.",
+   "U": 0.9104831920382079,
+   "U_all": 0.8862456453023158,
+   "scores": {
+    "B": 0.76506,
+    "N": 0.83231,
+    "F": 0.97011,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 40922,
+    "completion_tokens": 4603,
+    "total_tokens": 45525,
+    "cached_calls": 1,
+    "seconds": 131.15
+   }
+  },
+  {
+   "iter": 27,
+   "target": "D",
+   "priorities": {
+    "N": 0.0105,
+    "F": 0.0149,
+    "D": 0.0312,
+    "A": 0.0234,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator (CMI) and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the CMI using a demodulator; decoding the detected CMI using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded CMI using the demodulator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84202,
+    "B": 0.77333,
+    "N": 0.8284,
+    "F": 0.95668,
+    "D": 0.6125,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator using the demodulator.",
+   "U": 0.9104831920382079,
+   "U_all": 0.8862456453023158,
+   "scores": {
+    "B": 0.76506,
+    "N": 0.83231,
+    "F": 0.97011,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 42352,
+    "completion_tokens": 4707,
+    "total_tokens": 47059,
+    "cached_calls": 1,
+    "seconds": 134.02
+   }
+  },
+  {
+   "iter": 28,
+   "target": "A",
+   "priorities": {
+    "N": 0.0105,
+    "F": 0.0149,
+    "D": 0.0156,
+    "A": 0.0234,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator in accordance with the first modulation; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator using the demodulator to ensure reliable detection and decoding of the payload and header.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90132,
+    "B": 0.73338,
+    "N": 0.79131,
+    "F": 0.96528,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator using the demodulator.",
+   "U": 0.9104831920382079,
+   "U_all": 0.8862456453023158,
+   "scores": {
+    "B": 0.76506,
+    "N": 0.83231,
+    "F": 0.97011,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 43797,
+    "completion_tokens": 4827,
+    "total_tokens": 48624,
+    "cached_calls": 1,
+    "seconds": 137.17
+   }
+  },
+  {
+   "iter": 29,
+   "target": "D",
+   "priorities": {
+    "N": 0.0105,
+    "F": 0.0149,
+    "D": 0.0156,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator (CMI) and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the CMI using a demodulator in accordance with the first modulation; decoding the detected CMI using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded CMI using the demodulator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84072,
+    "B": 0.76335,
+    "N": 0.82281,
+    "F": 0.95579,
+    "D": 0.6125,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator using the demodulator.",
+   "U": 0.9104831920382079,
+   "U_all": 0.8862456453023158,
+   "scores": {
+    "B": 0.76506,
+    "N": 0.83231,
+    "F": 0.97011,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 45227,
+    "completion_tokens": 4937,
+    "total_tokens": 50164,
+    "cached_calls": 1,
+    "seconds": 140.44
+   }
+  },
+  {
+   "iter": 30,
+   "target": "F",
+   "priorities": {
+    "N": 0.0105,
+    "F": 0.0149,
+    "D": 0.0078,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator using the demodulator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.91048,
+    "B": 0.76506,
+    "N": 0.83231,
+    "F": 0.97011,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "U": 0.9104818940152354,
+   "U_all": 0.8870812440346096,
+   "scores": {
+    "B": 0.77008,
+    "N": 0.82974,
+    "F": 0.97267,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 47164,
+    "completion_tokens": 5187,
+    "total_tokens": 52351,
+    "cached_calls": 1,
+    "seconds": 148.62
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble' in preamble with a first modulation",
+     "redundant 'using' before 'demodulator' in last step"
+    ],
+    "applied": true,
+    "U_before": 0.91048,
+    "U_after": 0.91048
+   }
+  },
+  {
+   "iter": 31,
+   "target": "A",
+   "priorities": {
+    "N": 0.0106,
+    "F": 0.0068,
+    "D": 0.0078,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator in accordance with the first modulation; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator in accordance with the modulation indicated by the decoded coded modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90996,
+    "B": 0.73739,
+    "N": 0.81697,
+    "F": 0.98283,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "U": 0.9104818940152354,
+   "U_all": 0.8870812440346096,
+   "scores": {
+    "B": 0.77008,
+    "N": 0.82974,
+    "F": 0.97267,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 48604,
+    "completion_tokens": 5303,
+    "total_tokens": 53907,
+    "cached_calls": 1,
+    "seconds": 152.32
+   }
+  },
+  {
+   "iter": 32,
+   "target": "N",
+   "priorities": {
+    "N": 0.0106,
+    "F": 0.0068,
+    "D": 0.0078,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation hopping schedule based on the number of active neighbors, thereby selecting a modulation for demodulating a payload and a remainder of a header.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.86439,
+    "B": 0.76162,
+    "N": 0.85571,
+    "F": 0.96624,
+    "D": 0.8375,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "U": 0.9104818940152354,
+   "U_all": 0.8870812440346096,
+   "scores": {
+    "B": 0.77008,
+    "N": 0.82974,
+    "F": 0.97267,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 50035,
+    "completion_tokens": 5407,
+    "total_tokens": 55442,
+    "cached_calls": 1,
+    "seconds": 155.44
+   }
+  },
+  {
+   "iter": 33,
+   "target": "D",
+   "priorities": {
+    "N": 0.0053,
+    "F": 0.0068,
+    "D": 0.0078,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator, wherein the receiver demodulates the preamble in accordance with the first modulation to detect the coded modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90996,
+    "B": 0.69432,
+    "N": 0.8181,
+    "F": 0.9817,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "U": 0.9104818940152354,
+   "U_all": 0.8870812440346096,
+   "scores": {
+    "B": 0.77008,
+    "N": 0.82974,
+    "F": 0.97267,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 51460,
+    "completion_tokens": 5526,
+    "total_tokens": 56986,
+    "cached_calls": 1,
+    "seconds": 159.09
+   }
+  },
+  {
+   "iter": 34,
+   "target": "F",
+   "priorities": {
+    "N": 0.0053,
+    "F": 0.0068,
+    "D": 0.0039,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator; and receiving the payload at a receiver using the adjusted modulation.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.89617,
+    "B": 0.72517,
+    "N": 0.81273,
+    "F": 0.98561,
+    "D": 0.87,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "U": 0.9104818940152354,
+   "U_all": 0.8870812440346096,
+   "scores": {
+    "B": 0.77008,
+    "N": 0.82974,
+    "F": 0.97267,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 52882,
+    "completion_tokens": 5635,
+    "total_tokens": 58517,
+    "cached_calls": 1,
+    "seconds": 162.47
+   }
+  },
+  {
+   "iter": 35,
+   "target": "A",
+   "priorities": {
+    "N": 0.0053,
+    "F": 0.0034,
+    "D": 0.0039,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations, and the transmitter is configured to use a highest available modulation for the preamble; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator, and the receiver is configured to demodulate the preamble in accordance with the first modulation; decoding the detected coded modulation indicator using a decoder, and the decoder is configured to decode the coded modulation indicator based on the default modulation; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator, and the receiver is configured to adjust the modulation for demodulating the payload and the remainder of the header based on the decoded coded modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.87962,
+    "B": 0.61384,
+    "N": 0.76932,
+    "F": 0.9889,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.11012
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "U": 0.9102474392936035,
+   "U_all": 0.8868858650999164,
+   "scores": {
+    "B": 0.77008,
+    "N": 0.8293,
+    "F": 0.97194,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 54827,
+    "completion_tokens": 5942,
+    "total_tokens": 60769,
+    "cached_calls": 1,
+    "seconds": 172.49
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble'",
+     "missing article before 'payload'"
+    ],
+    "applied": true,
+    "U_before": 0.91048,
+    "U_after": 0.91025
+   }
+  },
+  {
+   "iter": 36,
+   "target": "N",
+   "priorities": {
+    "N": 0.0053,
+    "F": 0.0035,
+    "D": 0.0039,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation hopping schedule based on the number of active neighbors to optimize transmission reliability.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85556,
+    "B": 0.77806,
+    "N": 0.83358,
+    "F": 0.94424,
+    "D": 0.8375,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "U": 0.9102474392936035,
+   "U_all": 0.8868858650999164,
+   "scores": {
+    "B": 0.77008,
+    "N": 0.8293,
+    "F": 0.97194,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 56258,
+    "completion_tokens": 6033,
+    "total_tokens": 62291,
+    "cached_calls": 1,
+    "seconds": 175.16
+   }
+  },
+  {
+   "iter": 37,
+   "target": "D",
+   "priorities": {
+    "N": 0.0027,
+    "F": 0.0035,
+    "D": 0.0039,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble carries a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90968,
+    "B": 0.77008,
+    "N": 0.82572,
+    "F": 0.97267,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "U": 0.9102474392936035,
+   "U_all": 0.8868858650999164,
+   "scores": {
+    "B": 0.77008,
+    "N": 0.8293,
+    "F": 0.97194,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 57683,
+    "completion_tokens": 6131,
+    "total_tokens": 63814,
+    "cached_calls": 1,
+    "seconds": 178.45
+   }
+  },
+  {
+   "iter": 38,
+   "target": "F",
+   "priorities": {
+    "N": 0.0027,
+    "F": 0.0035,
+    "D": 0.002,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.91025,
+    "B": 0.77008,
+    "N": 0.8293,
+    "F": 0.97194,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "U": 0.9102474392936035,
+   "U_all": 0.8868858650999164,
+   "scores": {
+    "B": 0.77008,
+    "N": 0.8293,
+    "F": 0.97194,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 59105,
+    "completion_tokens": 6229,
+    "total_tokens": 65334,
+    "cached_calls": 1,
+    "seconds": 181.57
+   }
+  },
+  {
+   "iter": 39,
+   "target": "A",
+   "priorities": {
+    "N": 0.0027,
+    "F": 0.0018,
+    "D": 0.002,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving the preamble at a receiver and detecting the coded modulation indicator using a demodulator configured to demodulate the preamble in accordance with the first modulation; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator, thereby enabling reliable detection and decoding of the modulation indicator and corresponding modulation scheme for subsequent data transmission.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.90051,
+    "B": 0.71451,
+    "N": 0.80583,
+    "F": 0.94672,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "U": 0.9102474392936035,
+   "U_all": 0.8868858650999164,
+   "scores": {
+    "B": 0.77008,
+    "N": 0.8293,
+    "F": 0.97194,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 60545,
+    "completion_tokens": 6359,
+    "total_tokens": 66904,
+    "cached_calls": 1,
+    "seconds": 185.44
+   }
+  },
+  {
+   "iter": 40,
+   "target": "N",
+   "priorities": {
+    "N": 0.0027,
+    "F": 0.0018,
+    "D": 0.002,
+    "A": 0.0015,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein the preamble includes a coded modulation indicator and is modulated with a default modulation that is the highest of the available modulations; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation hopping schedule based on the number of active neighbors, thereby selecting a modulation for demodulating a payload and a remainder of a header in accordance with the modulation indicated by the decoded coded modulation indicator.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.88303,
+    "B": 0.73936,
+    "N": 0.84658,
+    "F": 0.96858,
+    "D": 0.9375,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation using a transmitter, wherein a preamble includes a coded modulation indicator and is modulated with a default modulation that is highest of the available modulations; receiving a preamble at a receiver and detecting the coded modulation indicator using a demodulator; decoding the detected coded modulation indicator using a decoder; and adjusting the modulation used for demodulating a payload and a remainder of a header based on the decoded coded modulation indicator.",
+   "U": 0.9086548468630694,
+   "U_all": 0.8858311844307666,
+   "scores": {
+    "B": 0.77171,
+    "N": 0.82134,
+    "F": 0.97194,
+    "D": 0.9375,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 62481,
+    "completion_tokens": 6617,
+    "total_tokens": 69098,
+    "cached_calls": 1,
+    "seconds": 192.65
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'preamble' in 'transmitting a preamble'",
+     "redundant 'the' before 'highest'"
+    ],
+    "applied": true,
+    "U_before": 0.91025,
+    "U_after": 0.90865
+   }
+  }
+ ],
+ "wall_seconds": 438.0,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1952,
+  "completion_tokens": 80,
+  "total_tokens": 2032,
+  "cached_calls": 0,
+  "seconds": 3.98
+ }
+}

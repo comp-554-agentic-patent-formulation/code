@@ -1,0 +1,1505 @@
+{
+ "patent_id": "14990810",
+ "condition": "opv_round_robin",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "round_robin",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: determining the identity of the nucleotide at a polymorphic site in a bovine proteinase inhibitor (PI) gene having a nucleic acid sequence of SEQ ID NO: 1; comparing the identity of the nucleotide to the reference sequence; haplotyping a bovine cell by determining the identity of nucleotides at specific positions in the PI gene; selecting dairy cattle based on their haplotypes.",
+  "U": 0.6849705104522736,
+  "U_all": 0.6849705104522736,
+  "scores": {
+   "B": 0.8519,
+   "N": 0.82821,
+   "F": 0.9413,
+   "D": 0.3375,
+   "A": 0.3625,
+   "K": 0.48658
+  }
+ },
+ "final_claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+ "final_U": 0.8139350414159451,
+ "final_U_all": 0.8139350414159451,
+ "iterations": 40,
+ "converged_at": 26,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 69371,
+  "completion_tokens": 6599,
+  "total_tokens": 75970,
+  "cached_calls": 2,
+  "seconds": 202.79
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites in a bovine proteinase inhibitor (PI) gene; comparing the identities to reference sequences; haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene; selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.70184,
+    "B": 0.80531,
+    "N": 0.85295,
+    "F": 0.92378,
+    "D": 0.3375,
+    "A": 0.425,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites in a bovine proteinase inhibitor (PI) gene; comparing the identities to reference sequences; haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene; selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.701844214751322,
+   "U_all": 0.701844214751322,
+   "scores": {
+    "B": 0.80531,
+    "N": 0.85295,
+    "F": 0.92378,
+    "D": 0.3375,
+    "A": 0.425,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1660,
+    "completion_tokens": 84,
+    "total_tokens": 1744,
+    "cached_calls": 0,
+    "seconds": 2.65
+   }
+  },
+  {
+   "iter": 2,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: determining the identity of a nucleotide at a polymorphic site selected from positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising at least 17 contiguous bases of SEQ ID NO: 1 adjacent to the polymorphic site, wherein the nucleotide at position 164 is either adenine or guanine, the nucleotide at position 269 is either cytosine or thymine, the nucleotide at position 284 is either guanine or thymine, the nucleotide at position 407 is either guanine or cytosine, and the nucleotide at position 989 is either cytosine or thymine; comparing the identity of the nucleotide to the reference sequence of SEQ ID NO: 1; haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the bovine proteinase inhibitor (PI) gene; and selecting dairy cattle based on their haplotypes, wherein a cattle having haplotypes 1, 3, 4, or 5 indicates that the cattle has a desirable milk production trait, and haplotype 1 indicates the most desirable milk production trait.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.5806,
+    "B": 0.49788,
+    "N": 0.86219,
+    "F": 0.9841,
+    "D": 0.3375,
+    "A": 0.3,
+    "K": 0.89806
+   },
+   "claim": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites in a bovine proteinase inhibitor (PI) gene; comparing the identities to reference sequences; haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene; selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.701844214751322,
+   "U_all": 0.701844214751322,
+   "scores": {
+    "B": 0.80531,
+    "N": 0.85295,
+    "F": 0.92378,
+    "D": 0.3375,
+    "A": 0.425,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 3209,
+    "completion_tokens": 359,
+    "total_tokens": 3568,
+    "cached_calls": 0,
+    "seconds": 11.66
+   }
+  },
+  {
+   "iter": 3,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: determining the identity of the nucleotide at a polymorphic site in an isolated nucleic acid molecule comprising a polymorphic site selected from positions 164, 269, 284, 407 and 989 of SEQ ID NO: 1 in a bovine proteinase inhibitor (PI) gene; comparing the identity to the reference sequence of SEQ ID NO: 1; haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene; and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66018,
+    "B": 0.75631,
+    "N": 0.82083,
+    "F": 0.98462,
+    "D": 0.3375,
+    "A": 0.3,
+    "K": 0.6382
+   },
+   "claim": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites in a bovine proteinase inhibitor (PI) gene; comparing the identities to reference sequences; haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene; selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.701844214751322,
+   "U_all": 0.701844214751322,
+   "scores": {
+    "B": 0.80531,
+    "N": 0.85295,
+    "F": 0.92378,
+    "D": 0.3375,
+    "A": 0.425,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4783,
+    "completion_tokens": 497,
+    "total_tokens": 5280,
+    "cached_calls": 0,
+    "seconds": 16.65
+   }
+  },
+  {
+   "iter": 4,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving a sample from a bovine cell; determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the bovine proteinase inhibitor (PI) gene from the sample; comparing the identities to reference sequences of SEQ ID NO: 1; generating haplotypes based on the determined nucleotide identities; and selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68055,
+    "B": 0.76234,
+    "N": 0.9076,
+    "F": 0.94492,
+    "D": 0.32,
+    "A": 0.365,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites in a bovine proteinase inhibitor (PI) gene; comparing the identities to reference sequences; haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene; selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.701844214751322,
+   "U_all": 0.701844214751322,
+   "scores": {
+    "B": 0.80531,
+    "N": 0.85295,
+    "F": 0.92378,
+    "D": 0.3375,
+    "A": 0.425,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 6394,
+    "completion_tokens": 612,
+    "total_tokens": 7006,
+    "cached_calls": 0,
+    "seconds": 20.03
+   }
+  },
+  {
+   "iter": 5,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites 164, 269, 284, 407, and 989 in a bovine proteinase inhibitor (PI) gene, wherein the PI gene has a nucleic acid sequence of SEQ ID NO: 1; comparing the identities of the nucleotides to the reference sequence of SEQ ID NO: 1; haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene; and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.70989,
+    "B": 0.7168,
+    "N": 0.88795,
+    "F": 0.96306,
+    "D": 0.3375,
+    "A": 0.3625,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites 164, 269, 284, 407, and 989 in a bovine proteinase inhibitor (PI) gene, wherein the PI gene has a nucleic acid sequence of SEQ ID NO: 1; comparing the identities of the nucleotides to the reference sequence of SEQ ID NO: 1; haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene, wherein the haplotypes are associated with specific milk production traits; and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.6674930459231976,
+   "U_all": 0.6674930459231976,
+   "scores": {
+    "B": 0.66471,
+    "N": 0.88822,
+    "F": 0.96361,
+    "D": 0.3375,
+    "A": 0.3625,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 8526,
+    "completion_tokens": 948,
+    "total_tokens": 9474,
+    "cached_calls": 0,
+    "seconds": 29.74
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing antecedent basis for 'PI'",
+     "missing antecedent basis for 'haplotypes'"
+    ],
+    "applied": true,
+    "U_before": 0.70989,
+    "U_after": 0.66749
+   }
+  },
+  {
+   "iter": 6,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 in a bovine proteinase inhibitor (PI) gene, wherein the PI gene has a nucleic acid sequence of SEQ ID NO: 1; comparing the identities of the nucleotides to the reference sequence of SEQ ID NO: 1; haplotyping a bovine cell by determining the identities of nucleotides at positions 164, 269, 284, 407, and 989 in the PI gene, wherein the haplotypes are associated with specific milk production traits; and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.67036,
+    "B": 0.65677,
+    "N": 0.92968,
+    "F": 0.94729,
+    "D": 0.3375,
+    "A": 0.3625,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 in a bovine proteinase inhibitor (PI) gene, wherein the PI gene has a nucleic acid sequence of SEQ ID NO: 1; comparing the identities of the nucleotides to the reference sequence of SEQ ID NO: 1; haplotyping a bovine cell by determining the identities of nucleotides at positions 164, 269, 284, 407, and 989 in the PI gene, wherein the haplotypes are associated with specific milk production traits; and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.6703602478439464,
+   "U_all": 0.6703602478439464,
+   "scores": {
+    "B": 0.65677,
+    "N": 0.92968,
+    "F": 0.94729,
+    "D": 0.3375,
+    "A": 0.3625,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 10179,
+    "completion_tokens": 1125,
+    "total_tokens": 11304,
+    "cached_calls": 0,
+    "seconds": 35.18
+   }
+  },
+  {
+   "iter": 7,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites in a bovine proteinase inhibitor (PI) gene, comparing the identities to a reference sequence, haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.70978,
+    "B": 0.87377,
+    "N": 0.8636,
+    "F": 0.84751,
+    "D": 0.25,
+    "A": 0.125,
+    "K": 0.45119
+   },
+   "claim": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites in a bovine proteinase inhibitor (PI) gene, comparing the identities to a reference sequence, haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.7097829144273282,
+   "U_all": 0.7097829144273282,
+   "scores": {
+    "B": 0.87377,
+    "N": 0.8636,
+    "F": 0.84751,
+    "D": 0.25,
+    "A": 0.125,
+    "K": 0.45119
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 11927,
+    "completion_tokens": 1211,
+    "total_tokens": 13138,
+    "cached_calls": 0,
+    "seconds": 37.45
+   }
+  },
+  {
+   "iter": 8,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites in a bovine proteinase inhibitor (PI) gene, wherein the polymorphic sites include positions 164, 269, 284, 407, and 989 of SEQ ID NO: 1, comparing the identities to a reference sequence, haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with enhanced milk production and reproductive traits, and wherein a cattle having haplotypes 1, 3, 4, or 5 indicates desirable milk production and reproductive traits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.63581,
+    "B": 0.73752,
+    "N": 0.91287,
+    "F": 0.84416,
+    "D": 0.25,
+    "A": 0.125,
+    "K": 0.80472
+   },
+   "claim": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites in a bovine proteinase inhibitor (PI) gene, comparing the identities to a reference sequence, haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.7097829144273282,
+   "U_all": 0.7097829144273282,
+   "scores": {
+    "B": 0.87377,
+    "N": 0.8636,
+    "F": 0.84751,
+    "D": 0.25,
+    "A": 0.125,
+    "K": 0.45119
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 13489,
+    "completion_tokens": 1368,
+    "total_tokens": 14857,
+    "cached_calls": 0,
+    "seconds": 42.44
+   }
+  },
+  {
+   "iter": 9,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: determining the identity of the nucleotide at a polymorphic site in an isolated nucleic acid molecule comprising a polymorphic site selected from the group consisting of positions 164, 269, 284, 407 and 989 of SEQ ID NO: 1 in a bovine proteinase inhibitor (PI) gene, comparing the identity to the reference sequence, haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.6494,
+    "B": 0.78411,
+    "N": 0.80693,
+    "F": 0.88729,
+    "D": 0.25,
+    "A": 0.0,
+    "K": 0.83192
+   },
+   "claim": "A computer-implemented method comprising: determining the identity of nucleotides at polymorphic sites in a bovine proteinase inhibitor (PI) gene, comparing the identities to a reference sequence, haplotyping a bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.7097829144273282,
+   "U_all": 0.7097829144273282,
+   "scores": {
+    "B": 0.87377,
+    "N": 0.8636,
+    "F": 0.84751,
+    "D": 0.25,
+    "A": 0.125,
+    "K": 0.45119
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 15076,
+    "completion_tokens": 1506,
+    "total_tokens": 16582,
+    "cached_calls": 0,
+    "seconds": 46.34
+   }
+  },
+  {
+   "iter": 10,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to a reference sequence comprising SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.75054,
+    "B": 0.84579,
+    "N": 0.92854,
+    "F": 0.8607,
+    "D": 0.6,
+    "A": 0.125,
+    "K": 0.60676
+   },
+   "claim": "A computer-implemented method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to a reference sequence comprising SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.7505448932408737,
+   "U_all": 0.7505448932408737,
+   "scores": {
+    "B": 0.84579,
+    "N": 0.92854,
+    "F": 0.8607,
+    "D": 0.6,
+    "A": 0.125,
+    "K": 0.60676
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 17227,
+    "completion_tokens": 1818,
+    "total_tokens": 19045,
+    "cached_calls": 0,
+    "seconds": 54.81
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'bovine' in 'receiving a sample from a bovine cell'",
+     "missing article before 'PI' in 'bovine proteinase inhibitor (PI) gene'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.75877,
+    "B": 0.82169,
+    "N": 0.92728,
+    "F": 0.89224,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.6886
+   },
+   "claim": "A computer-implemented method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.7587690782736178,
+   "U_all": 0.7587690782736178,
+   "scores": {
+    "B": 0.82169,
+    "N": 0.92728,
+    "F": 0.89224,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.6886
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 18843,
+    "completion_tokens": 1963,
+    "total_tokens": 20806,
+    "cached_calls": 0,
+    "seconds": 59.42
+   }
+  },
+  {
+   "iter": 12,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at positions 164, 269, 284, 407, and 989, and selecting dairy cattle based on their haplotypes, wherein haplotypes 1, 3, 4, or 5 indicate desirable milk production traits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74735,
+    "B": 0.81605,
+    "N": 0.93352,
+    "F": 0.89203,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.75748
+   },
+   "claim": "A computer-implemented method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.7587690782736178,
+   "U_all": 0.7587690782736178,
+   "scores": {
+    "B": 0.82169,
+    "N": 0.92728,
+    "F": 0.89224,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.6886
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 20480,
+    "completion_tokens": 2137,
+    "total_tokens": 22617,
+    "cached_calls": 0,
+    "seconds": 64.91
+   }
+  },
+  {
+   "iter": 13,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75785,
+    "B": 0.82354,
+    "N": 0.91906,
+    "F": 0.88784,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.68336
+   },
+   "claim": "A computer-implemented method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.7587690782736178,
+   "U_all": 0.7587690782736178,
+   "scores": {
+    "B": 0.82169,
+    "N": 0.92728,
+    "F": 0.89224,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.6886
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 22195,
+    "completion_tokens": 2281,
+    "total_tokens": 24476,
+    "cached_calls": 0,
+    "seconds": 69.55
+   }
+  },
+  {
+   "iter": 14,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production and reproduction traits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75563,
+    "B": 0.81795,
+    "N": 0.92184,
+    "F": 0.89279,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.69881
+   },
+   "claim": "A computer-implemented method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.7587690782736178,
+   "U_all": 0.7587690782736178,
+   "scores": {
+    "B": 0.82169,
+    "N": 0.92728,
+    "F": 0.89224,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.6886
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 23816,
+    "completion_tokens": 2428,
+    "total_tokens": 26244,
+    "cached_calls": 0,
+    "seconds": 74.28
+   }
+  },
+  {
+   "iter": 15,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.76422,
+    "B": 0.82354,
+    "N": 0.94953,
+    "F": 0.90085,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.6886
+   },
+   "claim": "A method comprising: receiving a sample from an bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identities of nucleotides at specific positions in the PI gene, and selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.7638427726486711,
+   "U_all": 0.7638427726486711,
+   "scores": {
+    "B": 0.82354,
+    "N": 0.9479,
+    "F": 0.90021,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.6886
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 25992,
+    "completion_tokens": 2749,
+    "total_tokens": 28741,
+    "cached_calls": 0,
+    "seconds": 83.28
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing comma after preamble",
+     "missing article before 'bovine' in 'bovine cell'"
+    ],
+    "applied": true,
+    "U_before": 0.76422,
+    "U_after": 0.76384
+   }
+  },
+  {
+   "iter": 16,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.81234,
+    "B": 0.83073,
+    "N": 0.91629,
+    "F": 0.88853,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.76149
+   },
+   "claim": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.8123442548019391,
+   "U_all": 0.8123442548019391,
+   "scores": {
+    "B": 0.83073,
+    "N": 0.91629,
+    "F": 0.88853,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 27605,
+    "completion_tokens": 2884,
+    "total_tokens": 30489,
+    "cached_calls": 0,
+    "seconds": 87.41
+   }
+  },
+  {
+   "iter": 17,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A method comprising: receiving an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, and wherein determining the identity of the nucleotides comprises hybridization with probes complementary to the nucleic acid molecule at the specified positions.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77543,
+    "B": 0.76912,
+    "N": 0.87778,
+    "F": 0.86629,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.7981
+   },
+   "claim": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.8123442548019391,
+   "U_all": 0.8123442548019391,
+   "scores": {
+    "B": 0.83073,
+    "N": 0.91629,
+    "F": 0.88853,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 29237,
+    "completion_tokens": 3030,
+    "total_tokens": 32267,
+    "cached_calls": 0,
+    "seconds": 91.42
+   }
+  },
+  {
+   "iter": 18,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the determined identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein haplotypes 1, 3, 4, or 5 indicate desirable milk production traits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80616,
+    "B": 0.82537,
+    "N": 0.93452,
+    "F": 0.8913,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.81425
+   },
+   "claim": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.8123442548019391,
+   "U_all": 0.8123442548019391,
+   "scores": {
+    "B": 0.83073,
+    "N": 0.91629,
+    "F": 0.88853,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 30870,
+    "completion_tokens": 3175,
+    "total_tokens": 34045,
+    "cached_calls": 0,
+    "seconds": 96.72
+   }
+  },
+  {
+   "iter": 19,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A method comprising: receiving a sample from a cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81064,
+    "B": 0.83421,
+    "N": 0.89646,
+    "F": 0.88657,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.7534
+   },
+   "claim": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.8123442548019391,
+   "U_all": 0.8123442548019391,
+   "scores": {
+    "B": 0.83073,
+    "N": 0.91629,
+    "F": 0.88853,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 32575,
+    "completion_tokens": 3307,
+    "total_tokens": 35882,
+    "cached_calls": 0,
+    "seconds": 100.34
+   }
+  },
+  {
+   "iter": 20,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production and reproduction traits, and wherein haplotype 1 indicates the most desirable combination for enhanced milk production and reproduction.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77792,
+    "B": 0.75504,
+    "N": 0.94352,
+    "F": 0.88268,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.91371
+   },
+   "claim": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.8123442548019391,
+   "U_all": 0.8123442548019391,
+   "scores": {
+    "B": 0.83073,
+    "N": 0.91629,
+    "F": 0.88853,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 34709,
+    "completion_tokens": 3481,
+    "total_tokens": 38190,
+    "cached_calls": 0,
+    "seconds": 105.55
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, and selecting dairy cattle based on the determined nucleotide identities, wherein the isolated nucleic acid molecule comprises a polymorphic site selected from the group consisting of positions 164, 269, 284, 407, and 989 of SEQ ID NO: 1.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73608,
+    "B": 0.77488,
+    "N": 0.84321,
+    "F": 0.9022,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.70378
+   },
+   "claim": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.8123442548019391,
+   "U_all": 0.8123442548019391,
+   "scores": {
+    "B": 0.83073,
+    "N": 0.91629,
+    "F": 0.88853,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 36350,
+    "completion_tokens": 3639,
+    "total_tokens": 39989,
+    "cached_calls": 0,
+    "seconds": 110.95
+   }
+  },
+  {
+   "iter": 22,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, and wherein the method further comprises amplifying the nucleic acid molecule from the sample using primers specific for positions adjacent to the polymorphic site before determining the nucleotide identities.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7735,
+    "B": 0.72901,
+    "N": 0.8819,
+    "F": 0.88298,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.8529
+   },
+   "claim": "A method comprising: receiving a sample from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of an isolated nucleic acid molecule comprising a polymorphic site of a bovine proteinase inhibitor (PI) gene from the sample, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "U": 0.8123442548019391,
+   "U_all": 0.8123442548019391,
+   "scores": {
+    "B": 0.83073,
+    "N": 0.91629,
+    "F": 0.88853,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 37956,
+    "completion_tokens": 3809,
+    "total_tokens": 41765,
+    "cached_calls": 0,
+    "seconds": 115.68
+   }
+  },
+  {
+   "iter": 23,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A method comprising: receiving an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.81293,
+    "B": 0.83593,
+    "N": 0.91388,
+    "F": 0.87703,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "claim": "A method comprising: receiving an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8129294213143488,
+   "U_all": 0.8129294213143488,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.91388,
+    "F": 0.87703,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 39588,
+    "completion_tokens": 3938,
+    "total_tokens": 43526,
+    "cached_calls": 0,
+    "seconds": 120.28
+   }
+  },
+  {
+   "iter": 24,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A method comprising: receiving an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81293,
+    "B": 0.83593,
+    "N": 0.91388,
+    "F": 0.87703,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "claim": "A method comprising: receiving an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8129294213143488,
+   "U_all": 0.8129294213143488,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.91388,
+    "F": 0.87703,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 41215,
+    "completion_tokens": 4067,
+    "total_tokens": 45282,
+    "cached_calls": 0,
+    "seconds": 125.39
+   }
+  },
+  {
+   "iter": 25,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A method comprising: receiving an isolated nucleic acid molecule comprising a polymorphic site selected from positions 164, 269, 284, 407, and 989 of SEQ ID NO: 1 from a bovine cell, determining the identity of nucleotides at said polymorphic sites, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for cattle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79668,
+    "B": 0.82354,
+    "N": 0.84902,
+    "F": 0.88438,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.77687
+   },
+   "claim": "A method comprising: receiving an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8129294213143488,
+   "U_all": 0.8129294213143488,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.91388,
+    "F": 0.87703,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 43431,
+    "completion_tokens": 4224,
+    "total_tokens": 47655,
+    "cached_calls": 0,
+    "seconds": 130.4
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A method comprising: receiving an isolated nucleic acid molecule comprising a polymorphic site selected from positions 164, 269, 284, 407, and 989 of SEQ ID NO: 1 from a bovine cell, determining the identity of the nucleotides at these positions, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell based on the determined nucleotide identities, generating a report of the haplotype, and selecting dairy cattle based on the reported haplotypes, wherein certain haplotypes indicate desirable milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77534,
+    "B": 0.81605,
+    "N": 0.86248,
+    "F": 0.87327,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.89974
+   },
+   "claim": "A method comprising: receiving an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8129294213143488,
+   "U_all": 0.8129294213143488,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.91388,
+    "F": 0.87703,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 45025,
+    "completion_tokens": 4371,
+    "total_tokens": 49396,
+    "cached_calls": 0,
+    "seconds": 135.17
+   }
+  },
+  {
+   "iter": 27,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: receiving an isolated nucleic acid molecule comprising a polymorphic site selected from the group consisting of positions 164, 269, 284, 407, and 989 of SEQ ID NO: 1 from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping a bovine cell based on the determined nucleotide identities, selecting dairy cattle based on their haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73004,
+    "B": 0.75915,
+    "N": 0.85421,
+    "F": 0.90765,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.74076
+   },
+   "claim": "A method comprising: receiving an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8129294213143488,
+   "U_all": 0.8129294213143488,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.91388,
+    "F": 0.87703,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 46660,
+    "completion_tokens": 4542,
+    "total_tokens": 51202,
+    "cached_calls": 0,
+    "seconds": 141.09
+   }
+  },
+  {
+   "iter": 28,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.81394,
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 48260,
+    "completion_tokens": 4671,
+    "total_tokens": 52931,
+    "cached_calls": 0,
+    "seconds": 145.29
+   }
+  },
+  {
+   "iter": 29,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle by identifying cattle with desirable milk production traits through the analysis of polymorphic sites in the bovine proteinase inhibitor gene.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78738,
+    "B": 0.79811,
+    "N": 0.97259,
+    "F": 0.87808,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.92448
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 49883,
+    "completion_tokens": 4823,
+    "total_tokens": 54706,
+    "cached_calls": 0,
+    "seconds": 150.37
+   }
+  },
+  {
+   "iter": 30,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes 1, 3, 4, or 5 indicate desirable milk production traits, and haplotype 1 indicates the most desirable milk production trait.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79425,
+    "B": 0.82896,
+    "N": 0.95894,
+    "F": 0.88283,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.84276
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 52027,
+    "completion_tokens": 4984,
+    "total_tokens": 57011,
+    "cached_calls": 0,
+    "seconds": 154.67
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at polymorphic sites of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of a reference sequence, generating a report of the haplotype based on the determined nucleotide identities, and selecting cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for cattle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81332,
+    "B": 0.84893,
+    "N": 0.88564,
+    "F": 0.85888,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.7135
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 53726,
+    "completion_tokens": 5085,
+    "total_tokens": 58811,
+    "cached_calls": 0,
+    "seconds": 158.0
+   }
+  },
+  {
+   "iter": 32,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the bovine proteinase inhibitor (PI) gene, wherein the nucleic acid molecule comprises an adenine base at position 164, a cytosine base at position 269, a guanine base at position 284, a cytosine base at position 407, and a thymine base at position 989 of SEQ ID NO: 1, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell based on the determined nucleotide identities, generating a report of the haplotype associated with specific milk production traits, and selecting dairy cattle based on the reported haplotypes, thereby improving the genetic selection process for dairy cattle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78364,
+    "B": 0.74404,
+    "N": 0.99088,
+    "F": 0.88062,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.91371
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 55320,
+    "completion_tokens": 5294,
+    "total_tokens": 60614,
+    "cached_calls": 0,
+    "seconds": 165.12
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the bovine proteinase inhibitor (PI) gene, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell based on the determined nucleotide identities, and selecting dairy cattle based on the haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74711,
+    "B": 0.83762,
+    "N": 0.98683,
+    "F": 0.87555,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.81732
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 56957,
+    "completion_tokens": 5427,
+    "total_tokens": 62384,
+    "cached_calls": 0,
+    "seconds": 170.03
+   }
+  },
+  {
+   "iter": 34,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, and comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, thereby generating a report of the haplotype based on the determined nucleotide identities and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8134,
+    "B": 0.84737,
+    "N": 0.91905,
+    "F": 0.8947,
+    "D": 1.0,
+    "A": 0.0625,
+    "K": 0.71823
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 58557,
+    "completion_tokens": 5547,
+    "total_tokens": 64104,
+    "cached_calls": 0,
+    "seconds": 173.21
+   }
+  },
+  {
+   "iter": 35,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle by enabling precise identification and selection of cattle with desirable milk production traits through analysis of the bovine proteinase inhibitor (PI) gene.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79235,
+    "B": 0.79393,
+    "N": 1.0,
+    "F": 0.85825,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.89806
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 60697,
+    "completion_tokens": 5720,
+    "total_tokens": 66417,
+    "cached_calls": 1,
+    "seconds": 178.64
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein haplotypes 1, 3, 4, or 5 indicate desirable milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80647,
+    "B": 0.83248,
+    "N": 0.93926,
+    "F": 0.86852,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.80144
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 62324,
+    "completion_tokens": 5858,
+    "total_tokens": 68182,
+    "cached_calls": 1,
+    "seconds": 182.2
+   }
+  },
+  {
+   "iter": 37,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule comprising a polymorphic site selected from positions 164, 269, 284, 407, and 989 of SEQ ID NO: 1 from a bovine cell, determining the identity of nucleotides at said positions, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for cattle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79955,
+    "B": 0.82537,
+    "N": 0.86209,
+    "F": 0.88295,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.77312
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 64023,
+    "completion_tokens": 5995,
+    "total_tokens": 70018,
+    "cached_calls": 1,
+    "seconds": 185.74
+   }
+  },
+  {
+   "iter": 38,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, wherein the isolated nucleic acid molecule comprises a polymorphic site selected from positions 164, 269, 284, 407, and 989 of SEQ ID NO: 1, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities of the nucleotides to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identity of nucleotides at these positions, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76841,
+    "B": 0.71051,
+    "N": 0.88743,
+    "F": 0.88376,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.87127
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 65617,
+    "completion_tokens": 6197,
+    "total_tokens": 71814,
+    "cached_calls": 1,
+    "seconds": 191.15
+   }
+  },
+  {
+   "iter": 39,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule comprising a polymorphic site selected from the group consisting of positions 164, 269, 284, 407, and 989 of SEQ ID NO: 1 from a bovine cell, determining the identity of the nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, haplotyping the bovine cell by determining the identity of nucleotides at specific positions in the bovine proteinase inhibitor (PI) gene, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76266,
+    "B": 0.70337,
+    "N": 0.91525,
+    "F": 0.89445,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.93713
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 67254,
+    "completion_tokens": 6402,
+    "total_tokens": 73656,
+    "cached_calls": 1,
+    "seconds": 196.43
+   }
+  },
+  {
+   "iter": 40,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle, and wherein the method further comprises visually inspecting a gel electrophoresis result to confirm the nucleotide identities at positions 164, 269, 284, 407, and 989.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78086,
+    "B": 0.74447,
+    "N": 0.90662,
+    "F": 0.8688,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.8347
+   },
+   "claim": "A method comprising: obtaining an isolated nucleic acid molecule from a bovine cell, determining the identity of nucleotides at positions 164, 269, 284, 407, and 989 of the nucleic acid molecule, comparing the identities to the nucleotide identities at corresponding positions of SEQ ID NO: 1, generating a report of the haplotype based on the determined nucleotide identities, and selecting dairy cattle based on the reported haplotypes, wherein the haplotypes are associated with specific milk production traits, thereby improving the genetic selection process for dairy cattle.",
+   "U": 0.8139350414159451,
+   "U_all": 0.8139350414159451,
+   "scores": {
+    "B": 0.83593,
+    "N": 0.92352,
+    "F": 0.87342,
+    "D": 1.0,
+    "A": 0.0,
+    "K": 0.74926
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 69371,
+    "completion_tokens": 6599,
+    "total_tokens": 75970,
+    "cached_calls": 2,
+    "seconds": 202.79
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 524.1,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 2122,
+  "completion_tokens": 91,
+  "total_tokens": 2213,
+  "cached_calls": 0,
+  "seconds": 7.59
+ }
+}

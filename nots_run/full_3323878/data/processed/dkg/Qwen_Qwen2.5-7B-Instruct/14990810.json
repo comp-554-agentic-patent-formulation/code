@@ -1,0 +1,131 @@
+{
+ "problem": "To genetically detect improved milk production traits in cattle.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "isolated nucleic acid molecule",
+   "type": "material",
+   "essential": true,
+   "genus": "nucleic acid"
+  },
+  {
+   "id": "E2",
+   "name": "polymorphic site",
+   "type": "component",
+   "essential": true,
+   "genus": "site"
+  },
+  {
+   "id": "E3",
+   "name": "bovine proteinase inhibitor (PI) gene",
+   "type": "material",
+   "essential": true,
+   "genus": "gene"
+  },
+  {
+   "id": "E4",
+   "name": "haplotype",
+   "type": "data",
+   "essential": true,
+   "genus": "genetic marker"
+  },
+  {
+   "id": "E5",
+   "name": "dairy cattle",
+   "type": "actor",
+   "essential": true,
+   "genus": "cattle"
+  },
+  {
+   "id": "E6",
+   "name": "milk production trait",
+   "type": "data",
+   "essential": true,
+   "genus": "trait"
+  },
+  {
+   "id": "E7",
+   "name": "SEQ ID NO: 1",
+   "type": "data",
+   "essential": true,
+   "genus": "sequence"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "comprising",
+   "subject": null,
+   "object": "E1",
+   "description": "The isolated nucleic acid molecule comprises a polymorphic site.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "determining",
+   "subject": "E5",
+   "object": "E2",
+   "description": "Determining the identity of the nucleotide at a polymorphic site.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "comparing",
+   "subject": "E5",
+   "object": "E2",
+   "description": "Comparing the identity of the nucleotide to the reference sequence.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "haplotyping",
+   "subject": "E5",
+   "object": "E3",
+   "description": "Haplotyping a bovine cell by determining the identity of nucleotides at specific positions in the PI gene.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "selecting",
+   "subject": "E5",
+   "object": "E4",
+   "description": "Selecting dairy cattle based on their haplotypes.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "comprises",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "comprises",
+   "target": "E7"
+  },
+  {
+   "source": "E5",
+   "relation": "has",
+   "target": "E4"
+  },
+  {
+   "source": "E3",
+   "relation": "has",
+   "target": "E2"
+  }
+ ],
+ "inventive_features": [
+  "Genetic markers with multiple effects on milk production and reproduction traits",
+  "Selective breeding using haplotypes for improved milk production",
+  "Haplotypes associated with specific milk production traits"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3854,
+  "completion_tokens": 700,
+  "total_tokens": 4554,
+  "cached_calls": 0,
+  "seconds": 33.03
+ }
+}

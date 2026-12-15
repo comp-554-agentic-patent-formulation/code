@@ -1,0 +1,226 @@
+{
+ "patent_id": "15007224",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: transmitting a preamble with a first modulation, the preamble carrying a coded modulation indicator; demodulating the preamble in accordance with the first modulation; decoding the coded modulation indicator; demodulating a payload and a remainder of the header in accordance with a modulation indicated by the decoded coded modulation indicator; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+  "U": 0.7917609656404291,
+  "U_all": 0.7917609656404291,
+  "scores": {
+   "B": 0.82308,
+   "N": 0.79882,
+   "F": 0.95963,
+   "D": 0.79,
+   "A": 0.3375,
+   "K": 0.28347
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: transmitting a preamble using a default modulation that is the highest among a predefined set of available modulations, wherein the preamble carries a unique coded modulation indicator (CMI) for each modulation and indicates a modulation to be used for the payload, receiving the preamble, decoding the CMI to determine the modulation for the payload, demodulating the preamble and a remainder of the header in accordance with the modulation indicated by the decoded CMI, and adjusting a modulation hopping schedule based on the number of active neighbors detected during the transmission.",
+ "final_U": 0.7210989101638973,
+ "final_U_all": 0.7210989101638973,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 8704,
+  "completion_tokens": 3125,
+  "total_tokens": 11829,
+  "cached_calls": 0,
+  "seconds": 90.04
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly more specific regarding the use of a \"default modulation\" and the \"number of active neighbors.\" It should also clarify if the \"first modulation\" is the same as the \"default modulation.\"\n\nClarity and Definiteness: The claim is clear and definite, though it could benefit from explicitly stating that the \"first modulation\" is the default modulation.\n\nAntecedent Basis: The term \"first modulation\" is clearly antecedent to its use in the claim. However, \"default modulation\" and \"number of active neighbors\" need to be defined or referenced earlier in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which mentions using a coded modulation indicator in the preamble, demodulating the preamble, decoding the coded modulation indicator, and adjusting the modulation hopping schedule based on the number of active neighbors.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. It involves specific steps related to managing modulation schemes in wireless transmissions.\n\nActionable Feedback:\n1. Clarify that the \"first modulation\" is the default modulation.\n2. Define or reference \"default modulation\" and \"number of active neighbors\" earlier in the claim.\n\nRevised Claim:\nA computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulati",
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation, the preamble carrying a coded modulation indicator indicating a modulation to be used for a payload; demodulating the preamble in accordance with the default modulation; decoding the coded modulation indicator; demodulating a payload and a remainder of the header in accordance with the modulation indicated by the decoded coded modulation indicator; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.7901797576385919,
+   "U_all": 0.7901797576385919,
+   "scores": {
+    "B": 0.81042,
+    "N": 0.80453,
+    "F": 0.95709,
+    "D": 0.79,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 1111,
+    "completion_tokens": 438,
+    "total_tokens": 1549,
+    "cached_calls": 0,
+    "seconds": 12.59
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, specifying the use of a default modulation that is the highest of the available modulations and the unique CMI for each modulation could be included.\n\nClarity and Definiteness: The claim is clear and definite, though \"default modulation\" could be more precisely defined as \"the highest of the available modulations.\"\n\nAntecedent Basis: The claim has good antecedent basis, with \"preamble,\" \"payload,\" and \"coded modulation indicator\" all clearly referenced.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the essential elements and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the disclosed concept.\n\nActionable Feedback: Consider specifying the use of the highest available modulation as the default and ensuring the CMI is unique for each modulation.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, the preamble carrying a coded modulation indicator (CMI) that is unique for each modulation and indicates a modulation to be used for a payload; demodulating the preamble in accordance with the default modulation; decoding the CMI; demodulating a payload and a remainder of the header in accordance with the modulation indicated by the decoded CMI; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.7651037329665534,
+   "U_all": 0.7651037329665534,
+   "scores": {
+    "B": 0.79115,
+    "N": 0.86494,
+    "F": 0.9455,
+    "D": 0.61,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 2108,
+    "completion_tokens": 762,
+    "total_tokens": 2870,
+    "cached_calls": 0,
+    "seconds": 22.41
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, explicitly mentioning the use of a unique CMI and the adjustment of the modulation hopping schedule based on the number of active neighbors could make it clearer and more aligned with the inventive aspects.\n\nClarity and Definiteness: The claim is clear and definite, though \"default modulation that is the highest of the available modulations\" could be more specific if there are particular modulations mentioned in the specification.\n\nAntecedent Basis: The claim has good antecedent basis, with \"preamble,\" \"payload,\" and \"modulation indicated by the decoded CMI\" clearly referenced.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the essential elements and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the disclosed concept.\n\nActionable Feedback: Consider adding specific details about the CMI and the modulation hopping schedule adjustment to better align with the inventive features described in the summary.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, wherein the preamble carries a unique coded modulation indicator (CMI) for each modulation and indicates a modulation to be used for a payload; demodulating the preamble in accordance with the default modulation; decoding the CMI; demodulating a payload and a remainder of the header in accordance with the modulation indicated by the decoded CMI; and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.756514965149401,
+   "U_all": 0.756514965149401,
+   "scores": {
+    "B": 0.73756,
+    "N": 0.87211,
+    "F": 0.9404,
+    "D": 0.61,
+    "A": 0.3375,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 3165,
+    "completion_tokens": 1109,
+    "total_tokens": 4274,
+    "cached_calls": 0,
+    "seconds": 32.68
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, explicitly mentioning the use of a unique CMI and the adjustment of the modulation hopping schedule based on the number of active neighbors could make it clearer and more aligned with the inventive aspects.\n\nClarity and Definiteness: The claim is clear and definite, though \"default modulation that is the highest of the available modulations\" could be more specific if there are particular modulations mentioned in the specification.\n\nAntecedent Basis: The claim has good antecedent basis, with \"preamble,\" \"payload,\" and \"modulation\" all clearly referenced.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes these elements and their interactions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the disclosed concept.\n\n**Suggested Revision:**\nA computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, wherein the preamble carries a unique coded modulation indicator (CMI) for each modulation and indicates a modulation to be used for a payload; demodulating the preamble in accordance with the default modulation; decoding the CMI; demodulating a payload and a re",
+   "claim": "A computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, wherein the preamble carries a unique coded modulation indicator (CMI) for each modulation and indicates a modulation to be used for a payload, and wherein the method comprises decoding the CMI, demodulating a payload and a remainder of the header in accordance with the modulation indicated by the decoded CMI, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.7560437836358719,
+   "U_all": 0.7560437836358719,
+   "scores": {
+    "B": 0.79951,
+    "N": 0.80756,
+    "F": 0.88634,
+    "D": 1.0,
+    "A": 0.3375,
+    "K": 0.61965
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 4308,
+    "completion_tokens": 1537,
+    "total_tokens": 5845,
+    "cached_calls": 0,
+    "seconds": 45.2
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, the use of the highest available modulation for the preamble and the adjustment of the modulation hopping schedule based on the number of active neighbors are key inventive aspects.\n\nClarity and Definiteness: The claim is clear and definite, though \"default modulation that is the highest of the available modulations\" could be more precise by specifying the exact criteria or range of available modulations.\n\nAntecedent Basis: The term \"payload\" is used without clear antecedent basis in the claim. It should be introduced earlier in the claim or defined clearly.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the essential elements and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the disclosed concept.\n\nActionable Feedback:\n1. Introduce \"payload\" earlier in the claim or define it clearly.\n2. Specify the criteria for the \"highest of the available modulations.\"\n\nClaim:\nA computer-implemented method comprising: transmitting a preamble with a default modulation that is the highest of the available modulations, wherein the preamble carries a unique coded modulation indicator (CMI) for each modulation and indicates a modulation",
+   "claim": "A computer-implemented method comprising: transmitting a preamble using a default modulation that is the highest among a predefined set of available modulations, wherein the preamble carries a unique coded modulation indicator (CMI) for each modulation and indicates a modulation to be used for a payload, receiving the preamble, decoding the CMI, demodulating a payload and a remainder of the header in accordance with the modulation indicated by the decoded CMI, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.7604000932331242,
+   "U_all": 0.7604000932331242,
+   "scores": {
+    "B": 0.84095,
+    "N": 0.82337,
+    "F": 0.86152,
+    "D": 1.0,
+    "A": 0.3375,
+    "K": 0.62594
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 5447,
+    "completion_tokens": 1977,
+    "total_tokens": 7424,
+    "cached_calls": 0,
+    "seconds": 57.84
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, explicitly mentioning the use of a unique CMI and the adjustment of the modulation hopping schedule based on the number of active neighbors could make it clearer and more aligned with the inventive aspects.\n\nClarity and Definiteness: The claim is clear and definite, though \"default modulation that is the highest among a predefined set of available modulations\" could be more specific if there are particular modulations in the predefined set.\n\nAntecedent Basis: The term \"payload\" is used without prior introduction, which could be improved by referring back to the preamble or the header.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes all the elements mentioned in the claim.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not fall into the category of mere instructions to apply an exception or generally linking the use of a judicial exception to a particular technological environment.\n\nActionable Feedback: \n1. Consider adding \"preamble\" before \"payload\" to improve antecedent basis.\n2. Specify the predefined set of available modulations if possible.\n3. Emphasize the use of a unique CMI and the adjustment of the modulation hopping schedule.\n\nRevised Claim:\nA computer-implemente",
+   "claim": "A computer-implemented method comprising: transmitting a preamble using a default modulation that is the highest among a predefined set of available modulations, wherein the preamble carries a unique coded modulation indicator (CMI) for each modulation and indicates a modulation to be used for the payload, receiving the preamble, decoding the CMI, demodulating the preamble and a remainder of the header in accordance with the modulation indicated by the decoded CMI, and adjusting a modulation hopping schedule based on the number of active neighbors.",
+   "U": 0.7423164653208517,
+   "U_all": 0.7423164653208517,
+   "scores": {
+    "B": 0.84095,
+    "N": 0.81951,
+    "F": 0.86291,
+    "D": 1.0,
+    "A": 0.3375,
+    "K": 0.73197
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 6640,
+    "completion_tokens": 2467,
+    "total_tokens": 9107,
+    "cached_calls": 0,
+    "seconds": 71.73
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, explicitly mentioning the use of a unique CMI and the adjustment of the modulation hopping schedule based on the number of active neighbors could make it clearer and more aligned with the inventive aspects.\n\nClarity and Definiteness: The claim is clear and definite, though \"default modulation that is the highest among a predefined set of available modulations\" could be more specific if there are particular modulations in the predefined set.\n\nAntecedent Basis: The term \"preamble\" has proper antecedent basis in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the disclosed concept.\n\nActionable Feedback: Consider specifying the unique CMI and the modulation hopping schedule adjustment more explicitly.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: transmitting a preamble using a default modulation that is the highest among a predefined set of available modulations, wherein the preamble carries a unique coded modulation indicator (CMI) for each modulation and indicates a modulation to be used for the payload, receiving the preamble, decoding the CMI to determine the modulation for the payload, demodulating the preamble and a remainder of the header in accordance with the modulation indicated by the decoded CMI, and adjusting a modulation hopping schedule based on the number of active neighbors detected during the transmission.",
+   "U": 0.7210989101638973,
+   "U_all": 0.7210989101638973,
+   "scores": {
+    "B": 0.82169,
+    "N": 0.81019,
+    "F": 0.87232,
+    "D": 1.0,
+    "A": 0.3375,
+    "K": 0.84012
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 7654,
+    "completion_tokens": 2789,
+    "total_tokens": 10443,
+    "cached_calls": 0,
+    "seconds": 80.68
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, the use of the highest available modulation for the preamble and the adjustment of the modulation hopping schedule based on the number of active neighbors could be emphasized.\n\nClarity and Definiteness: The claim is clear and definite, though \"default modulation that is the highest among a predefined set of available modulations\" could be more precise if the set of available modulations is not explicitly defined elsewhere in the specification.\n\nAntecedent Basis: The claim has good antecedent basis, with \"the modulation indicated by the decoded CMI\" clearly referring back to the CMI.\n\nSupport in the Disclosure: The claim is well-supported by the invention summary and the disclosed actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not fall into any other categories of patent-ineligible subject matter such as natural phenomena or laws of nature.\n\n**No further changes needed.**\nSTOP",
+   "claim": "A computer-implemented method comprising: transmitting a preamble using a default modulation that is the highest among a predefined set of available modulations, wherein the preamble carries a unique coded modulation indicator (CMI) for each modulation and indicates a modulation to be used for the payload, receiving the preamble, decoding the CMI to determine the modulation for the payload, demodulating the preamble and a remainder of the header in accordance with the modulation indicated by the decoded CMI, and adjusting a modulation hopping schedule based on the number of active neighbors detected during the transmission.",
+   "U": 0.7210989101638973,
+   "U_all": 0.7210989101638973,
+   "scores": {
+    "B": 0.82169,
+    "N": 0.81019,
+    "F": 0.87232,
+    "D": 1.0,
+    "A": 0.3375,
+    "K": 0.84012
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 8704,
+    "completion_tokens": 3125,
+    "total_tokens": 11829,
+    "cached_calls": 0,
+    "seconds": 90.04
+   }
+  }
+ ],
+ "wall_seconds": 96.6,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1952,
+  "completion_tokens": 80,
+  "total_tokens": 2032,
+  "cached_calls": 0,
+  "seconds": 3.98
+ }
+}

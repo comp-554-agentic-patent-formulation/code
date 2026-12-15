@@ -1,0 +1,124 @@
+{
+ "problem": "Long-term phase drift in a crystal oscillator used in a numerically-controlled oscillator (NCO) affects the accuracy of the output signal.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "crystal oscillator",
+   "type": "component",
+   "essential": true,
+   "genus": "oscillator"
+  },
+  {
+   "id": "E2",
+   "name": "numerically-controlled oscillator (NCO)",
+   "type": "component",
+   "essential": true,
+   "genus": "oscillator"
+  },
+  {
+   "id": "E3",
+   "name": "phase accumulator",
+   "type": "component",
+   "essential": true,
+   "genus": "accumulator"
+  },
+  {
+   "id": "E4",
+   "name": "delta-sigma modulator",
+   "type": "component",
+   "essential": false,
+   "genus": "modulator"
+  },
+  {
+   "id": "E5",
+   "name": "error correction step size",
+   "type": "parameter",
+   "essential": true,
+   "genus": "step size"
+  },
+  {
+   "id": "E6",
+   "name": "phase increment value",
+   "type": "parameter",
+   "essential": true,
+   "genus": "value"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "determining",
+   "subject": null,
+   "object": "E1",
+   "description": "determine the phase error in the oscillator signal in comparison with an external time base",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "delta-sigma modulating",
+   "subject": "E1",
+   "object": "E4",
+   "description": "modulate the phase error to generate a delta-sigma error bitstream",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "conditionally adding or subtracting",
+   "subject": "E6",
+   "object": "E5",
+   "description": "add or subtract an error correction step size from a phase increment value in each clock cycle based on the delta-sigma error bitstream",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "creating",
+   "subject": "A3",
+   "object": "E6",
+   "description": "create a modulated phase increment value",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "adding",
+   "subject": "E6",
+   "object": "E3",
+   "description": "add the modulated phase increment value to a phase accumulator to generate an error-corrected output digital signal",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "uses",
+   "target": "E4"
+  },
+  {
+   "source": "E4",
+   "relation": "generates",
+   "target": "E2"
+  },
+  {
+   "source": "E2",
+   "relation": "includes",
+   "target": "E3"
+  },
+  {
+   "source": "E3",
+   "relation": "stores",
+   "target": "E6"
+  }
+ ],
+ "inventive_features": [
+  "Delta-Sigma modulation of the error signal",
+  "Fine phase increment adjustments without requiring multiplications",
+  "Common delta-sigma error signal for multiple numerically-controlled oscillators"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3463,
+  "completion_tokens": 685,
+  "total_tokens": 4148,
+  "cached_calls": 0,
+  "seconds": 30.47
+ }
+}

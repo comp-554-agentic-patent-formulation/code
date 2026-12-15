@@ -1,0 +1,111 @@
+{
+ "problem": "To provide a method and apparatus for efficiently controlling medical image processing functions using user-specific fingerprints.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "storage unit",
+   "type": "component",
+   "essential": true,
+   "genus": "storage"
+  },
+  {
+   "id": "E2",
+   "name": "fingerprint",
+   "type": "data",
+   "essential": true,
+   "genus": "identifier"
+  },
+  {
+   "id": "E3",
+   "name": "user input unit",
+   "type": "component",
+   "essential": true,
+   "genus": "input device"
+  },
+  {
+   "id": "E4",
+   "name": "controller",
+   "type": "component",
+   "essential": true,
+   "genus": "processor"
+  },
+  {
+   "id": "E5",
+   "name": "function",
+   "type": "data",
+   "essential": true,
+   "genus": "operation"
+  },
+  {
+   "id": "E6",
+   "name": "display",
+   "type": "component",
+   "essential": false,
+   "genus": "output device"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "stores",
+   "subject": null,
+   "object": "E1",
+   "description": "stores fingerprints corresponding to various functions",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "detects",
+   "subject": "E3",
+   "object": null,
+   "description": "detects a fingerprint of a user",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "performs",
+   "subject": "E4",
+   "object": "E5",
+   "description": "performs a function corresponding to the detected fingerprint",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "displays",
+   "subject": "E6",
+   "object": null,
+   "description": "displays guide information related to the function",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "stores",
+   "target": "E2"
+  },
+  {
+   "source": "E3",
+   "relation": "detects",
+   "target": "E2"
+  },
+  {
+   "source": "E4",
+   "relation": "performs",
+   "target": "E5"
+  }
+ ],
+ "inventive_features": [
+  "User-specific fingerprint detection for function selection",
+  "Adjustment of values based on fingerprint rotation direction and angle",
+  "Display of guide information related to the selected function"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3374,
+  "completion_tokens": 535,
+  "total_tokens": 3909,
+  "cached_calls": 0,
+  "seconds": 17.77
+ }
+}

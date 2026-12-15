@@ -1,0 +1,168 @@
+{
+ "problem": "Conventional electrochromic devices suffer from poor reliability and performance due to the presence of an ionically-conducting electronically-insulating layer.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "ionically conductive electronically-insulating layer",
+   "type": "component",
+   "essential": false,
+   "genus": "interfacial region"
+  },
+  {
+   "id": "E2",
+   "name": "electrochromic electrode layer",
+   "type": "component",
+   "essential": true,
+   "genus": "electrode layer"
+  },
+  {
+   "id": "E3",
+   "name": "counter electrode layer",
+   "type": "component",
+   "essential": true,
+   "genus": "electrode layer"
+  },
+  {
+   "id": "E4",
+   "name": "ion conducting electronically-insulating layer",
+   "type": "component",
+   "essential": false,
+   "genus": "interfacial region"
+  },
+  {
+   "id": "E5",
+   "name": "interfacial region",
+   "type": "component",
+   "essential": true,
+   "genus": "interfacial region"
+  },
+  {
+   "id": "E6",
+   "name": "base anodically coloring material",
+   "type": "material",
+   "essential": true,
+   "genus": "electrochromic material"
+  },
+  {
+   "id": "E7",
+   "name": "additive",
+   "type": "material",
+   "essential": true,
+   "genus": "electrochromic material"
+  },
+  {
+   "id": "E8",
+   "name": "cathodically coloring layer",
+   "type": "component",
+   "essential": true,
+   "genus": "electrode layer"
+  },
+  {
+   "id": "E9",
+   "name": "anodically coloring layer",
+   "type": "component",
+   "essential": true,
+   "genus": "electrode layer"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "forming",
+   "subject": "E2",
+   "object": "null",
+   "description": "fabricate the electrochromic electrode layer",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "forming",
+   "subject": "E3",
+   "object": "null",
+   "description": "fabricate the counter electrode layer",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "exposing",
+   "subject": "E2 or E3",
+   "object": "null",
+   "description": "expose the electrochromic or counter electrode layer to lithium",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "forming",
+   "subject": "E5",
+   "object": "E2 and E3",
+   "description": "form an interfacial region between the electrochromic and counter electrode layers",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "including",
+   "subject": "E6",
+   "object": "E3",
+   "description": "include a base anodically coloring material in the anodically coloring layer",
+   "essential": true
+  },
+  {
+   "id": "A6",
+   "verb": "including",
+   "subject": "E7",
+   "object": "E3",
+   "description": "include one or more additives in the anodically coloring layer",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E2",
+   "relation": "separated by",
+   "target": "E4"
+  },
+  {
+   "source": "E4",
+   "relation": "serves as",
+   "target": "E1"
+  },
+  {
+   "source": "E2",
+   "relation": "forms",
+   "target": "E5"
+  },
+  {
+   "source": "E3",
+   "relation": "forms",
+   "target": "E5"
+  },
+  {
+   "source": "E5",
+   "relation": "serves as",
+   "target": "E1"
+  },
+  {
+   "source": "E6",
+   "relation": "included in",
+   "target": "E3"
+  },
+  {
+   "source": "E7",
+   "relation": "included in",
+   "target": "E3"
+  }
+ ],
+ "inventive_features": [
+  "Formation of the interfacial region between the electrochromic and counter electrode layers without separately depositing an ionically-conducting layer",
+  "Use of defined amounts of lithium in the electrochromic and counter electrode layers",
+  "Formation of the interfacial region after the electrochromic and counter electrode layers are formed"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 4415,
+  "completion_tokens": 945,
+  "total_tokens": 5360,
+  "cached_calls": 0,
+  "seconds": 46.81
+ }
+}

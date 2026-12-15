@@ -1,0 +1,1731 @@
+{
+ "patent_id": "14908432",
+ "condition": "drop_B",
+ "active": [
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+  "U": 0.7521177983479093,
+  "U_all": 0.7457855491964697,
+  "scores": {
+   "B": 0.71412,
+   "N": 0.73553,
+   "F": 0.98889,
+   "D": 0.67857,
+   "A": 0.35893,
+   "K": 0.28347
+  }
+ },
+ "final_claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding a base layer and one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+ "final_U": 0.856359603620635,
+ "final_U_all": 0.8374036922712601,
+ "iterations": 40,
+ "converged_at": 28,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 61760,
+  "completion_tokens": 5942,
+  "total_tokens": 67702,
+  "cached_calls": 5,
+  "seconds": 172.45
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "A",
+   "priorities": {
+    "N": 0.2645,
+    "F": 0.0111,
+    "D": 0.3214,
+    "A": 0.3589,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network by generating a broadcasting network program descriptor (UHD program descriptor) containing said metadata, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network by generating an IP network program descriptor (enhancement program descriptor) containing said metadata; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72823,
+    "B": 0.65559,
+    "N": 0.84203,
+    "F": 0.99111,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.51162
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "U": 0.7521177983479093,
+   "U_all": 0.7457855491964697,
+   "scores": {
+    "B": 0.71412,
+    "N": 0.73553,
+    "F": 0.98889,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1450,
+    "completion_tokens": 154,
+    "total_tokens": 1604,
+    "cached_calls": 1,
+    "seconds": 5.07
+   }
+  },
+  {
+   "iter": 2,
+   "target": "D",
+   "priorities": {
+    "N": 0.2645,
+    "F": 0.0111,
+    "D": 0.3214,
+    "A": 0.1795,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: receiving advanced UHD broadcasting content; encoding the received advanced UHD broadcasting content into a base layer and one or more enhancement layers; generating broadcast network program metadata including information on the advanced UHD broadcasting content transmitted through a broadcast network and IP network program metadata including information on the advanced UHD broadcasting content transmitted through an IP network; packetizing the encoded base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73852,
+    "B": 0.70577,
+    "N": 0.74653,
+    "F": 0.97729,
+    "D": 0.72857,
+    "A": 0.27321,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+   "U": 0.7521177983479093,
+   "U_all": 0.7457855491964697,
+   "scores": {
+    "B": 0.71412,
+    "N": 0.73553,
+    "F": 0.98889,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2894,
+    "completion_tokens": 281,
+    "total_tokens": 3175,
+    "cached_calls": 2,
+    "seconds": 8.47
+   }
+  },
+  {
+   "iter": 3,
+   "target": "K",
+   "priorities": {
+    "N": 0.2645,
+    "F": 0.0111,
+    "D": 0.1607,
+    "A": 0.1795,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.76984,
+    "B": 0.76288,
+    "N": 0.7444,
+    "F": 0.9829,
+    "D": 0.67857,
+    "A": 0.27321,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.7698364230855816,
+   "U_all": 0.7686764988789907,
+   "scores": {
+    "B": 0.76288,
+    "N": 0.7444,
+    "F": 0.9829,
+    "D": 0.67857,
+    "A": 0.27321,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4302,
+    "completion_tokens": 373,
+    "total_tokens": 4675,
+    "cached_calls": 2,
+    "seconds": 11.27
+   }
+  },
+  {
+   "iter": 4,
+   "target": "K",
+   "priorities": {
+    "N": 0.2556,
+    "F": 0.0171,
+    "D": 0.1607,
+    "A": 0.1366,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded base layer data and/or the first enhancement layer data into a broadcasting packet; packetizing the encoded second enhancement layer data into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.77025,
+    "B": 0.77183,
+    "N": 0.74834,
+    "F": 0.98105,
+    "D": 0.67857,
+    "A": 0.27321,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded base layer data and/or the first enhancement layer data into a broadcasting packet; packetizing the encoded second enhancement layer data into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.770254653127704,
+   "U_all": 0.7705165823759645,
+   "scores": {
+    "B": 0.77183,
+    "N": 0.74834,
+    "F": 0.98105,
+    "D": 0.67857,
+    "A": 0.27321,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5680,
+    "completion_tokens": 459,
+    "total_tokens": 6139,
+    "cached_calls": 2,
+    "seconds": 13.56
+   }
+  },
+  {
+   "iter": 5,
+   "target": "K",
+   "priorities": {
+    "N": 0.2517,
+    "F": 0.019,
+    "D": 0.1607,
+    "A": 0.1366,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded base layer data and/or the first enhancement layer data into a broadcasting packet; packetizing the encoded second enhancement layer data into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77025,
+    "B": 0.77183,
+    "N": 0.74834,
+    "F": 0.98105,
+    "D": 0.67857,
+    "A": 0.27321,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata and IP network program metadata; packetizing the encoded base layer data and/or the first enhancement layer data into a broadcasting packet; packetizing the encoded second enhancement layer data into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through an IP network.",
+   "U": 0.770254653127704,
+   "U_all": 0.7705165823759645,
+   "scores": {
+    "B": 0.77183,
+    "N": 0.74834,
+    "F": 0.98105,
+    "D": 0.67857,
+    "A": 0.27321,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7558,
+    "completion_tokens": 563,
+    "total_tokens": 8121,
+    "cached_calls": 2,
+    "seconds": 16.75
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "N",
+   "priorities": {
+    "N": 0.2517,
+    "F": 0.019,
+    "D": 0.1607,
+    "A": 0.1366,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded base layer data and/or the first enhancement layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors; packetizing the encoded second enhancement layer data into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through the IP network.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.77519,
+    "B": 0.68148,
+    "N": 0.84667,
+    "F": 0.9931,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded base layer data and/or the first enhancement layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors; packetizing the encoded second enhancement layer data into an IP packet; transmitting the broadcasting packet through a broadcast network; and transmitting the IP packet through the IP network.",
+   "U": 0.775189105690861,
+   "U_all": 0.7595705389489954,
+   "scores": {
+    "B": 0.68148,
+    "N": 0.84667,
+    "F": 0.9931,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 8903,
+    "completion_tokens": 711,
+    "total_tokens": 9614,
+    "cached_calls": 2,
+    "seconds": 20.99
+   }
+  },
+  {
+   "iter": 7,
+   "target": "A",
+   "priorities": {
+    "N": 0.1533,
+    "F": 0.0069,
+    "D": 0.1607,
+    "A": 0.1795,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded base layer data and/or the first enhancement layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded second enhancement layer data into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78869,
+    "B": 0.67159,
+    "N": 0.84324,
+    "F": 0.9912,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded base layer data and/or the first enhancement layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded second enhancement layer data into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.7886947113026386,
+   "U_all": 0.7691772772865223,
+   "scores": {
+    "B": 0.67159,
+    "N": 0.84324,
+    "F": 0.9912,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10379,
+    "completion_tokens": 880,
+    "total_tokens": 11259,
+    "cached_calls": 2,
+    "seconds": 26.25
+   }
+  },
+  {
+   "iter": 8,
+   "target": "A",
+   "priorities": {
+    "N": 0.1568,
+    "F": 0.0088,
+    "D": 0.15,
+    "A": 0.3075,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.84682,
+    "B": 0.67655,
+    "N": 0.85023,
+    "F": 0.99136,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8468182937254991,
+   "U_all": 0.818440188701982,
+   "scores": {
+    "B": 0.67655,
+    "N": 0.85023,
+    "F": 0.99136,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 11868,
+    "completion_tokens": 1046,
+    "total_tokens": 12914,
+    "cached_calls": 2,
+    "seconds": 30.39
+   }
+  },
+  {
+   "iter": 9,
+   "target": "A",
+   "priorities": {
+    "N": 0.1498,
+    "F": 0.0086,
+    "D": 0.15,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content, wherein the encoding of the broadcast network program metadata and IP network program metadata is performed using specific metadata generation algorithms tailored to the respective network types to ensure accurate metadata signaling for the advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72531,
+    "B": 0.52811,
+    "N": 0.86095,
+    "F": 0.97984,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.60676
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8468182937254991,
+   "U_all": 0.818440188701982,
+   "scores": {
+    "B": 0.67655,
+    "N": 0.85023,
+    "F": 0.99136,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13354,
+    "completion_tokens": 1252,
+    "total_tokens": 14606,
+    "cached_calls": 2,
+    "seconds": 36.56
+   }
+  },
+  {
+   "iter": 10,
+   "target": "A",
+   "priorities": {
+    "N": 0.1498,
+    "F": 0.0086,
+    "D": 0.15,
+    "A": 0.1537,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content, wherein the encoding and packetizing steps utilize specific technical means such as layer-specific descriptors and protocols to ensure efficient and accurate transmission and reception of advanced UHD broadcasting content across different network types.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70876,
+    "B": 0.53983,
+    "N": 0.84447,
+    "F": 0.95691,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.65006
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8468182937254991,
+   "U_all": 0.818440188701982,
+   "scores": {
+    "B": 0.67655,
+    "N": 0.85023,
+    "F": 0.99136,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15426,
+    "completion_tokens": 1473,
+    "total_tokens": 16899,
+    "cached_calls": 2,
+    "seconds": 42.12
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "D",
+   "priorities": {
+    "N": 0.1498,
+    "F": 0.0086,
+    "D": 0.15,
+    "A": 0.0769,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data, and encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata, and then packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network, and packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network, and finally transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69452,
+    "B": 0.76249,
+    "N": 0.76282,
+    "F": 0.91661,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.76931
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8468182937254991,
+   "U_all": 0.818440188701982,
+   "scores": {
+    "B": 0.67655,
+    "N": 0.85023,
+    "F": 0.99136,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 16918,
+    "completion_tokens": 1644,
+    "total_tokens": 18562,
+    "cached_calls": 2,
+    "seconds": 47.47
+   }
+  },
+  {
+   "iter": 12,
+   "target": "N",
+   "priorities": {
+    "N": 0.1498,
+    "F": 0.0086,
+    "D": 0.075,
+    "A": 0.0769,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content, wherein the method further comprises signaling the metadata within the broadcasting packet to enable synchronization of the advanced UHD broadcasting content across the broadcast network and the IP network.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82351,
+    "B": 0.5494,
+    "N": 0.85223,
+    "F": 0.98296,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.11012
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8468182937254991,
+   "U_all": 0.818440188701982,
+   "scores": {
+    "B": 0.67655,
+    "N": 0.85023,
+    "F": 0.99136,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18343,
+    "completion_tokens": 1841,
+    "total_tokens": 20184,
+    "cached_calls": 2,
+    "seconds": 52.58
+   }
+  },
+  {
+   "iter": 13,
+   "target": "A",
+   "priorities": {
+    "N": 0.0749,
+    "F": 0.0086,
+    "D": 0.075,
+    "A": 0.0769,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content, wherein the encoding of the broadcast network program metadata and IP network program metadata is tied to specific technical means for generating descriptors that signal the availability and characteristics of the advanced UHD broadcast programs on different networks.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72007,
+    "B": 0.52811,
+    "N": 0.8503,
+    "F": 0.96432,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.60676
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8468182937254991,
+   "U_all": 0.818440188701982,
+   "scores": {
+    "B": 0.67655,
+    "N": 0.85023,
+    "F": 0.99136,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 19829,
+    "completion_tokens": 2047,
+    "total_tokens": 21876,
+    "cached_calls": 2,
+    "seconds": 58.26
+   }
+  },
+  {
+   "iter": 14,
+   "target": "D",
+   "priorities": {
+    "N": 0.0749,
+    "F": 0.0086,
+    "D": 0.075,
+    "A": 0.0384,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate corresponding metadata, and then packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network, and packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network, and finally transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69798,
+    "B": 0.76996,
+    "N": 0.77191,
+    "F": 0.91297,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.75748
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8468182937254991,
+   "U_all": 0.818440188701982,
+   "scores": {
+    "B": 0.67655,
+    "N": 0.85023,
+    "F": 0.99136,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 21321,
+    "completion_tokens": 2215,
+    "total_tokens": 23536,
+    "cached_calls": 2,
+    "seconds": 63.11
+   }
+  },
+  {
+   "iter": 15,
+   "target": "N",
+   "priorities": {
+    "N": 0.0749,
+    "F": 0.0086,
+    "D": 0.0375,
+    "A": 0.0384,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content, wherein the method further comprises signaling the availability of the advanced UHD broadcasting content through both the broadcast network and the IP network using the broadcast network program metadata and the IP network program metadata.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78186,
+    "B": 0.55577,
+    "N": 0.83914,
+    "F": 0.9807,
+    "D": 0.7,
+    "A": 0.1875,
+    "K": 0.42305
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8468182937254991,
+   "U_all": 0.818440188701982,
+   "scores": {
+    "B": 0.67655,
+    "N": 0.85023,
+    "F": 0.99136,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 23332,
+    "completion_tokens": 2407,
+    "total_tokens": 25739,
+    "cached_calls": 3,
+    "seconds": 68.68
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "A",
+   "priorities": {
+    "N": 0.0374,
+    "F": 0.0086,
+    "D": 0.0375,
+    "A": 0.0384,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content, wherein the encoding of broadcast network program metadata and IP network program metadata is performed using specific encoding algorithms tailored for metadata signaling in the respective networks, thereby facilitating accurate and efficient transmission and reception of advanced UHD broadcasting content across different network types.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72765,
+    "B": 0.51446,
+    "N": 0.87103,
+    "F": 0.96812,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.59343
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8468182937254991,
+   "U_all": 0.818440188701982,
+   "scores": {
+    "B": 0.67655,
+    "N": 0.85023,
+    "F": 0.99136,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 24818,
+    "completion_tokens": 2620,
+    "total_tokens": 27438,
+    "cached_calls": 3,
+    "seconds": 74.01
+   }
+  },
+  {
+   "iter": 17,
+   "target": "D",
+   "priorities": {
+    "N": 0.0374,
+    "F": 0.0086,
+    "D": 0.0375,
+    "A": 0.0192,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; creating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors with the encoded data of the base layer and broadcasting network program metadata, and creating an IP packet with the encoded data of a second enhancement layer and IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packet through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80999,
+    "B": 0.70157,
+    "N": 0.83575,
+    "F": 0.9912,
+    "D": 0.625,
+    "A": 0.3375,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through a broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8468182937254991,
+   "U_all": 0.818440188701982,
+   "scores": {
+    "B": 0.67655,
+    "N": 0.85023,
+    "F": 0.99136,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 26310,
+    "completion_tokens": 2785,
+    "total_tokens": 29095,
+    "cached_calls": 3,
+    "seconds": 78.93
+   }
+  },
+  {
+   "iter": 18,
+   "target": "N",
+   "priorities": {
+    "N": 0.0374,
+    "F": 0.0086,
+    "D": 0.0188,
+    "A": 0.0192,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85384,
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8538359132871258,
+   "U_all": 0.8256683925418168,
+   "scores": {
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 27735,
+    "completion_tokens": 2921,
+    "total_tokens": 30656,
+    "cached_calls": 3,
+    "seconds": 83.09
+   }
+  },
+  {
+   "iter": 19,
+   "target": "N",
+   "priorities": {
+    "N": 0.1459,
+    "F": 0.0174,
+    "D": 0.0238,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packaging the encoded base layer data into a broadcasting packet containing descriptors to facilitate transmission through the broadcast network; encapsulating the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and delivering the broadcasting packet and the IP packets through their respective networks to provide advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84418,
+    "B": 0.69766,
+    "N": 0.80751,
+    "F": 0.98091,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8538359132871258,
+   "U_all": 0.8256683925418168,
+   "scores": {
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 29130,
+    "completion_tokens": 3041,
+    "total_tokens": 32171,
+    "cached_calls": 3,
+    "seconds": 86.72
+   }
+  },
+  {
+   "iter": 20,
+   "target": "N",
+   "priorities": {
+    "N": 0.073,
+    "F": 0.0174,
+    "D": 0.0238,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; creating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; segmenting the encoded enhancement layer data into multiple IP packets to facilitate efficient transmission through the IP network; and dynamically transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79303,
+    "B": 0.69132,
+    "N": 0.83423,
+    "F": 0.97469,
+    "D": 0.525,
+    "A": 0.1875,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8538359132871258,
+   "U_all": 0.8256683925418168,
+   "scores": {
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 31081,
+    "completion_tokens": 3191,
+    "total_tokens": 34272,
+    "cached_calls": 3,
+    "seconds": 91.29
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "N",
+   "priorities": {
+    "N": 0.0365,
+    "F": 0.0174,
+    "D": 0.0238,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packaging the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; encapsulating the encoded enhancement layer data into IP packets with extended metadata fields to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85235,
+    "B": 0.67596,
+    "N": 0.85535,
+    "F": 0.97392,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8538359132871258,
+   "U_all": 0.8256683925418168,
+   "scores": {
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 32476,
+    "completion_tokens": 3330,
+    "total_tokens": 35806,
+    "cached_calls": 3,
+    "seconds": 94.94
+   }
+  },
+  {
+   "iter": 22,
+   "target": "D",
+   "priorities": {
+    "N": 0.0182,
+    "F": 0.0174,
+    "D": 0.0238,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding base layer data and one or more enhancement layer data to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; embedding the generated encoded data and metadata into a broadcasting packet and an IP packet respectively; and transmitting the broadcasting packet through the broadcast network and the IP packet through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80418,
+    "B": 0.75986,
+    "N": 0.82061,
+    "F": 0.97529,
+    "D": 0.5625,
+    "A": 0.3375,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8538359132871258,
+   "U_all": 0.8256683925418168,
+   "scores": {
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 33910,
+    "completion_tokens": 3430,
+    "total_tokens": 37340,
+    "cached_calls": 3,
+    "seconds": 97.51
+   }
+  },
+  {
+   "iter": 23,
+   "target": "N",
+   "priorities": {
+    "N": 0.0182,
+    "F": 0.0174,
+    "D": 0.0119,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content, wherein the method further includes signaling the availability of multiple layer combinations via the broadcasting packet to allow for flexible content selection at the receiver end.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77818,
+    "B": 0.58065,
+    "N": 0.83431,
+    "F": 0.95378,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8538359132871258,
+   "U_all": 0.8256683925418168,
+   "scores": {
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 35305,
+    "completion_tokens": 3593,
+    "total_tokens": 38898,
+    "cached_calls": 3,
+    "seconds": 102.25
+   }
+  },
+  {
+   "iter": 24,
+   "target": "F",
+   "priorities": {
+    "N": 0.0091,
+    "F": 0.0174,
+    "D": 0.0119,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network and IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network to generate corresponding metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet through the broadcast network and the IP packet through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84361,
+    "B": 0.66661,
+    "N": 0.83407,
+    "F": 0.99151,
+    "D": 0.7,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8538359132871258,
+   "U_all": 0.8256683925418168,
+   "scores": {
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 36707,
+    "completion_tokens": 3760,
+    "total_tokens": 40467,
+    "cached_calls": 3,
+    "seconds": 107.64
+   }
+  },
+  {
+   "iter": 25,
+   "target": "D",
+   "priorities": {
+    "N": 0.0091,
+    "F": 0.0087,
+    "D": 0.0119,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata, wherein said steps are performed by a system to produce encoded data and metadata for transmission, and the system transmits the encoded data and metadata through their respective networks to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.6862,
+    "B": 0.79455,
+    "N": 0.8074,
+    "F": 0.8908,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8538359132871258,
+   "U_all": 0.8256683925418168,
+   "scores": {
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 38697,
+    "completion_tokens": 3875,
+    "total_tokens": 42572,
+    "cached_calls": 4,
+    "seconds": 110.85
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "A",
+   "priorities": {
+    "N": 0.0091,
+    "F": 0.0087,
+    "D": 0.0059,
+    "A": 0.0117,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content, thereby enabling layered transmission and reception of UHD content over different network infrastructures and facilitating metadata signaling for program identification and scheduling.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79417,
+    "B": 0.63355,
+    "N": 0.85335,
+    "F": 0.95501,
+    "D": 0.62,
+    "A": 0.4575,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8538359132871258,
+   "U_all": 0.8256683925418168,
+   "scores": {
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 40112,
+    "completion_tokens": 4036,
+    "total_tokens": 44148,
+    "cached_calls": 4,
+    "seconds": 115.37
+   }
+  },
+  {
+   "iter": 27,
+   "target": "N",
+   "priorities": {
+    "N": 0.0091,
+    "F": 0.0087,
+    "D": 0.0059,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packaging the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; encapsulating the encoded enhancement layer data into IP packets using a custom header to facilitate transmission through the IP network; and delivering the broadcasting packet and the IP packets to respective receivers via their networks to provide advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8473,
+    "B": 0.67144,
+    "N": 0.8404,
+    "F": 0.96358,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8538359132871258,
+   "U_all": 0.8256683925418168,
+   "scores": {
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 41507,
+    "completion_tokens": 4177,
+    "total_tokens": 45684,
+    "cached_calls": 4,
+    "seconds": 119.52
+   }
+  },
+  {
+   "iter": 28,
+   "target": "F",
+   "priorities": {
+    "N": 0.0046,
+    "F": 0.0087,
+    "D": 0.0059,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A method for transmitting and receiving advanced UHD broadcasting content in a digital broadcasting system, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded data of the base layer into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded data of a second enhancement layer into an IP packet to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packet through their respective networks to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8117,
+    "B": 0.73794,
+    "N": 0.83924,
+    "F": 0.99025,
+    "D": 0.7,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers to generate encoded data; encoding broadcast network program metadata and IP network program metadata to generate corresponding metadata; packetizing the encoded base layer data into a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors to facilitate transmission through the broadcast network; packetizing the encoded enhancement layer data into IP packets to facilitate transmission through the IP network; and transmitting the broadcasting packet and the IP packets through their respective networks to deliver advanced UHD broadcasting content.",
+   "U": 0.8538359132871258,
+   "U_all": 0.8256683925418168,
+   "scores": {
+    "B": 0.68483,
+    "N": 0.85405,
+    "F": 0.98263,
+    "D": 0.62,
+    "A": 0.1875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 42909,
+    "completion_tokens": 4312,
+    "total_tokens": 47221,
+    "cached_calls": 4,
+    "seconds": 124.1
+   }
+  },
+  {
+   "iter": 29,
+   "target": "D",
+   "priorities": {
+    "N": 0.0046,
+    "F": 0.0043,
+    "D": 0.0059,
+    "A": 0.0059,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85575,
+    "B": 0.7337,
+    "N": 0.85398,
+    "F": 0.97837,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.8557464748794754,
+   "U_all": 0.8354049552818402,
+   "scores": {
+    "B": 0.7337,
+    "N": 0.85398,
+    "F": 0.97837,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 44343,
+    "completion_tokens": 4452,
+    "total_tokens": 48795,
+    "cached_calls": 4,
+    "seconds": 128.12
+   }
+  },
+  {
+   "iter": 30,
+   "target": "D",
+   "priorities": {
+    "N": 0.0046,
+    "F": 0.0054,
+    "D": 0.3333,
+    "A": 0.0059,
+    "K": 0.0164
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding the data of a base layer and the data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata, and then generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata, and finally transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71724,
+    "B": 0.76061,
+    "N": 0.84027,
+    "F": 0.92846,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.74504
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.8557464748794754,
+   "U_all": 0.8354049552818402,
+   "scores": {
+    "B": 0.7337,
+    "N": 0.85398,
+    "F": 0.97837,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 46341,
+    "completion_tokens": 4615,
+    "total_tokens": 50956,
+    "cached_calls": 4,
+    "seconds": 133.43
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "D",
+   "priorities": {
+    "N": 0.0046,
+    "F": 0.0054,
+    "D": 0.1667,
+    "A": 0.0059,
+    "K": 0.0164
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: receiving base layer data and one or more enhancement layer data, receiving broadcast network program metadata and IP network program metadata, encoding the base layer data and the enhancement layer data, and encoding the broadcast network program metadata and the IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84769,
+    "B": 0.68864,
+    "N": 0.83387,
+    "F": 0.97627,
+    "D": 0.78333,
+    "A": 0.1875,
+    "K": 0.16751
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.8557464748794754,
+   "U_all": 0.8354049552818402,
+   "scores": {
+    "B": 0.7337,
+    "N": 0.85398,
+    "F": 0.97837,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 47779,
+    "completion_tokens": 4776,
+    "total_tokens": 52555,
+    "cached_calls": 4,
+    "seconds": 137.89
+   }
+  },
+  {
+   "iter": 32,
+   "target": "D",
+   "priorities": {
+    "N": 0.0046,
+    "F": 0.0054,
+    "D": 0.0833,
+    "A": 0.0059,
+    "K": 0.0164
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding the data of a base layer and the data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; creating and transmitting a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and creating and transmitting IP packets based on the encoded enhancement layer data and the IP network program metadata.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78478,
+    "B": 0.80825,
+    "N": 0.8625,
+    "F": 0.97556,
+    "D": 0.625,
+    "A": 0.1875,
+    "K": 0.35166
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.8557464748794754,
+   "U_all": 0.8354049552818402,
+   "scores": {
+    "B": 0.7337,
+    "N": 0.85398,
+    "F": 0.97837,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 49217,
+    "completion_tokens": 4897,
+    "total_tokens": 54114,
+    "cached_calls": 4,
+    "seconds": 141.45
+   }
+  },
+  {
+   "iter": 33,
+   "target": "D",
+   "priorities": {
+    "N": 0.0046,
+    "F": 0.0054,
+    "D": 0.0417,
+    "A": 0.0059,
+    "K": 0.0164
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding the data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata, and then transmitting the generated encoded data and metadata through the broadcast network and the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66673,
+    "B": 0.85047,
+    "N": 0.80579,
+    "F": 0.91657,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.45119
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.8557464748794754,
+   "U_all": 0.8354049552818402,
+   "scores": {
+    "B": 0.7337,
+    "N": 0.85398,
+    "F": 0.97837,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 50655,
+    "completion_tokens": 4985,
+    "total_tokens": 55640,
+    "cached_calls": 4,
+    "seconds": 144.07
+   }
+  },
+  {
+   "iter": 34,
+   "target": "D",
+   "priorities": {
+    "N": 0.0046,
+    "F": 0.0054,
+    "D": 0.0208,
+    "A": 0.0059,
+    "K": 0.0164
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: receiving data of a base layer and data of one or more enhancement layers, and receiving broadcast network program metadata and IP network program metadata, encoding the received base layer data and enhancement layer data, and encoding the received broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83914,
+    "B": 0.67876,
+    "N": 0.83714,
+    "F": 0.98392,
+    "D": 0.78333,
+    "A": 0.1875,
+    "K": 0.2212
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.8557464748794754,
+   "U_all": 0.8354049552818402,
+   "scores": {
+    "B": 0.7337,
+    "N": 0.85398,
+    "F": 0.97837,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 52093,
+    "completion_tokens": 5150,
+    "total_tokens": 57243,
+    "cached_calls": 4,
+    "seconds": 149.05
+   }
+  },
+  {
+   "iter": 35,
+   "target": "K",
+   "priorities": {
+    "N": 0.0046,
+    "F": 0.0054,
+    "D": 0.0104,
+    "A": 0.0059,
+    "K": 0.0164
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers, encoding broadcast network program metadata and IP network program metadata, generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83133,
+    "B": 0.85133,
+    "N": 0.84869,
+    "F": 0.95013,
+    "D": 0.875,
+    "A": 0.1875,
+    "K": 0.32968
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.8557464748794754,
+   "U_all": 0.8354049552818402,
+   "scores": {
+    "B": 0.7337,
+    "N": 0.85398,
+    "F": 0.97837,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 54078,
+    "completion_tokens": 5296,
+    "total_tokens": 59374,
+    "cached_calls": 5,
+    "seconds": 153.84
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "D",
+   "priorities": {
+    "N": 0.0046,
+    "F": 0.0054,
+    "D": 0.0104,
+    "A": 0.0059,
+    "K": 0.0082
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding the data of a base layer and the data of one or more enhancement layers, and encoding the broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata, and then outputting the encoded data and metadata for further processing into broadcasting and IP packets; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72864,
+    "B": 0.81983,
+    "N": 0.82164,
+    "F": 0.95664,
+    "D": 0.625,
+    "A": 0.1875,
+    "K": 0.57259
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding data of a base layer and data of one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.8557464748794754,
+   "U_all": 0.8354049552818402,
+   "scores": {
+    "B": 0.7337,
+    "N": 0.85398,
+    "F": 0.97837,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 55516,
+    "completion_tokens": 5404,
+    "total_tokens": 60920,
+    "cached_calls": 5,
+    "seconds": 157.21
+   }
+  },
+  {
+   "iter": 37,
+   "target": "K",
+   "priorities": {
+    "N": 0.0046,
+    "F": 0.0054,
+    "D": 0.0052,
+    "A": 0.0059,
+    "K": 0.0082
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding a base layer and one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85636,
+    "B": 0.74262,
+    "N": 0.85641,
+    "F": 0.979,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding a base layer and one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.856359603620635,
+   "U_all": 0.8374036922712601,
+   "scores": {
+    "B": 0.74262,
+    "N": 0.85641,
+    "F": 0.979,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 56941,
+    "completion_tokens": 5540,
+    "total_tokens": 62481,
+    "cached_calls": 5,
+    "seconds": 160.75
+   }
+  },
+  {
+   "iter": 38,
+   "target": "K",
+   "priorities": {
+    "N": 0.0045,
+    "F": 0.0052,
+    "D": 0.0052,
+    "A": 0.0059,
+    "K": 0.0328
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding a base layer and one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85636,
+    "B": 0.74262,
+    "N": 0.85641,
+    "F": 0.979,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding a base layer and one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.856359603620635,
+   "U_all": 0.8374036922712601,
+   "scores": {
+    "B": 0.74262,
+    "N": 0.85641,
+    "F": 0.979,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 58362,
+    "completion_tokens": 5676,
+    "total_tokens": 64038,
+    "cached_calls": 5,
+    "seconds": 165.07
+   }
+  },
+  {
+   "iter": 39,
+   "target": "K",
+   "priorities": {
+    "N": 0.0045,
+    "F": 0.0052,
+    "D": 0.0052,
+    "A": 0.0059,
+    "K": 0.0164
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding a base layer and one or more enhancement layers, encoding broadcast network program metadata and IP network program metadata, generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79819,
+    "B": 0.79811,
+    "N": 0.85489,
+    "F": 0.95196,
+    "D": 0.875,
+    "A": 0.1875,
+    "K": 0.50341
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding a base layer and one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.856359603620635,
+   "U_all": 0.8374036922712601,
+   "scores": {
+    "B": 0.74262,
+    "N": 0.85641,
+    "F": 0.979,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 59783,
+    "completion_tokens": 5803,
+    "total_tokens": 65586,
+    "cached_calls": 5,
+    "seconds": 168.44
+   }
+  },
+  {
+   "iter": 40,
+   "target": "K",
+   "priorities": {
+    "N": 0.0045,
+    "F": 0.0052,
+    "D": 0.0052,
+    "A": 0.0059,
+    "K": 0.0082
+   },
+   "candidate": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding a base layer and one or more enhancement layers, encoding broadcast network program metadata and IP network program metadata, generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer and broadcast network metadata, and generating IP packets based on the encoded enhancement layers and IP network metadata, and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77111,
+    "B": 0.81023,
+    "N": 0.85727,
+    "F": 0.91372,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.47795
+   },
+   "claim": "A computer-implemented method for transmitting and receiving advanced UHD broadcasting content across both a broadcast network and an IP network, comprising: encoding a base layer and one or more enhancement layers, and encoding broadcast network program metadata and IP network program metadata, to generate corresponding encoded data and metadata; generating a broadcasting packet containing PMT, SDT, EIT, TVCT, and CVCT descriptors based on the encoded base layer data and the broadcast network program metadata, and generating IP packets based on the encoded enhancement layer data and the IP network program metadata; and transmitting the broadcasting packet through the broadcast network and the IP packets through the IP network to deliver advanced UHD broadcasting content.",
+   "U": 0.856359603620635,
+   "U_all": 0.8374036922712601,
+   "scores": {
+    "B": 0.74262,
+    "N": 0.85641,
+    "F": 0.979,
+    "D": 0.66667,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 61760,
+    "completion_tokens": 5942,
+    "total_tokens": 67702,
+    "cached_calls": 5,
+    "seconds": 172.45
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 360.5,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1850,
+  "completion_tokens": 122,
+  "total_tokens": 1972,
+  "cached_calls": 0,
+  "seconds": 4.1
+ }
+}

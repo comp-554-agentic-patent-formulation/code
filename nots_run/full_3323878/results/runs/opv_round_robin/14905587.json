@@ -1,0 +1,1517 @@
+{
+ "patent_id": "14905587",
+ "condition": "opv_round_robin",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "round_robin",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving, by a user equipment, a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points; creating at least one local database storing information received in the list of base station sites and the list of Wi-Fi access points; sending, by an information distribution server, a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points to the user equipment; sending, by the information distribution server, a list of emergency network access points comprising locations and geographical signal coverage of the emergency network access points to the user equipment; switching, by the user equipment, to ad hoc emergency mode based on information stored in the at least one local database.",
+  "U": 0.5573799771130518,
+  "U_all": 0.5573799771130518,
+  "scores": {
+   "B": 0.52341,
+   "N": 0.7075,
+   "F": 0.92332,
+   "D": 0.0,
+   "A": 0.73,
+   "K": 0.07996
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: receiving a list of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating a local database storing the received list; receiving a list of locations and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+ "final_U": 0.8339536272172928,
+ "final_U_all": 0.8339536272172928,
+ "iterations": 40,
+ "converged_at": 24,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 53162,
+  "completion_tokens": 4578,
+  "total_tokens": 57740,
+  "cached_calls": 1,
+  "seconds": 137.19
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating a local database storing information received in the lists; sending, by an information distribution server, lists of base station sites and Wi-Fi access points to the device; sending, by the information distribution server, a list of emergency network access points to the device; switching, by the device, to ad hoc emergency mode based on information stored in the local database.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.63495,
+    "B": 0.80586,
+    "N": 0.7111,
+    "F": 0.92274,
+    "D": 0.1,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating a local database storing information received in the lists; sending, by an information distribution server, lists of base station sites and Wi-Fi access points to the device; sending, by the information distribution server, a list of emergency network access points to the device; switching, by the device, to ad hoc emergency mode based on information stored in the local database.",
+   "U": 0.634950705710385,
+   "U_all": 0.634950705710385,
+   "scores": {
+    "B": 0.80586,
+    "N": 0.7111,
+    "F": 0.92274,
+    "D": 0.1,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1406,
+    "completion_tokens": 97,
+    "total_tokens": 1503,
+    "cached_calls": 0,
+    "seconds": 3.07
+   }
+  },
+  {
+   "iter": 2,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing information received in the lists; receiving, by an information distribution server, a list of emergency network access points; sending, by the information distribution server, the list of emergency network access points to the device; switching, by the device, to ad hoc emergency mode based on information stored in the local database and network-assisted device-to-device (D2D) communication.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.74648,
+    "B": 0.80113,
+    "N": 0.83141,
+    "F": 0.90631,
+    "D": 0.67,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing information received in the lists; receiving, by an information distribution server, a list of emergency network access points; sending, by the information distribution server, the list of emergency network access points to the device; switching, by the device, to ad hoc emergency mode based on information stored in the local database and network-assisted device-to-device (D2D) communication.",
+   "U": 0.7464752035356462,
+   "U_all": 0.7464752035356462,
+   "scores": {
+    "B": 0.80113,
+    "N": 0.83141,
+    "F": 0.90631,
+    "D": 0.67,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2636,
+    "completion_tokens": 206,
+    "total_tokens": 2842,
+    "cached_calls": 0,
+    "seconds": 5.9
+   }
+  },
+  {
+   "iter": 3,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by User Equipment (UE), lists of base station sites and Wi-Fi access points; creating, by the UE, a local database storing information received in the lists; receiving, by a Localised Information Distribution Server (LIDS), a list of emergency network access points; sending, by the LIDS, the list of emergency network access points to the UE; switching, by the UE, to ad hoc emergency mode based on information stored in the local database and network-assisted device-to-device (D2D) communication.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69954,
+    "B": 0.79951,
+    "N": 0.85108,
+    "F": 0.96667,
+    "D": 0.19,
+    "A": 0.61,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing information received in the lists; receiving, by an information distribution server, a list of emergency network access points; sending, by the information distribution server, the list of emergency network access points to the device; switching, by the device, to ad hoc emergency mode based on information stored in the local database and network-assisted device-to-device (D2D) communication.",
+   "U": 0.7464752035356462,
+   "U_all": 0.7464752035356462,
+   "scores": {
+    "B": 0.80113,
+    "N": 0.83141,
+    "F": 0.90631,
+    "D": 0.67,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 3883,
+    "completion_tokens": 321,
+    "total_tokens": 4204,
+    "cached_calls": 0,
+    "seconds": 9.47
+   }
+  },
+  {
+   "iter": 4,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing information received in the lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information stored in the local database and initiating D2D communication.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.81692,
+    "B": 0.85574,
+    "N": 0.81448,
+    "F": 0.90631,
+    "D": 0.875,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing information received in the lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information stored in the local database and initiating D2D communication.",
+   "U": 0.8169221476319976,
+   "U_all": 0.8169221476319976,
+   "scores": {
+    "B": 0.85574,
+    "N": 0.81448,
+    "F": 0.90631,
+    "D": 0.875,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5129,
+    "completion_tokens": 402,
+    "total_tokens": 5531,
+    "cached_calls": 0,
+    "seconds": 11.45
+   }
+  },
+  {
+   "iter": 5,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing information received in the lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information stored in the local database using a localised information distribution server and initiating direct device-to-device communication.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77767,
+    "B": 0.84653,
+    "N": 0.73647,
+    "F": 0.90804,
+    "D": 0.725,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing information received in the lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information stored in the local database and initiating D2D communication.",
+   "U": 0.8169221476319976,
+   "U_all": 0.8169221476319976,
+   "scores": {
+    "B": 0.85574,
+    "N": 0.81448,
+    "F": 0.90631,
+    "D": 0.875,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 6851,
+    "completion_tokens": 509,
+    "total_tokens": 7360,
+    "cached_calls": 0,
+    "seconds": 15.1
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.84552,
+    "B": 0.85942,
+    "N": 0.83454,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "U": 0.8455188333924547,
+   "U_all": 0.8455188333924547,
+   "scores": {
+    "B": 0.85942,
+    "N": 0.83454,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 8085,
+    "completion_tokens": 587,
+    "total_tokens": 8672,
+    "cached_calls": 0,
+    "seconds": 17.39
+   }
+  },
+  {
+   "iter": 7,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of locations and geographical signal coverage of emergency network access points; switching, by the device, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.83977,
+    "B": 0.84374,
+    "N": 0.81574,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "U": 0.8455188333924547,
+   "U_all": 0.8455188333924547,
+   "scores": {
+    "B": 0.85942,
+    "N": 0.83454,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 9383,
+    "completion_tokens": 677,
+    "total_tokens": 10060,
+    "cached_calls": 0,
+    "seconds": 20.3
+   }
+  },
+  {
+   "iter": 8,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points from an information distribution server; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points from the information distribution server; switching, by the device and all affected devices through a mass switching mechanism, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76675,
+    "B": 0.83336,
+    "N": 0.83419,
+    "F": 0.90794,
+    "D": 0.725,
+    "A": 0.7,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "U": 0.8455188333924547,
+   "U_all": 0.8455188333924547,
+   "scores": {
+    "B": 0.85942,
+    "N": 0.83454,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 10594,
+    "completion_tokens": 774,
+    "total_tokens": 11368,
+    "cached_calls": 0,
+    "seconds": 22.94
+   }
+  },
+  {
+   "iter": 9,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by User Equipment (UE), lists of base station sites and Wi-Fi access points; creating, by UE, a local database storing the received lists; receiving, by UE, a list of emergency network access points from a Localised Information Distribution Server (LIDS); switching, by UE, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67673,
+    "B": 0.8532,
+    "N": 0.79053,
+    "F": 0.96667,
+    "D": 0.0,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "U": 0.8455188333924547,
+   "U_all": 0.8455188333924547,
+   "scores": {
+    "B": 0.85942,
+    "N": 0.83454,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 11810,
+    "completion_tokens": 861,
+    "total_tokens": 12671,
+    "cached_calls": 0,
+    "seconds": 25.34
+   }
+  },
+  {
+   "iter": 10,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a base station, lists of base station sites and Wi-Fi access points; creating, by the base station, a local database storing the received lists; receiving, by the base station, a list of emergency network access points; switching, by the base station, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76394,
+    "B": 0.85448,
+    "N": 0.79127,
+    "F": 0.91287,
+    "D": 0.425,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "U": 0.8455188333924547,
+   "U_all": 0.8455188333924547,
+   "scores": {
+    "B": 0.85942,
+    "N": 0.83454,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 13471,
+    "completion_tokens": 961,
+    "total_tokens": 14432,
+    "cached_calls": 0,
+    "seconds": 28.8
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information in the local database and initiating device-to-device (D2D) communication, thereby enabling reliable communication among devices in a disaster scenario.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84078,
+    "B": 0.84514,
+    "N": 0.8204,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "U": 0.8455188333924547,
+   "U_all": 0.8455188333924547,
+   "scores": {
+    "B": 0.85942,
+    "N": 0.83454,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 14720,
+    "completion_tokens": 1055,
+    "total_tokens": 15775,
+    "cached_calls": 0,
+    "seconds": 31.26
+   }
+  },
+  {
+   "iter": 12,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a user equipment (UE), lists of base station sites and Wi-Fi access points; creating, by the UE, a local database storing the received lists; receiving, by the UE, a list of emergency network access points; switching, by the UE, to ad hoc emergency mode based on information in the local database and initiating device-to-device (D2D) communication.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73774,
+    "B": 0.85574,
+    "N": 0.76235,
+    "F": 0.95835,
+    "D": 0.25,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "U": 0.8455188333924547,
+   "U_all": 0.8455188333924547,
+   "scores": {
+    "B": 0.85942,
+    "N": 0.83454,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 15951,
+    "completion_tokens": 1141,
+    "total_tokens": 17092,
+    "cached_calls": 0,
+    "seconds": 34.11
+   }
+  },
+  {
+   "iter": 13,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode and initiating D2D communication based on information in the local database.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.84286,
+    "B": 0.85942,
+    "N": 0.81856,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; switching, by the device, to ad hoc emergency mode based on information in the local database and initiating D2D communication.",
+   "U": 0.8455188333924547,
+   "U_all": 0.8455188333924547,
+   "scores": {
+    "B": 0.85942,
+    "N": 0.83454,
+    "F": 0.90416,
+    "D": 0.875,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 17249,
+    "completion_tokens": 1219,
+    "total_tokens": 18468,
+    "cached_calls": 0,
+    "seconds": 36.58
+   }
+  },
+  {
+   "iter": 14,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; initiating, by the device, ad hoc emergency mode based on information in the local database; and mass switching, by the device, all affected devices to D2D communication simultaneously.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.85433,
+    "B": 0.82175,
+    "N": 0.87009,
+    "F": 0.90416,
+    "D": 0.9,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; initiating, by the device, ad hoc emergency mode based on information in the local database; and mass switching, by the device, all affected devices to D2D communication simultaneously.",
+   "U": 0.8543331118531089,
+   "U_all": 0.8543331118531089,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.87009,
+    "F": 0.90416,
+    "D": 0.9,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 18460,
+    "completion_tokens": 1308,
+    "total_tokens": 19768,
+    "cached_calls": 0,
+    "seconds": 39.05
+   }
+  },
+  {
+   "iter": 15,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by User Equipment (UE), lists of base station sites and Wi-Fi access points; creating, by UE, a local database storing the received lists; receiving, by UE, a list of emergency network access points from a Localised Information Distribution Server (LIDS); initiating, by UE, ad hoc emergency mode based on information in the local database; and mass switching, by UE, all affected devices to D2D communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69014,
+    "B": 0.81623,
+    "N": 0.83796,
+    "F": 0.96667,
+    "D": 0.01,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by a device, a local database storing the received lists; receiving, by a device, a list of emergency network access points; initiating, by a device, ad hoc emergency mode based on information in the local database; and mass switching, by a device, all affected devices to D2D communication simultaneously.",
+   "U": 0.8542940922004335,
+   "U_all": 0.8542940922004335,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.86622,
+    "F": 0.90779,
+    "D": 0.9,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 20147,
+    "completion_tokens": 1574,
+    "total_tokens": 21721,
+    "cached_calls": 0,
+    "seconds": 46.6
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'device' in 'receiving, by a device'",
+     "missing article before 'device' in 'creating, by the device'",
+     "missing article before 'device' in 'initiating, by the device'",
+     "missing article before 'device' in 'mass switching, by the device'"
+    ],
+    "applied": true,
+    "U_before": 0.85433,
+    "U_after": 0.85429
+   }
+  },
+  {
+   "iter": 16,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a base station, lists of base station sites and Wi-Fi access points from an information distribution server; creating, by the base station, a local database storing the received lists; receiving, by the base station, a list of emergency network access points from the information distribution server; initiating, by the base station, ad hoc emergency mode based on information in the local database; and notifying, by the base station, all affected devices to switch to D2D communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72196,
+    "B": 0.79788,
+    "N": 0.86003,
+    "F": 0.89382,
+    "D": 0.39,
+    "A": 0.61,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by a device, a local database storing the received lists; receiving, by a device, a list of emergency network access points; initiating, by a device, ad hoc emergency mode based on information in the local database; and mass switching, by a device, all affected devices to D2D communication simultaneously.",
+   "U": 0.8542940922004335,
+   "U_all": 0.8542940922004335,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.86622,
+    "F": 0.90779,
+    "D": 0.9,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 21370,
+    "completion_tokens": 1679,
+    "total_tokens": 23049,
+    "cached_calls": 0,
+    "seconds": 50.19
+   }
+  },
+  {
+   "iter": 17,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by a device, a local database storing the received lists; receiving, by a device, a list of emergency network access points from a localised information distribution server; initiating, by a device, ad hoc emergency mode based on information in the local database and the list of emergency network access points; and mass switching, by a device, all affected devices to device-to-device (D2D) communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80636,
+    "B": 0.79951,
+    "N": 0.86279,
+    "F": 0.91586,
+    "D": 0.75,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by a device, a local database storing the received lists; receiving, by a device, a list of emergency network access points; initiating, by a device, ad hoc emergency mode based on information in the local database; and mass switching, by a device, all affected devices to D2D communication simultaneously.",
+   "U": 0.8542940922004335,
+   "U_all": 0.8542940922004335,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.86622,
+    "F": 0.90779,
+    "D": 0.9,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 22623,
+    "completion_tokens": 1788,
+    "total_tokens": 24411,
+    "cached_calls": 0,
+    "seconds": 53.88
+   }
+  },
+  {
+   "iter": 18,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points; initiating, by the device, ad hoc emergency mode based on information in the local database; and switching, by the device, all affected devices to D2D communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85396,
+    "B": 0.82308,
+    "N": 0.86649,
+    "F": 0.90416,
+    "D": 0.9,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by a device, a local database storing the received lists; receiving, by a device, a list of emergency network access points; initiating, by a device, ad hoc emergency mode based on information in the local database; and mass switching, by a device, all affected devices to D2D communication simultaneously.",
+   "U": 0.8542940922004335,
+   "U_all": 0.8542940922004335,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.86622,
+    "F": 0.90779,
+    "D": 0.9,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 23865,
+    "completion_tokens": 1876,
+    "total_tokens": 25741,
+    "cached_calls": 0,
+    "seconds": 56.74
+   }
+  },
+  {
+   "iter": 19,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by a device, a local database storing the received lists; receiving, by a device, a list of emergency network access points; initiating, by a device, ad hoc emergency mode based on information in the local database; and mass switching, by a device, all affected devices to D2D communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.85429,
+    "B": 0.82175,
+    "N": 0.86622,
+    "F": 0.90779,
+    "D": 0.9,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points; creating, by a device, a local database storing the received lists; receiving, by a device, a list of emergency network access points; initiating, by a device, ad hoc emergency mode based on information in the local database; and mass switching, by a device, all affected devices to D2D communication simultaneously.",
+   "U": 0.8542940922004335,
+   "U_all": 0.8542940922004335,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.86622,
+    "F": 0.90779,
+    "D": 0.9,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 25174,
+    "completion_tokens": 1965,
+    "total_tokens": 27139,
+    "cached_calls": 0,
+    "seconds": 59.3
+   }
+  },
+  {
+   "iter": 20,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, lists of base station sites and Wi-Fi access points from a localised information distribution server; creating, by the device, a local database storing the received lists; receiving, by the device, a list of emergency network access points from the localised information distribution server; initiating, by the device, ad hoc emergency mode based on information in the local database; and mass switching, by the device, all affected devices to direct device-to-device (D2D) communication simultaneously using the local database and emergency network access points.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77579,
+    "B": 0.7859,
+    "N": 0.85442,
+    "F": 0.92443,
+    "D": 0.7,
+    "A": 0.61,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.790697225994036,
+   "U_all": 0.790697225994036,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 26850,
+    "completion_tokens": 2185,
+    "total_tokens": 29035,
+    "cached_calls": 0,
+    "seconds": 66.37
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'device' in some instances",
+     "use of 'by a device' is redundant"
+    ],
+    "applied": true,
+    "U_before": 0.85429,
+    "U_after": 0.7907
+   }
+  },
+  {
+   "iter": 21,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by User Equipment (UE), lists of base station sites and Wi-Fi access points; creating, by UE, a local database storing the received lists; receiving, by UE, a list of emergency network access points; sending, by a Localised Information Distribution Server (LIDS), the lists of base station sites and Wi-Fi access points to UE; sending, by LIDS, the list of emergency network access points to UE; initiating, by UE, ad hoc emergency mode based on information in the local database; and mass switching, by UE, all affected devices to D2D communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71315,
+    "B": 0.7319,
+    "N": 0.83749,
+    "F": 0.96667,
+    "D": 0.16429,
+    "A": 0.42143,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.790697225994036,
+   "U_all": 0.790697225994036,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 28051,
+    "completion_tokens": 2315,
+    "total_tokens": 30366,
+    "cached_calls": 0,
+    "seconds": 70.6
+   }
+  },
+  {
+   "iter": 22,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points by a base station; storing the received lists in a local database at the base station; receiving a list of emergency network access points by the base station; initiating ad hoc emergency mode at the base station based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78227,
+    "B": 0.8204,
+    "N": 0.877,
+    "F": 0.94119,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.790697225994036,
+   "U_all": 0.790697225994036,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 29271,
+    "completion_tokens": 2395,
+    "total_tokens": 31666,
+    "cached_calls": 0,
+    "seconds": 72.75
+   }
+  },
+  {
+   "iter": 23,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by user equipment, lists of base station sites and Wi-Fi access points; creating, by the user equipment, a local database storing the received lists; receiving, by the user equipment, a list of emergency network access points; initiating, by the user equipment based on information in the local database, an ad hoc emergency mode; and switching, by the user equipment, all affected devices to device-to-device (D2D) communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74142,
+    "B": 0.81481,
+    "N": 0.83371,
+    "F": 0.92997,
+    "D": 0.24,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.790697225994036,
+   "U_all": 0.790697225994036,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 30494,
+    "completion_tokens": 2493,
+    "total_tokens": 32987,
+    "cached_calls": 0,
+    "seconds": 76.45
+   }
+  },
+  {
+   "iter": 24,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by user equipment, lists of base station sites and Wi-Fi access points; creating, by the user equipment, a local database storing the received lists; receiving, by the user equipment, a list of emergency network access points; initiating, by the user equipment, ad hoc emergency mode based on information in the local database; and switching, by the user equipment, all affected devices to D2D communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73447,
+    "B": 0.81764,
+    "N": 0.87098,
+    "F": 0.92823,
+    "D": 0.16,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.790697225994036,
+   "U_all": 0.790697225994036,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 31711,
+    "completion_tokens": 2585,
+    "total_tokens": 34296,
+    "cached_calls": 0,
+    "seconds": 79.03
+   }
+  },
+  {
+   "iter": 25,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7907,
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.790697225994036,
+   "U_all": 0.790697225994036,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 33430,
+    "completion_tokens": 2739,
+    "total_tokens": 36169,
+    "cached_calls": 0,
+    "seconds": 83.74
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by user equipment, lists of base station sites and Wi-Fi access points; creating, by the user equipment, a local database storing the received lists; receiving, by the user equipment, a list of emergency network access points; sending, by a localised information distribution server, the lists of base station sites and Wi-Fi access points to the user equipment; initiating, by the user equipment, ad hoc emergency mode based on information in the local database; and mass switching, by the user equipment, all affected devices to device-to-device (D2D) communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.713,
+    "B": 0.75719,
+    "N": 0.86718,
+    "F": 0.93698,
+    "D": 0.16667,
+    "A": 0.45,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.790697225994036,
+   "U_all": 0.790697225994036,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 34621,
+    "completion_tokens": 2863,
+    "total_tokens": 37484,
+    "cached_calls": 0,
+    "seconds": 87.62
+   }
+  },
+  {
+   "iter": 27,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: User Equipment (UE) receiving lists of base station sites and Wi-Fi access points; UE creating a local database storing the received lists; Localised Information Distribution Server (LIDS) sending a list of emergency network access points to UE; UE initiating ad hoc emergency mode based on information in the local database; and UE switching all affected devices to D2D communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.64909,
+    "B": 0.8257,
+    "N": 0.86562,
+    "F": 0.96667,
+    "D": 0.01,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.790697225994036,
+   "U_all": 0.790697225994036,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 35822,
+    "completion_tokens": 2945,
+    "total_tokens": 38767,
+    "cached_calls": 0,
+    "seconds": 89.78
+   }
+  },
+  {
+   "iter": 28,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a user equipment, lists of base station sites and Wi-Fi access points; storing the received lists in a local database; receiving, by the user equipment, a list of emergency network access points; initiating ad hoc emergency mode by the user equipment based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71846,
+    "B": 0.8257,
+    "N": 0.89187,
+    "F": 0.96319,
+    "D": 0.0,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.790697225994036,
+   "U_all": 0.790697225994036,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 37042,
+    "completion_tokens": 3025,
+    "total_tokens": 40067,
+    "cached_calls": 0,
+    "seconds": 92.23
+   }
+  },
+  {
+   "iter": 29,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by user equipment, lists of base station sites and Wi-Fi access points; creating, by the user equipment, a local database storing the received lists; receiving, by the user equipment, a list of emergency network access points; initiating, by the user equipment based on information in the local database, an ad hoc emergency mode; and switching, by the user equipment, all affected devices to direct device-to-device (D2D) communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74062,
+    "B": 0.81337,
+    "N": 0.83036,
+    "F": 0.92997,
+    "D": 0.24,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.790697225994036,
+   "U_all": 0.790697225994036,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 38265,
+    "completion_tokens": 3124,
+    "total_tokens": 41389,
+    "cached_calls": 0,
+    "seconds": 95.08
+   }
+  },
+  {
+   "iter": 30,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by user equipment, lists of base station sites and Wi-Fi access points; creating, by the user equipment, a local database storing the received lists; receiving, by the user equipment, a list of emergency network access points; initiating, by the user equipment, ad hoc emergency mode based on information in the local database; and mass switching, by the user equipment, all affected devices to D2D communication simultaneously.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73588,
+    "B": 0.81623,
+    "N": 0.88084,
+    "F": 0.92823,
+    "D": 0.16,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of emergency network access points; initiating ad hoc emergency mode based on information in the local database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.790697225994036,
+   "U_all": 0.790697225994036,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.89895,
+    "F": 0.95034,
+    "D": 0.425,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 39917,
+    "completion_tokens": 3307,
+    "total_tokens": 43224,
+    "cached_calls": 1,
+    "seconds": 100.84
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving lists of locations and geographical signal coverage of base stations and Wi-Fi access points; creating a database storing the received lists; receiving a list of locations and geographical signal coverage of emergency network access points; initiating ad hoc emergency mode based on information in the database; and mass switching all affected devices to D2D communication simultaneously.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.80884,
+    "B": 0.82948,
+    "N": 0.84666,
+    "F": 0.92187,
+    "D": 0.625,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of locations and geographical signal coverage of base stations and Wi-Fi access points; creating a database storing the received lists; receiving a list of locations and geographical signal coverage of emergency network access points; initiating ad hoc emergency mode based on information in the database; and mass switching all affected devices to D2D communication simultaneously.",
+   "U": 0.8088352135498408,
+   "U_all": 0.8088352135498408,
+   "scores": {
+    "B": 0.82948,
+    "N": 0.84666,
+    "F": 0.92187,
+    "D": 0.625,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 41201,
+    "completion_tokens": 3380,
+    "total_tokens": 44581,
+    "cached_calls": 1,
+    "seconds": 102.86
+   }
+  },
+  {
+   "iter": 32,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving lists of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of locations and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.83581,
+    "B": 0.82308,
+    "N": 0.86642,
+    "F": 0.95034,
+    "D": 0.625,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of locations and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "U": 0.8358059503879193,
+   "U_all": 0.8358059503879193,
+   "scores": {
+    "B": 0.82308,
+    "N": 0.86642,
+    "F": 0.95034,
+    "D": 0.625,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 42408,
+    "completion_tokens": 3458,
+    "total_tokens": 45866,
+    "cached_calls": 1,
+    "seconds": 105.06
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by User Equipment (UE), lists of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating, by the UE, a local database storing the received lists; receiving, by the UE, a list of locations and geographical signal coverage of emergency network access points; receiving, by the Localised Information Distribution Server (LIDS), lists of locations and geographical signal coverage of base station sites, Wi-Fi access points, and emergency network access points and sending the lists to the UE; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.6516,
+    "B": 0.72334,
+    "N": 0.85388,
+    "F": 0.96583,
+    "D": 0.0,
+    "A": 0.35,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of locations and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "U": 0.8358059503879193,
+   "U_all": 0.8358059503879193,
+   "scores": {
+    "B": 0.82308,
+    "N": 0.86642,
+    "F": 0.95034,
+    "D": 0.625,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 43623,
+    "completion_tokens": 3596,
+    "total_tokens": 47219,
+    "cached_calls": 1,
+    "seconds": 108.61
+   }
+  },
+  {
+   "iter": 34,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving lists of locations and geographical signal coverage of base station sites and Wi-Fi access points by a base station; creating a local database storing the received lists by the base station; receiving a list of locations and geographical signal coverage of emergency network access points by the base station; initiating ad hoc emergency mode by the base station using the local database; and mass switching all affected devices to D2D communication simultaneously by the base station using the local database.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82738,
+    "B": 0.79455,
+    "N": 0.85125,
+    "F": 0.94351,
+    "D": 0.625,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving lists of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating a local database storing the received lists; receiving a list of locations and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "U": 0.8358059503879193,
+   "U_all": 0.8358059503879193,
+   "scores": {
+    "B": 0.82308,
+    "N": 0.86642,
+    "F": 0.95034,
+    "D": 0.625,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 44854,
+    "completion_tokens": 3693,
+    "total_tokens": 48547,
+    "cached_calls": 1,
+    "seconds": 111.55
+   }
+  },
+  {
+   "iter": 35,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a user equipment, lists of base station sites and Wi-Fi access points comprising locations and geographical signal coverage thereof; creating, by the user equipment, a local database storing the received lists; receiving, by the user equipment, a list of emergency network access points comprising locations and geographical signal coverage thereof; using the local database to initiate ad hoc emergency mode; and mass switching, by the user equipment, all affected devices to D2D communication simultaneously using the local database.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72033,
+    "B": 0.79622,
+    "N": 0.84751,
+    "F": 0.92823,
+    "D": 0.0,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a list of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating a local database storing the received list; receiving a list of locations and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "U": 0.8339536272172928,
+   "U_all": 0.8339536272172928,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.86429,
+    "F": 0.94268,
+    "D": 0.625,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 46528,
+    "completion_tokens": 3938,
+    "total_tokens": 50466,
+    "cached_calls": 1,
+    "seconds": 118.47
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'",
+     "missing article before 'list' in 'receiving a list of locations'",
+     "missing article before 'list' in 'using the local database to initiate ad hoc emergency mode'"
+    ],
+    "applied": true,
+    "U_before": 0.83581,
+    "U_after": 0.83395
+   }
+  },
+  {
+   "iter": 36,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by user equipment, a list of base station sites and a list of Wi-Fi access points, each list comprising locations and geographical signal coverage; creating, by the user equipment, a local database storing the received lists; receiving, by the user equipment, a list of emergency network access points; initiating, by the user equipment using the local database, ad hoc emergency mode; and mass switching, by the user equipment, all affected devices to D2D communication simultaneously using the local database.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75181,
+    "B": 0.79622,
+    "N": 0.86497,
+    "F": 0.92966,
+    "D": 0.17,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a list of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating a local database storing the received list; receiving a list of locations and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "U": 0.8339536272172928,
+   "U_all": 0.8339536272172928,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.86429,
+    "F": 0.94268,
+    "D": 0.625,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 47760,
+    "completion_tokens": 4045,
+    "total_tokens": 51805,
+    "cached_calls": 1,
+    "seconds": 121.71
+   }
+  },
+  {
+   "iter": 37,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a device, a list of locations and geographical signal coverage of base stations and Wi-Fi access points; creating a database storing the received list; receiving, by the device, a list of locations and geographical signal coverage of emergency network access points; using the database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the database.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7587,
+    "B": 0.81903,
+    "N": 0.82054,
+    "F": 0.91261,
+    "D": 0.25,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a list of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating a local database storing the received list; receiving a list of locations and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "U": 0.8339536272172928,
+   "U_all": 0.8339536272172928,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.86429,
+    "F": 0.94268,
+    "D": 0.625,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 49059,
+    "completion_tokens": 4130,
+    "total_tokens": 53189,
+    "cached_calls": 1,
+    "seconds": 124.49
+   }
+  },
+  {
+   "iter": 38,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by user equipment, a list of base station sites comprising locations and geographical signal coverage of the base station sites and a list of Wi-Fi access points comprising locations and geographical signal coverage of the Wi-Fi access points; creating, by the user equipment, a local database storing the received lists; receiving, by the user equipment, a list of emergency network access points comprising locations and geographical signal coverage of the emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching, by the user equipment, all affected devices to device-to-device (D2D) communication simultaneously using the local database.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70955,
+    "B": 0.75087,
+    "N": 0.82324,
+    "F": 0.93318,
+    "D": 0.0,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a list of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating a local database storing the received list; receiving a list of locations and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "U": 0.8339536272172928,
+   "U_all": 0.8339536272172928,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.86429,
+    "F": 0.94268,
+    "D": 0.625,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 50264,
+    "completion_tokens": 4263,
+    "total_tokens": 54527,
+    "cached_calls": 1,
+    "seconds": 128.15
+   }
+  },
+  {
+   "iter": 39,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by User Equipment (UE), a list of base station sites and geographical signal coverage of base station sites and a list of Wi-Fi access points and geographical signal coverage of Wi-Fi access points; creating, by the UE, a local database storing the received lists; receiving, by the UE, a list of emergency network access points and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching, by the UE, all affected devices to D2D communication simultaneously using the local database.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70539,
+    "B": 0.77488,
+    "N": 0.75345,
+    "F": 0.95399,
+    "D": 0.0,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a list of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating a local database storing the received list; receiving a list of locations and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "U": 0.8339536272172928,
+   "U_all": 0.8339536272172928,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.86429,
+    "F": 0.94268,
+    "D": 0.625,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 51480,
+    "completion_tokens": 4381,
+    "total_tokens": 55861,
+    "cached_calls": 1,
+    "seconds": 131.56
+   }
+  },
+  {
+   "iter": 40,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a base station, a list of base station sites and Wi-Fi access points, and a list of emergency network access points; creating, by the base station, a local database storing information from the received lists; initiating ad hoc emergency mode based on the local database; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75435,
+    "B": 0.8519,
+    "N": 0.90799,
+    "F": 0.91621,
+    "D": 0.25,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a list of locations and geographical signal coverage of base station sites and Wi-Fi access points; creating a local database storing the received list; receiving a list of locations and geographical signal coverage of emergency network access points; using the local database to initiate ad hoc emergency mode; and mass switching all affected devices to D2D communication simultaneously using the local database.",
+   "U": 0.8339536272172928,
+   "U_all": 0.8339536272172928,
+   "scores": {
+    "B": 0.82175,
+    "N": 0.86429,
+    "F": 0.94268,
+    "D": 0.625,
+    "A": 0.25,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 53162,
+    "completion_tokens": 4578,
+    "total_tokens": 57740,
+    "cached_calls": 1,
+    "seconds": 137.19
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'list' in preamble",
+     "missing article before 'database' in third step"
+    ],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 379.0,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1691,
+  "completion_tokens": 184,
+  "total_tokens": 1875,
+  "cached_calls": 0,
+  "seconds": 8.72
+ }
+}

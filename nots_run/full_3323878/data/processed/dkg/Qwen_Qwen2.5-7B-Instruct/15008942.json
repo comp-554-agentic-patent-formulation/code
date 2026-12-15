@@ -1,0 +1,152 @@
+{
+ "problem": "Determine the flow rate of water in a river without direct measurements.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "river",
+   "type": "component",
+   "essential": true,
+   "genus": "water body"
+  },
+  {
+   "id": "E2",
+   "name": "terrain information",
+   "type": "data",
+   "essential": true,
+   "genus": "geographical data"
+  },
+  {
+   "id": "E3",
+   "name": "image",
+   "type": "data",
+   "essential": true,
+   "genus": "visual data"
+  },
+  {
+   "id": "E4",
+   "name": "processor",
+   "type": "component",
+   "essential": true,
+   "genus": "computing hardware"
+  },
+  {
+   "id": "E5",
+   "name": "area of interest (AOI)",
+   "type": "data",
+   "essential": true,
+   "genus": "region"
+  },
+  {
+   "id": "E6",
+   "name": "slope",
+   "type": "parameter",
+   "essential": true,
+   "genus": "geometric property"
+  },
+  {
+   "id": "E7",
+   "name": "hydraulic radius",
+   "type": "parameter",
+   "essential": true,
+   "genus": "hydrodynamic property"
+  },
+  {
+   "id": "E8",
+   "name": "flow rate",
+   "type": "parameter",
+   "essential": true,
+   "genus": "hydrodynamic property"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "receive",
+   "subject": "E4",
+   "object": "E3",
+   "description": "Processor receives an image of a river.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "identify",
+   "subject": "E4",
+   "object": "E5",
+   "description": "Processor identifies an area of interest in the image.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "receive",
+   "subject": "E4",
+   "object": "E2",
+   "description": "Processor receives terrain information.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "identify",
+   "subject": "E4",
+   "object": "E6",
+   "description": "Processor estimates the slope of the river based on terrain information.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "determine",
+   "subject": "E4",
+   "object": "E7",
+   "description": "Processor calculates the hydraulic radius of the river.",
+   "essential": true
+  },
+  {
+   "id": "A6",
+   "verb": "estimate",
+   "subject": "E4",
+   "object": "E8",
+   "description": "Processor estimates the flow rate of water in the river.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E5"
+  },
+  {
+   "source": "E1",
+   "relation": "has",
+   "target": "E6"
+  },
+  {
+   "source": "E1",
+   "relation": "has",
+   "target": "E7"
+  },
+  {
+   "source": "E1",
+   "relation": "has",
+   "target": "E8"
+  },
+  {
+   "source": "E2",
+   "relation": "describes",
+   "target": "E1"
+  }
+ ],
+ "inventive_features": [
+  "Estimating flow rate without direct measurements",
+  "Using terrain information to calculate hydraulic radius",
+  "Identifying area of interest in images",
+  "Estimating degree of resistance of the river"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3214,
+  "completion_tokens": 755,
+  "total_tokens": 3969,
+  "cached_calls": 0,
+  "seconds": 35.47
+ }
+}

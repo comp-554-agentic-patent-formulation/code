@@ -1,0 +1,122 @@
+{
+ "problem": "To address the ergonomic issues and reduce the cycle time associated with lifting and positioning heavy motor drills during drilling operations on aircraft components.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "base plate",
+   "type": "component",
+   "essential": true,
+   "genus": "plate"
+  },
+  {
+   "id": "E2",
+   "name": "coil springs",
+   "type": "component",
+   "essential": true,
+   "genus": "spring"
+  },
+  {
+   "id": "E3",
+   "name": "body",
+   "type": "component",
+   "essential": true,
+   "genus": "body"
+  },
+  {
+   "id": "E4",
+   "name": "cutting tool",
+   "type": "component",
+   "essential": true,
+   "genus": "tool"
+  },
+  {
+   "id": "E5",
+   "name": "drill jigs or bushings",
+   "type": "material",
+   "essential": true,
+   "genus": "jig"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "positions",
+   "subject": "E1",
+   "object": null,
+   "description": "The base plate is positioned on the work surface.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "fixes",
+   "subject": null,
+   "object": "E2",
+   "description": "Coil springs are fixed to the top surface of the base plate.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "supports",
+   "subject": "E3",
+   "object": "E4",
+   "description": "The body supports the cutting tool.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "compresses",
+   "subject": "E4",
+   "object": "E2",
+   "description": "The cutting tool compresses the coil springs when pushed down.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "slides",
+   "subject": "E1",
+   "object": null,
+   "description": "The base plate slides across the work surface.",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "has flat bottom surface",
+   "target": null
+  },
+  {
+   "source": "E2",
+   "relation": "extends upwardly",
+   "target": "E1"
+  },
+  {
+   "source": "E3",
+   "relation": "is fixed to",
+   "target": "E2"
+  },
+  {
+   "source": "E4",
+   "relation": "is supported by",
+   "target": "E3"
+  },
+  {
+   "source": "E5",
+   "relation": "is positioned on",
+   "target": "E1"
+  }
+ ],
+ "inventive_features": [
+  "Supports the drill above the work surface",
+  "Allows sliding of the drill across the work surface",
+  "Uses coil springs to compress and lift the drill"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3044,
+  "completion_tokens": 617,
+  "total_tokens": 3661,
+  "cached_calls": 0,
+  "seconds": 17.1
+ }
+}

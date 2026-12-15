@@ -1,0 +1,152 @@
+{
+ "problem": "To address the heat dissipation issues in integrated circuit devices that degrade performance and cause physical damage.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "isolation layer",
+   "type": "component",
+   "essential": true,
+   "genus": "layer"
+  },
+  {
+   "id": "E2",
+   "name": "electrically conductive layer",
+   "type": "component",
+   "essential": true,
+   "genus": "layer"
+  },
+  {
+   "id": "E3",
+   "name": "nanowire structures",
+   "type": "component",
+   "essential": true,
+   "genus": "structures"
+  },
+  {
+   "id": "E4",
+   "name": "electrically conductive feature",
+   "type": "component",
+   "essential": true,
+   "genus": "feature"
+  },
+  {
+   "id": "E5",
+   "name": "high thermal conductivity material",
+   "type": "material",
+   "essential": true,
+   "genus": "material"
+  },
+  {
+   "id": "E6",
+   "name": "zinc oxide (ZnO)",
+   "type": "material",
+   "essential": false,
+   "genus": "material"
+  },
+  {
+   "id": "E7",
+   "name": "SOI wafer",
+   "type": "component",
+   "essential": false,
+   "genus": "wafer"
+  },
+  {
+   "id": "E8",
+   "name": "bulk semiconductor substrate",
+   "type": "material",
+   "essential": false,
+   "genus": "substrate"
+  },
+  {
+   "id": "E9",
+   "name": "buried insulator layer",
+   "type": "material",
+   "essential": false,
+   "genus": "layer"
+  },
+  {
+   "id": "E10",
+   "name": "semiconductor layer",
+   "type": "material",
+   "essential": false,
+   "genus": "layer"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "forming",
+   "subject": "E1",
+   "object": "E4",
+   "description": "an isolation layer on an electrically conductive feature",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "forming",
+   "subject": "null",
+   "object": "E2",
+   "description": "an electrically conductive layer on the isolation layer",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "forming",
+   "subject": "null",
+   "object": "E3",
+   "description": "a plurality of nanowire structures on a surface of the electrically conductive layer",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "forming",
+   "subject": "null",
+   "object": "E5",
+   "description": "high thermal conductivity nanowires composed of zinc oxide",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "applying",
+   "subject": "null",
+   "object": "E4",
+   "description": "a potential of about 1 V to 5 V between the first electrode and the second electrode",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "on",
+   "target": "E4"
+  },
+  {
+   "source": "E2",
+   "relation": "on",
+   "target": "E1"
+  },
+  {
+   "source": "E3",
+   "relation": "on",
+   "target": "E2"
+  },
+  {
+   "source": "E5",
+   "relation": "composed of",
+   "target": "E6"
+  }
+ ],
+ "inventive_features": [
+  "High thermal conductivity nanowires for heat dissipation",
+  "Electrically isolated but thermally conductive path for heat diffusion",
+  "Use of zinc oxide for nanowire formation"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3818,
+  "completion_tokens": 792,
+  "total_tokens": 4610,
+  "cached_calls": 0,
+  "seconds": 38.21
+ }
+}

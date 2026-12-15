@@ -1,0 +1,226 @@
+{
+ "patent_id": "14908432",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the broadcast network; and transmitting the IP packet through the IP network.",
+  "U": 0.7457855491964697,
+  "U_all": 0.7457855491964697,
+  "scores": {
+   "B": 0.71412,
+   "N": 0.73553,
+   "F": 0.98889,
+   "D": 0.67857,
+   "A": 0.35893,
+   "K": 0.28347
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers, each containing distinct data; encoding broadcast network program metadata including information on an advanced UHD broadcast program; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; and transmitting the broadcasting packet through a terrestrial broadcast network, optionally transmitting the broadcast network program metadata through an IP network.",
+ "final_U": 0.7034273026293292,
+ "final_U_all": 0.7034273026293292,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 8805,
+  "completion_tokens": 2988,
+  "total_tokens": 11793,
+  "cached_calls": 0,
+  "seconds": 85.63
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, the claim could emphasize the use of both terrestrial and IP networks and the layered transmission of advanced UHD content.\n\nClarity and Definiteness: The claim is clear and definite, though \"a first enhancement layer\" and \"a second enhancement layer\" could be more specific if there are multiple layers involved.\n\nAntecedent Basis: The term \"data of a first enhancement layer\" and \"data of a second enhancement layer\" lack antecedent basis. It should be \"the data of a first enhancement layer\" and \"the data of a second enhancement layer.\"\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which mentions all the essential elements.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. However, ensure that the claim does not preempt all possible implementations of the invention.\n\nRevised Claim:\nA computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a broadcast network, and encoding IP network program metadata including information on an advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of ",
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a terrestrial broadcast network, and encoding IP network program metadata including information on the same advanced UHD broadcast program transmitted through an IP network; packetizing the encoded data of the base layer and/or the data of a first enhancement layer into a broadcasting packet; packetizing the encoded data of a second enhancement layer into an IP packet; transmitting the broadcasting packet through the terrestrial broadcast network; and transmitting the IP packet through the IP network.",
+   "U": 0.7452565347710461,
+   "U_all": 0.7452565347710461,
+   "scores": {
+    "B": 0.70788,
+    "N": 0.74193,
+    "F": 0.98556,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 1206,
+    "completion_tokens": 459,
+    "total_tokens": 1665,
+    "cached_calls": 0,
+    "seconds": 13.82
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. Consider removing the encoding of IP network metadata if it's not essential to the inventive concept.\n\nClarity and Definiteness: The claim is clear and definite, though \"a first enhancement layer\" and \"a second enhancement layer\" should be clearly defined or removed if not necessary.\n\nAntecedent Basis: The term \"a first enhancement layer\" and \"a second enhancement layer\" lack clear antecedent basis. They should be defined earlier in the claim or removed.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which mentions layered transmission and reception of advanced UHD broadcasting content using both terrestrial and IP networks.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. However, ensure that the claim does not preempt all possible implementations of the inventive concept.\n\nRevised Claim:\nA computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a terrestrial broadcast network; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; transmitting the broadcasting packet throug",
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a terrestrial broadcast network; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; transmitting the broadcasting packet through the terrestrial broadcast network; and packetizing the encoded data of an enhancement layer into an IP packet; transmitting the IP packet through the IP network.",
+   "U": 0.7638573761122953,
+   "U_all": 0.7638573761122953,
+   "scores": {
+    "B": 0.74987,
+    "N": 0.81043,
+    "F": 0.98667,
+    "D": 0.67857,
+    "A": 0.35893,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 2374,
+    "completion_tokens": 850,
+    "total_tokens": 3224,
+    "cached_calls": 0,
+    "seconds": 25.21
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is broader than necessary. It includes steps that are not specifically mentioned in the invention summary, such as encoding IP network program metadata and transmitting it through the IP network. This goes beyond the core inventive features described.\n\nClarity and Definiteness: The claim is clear but could be more precise. For example, \"one or more enhancement layers\" is vague without specifying how many or which layers are involved. Also, \"transmitting the IP packet through the IP network\" is redundant since it's implied by the term \"IP packet.\"\n\nAntecedent Basis: The claim has good antecedent basis for most terms, but \"IP network program metadata\" is not clearly linked to any prior mention in the claim.\n\nSupport in the Disclosure: The claim includes elements not explicitly supported in the summary, such as encoding and transmitting IP network program metadata. The summary does not mention these specific actions.\n\nPatent-Eligibility: The claim appears to be directed to a process of transmitting data, which is generally patent-eligible. However, the inclusion of non-core elements may raise issues under 35 USC \u00a7 101 if they are considered well-understood, routine, and conventional activities.\n\nFeedback: Consider narrowing the claim to focus on the essential elements of layered transmission and use of both networks for advanced UHD content, and remove or clarify the IP network metadata steps.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a terrestrial broadcast network; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; and transmitting the broadcasting packet through the terrestrial broadcast network.",
+   "U": 0.7420314696161462,
+   "U_all": 0.7420314696161462,
+   "scores": {
+    "B": 0.82308,
+    "N": 0.80785,
+    "F": 0.98222,
+    "D": 0.55,
+    "A": 0.4275,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 3487,
+    "completion_tokens": 1211,
+    "total_tokens": 4698,
+    "cached_calls": 0,
+    "seconds": 35.73
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is broader than necessary. It includes encoding IP network metadata, which is not mentioned in the invention summary and does not appear to be an inventive feature. Remove the encoding of IP network metadata.\n\nClarity and Definiteness: Clear and definite, but could specify that the metadata includes information on an advanced UHD broadcast program.\n\nAntecedent Basis: The term \"enhancement layer\" is used without prior introduction, though it is clear from context.\n\nSupport in the Disclosure: Supports the claim as written, but removing the IP network metadata would make it even clearer.\n\nPatent-Eligibility: The claim appears to be directed to a process of transmitting data, which is patent-eligible subject matter.\n\nRevised Claim:\nA computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program transmitted through a terrestrial broadcast network; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; and transmitting the broadcasting packet through the terrestrial broadcast network.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; and transmitting the broadcasting packet through a terrestrial broadcast network.",
+   "U": 0.7389330004258725,
+   "U_all": 0.7389330004258725,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.78291,
+    "F": 0.98095,
+    "D": 0.55,
+    "A": 0.4275,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 4499,
+    "completion_tokens": 1511,
+    "total_tokens": 6010,
+    "cached_calls": 0,
+    "seconds": 44.37
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is somewhat broad but could be more specific by mentioning the use of both terrestrial and IP networks, which is an important aspect of the invention. Consider adding \"through a terrestrial broadcast network and an IP network\" to better align with the invention summary.\n\nClarity and Definiteness: The claim is clear and definite, though it could benefit from specifying that the metadata includes information on an advanced UHD broadcast program and that the broadcasting packet includes both base layer and enhancement layer data.\n\nAntecedent Basis: The term \"data of an enhancement layer\" lacks antecedent basis. It should be \"data of one or more enhancement layers.\"\n\nSupport in the Disclosure: The claim is supported by the disclosure, but the inclusion of IP network elements would strengthen the alignment with the invention summary.\n\nPatent-Eligibility: The claim appears to be directed to a process of transmitting data, which is generally patent-eligible under Section 101. However, ensure that the claim does not preempt all possible methods of performing the steps without significantly more.\n\nRevised Claim:\nA computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; and transmitting the ",
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers; encoding broadcast network program metadata including information on an advanced UHD broadcast program and IP network program metadata; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; and transmitting the broadcasting packet through a terrestrial broadcast network and an IP network.",
+   "U": 0.7363518962975131,
+   "U_all": 0.7363518962975131,
+   "scores": {
+    "B": 0.81903,
+    "N": 0.77672,
+    "F": 0.98333,
+    "D": 0.55,
+    "A": 0.4275,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 5565,
+    "completion_tokens": 1886,
+    "total_tokens": 7451,
+    "cached_calls": 0,
+    "seconds": 55.27
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features, such as the layered transmission and use of both networks. Consider removing less essential elements like IP network metadata unless specifically claimed as part of the inventive concept.\n\nClarity and Definiteness: The claim is clear and definite, though \"one or more enhancement layers\" might be better specified as \"one or more enhancement layers, each containing distinct data.\"\n\nAntecedent Basis: The claim has good antecedent basis, but \"IP network program metadata\" should be clearly linked to a prior mention or defined earlier in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which mentions all key elements.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. However, ensure that the claim does not preempt all possible implementations of the disclosed technology.\n\nActionable Feedback: \n1. Narrow the scope slightly to focus on the inventive features.\n2. Specify \"one or more enhancement layers, each containing distinct data.\"\n3. Ensure \"IP network program metadata\" has clear antecedent basis.\n\nIf no further changes are needed, reply with: STOP\n\nSTOP",
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers, each containing distinct data; encoding broadcast network program metadata including information on an advanced UHD broadcast program; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; and transmitting the broadcasting packet through a terrestrial broadcast network and an IP network.",
+   "U": 0.7360476813638847,
+   "U_all": 0.7360476813638847,
+   "scores": {
+    "B": 0.8204,
+    "N": 0.78602,
+    "F": 0.97083,
+    "D": 0.55,
+    "A": 0.4275,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 6614,
+    "completion_tokens": 2226,
+    "total_tokens": 8840,
+    "cached_calls": 0,
+    "seconds": 64.87
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is broad enough to cover the essential elements of the invention but could be slightly narrowed to better align with the specific inventive features mentioned in the summary. For example, explicitly mentioning the use of both terrestrial and IP networks and the metadata signaling could enhance the claim's focus.\n\nClarity and Definiteness: The claim is clear and definite, though \"one or more enhancement layers\" might be better specified as \"one or more enhancement layers, each containing distinct data.\"\n\nAntecedent Basis: The claim has good antecedent basis, with \"the data of the base layer\" and \"the data of an enhancement layer\" clearly referring back to previously mentioned elements.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the layered transmission and reception of advanced UHD broadcasting content using both networks and metadata signaling.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena, thus likely meets the eligibility requirements under 35 USC \u00a7 101.\n\nActionable Feedback: Consider specifying that the IP network metadata is also transmitted and ensure that the claim clearly indicates the use of both networks and metadata signaling.\n\nREVISION:\nA computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers, each containing distinct data; encodin",
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers, each containing distinct data; encoding broadcast network program metadata including information on an advanced UHD broadcast program and IP network program metadata; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; and transmitting the broadcasting packet through a terrestrial broadcast network and an IP network, wherein the IP network program metadata is also transmitted through the IP network.",
+   "U": 0.7271821558269168,
+   "U_all": 0.7271821558269168,
+   "scores": {
+    "B": 0.73756,
+    "N": 0.81107,
+    "F": 0.97544,
+    "D": 0.55,
+    "A": 0.4275,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 7756,
+    "completion_tokens": 2678,
+    "total_tokens": 10434,
+    "cached_calls": 0,
+    "seconds": 77.31
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. Consider removing the IP network metadata transmission if not essential to the inventive concept.\n\nClarity and Definiteness: Clear and definite, though \"one or more enhancement layers\" might be better specified as \"one or more enhancement layers, each containing distinct data.\"\n\nAntecedent Basis: Good, all elements have clear antecedents.\n\nSupport in the Disclosure: Well-supported.\n\nPatent-Eligibility: Appears eligible, but ensure that the method steps are not considered abstract ideas without significant technological implementation.\n\nRevised Claim:\nA computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers, each containing distinct data; encoding broadcast network program metadata including information on an advanced UHD broadcast program; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; and transmitting the broadcasting packet through a terrestrial broadcast network, wherein the method optionally includes transmitting the broadcast network program metadata through an IP network.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: encoding data of a base layer; encoding data of one or more enhancement layers, each containing distinct data; encoding broadcast network program metadata including information on an advanced UHD broadcast program; packetizing the encoded data of the base layer and/or the data of an enhancement layer into a broadcasting packet; and transmitting the broadcasting packet through a terrestrial broadcast network, optionally transmitting the broadcast network program metadata through an IP network.",
+   "U": 0.7034273026293292,
+   "U_all": 0.7034273026293292,
+   "scores": {
+    "B": 0.81042,
+    "N": 0.80388,
+    "F": 0.97035,
+    "D": 0.55,
+    "A": 0.4275,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 8805,
+    "completion_tokens": 2988,
+    "total_tokens": 11793,
+    "cached_calls": 0,
+    "seconds": 85.63
+   }
+  }
+ ],
+ "wall_seconds": 90.4,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1850,
+  "completion_tokens": 122,
+  "total_tokens": 1972,
+  "cached_calls": 0,
+  "seconds": 4.1
+ }
+}

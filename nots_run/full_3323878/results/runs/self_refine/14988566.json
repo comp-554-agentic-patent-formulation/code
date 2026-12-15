@@ -1,0 +1,226 @@
+{
+ "patent_id": "14988566",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with the enclosing application; executing a dedicated recovery handler during recovery to ensure strict failure resilience; and outperforming a lock-based implementation in the presence of high contention.",
+  "U": 0.6795679763922776,
+  "U_all": 0.6795679763922776,
+  "scores": {
+   "B": 0.86847,
+   "N": 0.72793,
+   "F": 0.93186,
+   "D": 0.5125,
+   "A": 0.55,
+   "K": 0.41335
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience, meaning the system remains resilient to failures without requiring user intervention or additional resources, and to enable non-blocking re-execution of failed operations, meaning the system can continue to re-execute failed operations without significant delays or blocking other operations.",
+ "final_U": 0.6519177200782198,
+ "final_U_all": 0.6519177200782198,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 7576,
+  "completion_tokens": 2806,
+  "total_tokens": 10382,
+  "cached_calls": 0,
+  "seconds": 78.85
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is somewhat broad but does not fully capture the essential inventive features such as strict failure resilience and composability. It should be more specific to align with the invention summary.\n\nClarity and Definiteness: The claim is clear but could benefit from defining \"dedicated recovery handler\" and \"strict failure resilience\" more precisely.\n\nAntecedent Basis: The term \"chronicle\" is well-supported, but \"dedicated recovery handler\" lacks clear antecedent basis.\n\nSupport in the Disclosure: The claim elements are supported, but the specific terms like \"dedicated recovery handler\" need to be defined or better linked to the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and may be eligible, but the term \"outperforming\" might be too vague without specific performance metrics.\n\nActionable Feedback:\n1. Narrow the scope to focus on strict failure resilience and composability.\n2. Define \"dedicated recovery handler\" and \"strict failure resilience.\"\n3. Ensure \"dedicated recovery handler\" has clear antecedent basis.\n4. Provide more specific details for \"outperforming.\"\n\nREVISION:\nA computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure by a chronicle; enabling composability of data structure operations with the enclosing application; executing a dedicated recovery handler during recovery to ensure strict failure resilience, which involves re-executing failed",
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with the enclosing application; executing a dedicated recovery handler during recovery to ensure strict failure resilience, which involves re-executing failed operations in a non-blocking manner; and outperforming a lock-based implementation in the presence of high contention by achieving a throughput improvement of at least 20% under heavy load.",
+   "U": 0.6907358688968787,
+   "U_all": 0.6907358688968787,
+   "scores": {
+    "B": 0.71324,
+    "N": 0.79588,
+    "F": 0.91494,
+    "D": 0.5125,
+    "A": 0.2125,
+    "K": 0.57965
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 961,
+    "completion_tokens": 441,
+    "total_tokens": 1402,
+    "cached_calls": 0,
+    "seconds": 12.76
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, the requirement for \"outperforming a lock-based implementation\" might be too broad without specific performance metrics or conditions. Consider specifying a particular scenario or metric.\n\nClarity and Definiteness: The claim is clear and definite, though \"outperforming a lock-based implementation in the presence of high contention by achieving a throughput improvement of at least 20% under heavy load\" could be more precise if supported by specific data.\n\nAntecedent Basis: The claim has good antecedent basis, with \"chronicle\" and \"data structure\" clearly defined earlier in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the invention summary, particularly in terms of the actions and entities described.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the concept.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with the enclosing application; executing a dedicated recovery handler during recovery to ensure strict failure resilience, which involves re-executing failed operations in a non-blocking manner; and outperforming a lock-based implementation in the presence of high contention as evidenced by a throughput improvement of at least 30% under simulated heavy load conditions.",
+   "U": 0.6931773990294697,
+   "U_all": 0.6931773990294697,
+   "scores": {
+    "B": 0.70776,
+    "N": 0.81256,
+    "F": 0.9184,
+    "D": 0.5125,
+    "A": 0.2125,
+    "K": 0.57965
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 1910,
+    "completion_tokens": 773,
+    "total_tokens": 2683,
+    "cached_calls": 0,
+    "seconds": 22.31
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. Consider removing \"outperforming\" unless there is specific evidence that this is a key feature of the invention.\n\nClarity and Definiteness: The claim is clear and definite, though \"non-blocking\" should be defined more precisely if not already clear from context.\n\nAntecedent Basis: The term \"chronicle\" is properly antecedent for \"the chronicle.\"\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\nActionable Feedback: Consider specifying what \"non-blocking\" means or remove \"outperforming\" unless there is specific evidence. STOP",
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure; enabling composability of data structure operations with the enclosing application; executing a dedicated recovery handler during recovery to ensure strict failure resilience, which involves re-executing failed operations in a non-blocking manner.",
+   "U": 0.6845781137210611,
+   "U_all": 0.6845781137210611,
+   "scores": {
+    "B": 0.82509,
+    "N": 0.74292,
+    "F": 0.93021,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 2821,
+    "completion_tokens": 1028,
+    "total_tokens": 3849,
+    "cached_calls": 0,
+    "seconds": 29.78
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features such as strict failure resilience and non-blocking execution. Consider specifying these aspects more explicitly.\n\nClarity and Definiteness: The claim is clear and definite, though \"dedicated recovery handler\" could be defined more precisely if necessary.\n\nAntecedent Basis: The term \"chronicle\" has clear antecedent basis in the claim. However, \"data structure operations\" and \"enclosing application\" should be clearly linked to the earlier parts of the claim for better clarity.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, particularly the sections discussing strict failure resilience and non-blocking execution.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. It includes specific technological details that suggest it is eligible for patent protection.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure, and enabling composability of data structure operations with the enclosing application; executing a dedicated recovery handler during recovery to ensure strict failure resilience and non-blocking re-execution of failed operations.",
+   "U": 0.6821180861253909,
+   "U_all": 0.6821180861253909,
+   "scores": {
+    "B": 0.86615,
+    "N": 0.58579,
+    "F": 0.92296,
+    "D": 0.425,
+    "A": 0.1875,
+    "K": 0.51969
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 3683,
+    "completion_tokens": 1297,
+    "total_tokens": 4980,
+    "cached_calls": 0,
+    "seconds": 37.58
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features such as strict failure resilience and non-blocking re-execution. Consider specifying these features explicitly.\n\nClarity and Definiteness: The claim is clear and definite, though \"dedicated recovery handler\" could be more specific. For example, it could be defined as \"a recovery handler that ensures strict failure resilience.\"\n\nAntecedent Basis: The term \"chronicle\" has good antecedent basis, but \"dedicated recovery handler\" should be defined earlier in the claim or specification.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which mentions strict failure resilience and non-blocking re-execution.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the concept.\n\nActionable Feedback:\n1. Narrow the scope to focus on the inventive features.\n2. Define \"dedicated recovery handler\" more specifically.\n3. Ensure consistency with the specification.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure and enables composability of data structure operations with the enclosing application; executing a recovery handler during recovery that ensures strict failure resilience and non-blocking re-execution of failed operations.",
+   "U": 0.681281081752513,
+   "U_all": 0.681281081752513,
+   "scores": {
+    "B": 0.86747,
+    "N": 0.5796,
+    "F": 0.92281,
+    "D": 0.425,
+    "A": 0.1875,
+    "K": 0.51969
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 4579,
+    "completion_tokens": 1604,
+    "total_tokens": 6183,
+    "cached_calls": 0,
+    "seconds": 46.27
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the key inventive features such as strict failure resilience and non-blocking re-execution. Consider specifying these features explicitly.\n\nClarity and Definiteness: The claim is clear and definite, though \"strict failure resilience\" and \"non-blocking re-execution\" should be defined more precisely if not already done in the specification.\n\nAntecedent Basis: The term \"chronicle\" has proper antecedent basis in the claim.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which mentions strict failure resilience and non-blocking re-execution.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the concept.\n\nActionable Feedback: \n1. Narrow the scope to emphasize strict failure resilience and non-blocking re-execution.\n2. Define \"strict failure resilience\" and \"non-blocking re-execution\" if not already done.\n\nRevised Claim:\nA computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure and enables composability of data structure operations with the enclosing application; executing a recovery handler durin",
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure and enables composability of data structure operations with the enclosing application; executing a recovery handler during recovery to ensure strict failure resilience, meaning the system remains resilient to failures without requiring user intervention or additional resources, and to enable non-blocking re-execution of failed operations, meaning the system can continue to operate without significant delays.",
+   "U": 0.6423502191099412,
+   "U_all": 0.6423502191099412,
+   "scores": {
+    "B": 0.82717,
+    "N": 0.56015,
+    "F": 0.88512,
+    "D": 0.425,
+    "A": 0.1875,
+    "K": 0.65585
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 5573,
+    "completion_tokens": 2042,
+    "total_tokens": 7615,
+    "cached_calls": 0,
+    "seconds": 58.36
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the key inventive features such as strict failure resilience and non-blocking re-execution. Consider specifying these features explicitly.\n\nClarity and Definiteness: The claim is clear and definite, though \"non-blocking re-execution\" could be more precisely defined.\n\nAntecedent Basis: The term \"recovery handler\" is used without prior introduction, which may require clarification.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, particularly the sections discussing strict failure resilience and non-blocking re-execution.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the concept.\n\nActionable Feedback: \n1. Narrow the scope to focus on strict failure resilience and non-blocking re-execution.\n2. Define \"non-blocking re-execution\" more precisely.\n3. Introduce \"recovery handler\" earlier in the claim or specification.\n\nIf the claim needs no further changes, reply with exactly: STOP\n\nSTOP",
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure and enables composability of data structure operations with the enclosing application; executing a recovery handler during recovery to ensure strict failure resilience, meaning the system remains resilient to failures without requiring user intervention or additional resources, and to enable non-blocking re-execution of failed operations, meaning the system can continue to re-execute failed operations without significant delays or blocking other operations.",
+   "U": 0.636828419329112,
+   "U_all": 0.636828419329112,
+   "scores": {
+    "B": 0.81605,
+    "N": 0.56115,
+    "F": 0.88964,
+    "D": 0.425,
+    "A": 0.1875,
+    "K": 0.68336
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 6528,
+    "completion_tokens": 2391,
+    "total_tokens": 8919,
+    "cached_calls": 0,
+    "seconds": 67.82
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the key inventive features such as strict failure resilience and non-blocking re-execution. Consider removing \"enables composability of data structure operations with the enclosing application\" as it may not be essential to the core inventive concept.\n\nClarity and Definiteness: The claim is clear and definite, though \"strict failure resilience\" and \"non-blocking re-execution\" should be defined more precisely if possible.\n\nAntecedent Basis: The term \"recovery handler\" is used but not previously defined in the claim. It would be better to refer to it as \"a dedicated recovery handler.\"\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which mentions these features.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the concept.\n\nRevised Claim:\nA computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience, meaning the system remains resilient to failures without requiring user intervention or additional resourc",
+   "claim": "A computer-implemented method comprising: maintaining a persistent history of operations on a persistent data structure using a chronicle, wherein the chronicle can be replayed to recover the current consistent state of the data structure after a failure; executing a dedicated recovery handler during recovery to ensure strict failure resilience, meaning the system remains resilient to failures without requiring user intervention or additional resources, and to enable non-blocking re-execution of failed operations, meaning the system can continue to re-execute failed operations without significant delays or blocking other operations.",
+   "U": 0.6519177200782198,
+   "U_all": 0.6519177200782198,
+   "scores": {
+    "B": 0.83421,
+    "N": 0.53135,
+    "F": 0.87384,
+    "D": 0.425,
+    "A": 0.1875,
+    "K": 0.5654
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 7576,
+    "completion_tokens": 2806,
+    "total_tokens": 10382,
+    "cached_calls": 0,
+    "seconds": 78.85
+   }
+  }
+ ],
+ "wall_seconds": 84.2,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1777,
+  "completion_tokens": 64,
+  "total_tokens": 1841,
+  "cached_calls": 0,
+  "seconds": 5.06
+ }
+}

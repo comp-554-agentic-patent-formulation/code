@@ -1,0 +1,139 @@
+{
+ "problem": "Identify turn-only and shared turn lanes and determine turn rules based on visual indicia from turn signs and street lights.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "in-vehicle system",
+   "type": "component",
+   "essential": true,
+   "genus": "system"
+  },
+  {
+   "id": "E2",
+   "name": "image apparatus",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E3",
+   "name": "lane marking image data",
+   "type": "data",
+   "essential": true,
+   "genus": "data"
+  },
+  {
+   "id": "E4",
+   "name": "roadway sign",
+   "type": "material",
+   "essential": true,
+   "genus": "sign"
+  },
+  {
+   "id": "E5",
+   "name": "street light image data",
+   "type": "data",
+   "essential": true,
+   "genus": "data"
+  },
+  {
+   "id": "E6",
+   "name": "street light status",
+   "type": "parameter",
+   "essential": true,
+   "genus": "status"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "obtaining",
+   "subject": null,
+   "object": "E2",
+   "description": "obtain image data from a roadway sign and street light",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "processing",
+   "subject": "E2",
+   "object": "E3",
+   "description": "process image data to detect graphic image and text",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "determining",
+   "subject": "E1",
+   "object": "E5",
+   "description": "determine street light status",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "identifying",
+   "subject": "E1",
+   "object": "E4",
+   "description": "identify rules for turning on the intersection based on the processed image data",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "determining",
+   "subject": "E1",
+   "object": "E6",
+   "description": "determine if the turn on the roadway is allowed based on the street light status",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E2",
+   "relation": "captures",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "captures",
+   "target": "E5"
+  },
+  {
+   "source": "E1",
+   "relation": "uses",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "uses",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "uses",
+   "target": "E4"
+  },
+  {
+   "source": "E1",
+   "relation": "uses",
+   "target": "E5"
+  },
+  {
+   "source": "E1",
+   "relation": "determines",
+   "target": "E6"
+  }
+ ],
+ "inventive_features": [
+  "use of high frequency lane markings to identify exit-only lanes",
+  "use of solid lane markings to identify impending exits",
+  "determination of exit-only lane location based on vehicle side of lane markings"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3599,
+  "completion_tokens": 710,
+  "total_tokens": 4309,
+  "cached_calls": 0,
+  "seconds": 34.22
+ }
+}

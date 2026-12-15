@@ -1,0 +1,134 @@
+{
+ "problem": "Prevent unintended movement of aircraft rudder pedals during maintenance or repair activities.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "rudder pedal",
+   "type": "component",
+   "essential": true,
+   "genus": "pedal"
+  },
+  {
+   "id": "E2",
+   "name": "spacer",
+   "type": "component",
+   "essential": true,
+   "genus": "spacer"
+  },
+  {
+   "id": "E3",
+   "name": "slot",
+   "type": "component",
+   "essential": true,
+   "genus": "slot"
+  },
+  {
+   "id": "E4",
+   "name": "coupling mechanism",
+   "type": "component",
+   "essential": true,
+   "genus": "mechanism"
+  },
+  {
+   "id": "E5",
+   "name": "rudder pedal housing",
+   "type": "component",
+   "essential": true,
+   "genus": "housing"
+  },
+  {
+   "id": "E6",
+   "name": "rudder",
+   "type": "component",
+   "essential": true,
+   "genus": "rudder"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "inserting",
+   "subject": "E2",
+   "object": "E3",
+   "description": "Inserting spacers into slots.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "coupling",
+   "subject": "E2",
+   "object": "E2",
+   "description": "Coupling spacers through the rudder pedal housing.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "retaining",
+   "subject": "null",
+   "object": "E2",
+   "description": "Retaining spacers in slots.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "preventing",
+   "subject": "null",
+   "object": "E6",
+   "description": "Preventing movement of the rudder.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "locking out",
+   "subject": "null",
+   "object": "E1",
+   "description": "Locking out rudder pedals in one direction.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "actuates",
+   "target": "E6"
+  },
+  {
+   "source": "E2",
+   "relation": "retained_in",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "coupled_to",
+   "target": "E2"
+  },
+  {
+   "source": "E2",
+   "relation": "retained_by",
+   "target": "E5"
+  },
+  {
+   "source": "E3",
+   "relation": "defined_in",
+   "target": "E5"
+  },
+  {
+   "source": "E4",
+   "relation": "configures",
+   "target": "E2"
+  }
+ ],
+ "inventive_features": [
+  "Safe, reliable, inexpensive, and easy-to-use LOTO devices and methods",
+  "Locking out both rudder pedals in one direction",
+  "Use of spacers and a coupling mechanism"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3992,
+  "completion_tokens": 669,
+  "total_tokens": 4661,
+  "cached_calls": 0,
+  "seconds": 30.46
+ }
+}

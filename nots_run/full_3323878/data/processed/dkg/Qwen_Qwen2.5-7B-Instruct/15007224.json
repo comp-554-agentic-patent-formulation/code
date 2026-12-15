@@ -1,0 +1,149 @@
+{
+ "problem": "To manage multiple modulation schemes in wireless transmissions while maintaining reliable detection and decoding of the modulation indicator.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "preamble",
+   "type": "component",
+   "essential": true,
+   "genus": "header"
+  },
+  {
+   "id": "E2",
+   "name": "payload",
+   "type": "component",
+   "essential": true,
+   "genus": "frame"
+  },
+  {
+   "id": "E3",
+   "name": "coded modulation indicator (CMI)",
+   "type": "data",
+   "essential": true,
+   "genus": "modulation indicator"
+  },
+  {
+   "id": "E4",
+   "name": "modulation",
+   "type": "parameter",
+   "essential": true,
+   "genus": "transmission parameter"
+  },
+  {
+   "id": "E5",
+   "name": "receiver",
+   "type": "actor",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E6",
+   "name": "transmitter",
+   "type": "actor",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E7",
+   "name": "modulator",
+   "type": "component",
+   "essential": true,
+   "genus": "transmitting component"
+  },
+  {
+   "id": "E8",
+   "name": "demodulator",
+   "type": "component",
+   "essential": true,
+   "genus": "receiving component"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "transmitting",
+   "subject": "E6",
+   "object": "E1",
+   "description": "The transmitter sends the preamble with a first modulation.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "carrying",
+   "subject": "E1",
+   "object": "E3",
+   "description": "The preamble carries the coded modulation indicator.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "demodulating",
+   "subject": "E5",
+   "object": "E1",
+   "description": "The receiver demodulates the preamble in accordance with the first modulation.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "decoding",
+   "subject": "E5",
+   "object": "E3",
+   "description": "The receiver decodes the coded modulation indicator.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "demodulating",
+   "subject": "E5",
+   "object": "payload",
+   "description": "The receiver demodulates the payload and the remainder of the header in accordance with the modulation indicated by the decoded CMI.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "carries",
+   "target": "E3"
+  },
+  {
+   "source": "E3",
+   "relation": "indicates",
+   "target": "E2"
+  },
+  {
+   "source": "E5",
+   "relation": "receives",
+   "target": "E1"
+  },
+  {
+   "source": "E5",
+   "relation": "demodulates",
+   "target": "E1"
+  },
+  {
+   "source": "E5",
+   "relation": "decodes",
+   "target": "E3"
+  },
+  {
+   "source": "E5",
+   "relation": "demodulates",
+   "target": "payload"
+  }
+ ],
+ "inventive_features": [
+  "Using a coded modulation indicator in the preamble to indicate the modulation used for the payload",
+  "Modulating the preamble with a default modulation that is the highest of the available modulations",
+  "Providing a unique CMI for each modulation available for transmission of the payload",
+  "Adjusting the modulation hopping schedule based on the number of active neighbors"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3079,
+  "completion_tokens": 798,
+  "total_tokens": 3877,
+  "cached_calls": 0,
+  "seconds": 39.87
+ }
+}

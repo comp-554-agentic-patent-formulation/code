@@ -1,0 +1,157 @@
+{
+ "problem": "To provide nitrogen-containing hydrofluoroethers with improved environmental impact and performance for various applications.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "hydrofluoroether compound",
+   "type": "component",
+   "essential": true,
+   "genus": "compound"
+  },
+  {
+   "id": "E2",
+   "name": "Rf1",
+   "type": "component",
+   "essential": true,
+   "genus": "perfluoroalkyl group"
+  },
+  {
+   "id": "E3",
+   "name": "Rf2",
+   "type": "component",
+   "essential": true,
+   "genus": "perfluoroalkyl group"
+  },
+  {
+   "id": "E4",
+   "name": "Y",
+   "type": "component",
+   "essential": true,
+   "genus": "bond"
+  },
+  {
+   "id": "E5",
+   "name": "Rh",
+   "type": "component",
+   "essential": false,
+   "genus": "alkyl group"
+  },
+  {
+   "id": "E6",
+   "name": "heat source",
+   "type": "actor",
+   "essential": true,
+   "genus": "source"
+  },
+  {
+   "id": "E7",
+   "name": "heat sink",
+   "type": "actor",
+   "essential": true,
+   "genus": "sink"
+  },
+  {
+   "id": "E8",
+   "name": "substrate",
+   "type": "material",
+   "essential": true,
+   "genus": "surface"
+  },
+  {
+   "id": "E9",
+   "name": "contaminant",
+   "type": "data",
+   "essential": true,
+   "genus": "material"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "providing",
+   "subject": null,
+   "object": "E1",
+   "description": "Providing a hydrofluoroether compound with specific Rf1, Rf2, and Y groups.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "transferring",
+   "subject": "E6",
+   "object": "E7",
+   "description": "Transferring heat between a heat source and a heat sink.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "applying",
+   "subject": "E1",
+   "object": "E8",
+   "description": "Applying a composition containing a hydrofluoroether compound to a substrate.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "contacting",
+   "subject": "E1",
+   "object": "E9",
+   "description": "Contacting an article with a hydrofluoroether compound to remove contaminants.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E4"
+  },
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E5"
+  },
+  {
+   "source": "E2",
+   "relation": "is",
+   "target": "E2"
+  },
+  {
+   "source": "E3",
+   "relation": "is",
+   "target": "E3"
+  },
+  {
+   "source": "E4",
+   "relation": "is",
+   "target": "E4"
+  },
+  {
+   "source": "E5",
+   "relation": "is",
+   "target": "E5"
+  }
+ ],
+ "inventive_features": [
+  "Nitrogen-containing hydrofluoroethers",
+  "Specific Rf1, Rf2, and Y groups",
+  "Reduced environmental impact"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 4247,
+  "completion_tokens": 789,
+  "total_tokens": 5036,
+  "cached_calls": 0,
+  "seconds": 38.17
+ }
+}

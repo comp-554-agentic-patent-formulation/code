@@ -1,0 +1,226 @@
+{
+ "patent_id": "15008942",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+  "U": 0.6532102682593345,
+  "U_all": 0.6532102682593345,
+  "scores": {
+   "B": 0.35275,
+   "N": 0.8463,
+   "F": 0.9345,
+   "D": 0.55,
+   "A": 0.76429,
+   "K": 0.0
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying an area of interest in the at least one image, the area of interest including the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a centerline of the river and a width of the river based on the area of interest in the at least one image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the width of the river and the centerline of the river using the terrain information; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the flow rate is estimated without direct measurements of the flow rate using the terrain information to calculate the hydraulic radius.",
+ "final_U": 0.6037628597788718,
+ "final_U_all": 0.6037628597788718,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 8476,
+  "completion_tokens": 2964,
+  "total_tokens": 11440,
+  "cached_calls": 0,
+  "seconds": 87.01
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is well-defined and covers all essential elements mentioned in the invention summary, such as receiving images, identifying areas of interest, using terrain information, calculating the slope and hydraulic radius, and estimating the flow rate. It is as broad as the disclosure supports while still distinguishing the invention.\n\nClarity and Definiteness: The claim is clear and definite. Each step is clearly defined and the terms used are consistent with the invention summary.\n\nAntecedent Basis: The claim has good antecedent basis. Each element is properly referenced in subsequent steps.\n\nSupport in the Disclosure: The claim is fully supported by the invention summary and the disclosed features.\n\nPatent-Eligibility: The claim appears to be directed to a practical application of a mathematical concept (estimating flow rate) and does not appear to be directed to an abstract idea. The use of specific components and steps involving processors and images provides sufficient practical application.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river and identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.6292938242030258,
+   "U_all": 0.6292938242030258,
+   "scores": {
+    "B": 0.37006,
+    "N": 0.85817,
+    "F": 0.92964,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.04877
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 1082,
+    "completion_tokens": 384,
+    "total_tokens": 1466,
+    "cached_calls": 0,
+    "seconds": 11.22
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is well-defined and covers the essential elements of the invention as summarized. It includes all the necessary steps and components that are critical for the inventive process. However, consider narrowing \"identifying a course of the river and a boundary of the river\" to more specific steps if possible, to better align with the detailed description in the summary.\n\nClarity and Definiteness: The claim is clear and definite. Each step is clearly defined and understandable.\n\nAntecedent Basis: The claim has good antecedent basis. Each element is properly referenced in subsequent steps.\n\nSupport in the Disclosure: The claim is supported by the invention summary and appears to be fully covered by the disclosed invention.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. It involves specific technical steps and components that are not merely mental processes or mathematical concepts.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river and identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a centerline of the river and a width of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the width of the river and the centerline of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.6262158626949894,
+   "U_all": 0.6262158626949894,
+   "scores": {
+    "B": 0.37006,
+    "N": 0.8577,
+    "F": 0.91164,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.04877
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 2166,
+    "completion_tokens": 772,
+    "total_tokens": 2938,
+    "cached_calls": 0,
+    "seconds": 22.73
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is well-supported by the disclosure and covers all essential elements mentioned in the invention summary. It is as broad as the disclosure supports while still distinguishing the invention by focusing on the use of image analysis and terrain information to estimate the flow rate.\n\nClarity and Definiteness: The claim is clear and definite. Each step is clearly defined and supported by the disclosure.\n\nAntecedent Basis: The claim has good antecedent basis. Each element is properly referenced in subsequent steps.\n\nSupport in the Disclosure: The claim is fully supported by the disclosure, which describes each step in detail.\n\nPatent-Eligibility: The claim appears to be directed to a practical application of a mathematical concept (estimating flow rate) using specific tools (image analysis and terrain information). It does not appear to be directed to an abstract idea without significantly more.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying an area of interest in the at least one image, the area of interest including the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a centerline of the river and a width of the river based on the area of interest in the at least one image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the width of the river and the centerline of the river; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.6386843293697656,
+   "U_all": 0.6386843293697656,
+   "scores": {
+    "B": 0.39888,
+    "N": 0.8591,
+    "F": 0.90747,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 3238,
+    "completion_tokens": 1121,
+    "total_tokens": 4359,
+    "cached_calls": 0,
+    "seconds": 33.16
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is well-defined and covers the essential elements of the invention as summarized. It is as broad as the disclosure supports while still distinguishing the invention.\n\nClarity and Definiteness: The claim is clear and definite. Each step is clearly defined and supported by the invention summary.\n\nAntecedent Basis: The claim has good antecedent basis. Each element is properly referenced in subsequent steps.\n\nSupport in the Disclosure: The claim is fully supported by the invention summary and the disclosed features.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. It involves specific technical steps that solve a practical problem.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying an area of interest in the at least one image, the area of interest including the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a centerline of the river and a width of the river based on the area of interest in the at least one image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the width of the river and the centerline of the river; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.6386843293697656,
+   "U_all": 0.6386843293697656,
+   "scores": {
+    "B": 0.39888,
+    "N": 0.8591,
+    "F": 0.90747,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 4234,
+    "completion_tokens": 1440,
+    "total_tokens": 5674,
+    "cached_calls": 0,
+    "seconds": 42.95
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is well-supported by the disclosure and appears to be as broad as the invention summary suggests. It covers all essential elements mentioned in the summary, such as using images, terrain information, and calculating the flow rate without direct measurements.\n\nClarity and Definiteness: The claim is clear and definite. Terms like \"at least one processor,\" \"area of interest,\" \"terrain information,\" \"centerline,\" \"width,\" \"slope,\" \"hydraulic radius,\" and \"flow rate\" are clearly defined within the context of the claim.\n\nAntecedent Basis: The claim has good antecedent basis. Each step refers back to previously introduced elements or concepts.\n\nSupport in the Disclosure: The claim is fully supported by the disclosure. The invention summary aligns closely with the claim language, indicating that all steps are covered.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. It involves specific technical steps that solve a practical problem.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying an area of interest in the at least one image, the area of interest including the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a centerline of the river and a width of the river based on the area of interest in the at least one image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the width of the river and the centerline of the river; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.6386843293697656,
+   "U_all": 0.6386843293697656,
+   "scores": {
+    "B": 0.39888,
+    "N": 0.8591,
+    "F": 0.90747,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 5297,
+    "completion_tokens": 1826,
+    "total_tokens": 7123,
+    "cached_calls": 0,
+    "seconds": 54.17
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is well-supported by the disclosure and appears to be as broad as the invention summary suggests. It covers all essential elements mentioned in the summary, such as using images, terrain information, and calculating the flow rate without direct measurements.\n\nClarity and Definiteness: The claim is clear and definite. Terms like \"at least one processor,\" \"area of interest,\" \"terrain information,\" \"centerline,\" \"width,\" \"slope,\" \"hydraulic radius,\" and \"flow rate\" are clearly defined within the context of the claim.\n\nAntecedent Basis: The claim has good antecedent basis. Each step refers back to previously introduced elements or concepts.\n\nSupport in the Disclosure: The claim is fully supported by the disclosure, which describes the essential steps and inventive features.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. It involves specific technical steps that solve a practical problem.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying an area of interest in the at least one image, the area of interest including the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a centerline of the river and a width of the river based on the area of interest in the at least one image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the width of the river and the centerline of the river; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the flow rate is estimated without direct measurements of the flow rate.",
+   "U": 0.6216416677123335,
+   "U_all": 0.6216416677123335,
+   "scores": {
+    "B": 0.36202,
+    "N": 0.8577,
+    "F": 0.90795,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 6351,
+    "completion_tokens": 2217,
+    "total_tokens": 8568,
+    "cached_calls": 0,
+    "seconds": 65.57
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is well-defined and covers the essential elements of the invention as summarized. It is as broad as the disclosure supports while still distinguishing the invention by emphasizing the estimation of flow rate without direct measurements and the use of terrain information.\n\nClarity and Definiteness: The claim is clear and definite. Each step is clearly defined and the terms used are consistent with the invention summary.\n\nAntecedent Basis: The claim has good antecedent basis. Each element is properly referenced in subsequent steps.\n\nSupport in the Disclosure: The claim is supported by the invention summary and the disclosed features.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. It involves specific technical steps that solve a practical problem.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying an area of interest in the at least one image, the area of interest including the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a centerline of the river and a width of the river based on the area of interest in the at least one image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the width of the river and the centerline of the river; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the flow rate is estimated without direct measurements of the flow rate using the terrain information to calculate the hydraulic radius.",
+   "U": 0.6060049140778573,
+   "U_all": 0.6060049140778573,
+   "scores": {
+    "B": 0.34021,
+    "N": 0.91557,
+    "F": 0.90838,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.1948
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 7394,
+    "completion_tokens": 2578,
+    "total_tokens": 9972,
+    "cached_calls": 0,
+    "seconds": 76.11
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is well-supported by the disclosure and appears to be as broad as the invention summary suggests. It covers all essential elements mentioned in the summary, such as receiving an image, identifying an area of interest, receiving terrain information, estimating the slope, calculating the hydraulic radius, and estimating the flow rate.\n\nClarity and Definiteness: The claim is clear and definite. Each step is described in sufficient detail, and the terms used are consistent with the disclosure.\n\nAntecedent Basis: The claim has good antecedent basis. Each element is clearly referred to in subsequent steps.\n\nSupport in the Disclosure: The claim is fully supported by the disclosure, which describes each step in detail.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. It involves specific technical steps that solve a practical problem.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying an area of interest in the at least one image, the area of interest including the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a centerline of the river and a width of the river based on the area of interest in the at least one image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the width of the river and the centerline of the river using the terrain information; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the flow rate is estimated without direct measurements of the flow rate using the terrain information to calculate the hydraulic radius.",
+   "U": 0.6037628597788718,
+   "U_all": 0.6037628597788718,
+   "scores": {
+    "B": 0.33076,
+    "N": 0.91106,
+    "F": 0.90889,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.1948
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 8476,
+    "completion_tokens": 2964,
+    "total_tokens": 11440,
+    "cached_calls": 0,
+    "seconds": 87.01
+   }
+  }
+ ],
+ "wall_seconds": 94.6,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1653,
+  "completion_tokens": 196,
+  "total_tokens": 1849,
+  "cached_calls": 0,
+  "seconds": 10.97
+ }
+}

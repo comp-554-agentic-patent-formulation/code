@@ -1,0 +1,95 @@
+{
+ "problem": "To provide compounds that effectively prevent or treat retroviral infections and diseases caused by retroviruses, while minimizing cellular toxicity compared to existing treatments.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "compound (I)",
+   "type": "compound",
+   "essential": true,
+   "genus": "indole derivative"
+  },
+  {
+   "id": "E2",
+   "name": "retrovirus",
+   "type": "material",
+   "essential": true,
+   "genus": "virus"
+  },
+  {
+   "id": "E3",
+   "name": "cell",
+   "type": "component",
+   "essential": true,
+   "genus": "cell"
+  },
+  {
+   "id": "E4",
+   "name": "SR protein",
+   "type": "material",
+   "essential": false,
+   "genus": "protein"
+  },
+  {
+   "id": "E5",
+   "name": "pre-mRNA",
+   "type": "data",
+   "essential": true,
+   "genus": "RNA"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "contacting",
+   "subject": "E3",
+   "object": "E1",
+   "description": "Cells are contacted with the compound (I) to prevent or treat retroviral infections.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "binding",
+   "subject": "E1",
+   "object": "E5",
+   "description": "The compound binds to the pre-mRNA to inhibit RNA splicing.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "inhibiting",
+   "subject": "E1",
+   "object": "E2",
+   "description": "The compound inhibits the retrovirus by interfering with its splicing process.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "binds to",
+   "target": "E5"
+  },
+  {
+   "source": "E1",
+   "relation": "interferes with",
+   "target": "E2"
+  },
+  {
+   "source": "E3",
+   "relation": "contains",
+   "target": "E5"
+  }
+ ],
+ "inventive_features": [
+  "Selective inhibition of certain splicing events",
+  "Lower cellular toxicity compared to existing indole derivatives"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 4379,
+  "completion_tokens": 490,
+  "total_tokens": 4869,
+  "cached_calls": 0,
+  "seconds": 19.22
+ }
+}

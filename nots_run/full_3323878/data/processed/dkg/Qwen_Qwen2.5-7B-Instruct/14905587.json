@@ -1,0 +1,122 @@
+{
+ "problem": "The technical problem addressed is the lack of reliable communication networks during disasters, which prevents victims from communicating with each other or emergency services.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "User Equipment (UE)",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E2",
+   "name": "Base Station Sites",
+   "type": "data",
+   "essential": true,
+   "genus": "location"
+  },
+  {
+   "id": "E3",
+   "name": "Wi-Fi Access Points",
+   "type": "data",
+   "essential": true,
+   "genus": "location"
+  },
+  {
+   "id": "E4",
+   "name": "Local Database",
+   "type": "data",
+   "essential": true,
+   "genus": "database"
+  },
+  {
+   "id": "E5",
+   "name": "Emergency Network Access Points",
+   "type": "data",
+   "essential": true,
+   "genus": "location"
+  },
+  {
+   "id": "E6",
+   "name": "Localised Information Distribution Server (LIDS)",
+   "type": "actor",
+   "essential": true,
+   "genus": "server"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "receiving",
+   "subject": "E1",
+   "object": "E2 and E3",
+   "description": "UE receives lists of base station sites and Wi-Fi access points.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "creating",
+   "subject": "E1",
+   "object": "E4",
+   "description": "UE creates a local database storing received information.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "sending",
+   "subject": "E6",
+   "object": "E1",
+   "description": "LIDS sends lists of base station sites, Wi-Fi access points, and emergency network access points to UE.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "switching",
+   "subject": "E1",
+   "object": "null",
+   "description": "UE switches to ad hoc emergency mode based on local database.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "receives",
+   "target": "E2 and E3"
+  },
+  {
+   "source": "E1",
+   "relation": "creates",
+   "target": "E4"
+  },
+  {
+   "source": "E6",
+   "relation": "sends",
+   "target": "E1"
+  },
+  {
+   "source": "E4",
+   "relation": "stores",
+   "target": "E2 and E3"
+  },
+  {
+   "source": "E4",
+   "relation": "stores",
+   "target": "E5"
+  }
+ ],
+ "inventive_features": [
+  "Automatic switching to ad hoc emergency mode",
+  "Use of local databases to store network information",
+  "Network-assisted D2D communication",
+  "Mass switching mechanism for all affected devices"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3225,
+  "completion_tokens": 638,
+  "total_tokens": 3863,
+  "cached_calls": 0,
+  "seconds": 17.55
+ }
+}

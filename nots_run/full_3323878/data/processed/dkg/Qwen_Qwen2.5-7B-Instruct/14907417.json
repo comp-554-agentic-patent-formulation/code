@@ -1,0 +1,169 @@
+{
+ "problem": "To reduce the formation of carbon tetrachloride during the production of phosgene by controlling the peak reaction temperature.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "phosgene reactor",
+   "type": "component",
+   "essential": true,
+   "genus": "reactor"
+  },
+  {
+   "id": "E2",
+   "name": "tube",
+   "type": "component",
+   "essential": true,
+   "genus": "tube"
+  },
+  {
+   "id": "E3",
+   "name": "shell",
+   "type": "component",
+   "essential": true,
+   "genus": "shell"
+  },
+  {
+   "id": "E4",
+   "name": "space",
+   "type": "component",
+   "essential": true,
+   "genus": "space"
+  },
+  {
+   "id": "E5",
+   "name": "cooling medium",
+   "type": "component",
+   "essential": true,
+   "genus": "medium"
+  },
+  {
+   "id": "E6",
+   "name": "catalyst",
+   "type": "component",
+   "essential": true,
+   "genus": "catalyst"
+  },
+  {
+   "id": "E7",
+   "name": "carbon monoxide",
+   "type": "data",
+   "essential": true,
+   "genus": "gas"
+  },
+  {
+   "id": "E8",
+   "name": "chlorine",
+   "type": "data",
+   "essential": true,
+   "genus": "gas"
+  },
+  {
+   "id": "E9",
+   "name": "carbon tetrachloride",
+   "type": "data",
+   "essential": true,
+   "genus": "compound"
+  },
+  {
+   "id": "E10",
+   "name": "mini-tube",
+   "type": "component",
+   "essential": false,
+   "genus": "tube"
+  },
+  {
+   "id": "E11",
+   "name": "twisted tube",
+   "type": "component",
+   "essential": false,
+   "genus": "tube"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "comprising",
+   "subject": null,
+   "object": "E1",
+   "description": "The reactor comprises a tube, a shell, and a space.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "located",
+   "subject": "E5",
+   "object": "E4",
+   "description": "Cooling medium is located in the space between the tube and the shell.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "disposed",
+   "subject": "E6",
+   "object": "E2",
+   "description": "Catalyst is located in the tube or in the space.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "reacting",
+   "subject": "E7",
+   "object": "E8",
+   "description": "Carbon monoxide and chlorine react in the phosgene reactor.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "producing",
+   "subject": "E4",
+   "object": "E9",
+   "description": "Phosgene is produced in the reactor.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "comprises",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "comprises",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "comprises",
+   "target": "E4"
+  },
+  {
+   "source": "E4",
+   "relation": "contains",
+   "target": "E5"
+  },
+  {
+   "source": "E4",
+   "relation": "contains",
+   "target": "E6"
+  },
+  {
+   "source": "E2",
+   "relation": "contains",
+   "target": "E6"
+  }
+ ],
+ "inventive_features": [
+  "High heat transfer area per unit volume",
+  "Reduced formation of hot spots",
+  "Controlled peak reaction temperature"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3699,
+  "completion_tokens": 845,
+  "total_tokens": 4544,
+  "cached_calls": 0,
+  "seconds": 28.61
+ }
+}

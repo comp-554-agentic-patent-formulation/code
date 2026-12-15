@@ -1,0 +1,1773 @@
+{
+ "patent_id": "14988984",
+ "condition": "drop_N",
+ "active": [
+  "B",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+  "U": 0.6903417644284426,
+  "U_all": 0.6989729339602858,
+  "scores": {
+   "B": 0.75711,
+   "N": 0.74213,
+   "F": 0.96879,
+   "D": 1.0,
+   "A": 0.49,
+   "K": 0.78418
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+ "final_U": 0.7477142738094197,
+ "final_U_all": 0.7493670284384435,
+ "iterations": 40,
+ "converged_at": 16,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 60914,
+  "completion_tokens": 6164,
+  "total_tokens": 67078,
+  "cached_calls": 9,
+  "seconds": 176.34
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "K",
+   "priorities": {
+    "B": 0.2429,
+    "F": 0.0312,
+    "D": 0.0,
+    "A": 0.49,
+    "K": 0.7842
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.70065,
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "U": 0.7006481597993522,
+   "U_all": 0.7067481816420321,
+   "scores": {
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1355,
+    "completion_tokens": 112,
+    "total_tokens": 1467,
+    "cached_calls": 1,
+    "seconds": 7.19
+   }
+  },
+  {
+   "iter": 2,
+   "target": "K",
+   "priorities": {
+    "B": 0.2388,
+    "F": 0.0315,
+    "D": 0.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70065,
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "U": 0.7006481597993522,
+   "U_all": 0.7067481816420321,
+   "scores": {
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2708,
+    "completion_tokens": 224,
+    "total_tokens": 2932,
+    "cached_calls": 2,
+    "seconds": 9.77
+   }
+  },
+  {
+   "iter": 3,
+   "target": "A",
+   "priorities": {
+    "B": 0.2388,
+    "F": 0.0315,
+    "D": 0.0,
+    "A": 0.49,
+    "K": 0.3682
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, thereby enabling reliable monitoring of the function status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66918,
+    "B": 0.7335,
+    "N": 0.85137,
+    "F": 0.96708,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.86466
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "U": 0.7006481597993522,
+   "U_all": 0.7067481816420321,
+   "scores": {
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4093,
+    "completion_tokens": 350,
+    "total_tokens": 4443,
+    "cached_calls": 3,
+    "seconds": 12.61
+   }
+  },
+  {
+   "iter": 4,
+   "target": "K",
+   "priorities": {
+    "B": 0.2388,
+    "F": 0.0315,
+    "D": 0.0,
+    "A": 0.245,
+    "K": 0.3682
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70065,
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "U": 0.7006481597993522,
+   "U_all": 0.7067481816420321,
+   "scores": {
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5446,
+    "completion_tokens": 462,
+    "total_tokens": 5908,
+    "cached_calls": 4,
+    "seconds": 14.9
+   }
+  },
+  {
+   "iter": 5,
+   "target": "A",
+   "priorities": {
+    "B": 0.2388,
+    "F": 0.0315,
+    "D": 0.0,
+    "A": 0.245,
+    "K": 0.1841
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, thereby ensuring reliable monitoring of the function status of the safety switch means and enabling immediate response to changes in the switching status.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66259,
+    "B": 0.71051,
+    "N": 0.88961,
+    "F": 0.96791,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.87549
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "U": 0.7006481597993522,
+   "U_all": 0.7067481816420321,
+   "scores": {
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7408,
+    "completion_tokens": 748,
+    "total_tokens": 8156,
+    "cached_calls": 5,
+    "seconds": 21.66
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'control'",
+     "missing article before 'test'",
+     "missing article before 'trigger'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "B",
+   "priorities": {
+    "B": 0.2388,
+    "F": 0.0315,
+    "D": 0.0,
+    "A": 0.1225,
+    "K": 0.1841
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.79146,
+    "B": 0.74875,
+    "N": 0.70157,
+    "F": 0.982,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input.",
+   "U": 0.7914555431295874,
+   "U_all": 0.7764753637419469,
+   "scores": {
+    "B": 0.74875,
+    "N": 0.70157,
+    "F": 0.982,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 8896,
+    "completion_tokens": 866,
+    "total_tokens": 9762,
+    "cached_calls": 5,
+    "seconds": 25.36
+   }
+  },
+  {
+   "iter": 7,
+   "target": "B",
+   "priorities": {
+    "B": 0.2512,
+    "F": 0.018,
+    "D": 0.0,
+    "A": 0.1225,
+    "K": 0.0709
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76907,
+    "B": 0.74662,
+    "N": 0.71638,
+    "F": 0.95529,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input.",
+   "U": 0.7914555431295874,
+   "U_all": 0.7764753637419469,
+   "scores": {
+    "B": 0.74875,
+    "N": 0.70157,
+    "F": 0.982,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10390,
+    "completion_tokens": 985,
+    "total_tokens": 11375,
+    "cached_calls": 5,
+    "seconds": 28.81
+   }
+  },
+  {
+   "iter": 8,
+   "target": "B",
+   "priorities": {
+    "B": 0.1256,
+    "F": 0.018,
+    "D": 0.0,
+    "A": 0.1225,
+    "K": 0.0709
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76949,
+    "B": 0.74875,
+    "N": 0.711,
+    "F": 0.95529,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input.",
+   "U": 0.7914555431295874,
+   "U_all": 0.7764753637419469,
+   "scores": {
+    "B": 0.74875,
+    "N": 0.70157,
+    "F": 0.982,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 11884,
+    "completion_tokens": 1103,
+    "total_tokens": 12987,
+    "cached_calls": 5,
+    "seconds": 31.82
+   }
+  },
+  {
+   "iter": 9,
+   "target": "A",
+   "priorities": {
+    "B": 0.0628,
+    "F": 0.018,
+    "D": 0.0,
+    "A": 0.1225,
+    "K": 0.0709
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means, thereby enabling reliable monitoring of the function of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74016,
+    "B": 0.71286,
+    "N": 0.7691,
+    "F": 0.96452,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input.",
+   "U": 0.7914555431295874,
+   "U_all": 0.7764753637419469,
+   "scores": {
+    "B": 0.74875,
+    "N": 0.70157,
+    "F": 0.982,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13275,
+    "completion_tokens": 1238,
+    "total_tokens": 14513,
+    "cached_calls": 5,
+    "seconds": 35.76
+   }
+  },
+  {
+   "iter": 10,
+   "target": "K",
+   "priorities": {
+    "B": 0.0628,
+    "F": 0.018,
+    "D": 0.0,
+    "A": 0.0612,
+    "K": 0.0709
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input.",
+   "U": 0.7504065189233062,
+   "U_all": 0.7517714980364095,
+   "scores": {
+    "B": 0.74662,
+    "N": 0.7586,
+    "F": 0.982,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15203,
+    "completion_tokens": 1522,
+    "total_tokens": 16725,
+    "cached_calls": 5,
+    "seconds": 42.71
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "missing article before 'trigger means'",
+     "missing article before 'evaluation means'"
+    ],
+    "applied": true,
+    "U_before": 0.79146,
+    "U_after": 0.75041
+   }
+  },
+  {
+   "iter": 11,
+   "target": "B",
+   "priorities": {
+    "B": 0.0633,
+    "F": 0.018,
+    "D": 0.0,
+    "A": 0.0612,
+    "K": 0.0608
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.76255,
+    "B": 0.74875,
+    "N": 0.75046,
+    "F": 0.92057,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "U": 0.7625477127395696,
+   "U_all": 0.7605337772950315,
+   "scores": {
+    "B": 0.74875,
+    "N": 0.75046,
+    "F": 0.92057,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 16698,
+    "completion_tokens": 1640,
+    "total_tokens": 18338,
+    "cached_calls": 5,
+    "seconds": 46.18
+   }
+  },
+  {
+   "iter": 12,
+   "target": "B",
+   "priorities": {
+    "B": 0.2512,
+    "F": 0.0794,
+    "D": 0.0,
+    "A": 0.0462,
+    "K": 0.0608
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76255,
+    "B": 0.74875,
+    "N": 0.75046,
+    "F": 0.92057,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "U": 0.7625477127395696,
+   "U_all": 0.7605337772950315,
+   "scores": {
+    "B": 0.74875,
+    "N": 0.75046,
+    "F": 0.92057,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18192,
+    "completion_tokens": 1758,
+    "total_tokens": 19950,
+    "cached_calls": 5,
+    "seconds": 49.69
+   }
+  },
+  {
+   "iter": 13,
+   "target": "B",
+   "priorities": {
+    "B": 0.1256,
+    "F": 0.0794,
+    "D": 0.0,
+    "A": 0.0462,
+    "K": 0.0608
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76255,
+    "B": 0.74875,
+    "N": 0.75046,
+    "F": 0.92057,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "U": 0.7625477127395696,
+   "U_all": 0.7605337772950315,
+   "scores": {
+    "B": 0.74875,
+    "N": 0.75046,
+    "F": 0.92057,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 19686,
+    "completion_tokens": 1876,
+    "total_tokens": 21562,
+    "cached_calls": 5,
+    "seconds": 52.88
+   }
+  },
+  {
+   "iter": 14,
+   "target": "F",
+   "priorities": {
+    "B": 0.0628,
+    "F": 0.0794,
+    "D": 0.0,
+    "A": 0.0462,
+    "K": 0.0608
+   },
+   "candidate": "A method for monitoring the function of a safety switch means, comprising: the trigger means receiving a signal at the control input; the trigger means changing a signal at the trigger output based on signals at the control input and test input; the evaluation means detecting a change in the signal at the switching output via the monitoring input; the evaluation means providing a signal with information regarding the change at the function status output while a signal at the test input is present; and the trigger means reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68032,
+    "B": 0.74662,
+    "N": 0.91837,
+    "F": 0.92801,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.90303
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "U": 0.7625477127395696,
+   "U_all": 0.7605337772950315,
+   "scores": {
+    "B": 0.74875,
+    "N": 0.75046,
+    "F": 0.92057,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 21030,
+    "completion_tokens": 1994,
+    "total_tokens": 23024,
+    "cached_calls": 5,
+    "seconds": 56.61
+   }
+  },
+  {
+   "iter": 15,
+   "target": "B",
+   "priorities": {
+    "B": 0.0628,
+    "F": 0.0397,
+    "D": 0.0,
+    "A": 0.0462,
+    "K": 0.0608
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76255,
+    "B": 0.74875,
+    "N": 0.75046,
+    "F": 0.92057,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "U": 0.7625477127395696,
+   "U_all": 0.7605337772950315,
+   "scores": {
+    "B": 0.74875,
+    "N": 0.75046,
+    "F": 0.92057,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 23107,
+    "completion_tokens": 2273,
+    "total_tokens": 25380,
+    "cached_calls": 5,
+    "seconds": 64.42
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "missing article before 'trigger means'",
+     "missing article before 'evaluation means'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "K",
+   "priorities": {
+    "B": 0.0314,
+    "F": 0.0397,
+    "D": 0.0,
+    "A": 0.0462,
+    "K": 0.0608
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.76949,
+    "B": 0.74875,
+    "N": 0.711,
+    "F": 0.95529,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "U": 0.7694915932294639,
+   "U_all": 0.7597437827574799,
+   "scores": {
+    "B": 0.74875,
+    "N": 0.711,
+    "F": 0.95529,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 24457,
+    "completion_tokens": 2391,
+    "total_tokens": 26848,
+    "cached_calls": 5,
+    "seconds": 67.77
+   }
+  },
+  {
+   "iter": 17,
+   "target": "K",
+   "priorities": {
+    "B": 0.0314,
+    "F": 0.0224,
+    "D": 0.0,
+    "A": 0.0462,
+    "K": 0.4866
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7888675821477114,
+   "U_all": 0.7742060001116341,
+   "scores": {
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 25807,
+    "completion_tokens": 2513,
+    "total_tokens": 28320,
+    "cached_calls": 5,
+    "seconds": 70.75
+   }
+  },
+  {
+   "iter": 18,
+   "target": "K",
+   "priorities": {
+    "B": 0.0325,
+    "F": 0.0112,
+    "D": 0.0,
+    "A": 0.0612,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7888675821477114,
+   "U_all": 0.7742060001116341,
+   "scores": {
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 27156,
+    "completion_tokens": 2635,
+    "total_tokens": 29791,
+    "cached_calls": 5,
+    "seconds": 74.25
+   }
+  },
+  {
+   "iter": 19,
+   "target": "K",
+   "priorities": {
+    "B": 0.0325,
+    "F": 0.0112,
+    "D": 0.0,
+    "A": 0.0612,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7888675821477114,
+   "U_all": 0.7742060001116341,
+   "scores": {
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 28505,
+    "completion_tokens": 2757,
+    "total_tokens": 31262,
+    "cached_calls": 5,
+    "seconds": 78.31
+   }
+  },
+  {
+   "iter": 20,
+   "target": "K",
+   "priorities": {
+    "B": 0.0325,
+    "F": 0.0112,
+    "D": 0.0,
+    "A": 0.0612,
+    "K": 0.0709
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7477142738094197,
+   "U_all": 0.7493670284384435,
+   "scores": {
+    "B": 0.73794,
+    "N": 0.75763,
+    "F": 0.97722,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 30441,
+    "completion_tokens": 3045,
+    "total_tokens": 33486,
+    "cached_calls": 6,
+    "seconds": 87.17
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "missing article before 'trigger means'",
+     "missing article before 'evaluation means'"
+    ],
+    "applied": true,
+    "U_before": 0.78887,
+    "U_after": 0.74771
+   }
+  },
+  {
+   "iter": 21,
+   "target": "A",
+   "priorities": {
+    "B": 0.0328,
+    "F": 0.0114,
+    "D": 0.0,
+    "A": 0.0612,
+    "K": 0.0608
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means, thereby enabling reliable and cost-effective monitoring of the function of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72123,
+    "B": 0.70814,
+    "N": 0.80294,
+    "F": 0.96764,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.57965
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7477142738094197,
+   "U_all": 0.7493670284384435,
+   "scores": {
+    "B": 0.73794,
+    "N": 0.75763,
+    "F": 0.97722,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 31841,
+    "completion_tokens": 3183,
+    "total_tokens": 35024,
+    "cached_calls": 6,
+    "seconds": 90.82
+   }
+  },
+  {
+   "iter": 22,
+   "target": "K",
+   "priorities": {
+    "B": 0.0328,
+    "F": 0.0114,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0608
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7888675821477114,
+   "U_all": 0.7742060001116341,
+   "scores": {
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 33195,
+    "completion_tokens": 3305,
+    "total_tokens": 36500,
+    "cached_calls": 6,
+    "seconds": 94.58
+   }
+  },
+  {
+   "iter": 23,
+   "target": "K",
+   "priorities": {
+    "B": 0.0325,
+    "F": 0.0112,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7888675821477114,
+   "U_all": 0.7742060001116341,
+   "scores": {
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 34544,
+    "completion_tokens": 3427,
+    "total_tokens": 37971,
+    "cached_calls": 6,
+    "seconds": 98.07
+   }
+  },
+  {
+   "iter": 24,
+   "target": "K",
+   "priorities": {
+    "B": 0.0325,
+    "F": 0.0112,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7888675821477114,
+   "U_all": 0.7742060001116341,
+   "scores": {
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 35893,
+    "completion_tokens": 3549,
+    "total_tokens": 39442,
+    "cached_calls": 6,
+    "seconds": 101.85
+   }
+  },
+  {
+   "iter": 25,
+   "target": "K",
+   "priorities": {
+    "B": 0.0325,
+    "F": 0.0112,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0709
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7477142738094197,
+   "U_all": 0.7493670284384435,
+   "scores": {
+    "B": 0.73794,
+    "N": 0.75763,
+    "F": 0.97722,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 37829,
+    "completion_tokens": 3837,
+    "total_tokens": 41666,
+    "cached_calls": 7,
+    "seconds": 110.75
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "missing article before 'trigger means'",
+     "missing article before 'evaluation means'"
+    ],
+    "applied": true,
+    "U_before": 0.78887,
+    "U_after": 0.74771
+   }
+  },
+  {
+   "iter": 26,
+   "target": "K",
+   "priorities": {
+    "B": 0.0328,
+    "F": 0.0114,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0608
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7888675821477114,
+   "U_all": 0.7742060001116341,
+   "scores": {
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 39183,
+    "completion_tokens": 3959,
+    "total_tokens": 43142,
+    "cached_calls": 7,
+    "seconds": 114.06
+   }
+  },
+  {
+   "iter": 27,
+   "target": "K",
+   "priorities": {
+    "B": 0.0325,
+    "F": 0.0112,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7888675821477114,
+   "U_all": 0.7742060001116341,
+   "scores": {
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 40532,
+    "completion_tokens": 4081,
+    "total_tokens": 44613,
+    "cached_calls": 7,
+    "seconds": 117.3
+   }
+  },
+  {
+   "iter": 28,
+   "target": "K",
+   "priorities": {
+    "B": 0.0325,
+    "F": 0.0112,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.1417
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7888675821477114,
+   "U_all": 0.7742060001116341,
+   "scores": {
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 41881,
+    "completion_tokens": 4203,
+    "total_tokens": 46084,
+    "cached_calls": 7,
+    "seconds": 120.52
+   }
+  },
+  {
+   "iter": 29,
+   "target": "K",
+   "priorities": {
+    "B": 0.0325,
+    "F": 0.0112,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0709
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7888675821477114,
+   "U_all": 0.7742060001116341,
+   "scores": {
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 43230,
+    "completion_tokens": 4325,
+    "total_tokens": 47555,
+    "cached_calls": 7,
+    "seconds": 123.81
+   }
+  },
+  {
+   "iter": 30,
+   "target": "K",
+   "priorities": {
+    "B": 0.0325,
+    "F": 0.0112,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0354
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7477142738094197,
+   "U_all": 0.7493670284384435,
+   "scores": {
+    "B": 0.73794,
+    "N": 0.75763,
+    "F": 0.97722,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 45166,
+    "completion_tokens": 4613,
+    "total_tokens": 49779,
+    "cached_calls": 8,
+    "seconds": 132.66
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "missing article before 'trigger means'",
+     "missing article before 'evaluation means'"
+    ],
+    "applied": true,
+    "U_before": 0.78887,
+    "U_after": 0.74771
+   }
+  },
+  {
+   "iter": 31,
+   "target": "B",
+   "priorities": {
+    "B": 0.0328,
+    "F": 0.0114,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0304
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the mechanism.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78173,
+    "B": 0.74231,
+    "N": 0.76009,
+    "F": 0.93979,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the mechanism.",
+   "U": 0.7817264733339372,
+   "U_all": 0.7781197257731881,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.76009,
+    "F": 0.93979,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 46665,
+    "completion_tokens": 4734,
+    "total_tokens": 51399,
+    "cached_calls": 8,
+    "seconds": 136.03
+   }
+  },
+  {
+   "iter": 32,
+   "target": "B",
+   "priorities": {
+    "B": 0.2577,
+    "F": 0.0301,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0177
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the mechanism.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78173,
+    "B": 0.74231,
+    "N": 0.76009,
+    "F": 0.93979,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a mechanism based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the mechanism.",
+   "U": 0.7817264733339372,
+   "U_all": 0.7781197257731881,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.76009,
+    "F": 0.93979,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 48162,
+    "completion_tokens": 4855,
+    "total_tokens": 53017,
+    "cached_calls": 8,
+    "seconds": 139.62
+   }
+  },
+  {
+   "iter": 33,
+   "target": "B",
+   "priorities": {
+    "B": 0.1288,
+    "F": 0.0301,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0177
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a device based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the device.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78751,
+    "B": 0.74231,
+    "N": 0.7637,
+    "F": 0.96873,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a device based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the device.",
+   "U": 0.7875146535865386,
+   "U_all": 0.7835458495686902,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.7637,
+    "F": 0.96873,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 49659,
+    "completion_tokens": 4976,
+    "total_tokens": 54635,
+    "cached_calls": 8,
+    "seconds": 142.9
+   }
+  },
+  {
+   "iter": 34,
+   "target": "B",
+   "priorities": {
+    "B": 0.2577,
+    "F": 0.0156,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0177
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a device based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the device.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78751,
+    "B": 0.74231,
+    "N": 0.7637,
+    "F": 0.96873,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a device based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the device.",
+   "U": 0.7875146535865386,
+   "U_all": 0.7835458495686902,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.7637,
+    "F": 0.96873,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 51156,
+    "completion_tokens": 5097,
+    "total_tokens": 56253,
+    "cached_calls": 8,
+    "seconds": 146.25
+   }
+  },
+  {
+   "iter": 35,
+   "target": "B",
+   "priorities": {
+    "B": 0.1288,
+    "F": 0.0156,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0177
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a device based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the device.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78751,
+    "B": 0.74231,
+    "N": 0.7637,
+    "F": 0.96873,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a device based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the device.",
+   "U": 0.7875146535865386,
+   "U_all": 0.7835458495686902,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.7637,
+    "F": 0.96873,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 53239,
+    "completion_tokens": 5382,
+    "total_tokens": 58621,
+    "cached_calls": 8,
+    "seconds": 154.46
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "missing article before 'trigger means'",
+     "missing article before 'evaluation means'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "B",
+   "priorities": {
+    "B": 0.0644,
+    "F": 0.0156,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0177
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a device based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76521,
+    "B": 0.74875,
+    "N": 0.75711,
+    "F": 0.9339,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a device based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the device.",
+   "U": 0.7875146535865386,
+   "U_all": 0.7835458495686902,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.7637,
+    "F": 0.96873,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 54736,
+    "completion_tokens": 5500,
+    "total_tokens": 60236,
+    "cached_calls": 8,
+    "seconds": 157.78
+   }
+  },
+  {
+   "iter": 37,
+   "target": "B",
+   "priorities": {
+    "B": 0.0322,
+    "F": 0.0156,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0177
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a device based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the device.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78751,
+    "B": 0.74231,
+    "N": 0.7637,
+    "F": 0.96873,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a device based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the device.",
+   "U": 0.7875146535865386,
+   "U_all": 0.7835458495686902,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.7637,
+    "F": 0.96873,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 56233,
+    "completion_tokens": 5621,
+    "total_tokens": 61854,
+    "cached_calls": 8,
+    "seconds": 160.87
+   }
+  },
+  {
+   "iter": 38,
+   "target": "A",
+   "priorities": {
+    "B": 0.0161,
+    "F": 0.0156,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0177
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means, thereby ensuring reliable function monitoring of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78205,
+    "B": 0.71754,
+    "N": 0.78358,
+    "F": 0.9662,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of a device based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the device.",
+   "U": 0.7875146535865386,
+   "U_all": 0.7835458495686902,
+   "scores": {
+    "B": 0.74231,
+    "N": 0.7637,
+    "F": 0.96873,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 57630,
+    "completion_tokens": 5754,
+    "total_tokens": 63384,
+    "cached_calls": 8,
+    "seconds": 164.42
+   }
+  },
+  {
+   "iter": 39,
+   "target": "K",
+   "priorities": {
+    "B": 0.0161,
+    "F": 0.0156,
+    "D": 0.0,
+    "A": 0.0153,
+    "K": 0.0177
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7888675821477114,
+   "U_all": 0.7742060001116341,
+   "scores": {
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 58978,
+    "completion_tokens": 5876,
+    "total_tokens": 64854,
+    "cached_calls": 8,
+    "seconds": 167.99
+   }
+  },
+  {
+   "iter": 40,
+   "target": "K",
+   "priorities": {
+    "B": 0.0162,
+    "F": 0.0112,
+    "D": 0.0,
+    "A": 0.0153,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at a control input of a trigger means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of a safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78887,
+    "B": 0.74013,
+    "N": 0.7009,
+    "F": 0.97768,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at a control input of a safety switch means; changing a signal at a trigger output of the trigger means based on signals at the control input and a test input; detecting a change in a signal at a switching output of the safety switch means via a monitoring input of an evaluation means; providing a signal with information regarding the change at a function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at a feedback input of the trigger means.",
+   "U": 0.7477142738094197,
+   "U_all": 0.7493670284384435,
+   "scores": {
+    "B": 0.73794,
+    "N": 0.75763,
+    "F": 0.97722,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.48658
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 60914,
+    "completion_tokens": 6164,
+    "total_tokens": 67078,
+    "cached_calls": 9,
+    "seconds": 176.34
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'safety switch means'",
+     "missing article before 'trigger means'",
+     "missing article before 'evaluation means'"
+    ],
+    "applied": true,
+    "U_before": 0.78887,
+    "U_after": 0.74771
+   }
+  }
+ ],
+ "wall_seconds": 191.4,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1769,
+  "completion_tokens": 114,
+  "total_tokens": 1883,
+  "cached_calls": 0,
+  "seconds": 2.43
+ }
+}

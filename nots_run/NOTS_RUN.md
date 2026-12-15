@@ -68,5 +68,32 @@ Pilot numbers cover 5 patents (2 for ablations) and are a smoke test, not findin
 
 ## Full study
 
-Job 3323878 (stages prepare, optimize, evaluate, rq2, analysis) was submitted on 2026-12-15. Its
-results will be added here as they arrive.
+Job 3323878 runs the stages prepare, optimize, evaluate, rq2 and analysis, through
+`env/run_localcache.sbatch`. It was submitted on 2026-12-15 and ran on node bb7u13g1.
+
+### Optimize (complete)
+
+- Stage times: prepare 04:18:52, optimize 04:21:27, evaluate 05:19:09 (CST).
+- All 370 runs finished with status `done`. Every request returned HTTP 200: 14,886 to the
+  generator and 5,245 to the judge. Neither vLLM log contains an error line.
+- Budgets reached (iterations min/median/max):
+
+  | condition | runs | iterations |
+  |---|---|---|
+  | `full` | 50 | 100/100/100 |
+  | `drop_*` (6 conditions) | 30 each | 40/40/40 |
+  | `no_compliance` | 30 | 40/40/40 |
+  | `opv_round_robin` | 30 | 40/40/40 |
+  | `opv_random` | 30 | 40/40/40 |
+  | `self_refine` | 50 | 0/8/8 |
+
+  A self-refine run can end early when the model stops (`stopped_by_model`).
+- `converged_at` only records where the RQ4 rule (eps 0.005, patience 10) would have stopped. Early
+  stopping is off, so every run continued to its full budget (`apo/optimizer.py:241-245`).
+- In 19 of 30 patents, the `no_compliance` final claim is identical to `full`'s claim at
+  iteration 40. With identical prompts and seeds, the response cache returns the same reply. The
+  other 11 patents diverge because `full`'s compliance step (every 5 iterations) changed the claim.
+- Saved for replay, as AGENTS.md asks, under `full_3323878/`:
+  - `results/runs/`: 370 traces.
+  - `data/processed/dkg/Qwen_Qwen2.5-7B-Instruct/`: the generated knowledge graphs.
+  - `data/processed/initial_claims_Qwen_Qwen2.5-7B-Instruct.jsonl`: the initial claims.

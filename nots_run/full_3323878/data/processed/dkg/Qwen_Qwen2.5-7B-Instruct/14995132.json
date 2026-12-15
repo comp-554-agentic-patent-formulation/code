@@ -1,0 +1,144 @@
+{
+ "problem": "To improve the production of organic products from single-carbon substrates using microbial cultures that can grow rapidly, tolerate high concentrations of lower alkyl alcohols and organic acids, and produce these products from CO2 or CO.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "microbial cultures",
+   "type": "component",
+   "essential": true,
+   "genus": "organism"
+  },
+  {
+   "id": "E2",
+   "name": "single-carbon substrate",
+   "type": "material",
+   "essential": true,
+   "genus": "substrate"
+  },
+  {
+   "id": "E3",
+   "name": "lower alkyl alcohols",
+   "type": "product",
+   "essential": true,
+   "genus": "alcohol"
+  },
+  {
+   "id": "E4",
+   "name": "organic acids",
+   "type": "product",
+   "essential": true,
+   "genus": "acid"
+  },
+  {
+   "id": "E5",
+   "name": "carbon dioxide (CO2)",
+   "type": "material",
+   "essential": true,
+   "genus": "gas"
+  },
+  {
+   "id": "E6",
+   "name": "carbon monoxide (CO)",
+   "type": "material",
+   "essential": true,
+   "genus": "gas"
+  },
+  {
+   "id": "E7",
+   "name": "reducing agent",
+   "type": "material",
+   "essential": false,
+   "genus": "agent"
+  },
+  {
+   "id": "E8",
+   "name": "fermentation broth",
+   "type": "material",
+   "essential": true,
+   "genus": "medium"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "growing",
+   "subject": "E1",
+   "object": "E2",
+   "description": "Microbial cultures grow on single-carbon substrates.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "tolerating",
+   "subject": "E1",
+   "object": "E3",
+   "description": "Microbial cultures tolerate high concentrations of lower alkyl alcohols.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "producing",
+   "subject": "E1",
+   "object": "E3",
+   "description": "Microbial cultures produce lower alkyl alcohols from CO2 or CO.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "tolerating",
+   "subject": "E1",
+   "object": "E4",
+   "description": "Microbial cultures tolerate high concentrations of organic acids.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "producing",
+   "subject": "E1",
+   "object": "E4",
+   "description": "Microbial cultures produce organic acids from CO2 or CO.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "grow on",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "tolerate",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "produce",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "tolerate",
+   "target": "E4"
+  },
+  {
+   "source": "E1",
+   "relation": "produce",
+   "target": "E4"
+  }
+ ],
+ "inventive_features": [
+  "rapid growth of microbial cultures",
+  "tolerance to high concentrations of lower alkyl alcohols and organic acids",
+  "ability to produce lower alkyl alcohols and organic acids from CO2 or CO",
+  "use of microbial cultures that can grow on CO2 or CO as a sole carbon source"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3748,
+  "completion_tokens": 797,
+  "total_tokens": 4545,
+  "cached_calls": 0,
+  "seconds": 37.05
+ }
+}

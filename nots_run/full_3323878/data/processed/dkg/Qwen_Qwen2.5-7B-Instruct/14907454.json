@@ -1,0 +1,104 @@
+{
+ "problem": "Existing methods for sharing documents for printing are cumbersome and require users to have access to computers and go through multiple steps.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "email message",
+   "type": "data",
+   "essential": true,
+   "genus": "message"
+  },
+  {
+   "id": "E2",
+   "name": "document",
+   "type": "data",
+   "essential": true,
+   "genus": "document"
+  },
+  {
+   "id": "E3",
+   "name": "cloud server",
+   "type": "component",
+   "essential": true,
+   "genus": "server"
+  },
+  {
+   "id": "E4",
+   "name": "printer",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E5",
+   "name": "recipient",
+   "type": "actor",
+   "essential": true,
+   "genus": "person"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "receiving",
+   "subject": "null",
+   "object": "E1",
+   "description": "An email message is received on a cloud server.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "transmitting",
+   "subject": "E3",
+   "object": "E4",
+   "description": "The cloud server transmits the email message to the printer.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "transmitting",
+   "subject": "E3",
+   "object": "E5",
+   "description": "The cloud server transmits the email message to the additional recipient.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "printing",
+   "subject": "E4",
+   "object": "E2",
+   "description": "The printer prints the document upon receipt of the email message.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E4"
+  },
+  {
+   "source": "E1",
+   "relation": "includes",
+   "target": "E5"
+  }
+ ],
+ "inventive_features": [
+  "Email-based document sharing for printing",
+  "Automatic transmission to printer and additional recipients",
+  "Cloud server managing document printing process"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3386,
+  "completion_tokens": 514,
+  "total_tokens": 3900,
+  "cached_calls": 0,
+  "seconds": 20.2
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "patent_id": "14994256",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: storing fingerprints corresponding to various functions; detecting a fingerprint of a user; performing a function corresponding to the detected fingerprint; displaying guide information related to the function; and adjusting the value according to a rotation direction and a rotation angle of the detected fingerprint.",
+  "U": 0.6785726246824829,
+  "U_all": 0.6785726246824829,
+  "scores": {
+   "B": 0.8441,
+   "N": 0.66095,
+   "F": 0.85974,
+   "D": 0.61,
+   "A": 0.49,
+   "K": 0.41335
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: storing fingerprints corresponding to medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint using a controller that retrieves and executes the corresponding function from the storage unit; and displaying guide information related to the identified medical image processing function on a display, wherein the guide information comprises textual instructions.",
+ "final_U": 0.7518940665412122,
+ "final_U_all": 0.7518940665412122,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 7027,
+  "completion_tokens": 3011,
+  "total_tokens": 10038,
+  "cached_calls": 0,
+  "seconds": 76.39
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is broader than the disclosed invention. The draft includes an adjustment step based on fingerprint rotation, which is not mentioned in the summary. Remove or modify the rotation angle and direction adjustment step to align with the disclosed invention.\n\nClarity and Definiteness: Clear, but could be more precise by specifying that the \"function\" refers to medical image processing functions as stated in the summary.\n\nAntecedent Basis: Ensure \"fingerprint\" is properly introduced earlier in the claim. For example, \"a detected fingerprint of a user\" should reference a previously introduced fingerprint.\n\nSupport in the Disclosure: The claim steps are supported by the summary, but the rotation angle and direction adjustment step is not. Remove or modify this step.\n\nPatent-Eligibility: The claim appears to be directed to a process that is eligible subject matter under 35 U.S.C. \u00a7 101, assuming it does not fall into any of the exceptions (e.g., abstract idea).\n\nRevised Claim:\nA computer-implemented method comprising: storing fingerprints corresponding to various medical image processing functions; detecting a fingerprint of a user; performing a medical image processing function corresponding to the detected fingerprint; and displaying guide information related to the medical image processing function.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: storing fingerprints corresponding to various medical image processing functions; detecting a fingerprint of a user; performing a medical image processing function corresponding to the detected fingerprint; and displaying guide information related to the medical image processing function.",
+   "U": 0.7664697448349966,
+   "U_all": 0.7664697448349966,
+   "scores": {
+    "B": 0.87835,
+    "N": 0.63913,
+    "F": 0.8251,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 783,
+    "completion_tokens": 302,
+    "total_tokens": 1085,
+    "cached_calls": 0,
+    "seconds": 8.46
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is somewhat broad but could be more specific. It should include the inventive feature of adjusting values based on fingerprint rotation direction and angle, which is mentioned in the summary. Consider adding this detail to make the claim more aligned with the disclosed invention.\n\nClarity and Definiteness: The claim is clear and definite, though \"guide information\" could be more specific. For example, it could specify that the guide information includes instructions or parameters related to the medical image processing function.\n\nAntecedent Basis: The term \"fingerprint\" is used without clear antecedent basis. It would be better to refer to \"the detected fingerprint\" instead of just \"fingerprint.\"\n\nSupport in the Disclosure: The claim covers all essential elements and actions described in the summary, but it lacks the specific detail about adjusting values based on fingerprint rotation direction and angle.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not fall into the category of being too generic or routine.\n\nRevised Claim:\nA computer-implemented method comprising: storing fingerprints corresponding to various medical image processing functions; detecting a fingerprint of a user; performing a medical image processing function corresponding to the detected fingerprint by adjusting values based on the rotation direction and angle of th",
+   "claim": "A computer-implemented method comprising: storing fingerprints corresponding to various medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; performing a medical image processing function corresponding to the detected fingerprint by adjusting values based on the rotation direction and angle of the detected fingerprint using a controller; and displaying guide information related to the medical image processing function on a display, wherein the guide information includes instructions or parameters related to the function.",
+   "U": 0.7318233377091558,
+   "U_all": 0.7318233377091558,
+   "scores": {
+    "B": 0.77171,
+    "N": 0.63271,
+    "F": 0.88028,
+    "D": 0.8375,
+    "A": 0.55,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 1598,
+    "completion_tokens": 694,
+    "total_tokens": 2292,
+    "cached_calls": 0,
+    "seconds": 19.31
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. Consider removing the generic \"medical image processing function\" and specifying the fingerprint-based function selection and value adjustment.\n\nClarity and Definiteness: The claim is clear and definite, though \"values based on the rotation direction and angle of the detected fingerprint\" could be more specific.\n\nAntecedent Basis: The term \"controller\" lacks antecedent basis. It should be clearly linked to an earlier element or defined.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\nActionable Feedback:\n1. Narrow the scope by specifying the fingerprint-based function selection and value adjustment.\n2. Clarify \"values based on the rotation direction and angle.\"\n3. Add antecedent basis for \"controller.\"\n\nRevised Claim:\nA computer-implemented method comprising: storing fingerprints corresponding to various medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint by adjusting values based on the rotation direction and angle of the detected fingerprint using a controller; and displaying guide information related to the ide",
+   "claim": "A computer-implemented method comprising: storing fingerprints corresponding to various medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint by adjusting values based on the rotation direction and angle of the detected fingerprint using a controller that retrieves and executes the corresponding function from the storage unit; and displaying guide information related to the identified medical image processing function on a display, wherein the guide information includes instructions or parameters related to the function.",
+   "U": 0.7179499325960577,
+   "U_all": 0.7179499325960577,
+   "scores": {
+    "B": 0.75083,
+    "N": 0.61898,
+    "F": 0.89416,
+    "D": 0.775,
+    "A": 0.55,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 2490,
+    "completion_tokens": 1091,
+    "total_tokens": 3581,
+    "cached_calls": 0,
+    "seconds": 30.24
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. Consider removing the generic steps and focusing on the specific aspects like fingerprint rotation adjustment and guide information display.\n\nClarity and Definiteness: The claim is clear and definite, though \"adjusting values based on the rotation direction and angle\" could be more specific about what values are adjusted.\n\nAntecedent Basis: The claim has good antecedent basis, with each element clearly referenced.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\n**Suggested Revision:**\nA computer-implemented method comprising: storing fingerprints corresponding to various medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint by adjusting values based on the rotation direction and angle of the detected fingerprint using a controller that retrieves and executes the corresponding function from the storage unit; and displaying guide information related to the identified medical image processing function on a display, wherein the guide information includes instructions or parameters related to the function, and wherein th",
+   "claim": "A computer-implemented method comprising: storing fingerprints corresponding to various medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint by adjusting parameters associated with the function based on the rotation direction and angle of the detected fingerprint using a controller that retrieves and executes the corresponding function from the storage unit; and displaying guide information related to the identified medical image processing function on a display, wherein the guide information includes instructions or parameters related to the function.",
+   "U": 0.710527104290596,
+   "U_all": 0.710527104290596,
+   "scores": {
+    "B": 0.74326,
+    "N": 0.61527,
+    "F": 0.90083,
+    "D": 0.775,
+    "A": 0.55,
+    "K": 0.2212
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 3392,
+    "completion_tokens": 1478,
+    "total_tokens": 4870,
+    "cached_calls": 0,
+    "seconds": 40.64
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. Consider removing less essential elements like \"various medical image processing functions\" and focusing on the specific fingerprint-based function selection and adjustment mechanism.\n\nClarity and Definiteness: The claim is clear and definite, though \"adjusting parameters associated with the function based on the rotation direction and angle of the detected fingerprint\" could be more precise. Specify what kind of parameters are adjusted (e.g., contrast, brightness).\n\nAntecedent Basis: The claim has good antecedent basis, but \"controller\" should be clearly linked to its role in retrieving and executing the function.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which mentions all key elements and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more. Ensure that the claim includes enough steps that cannot be performed mentally or with a human mind.\n\nRevised Claim:\nA computer-implemented method comprising: storing fingerprints corresponding to medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint by adjusting parameters associated with the function based on the ",
+   "claim": "A computer-implemented method comprising: storing fingerprints corresponding to medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint by adjusting contrast and brightness parameters associated with the function based on the rotation direction and angle of the detected fingerprint using a controller that retrieves and executes the corresponding function from the storage unit; and displaying guide information related to the identified medical image processing function on a display, wherein the guide information includes instructions or parameters related to the function.",
+   "U": 0.7363900740439586,
+   "U_all": 0.7363900740439586,
+   "scores": {
+    "B": 0.73936,
+    "N": 0.65381,
+    "F": 0.89533,
+    "D": 0.775,
+    "A": 0.55,
+    "K": 0.09516
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 4342,
+    "completion_tokens": 1907,
+    "total_tokens": 6249,
+    "cached_calls": 0,
+    "seconds": 51.65
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broader than necessary. It should focus more on the inventive features such as user-specific fingerprint detection and adjustment based on fingerprint rotation direction and angle. Consider narrowing the scope to these key aspects.\n\nClarity and Definiteness: The claim is clear but could be more precise. For example, \"adjusting contrast and brightness parameters\" is vague. Specify what these adjustments entail.\n\nAntecedent Basis: The term \"storage unit\" is used without prior introduction. Add \"a storage unit\" before \"storing.\"\n\nSupport in the Disclosure: The claim covers all essential elements mentioned in the summary, but ensure the disclosure provides specific details about adjusting parameters based on fingerprint rotation direction and angle.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. Ensure the claim is not overly broad and includes specific technical details.\n\nRevised Claim:\nA computer-implemented method comprising: storing fingerprints corresponding to medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint by adjusting contrast and brightness parameters based on the rotation direction and angle of the detected fingerprint using a controller that retrieves and executes the corresponding function from the storage u",
+   "claim": "A computer-implemented method comprising: storing fingerprints corresponding to medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint by adjusting contrast and brightness levels based on the rotation direction and angle of the detected fingerprint using a controller that retrieves and executes the corresponding function from the storage unit; and displaying guide information related to the identified medical image processing function on a display, wherein the guide information includes instructions or parameters related to the function. STOP.",
+   "U": 0.6616643295143092,
+   "U_all": 0.6616643295143092,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.66461,
+    "F": 0.83861,
+    "D": 0.775,
+    "A": 0.55,
+    "K": 0.50341
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 5281,
+    "completion_tokens": 2318,
+    "total_tokens": 7599,
+    "cached_calls": 0,
+    "seconds": 61.01
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "**Scope:** The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. Consider removing the specific actions like \"adjusting contrast and brightness levels\" unless these are essential to the invention.\n\n**Clarity and Definiteness:** The claim is clear and definite. However, \"guide information\" should be defined more precisely to ensure it covers all necessary details.\n\n**Antecedent Basis:** The claim has good antecedent basis for all elements mentioned.\n\n**Support in the Disclosure:** The claim is well-supported by the disclosure.\n\n**Patent-Eligibility:** The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\n**Revised Claim:**\nA computer-implemented method comprising: storing fingerprints corresponding to medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint using a controller that retrieves and executes the corresponding function from the storage unit; and displaying guide information related to the identified medical image processing function on a display, wherein the guide information includes instructions or parameters related to the function.\n\n**Feedback Summary:**\n- Scope: Slightly narrow the claim to focus on the inventive features.\n- Clarity and Definiteness: Define \"guide",
+   "claim": "A computer-implemented method comprising: storing fingerprints corresponding to medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint using a controller that retrieves and executes the corresponding function from the storage unit; and displaying guide information related to the identified medical image processing function on a display, wherein the guide information comprises textual instructions and parameter values related to the function.",
+   "U": 0.7404400758207029,
+   "U_all": 0.7404400758207029,
+   "scores": {
+    "B": 0.77333,
+    "N": 0.61838,
+    "F": 0.88843,
+    "D": 0.7125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 6215,
+    "completion_tokens": 2712,
+    "total_tokens": 8927,
+    "cached_calls": 0,
+    "seconds": 69.84
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is broader than the disclosed invention. The draft claim includes \"parameter values related to the function\" which is not mentioned in the invention summary. Remove this element to align with the disclosed invention.\n\nClarity and Definiteness: Clear and definite, but could be slightly improved by specifying that the guide information is displayed after the function is identified.\n\nAntecedent Basis: Proper antecedent basis for all elements.\n\nSupport in the Disclosure: Adequate support provided.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\nRevised Claim:\nA computer-implemented method comprising: storing fingerprints corresponding to medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint using a controller that retrieves and executes the corresponding function from the storage unit; and displaying guide information related to the identified medical image processing function on a display, wherein the guide information comprises textual instructions.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: storing fingerprints corresponding to medical image processing functions in a storage unit; detecting a fingerprint of a user using a user input unit; identifying a medical image processing function corresponding to the detected fingerprint using a controller that retrieves and executes the corresponding function from the storage unit; and displaying guide information related to the identified medical image processing function on a display, wherein the guide information comprises textual instructions.",
+   "U": 0.7518940665412122,
+   "U_all": 0.7518940665412122,
+   "scores": {
+    "B": 0.7841,
+    "N": 0.61826,
+    "F": 0.884,
+    "D": 0.775,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 7027,
+    "completion_tokens": 3011,
+    "total_tokens": 10038,
+    "cached_calls": 0,
+    "seconds": 76.39
+   }
+  }
+ ],
+ "wall_seconds": 80.1,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1640,
+  "completion_tokens": 57,
+  "total_tokens": 1697,
+  "cached_calls": 0,
+  "seconds": 1.88
+ }
+}

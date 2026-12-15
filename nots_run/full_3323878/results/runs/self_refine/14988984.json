@@ -1,0 +1,226 @@
+{
+ "patent_id": "14988984",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+  "U": 0.6989729339602858,
+  "U_all": 0.6989729339602858,
+  "scores": {
+   "B": 0.75711,
+   "N": 0.74213,
+   "F": 0.96879,
+   "D": 1.0,
+   "A": 0.49,
+   "K": 0.78418
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: receiving a signal indicative of the switching output state at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input of the trigger means; detecting a change in the signal indicative of the switching output state at the switching output via the monitoring input of the evaluation means; in response to detecting a change in the switching output state, immediately reversing the signal change at the trigger output; and providing a signal with information regarding the change in the switching output state at the function status output of the evaluation means as long as a signal indicative of the switching output state is present at the test input of the trigger means.",
+ "final_U": 0.7031164346067583,
+ "final_U_all": 0.7031164346067583,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 10759,
+  "completion_tokens": 4064,
+  "total_tokens": 14823,
+  "cached_calls": 16,
+  "seconds": 90.28
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "**Scope:** The claim is broader than necessary. It includes elements that are not specifically mentioned in the inventive features, such as the \"feedback output\" which is not part of the invention summary. The claim should be narrowed to focus on the essential elements and inventive features.\n\n**Clarity and Definiteness:** The claim is somewhat clear but could benefit from more precise language. For example, \"reversing the signal change at the trigger output\" could be more specific about what constitutes a \"signal change.\"\n\n**Antecedent Basis:** The term \"feedback input\" is used without being introduced earlier in the claim. This should be corrected by referring back to an earlier element or introducing it properly.\n\n**Support in the Disclosure:** The claim includes elements like \"feedback output\" that are not supported in the invention summary. The claim should be revised to align closely with the disclosed inventive features.\n\n**Patent-Eligibility:** The claim appears to be directed to a process involving abstract ideas (monitoring and signaling) without significantly more. Ensure that the claim includes additional limitations that provide practical application or improvement over existing technology.\n\n**Revised Claim:**\nA computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at ",
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input of the trigger means.",
+   "U": 0.6965913272727607,
+   "U_all": 0.6965913272727607,
+   "scores": {
+    "B": 0.74662,
+    "N": 0.74735,
+    "F": 0.95976,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.78418
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 1292,
+    "completion_tokens": 465,
+    "total_tokens": 1757,
+    "cached_calls": 2,
+    "seconds": 14.64
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "**Scope:** The claim is broader than necessary. It includes elements that are not specifically mentioned in the invention summary, such as \"immediately reversing the signal change\" and \"providing a signal with information regarding the change.\" The claim should be narrowed to focus on the essential elements and inventive features described in the summary.\n\n**Clarity and Definiteness:** The claim is somewhat clear but could benefit from more precise language. For example, \"immediately reversing the signal change\" is vague. It would be better to specify what constitutes \"immediate.\"\n\n**Antecedent Basis:** The claim has good antecedent basis for most terms, but \"feedback input\" and \"function status output\" need to be clearly linked to their respective functions.\n\n**Support in the Disclosure:** The claim includes elements not explicitly supported by the summary, such as the immediate reversal feature. The summary does mention providing a signal with information regarding the change, but it does not specify \"immediate reversal.\"\n\n**Patent-Eligibility:** The claim appears to be directed to a process involving abstract ideas (monitoring and signaling) without significantly more. Ensure that the claim includes additional limitations that provide practical application or improvement over existing technology.\n\n**Revised Claim:**\nA computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigge",
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input of the trigger means.",
+   "U": 0.6958437475742186,
+   "U_all": 0.6958437475742186,
+   "scores": {
+    "B": 0.74875,
+    "N": 0.73755,
+    "F": 0.96295,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.78418
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 2618,
+    "completion_tokens": 953,
+    "total_tokens": 3571,
+    "cached_calls": 4,
+    "seconds": 25.02
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "**Scope:** The claim is broader than necessary. It includes steps that are not explicitly mentioned in the invention summary, such as \"reversing the signal change at the trigger output\" and \"providing a signal with information regarding the change at the function status output.\" The claim should be narrowed to focus on the essential elements and actions described in the invention summary.\n\n**Clarity and Definiteness:** The claim is somewhat clear but could benefit from more precise language. For example, \"function status output\" and \"feedback input\" are terms that need to be defined or clearly linked to the specific components mentioned in the invention summary.\n\n**Antecedent Basis:** The claim lacks proper antecedent basis for some terms. For instance, \"function status output\" and \"feedback input\" are used without clear reference to their prior introduction.\n\n**Support in the Disclosure:** The claim includes steps that are not supported by the invention summary, such as the reversal of the signal change and the provision of a signal with information regarding the change. The claim should be revised to align closely with the disclosed invention.\n\n**Patent-Eligibility:** The claim appears to be directed to a process involving abstract ideas (monitoring and signaling) and may lack sufficient inventive concept to overcome eligibility challenges under 35 U.S.C. \u00a7 101. Ensure that the claim includes specific technical details that go beyond mere data manipulation.\n\n**Revised Claim",
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; and providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present.",
+   "U": 0.7199640220723623,
+   "U_all": 0.7199640220723623,
+   "scores": {
+    "B": 0.82538,
+    "N": 0.72658,
+    "F": 0.95202,
+    "D": 1.0,
+    "A": 0.4,
+    "K": 0.78418
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 3956,
+    "completion_tokens": 1428,
+    "total_tokens": 5384,
+    "cached_calls": 6,
+    "seconds": 35.11
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is broader than the disclosed invention. The draft claim includes steps that are not explicitly mentioned in the invention summary, such as the \"feedback input\" and \"feedback output,\" which are not part of the essential components or actions described. The claim should be narrowed to align more closely with the disclosed invention.\n\nClarity and Definiteness: The claim is somewhat clear but could benefit from more precise language. For example, \"providing a signal with information regarding the change\" is vague. It would be better to specify what kind of information is provided.\n\nAntecedent Basis: The term \"test input\" is used without clear antecedent basis in the claim. It should be clearly linked to an earlier element, such as \"test input of the trigger means.\"\n\nSupport in the Disclosure: The claim includes elements like \"feedback input\" and \"feedback output\" that are not mentioned in the invention summary. These should be removed or clarified to ensure they are supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a process involving abstract ideas (monitoring and evaluating signals) and may lack sufficient inventive concept to overcome a 101 rejection if the claims are too broad or generic.\n\nREVISION:\nA computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detect",
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input of the trigger means; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; and providing a signal with information regarding the change in the switching output state at the function status output of the evaluation means as long as a signal is present at the test input of the trigger means.",
+   "U": 0.7183733531104045,
+   "U_all": 0.7183733531104045,
+   "scores": {
+    "B": 0.80238,
+    "N": 0.75449,
+    "F": 0.93756,
+    "D": 1.0,
+    "A": 0.4,
+    "K": 0.78418
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 5201,
+    "completion_tokens": 1877,
+    "total_tokens": 7078,
+    "cached_calls": 8,
+    "seconds": 44.7
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "**Scope:** The claim is broader than necessary. The invention summary mentions that the signal change at the trigger output is reversed when a signal with information regarding the change is received at the feedback input. However, the draft claim does not include this feature, which is an important inventive aspect. The claim should be narrowed to reflect this feature.\n\n**Clarity and Definiteness:** The claim is clear but could be more precise. For example, \"changing the signal at the trigger output\" and \"providing a signal with information regarding the change\" are somewhat vague. It would be better to specify what kind of signal is being changed and provided.\n\n**Antecedent Basis:** The term \"feedback input\" is not mentioned in the claim, which lacks antecedent basis for this element.\n\n**Support in the Disclosure:** The claim includes all essential elements mentioned in the invention summary, but it omits the feature of reversing the signal change at the trigger output upon detection of a change in the switching status of the safety switch means.\n\n**Patent-Eligibility:** The claim appears to be directed to a process involving abstract ideas (monitoring and signaling) but includes specific technical details (computer implementation, trigger means, evaluation means, etc.), which may help in establishing patent eligibility under 35 U.S.C. \u00a7 101.\n\n**Revised Claim:**\nA computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing ",
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input of the trigger means; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input; and providing a signal with information regarding the change in the switching output state at the function status output of the evaluation means as long as a signal is present at the test input of the trigger means.",
+   "U": 0.695028678271642,
+   "U_all": 0.695028678271642,
+   "scores": {
+    "B": 0.72901,
+    "N": 0.75727,
+    "F": 0.95808,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.78418
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 6532,
+    "completion_tokens": 2409,
+    "total_tokens": 8941,
+    "cached_calls": 10,
+    "seconds": 55.73
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "**Scope:** The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. Specifically, the claim should emphasize the immediate reversal and the provision of a signal with information regarding the change at the function status output.\n\n**Clarity and Definiteness:** The claim is clear and definite, but it can be improved by explicitly stating that the \"signal\" refers to a signal indicative of the switching output state.\n\n**Antecedent Basis:** The term \"signal\" is used without clear antecedent basis in the context of the feedback input and the function status output. It would be better to specify that these signals are indicative of the switching output state.\n\n**Support in the Disclosure:** The claim is well-supported by the disclosure, which describes the essential components and their functions.\n\n**Patent-Eligibility:** The claim appears to be directed to a process that is not directed to a judicial exception and includes specific limitations that are not abstract ideas. However, ensure that the claim does not fall into the category of mental processes or certain methods of organizing human activity.\n\n**Revised Claim:**\nA computer-implemented method comprising: receiving a signal indicative of the switching output state at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input of the trigger means; detecting a change",
+   "claim": "A computer-implemented method comprising: receiving a signal indicative of the switching output state at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input of the trigger means; detecting a change in the signal indicative of the switching output state at the switching output via the monitoring input of the evaluation means; immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input; and providing a signal with information regarding the change in the switching output state at the function status output of the evaluation means as long as a signal indicative of the switching output state is present at the test input of the trigger means.",
+   "U": 0.6882488993206307,
+   "U_all": 0.6882488993206307,
+   "scores": {
+    "B": 0.68395,
+    "N": 0.79386,
+    "F": 0.93639,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.79471
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 7876,
+    "completion_tokens": 2927,
+    "total_tokens": 10803,
+    "cached_calls": 12,
+    "seconds": 66.59
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "**Scope:** The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. For example, the immediate reversal feature and the provision of a signal at the function status output should be emphasized.\n\n**Clarity and Definiteness:** The claim is clear and definite, but some terms could be defined more precisely. For instance, \"immediately\" could be defined in terms of time intervals or conditions under which the reversal occurs.\n\n**Antecedent Basis:** The claim has good antecedent basis for all terms used.\n\n**Support in the Disclosure:** The claim is well-supported by the disclosure, which describes the essential components and actions.\n\n**Patent-Eligibility:** The claim appears to be directed to a process that is not abstract and includes specific technical steps, thus likely meets the patent eligibility requirements.\n\n**Actionable Feedback:**\n1. Consider adding a phrase like \"in response to detecting a change in the switching output state\" before the \"immediately reversing\" step to emphasize the timing.\n2. Specify the nature of the \"signal with information regarding the change\" to ensure clarity.\n\n**Revised Claim:**\nA computer-implemented method comprising: receiving a signal indicative of the switching output state at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input of the trigger means; detecting a change in the",
+   "claim": "A computer-implemented method comprising: receiving a signal indicative of the switching output state at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input of the trigger means; detecting a change in the signal indicative of the switching output state at the switching output via the monitoring input of the evaluation means; in response to detecting a change in the switching output state, immediately reversing the signal change at the trigger output within 10 milliseconds after receiving a signal with information regarding the change at the feedback input; and providing a signal with information regarding the change in the switching output state at the function status output of the evaluation means as long as a signal indicative of the switching output state is present at the test input of the trigger means.",
+   "U": 0.6861201106831305,
+   "U_all": 0.6861201106831305,
+   "scores": {
+    "B": 0.65163,
+    "N": 0.83523,
+    "F": 0.91457,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.79471
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 9279,
+    "completion_tokens": 3482,
+    "total_tokens": 12761,
+    "cached_calls": 14,
+    "seconds": 78.1
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "**Scope:** The claim is broader than necessary. It includes steps that are not explicitly mentioned in the invention summary, such as \"immediately reversing the signal change at the trigger output within 10 milliseconds.\" This step introduces a specific time constraint that is not supported by the summary. The summary does not mention any specific time frame for the reversal process. \n\n**Clarity and Definiteness:** The claim is clear but could be more precise. For example, \"immediately reversing the signal change\" lacks precision. It would be better to specify what \"immediately\" means in terms of timing or conditions.\n\n**Antecedent Basis:** The claim has good antecedent basis for most terms, but \"immediately reversing the signal change at the trigger output within 10 milliseconds\" introduces an element that is not clearly linked to any prior term in the claim.\n\n**Support in the Disclosure:** The claim includes steps that are not supported by the summary, such as the specific time constraint. The summary does not provide any indication of a 10-millisecond timeframe for the reversal process.\n\n**Patent-Eligibility:** The claim appears to be directed to a process involving abstract ideas (monitoring and signaling) and may be eligible under \u00a7101 if it includes enough additional elements to ensure it is not preemptive. However, the inclusion of a specific time constraint without support in the disclosure could weaken its eligibility.\n\n**Revised Claim:**\nA computer-implemented metho",
+   "claim": "A computer-implemented method comprising: receiving a signal indicative of the switching output state at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input of the trigger means; detecting a change in the signal indicative of the switching output state at the switching output via the monitoring input of the evaluation means; in response to detecting a change in the switching output state, immediately reversing the signal change at the trigger output; and providing a signal with information regarding the change in the switching output state at the function status output of the evaluation means as long as a signal indicative of the switching output state is present at the test input of the trigger means.",
+   "U": 0.7031164346067583,
+   "U_all": 0.7031164346067583,
+   "scores": {
+    "B": 0.69129,
+    "N": 0.7858,
+    "F": 0.90631,
+    "D": 1.0,
+    "A": 0.37,
+    "K": 0.79471
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 10759,
+    "completion_tokens": 4064,
+    "total_tokens": 14823,
+    "cached_calls": 16,
+    "seconds": 90.28
+   }
+  }
+ ],
+ "wall_seconds": 40.9,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1769,
+  "completion_tokens": 114,
+  "total_tokens": 1883,
+  "cached_calls": 0,
+  "seconds": 2.43
+ }
+}

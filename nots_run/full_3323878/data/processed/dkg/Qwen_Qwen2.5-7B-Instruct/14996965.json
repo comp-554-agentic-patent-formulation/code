@@ -1,0 +1,190 @@
+{
+ "problem": "To improve the efficiency and reduce complexity in the order fulfillment process by optimizing the sequence of order and product units retrieval and storage.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "order and/or product units",
+   "type": "component",
+   "essential": true,
+   "genus": "unit"
+  },
+  {
+   "id": "E2",
+   "name": "storage facility",
+   "type": "component",
+   "essential": true,
+   "genus": "facility"
+  },
+  {
+   "id": "E3",
+   "name": "multilevel storage racks",
+   "type": "component",
+   "essential": true,
+   "genus": "rack"
+  },
+  {
+   "id": "E4",
+   "name": "automatic storage and retrieval device",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E5",
+   "name": "lift",
+   "type": "component",
+   "essential": true,
+   "genus": "mechanism"
+  },
+  {
+   "id": "E6",
+   "name": "picking station",
+   "type": "component",
+   "essential": true,
+   "genus": "station"
+  },
+  {
+   "id": "E7",
+   "name": "conveyor loop",
+   "type": "component",
+   "essential": false,
+   "genus": "loop"
+  },
+  {
+   "id": "E8",
+   "name": "inbound-buffer-conveyor",
+   "type": "component",
+   "essential": false,
+   "genus": "conveyor"
+  },
+  {
+   "id": "E9",
+   "name": "outbound-buffer-conveyor",
+   "type": "component",
+   "essential": false,
+   "genus": "conveyor"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "retrieving",
+   "subject": "E4",
+   "object": "E1",
+   "description": "The AS/RS retrieves order and/or product units from the storage facility.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "transferring",
+   "subject": "E4",
+   "object": "E5",
+   "description": "The AS/RS transfers order and/or product units to the lift.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "supplying",
+   "subject": "E5",
+   "object": "E6",
+   "description": "The lift supplies order and/or product units to the picking station.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "dispatching",
+   "subject": "E5",
+   "object": "E1",
+   "description": "The lift dispatches order and/or product units from the picking station.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "storing",
+   "subject": "E4",
+   "object": "E1",
+   "description": "The AS/RS stores order and/or product units in the storage facility.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E2",
+   "relation": "includes",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "includes",
+   "target": "E4"
+  },
+  {
+   "source": "E2",
+   "relation": "includes",
+   "target": "E5"
+  },
+  {
+   "source": "E2",
+   "relation": "includes",
+   "target": "E6"
+  },
+  {
+   "source": "E3",
+   "relation": "has",
+   "target": "E1"
+  },
+  {
+   "source": "E4",
+   "relation": "uses",
+   "target": "E8"
+  },
+  {
+   "source": "E4",
+   "relation": "uses",
+   "target": "E9"
+  },
+  {
+   "source": "E5",
+   "relation": "feeds",
+   "target": "E6"
+  },
+  {
+   "source": "E5",
+   "relation": "feeds",
+   "target": "E7"
+  },
+  {
+   "source": "E6",
+   "relation": "receives",
+   "target": "E1"
+  },
+  {
+   "source": "E7",
+   "relation": "circumnavigates",
+   "target": "E5"
+  },
+  {
+   "source": "E7",
+   "relation": "feeds",
+   "target": "E8"
+  },
+  {
+   "source": "E7",
+   "relation": "feeds",
+   "target": "E9"
+  }
+ ],
+ "inventive_features": [
+  "Direct connection of lifts to picking stations without a front-zone for sequencing",
+  "Use of multilevel storage racks and cross conveyance locations for efficient storage and retrieval",
+  "Flexible configuration of inbound and outbound buffer conveyors for improved performance"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3350,
+  "completion_tokens": 972,
+  "total_tokens": 4322,
+  "cached_calls": 0,
+  "seconds": 32.22
+ }
+}

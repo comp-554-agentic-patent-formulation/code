@@ -1,0 +1,1731 @@
+{
+ "patent_id": "15008942",
+ "condition": "drop_B",
+ "active": [
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+  "U": 0.7133024803245706,
+  "U_all": 0.6532102682593345,
+  "scores": {
+   "B": 0.35275,
+   "N": 0.8463,
+   "F": 0.9345,
+   "D": 0.55,
+   "A": 0.76429,
+   "K": 0.0
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+ "final_U": 0.7133024803245706,
+ "final_U_all": 0.6532102682593345,
+ "iterations": 40,
+ "converged_at": 10,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 59882,
+  "completion_tokens": 8102,
+  "total_tokens": 67984,
+  "cached_calls": 8,
+  "seconds": 223.37
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "A",
+   "priorities": {
+    "N": 0.1537,
+    "F": 0.0655,
+    "D": 0.45,
+    "A": 0.7643,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image that includes the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river by generating a model of a riverbed of the river and determining a ratio of a cross-sectional area of the river to a wetted perimeter of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.52309,
+    "B": 0.43797,
+    "N": 0.79316,
+    "F": 0.84155,
+    "D": 0.75,
+    "A": 0.85,
+    "K": 0.91927
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1494,
+    "completion_tokens": 223,
+    "total_tokens": 1717,
+    "cached_calls": 1,
+    "seconds": 6.71
+   }
+  },
+  {
+   "iter": 2,
+   "target": "D",
+   "priorities": {
+    "N": 0.1537,
+    "F": 0.0655,
+    "D": 0.45,
+    "A": 0.3821,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and terrain information; identifying, by the at least one processor, an area of interest in the at least one image, the area of interest including the river; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river identified in the area of interest; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.56015,
+    "B": 0.4967,
+    "N": 0.86159,
+    "F": 0.92126,
+    "D": 0.5,
+    "A": 0.85,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2891,
+    "completion_tokens": 368,
+    "total_tokens": 3259,
+    "cached_calls": 1,
+    "seconds": 11.41
+   }
+  },
+  {
+   "iter": 3,
+   "target": "A",
+   "priorities": {
+    "N": 0.1537,
+    "F": 0.0655,
+    "D": 0.225,
+    "A": 0.3821,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image that includes the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the method reduces the need for direct measurements to determine the flow rate of water in the river by using terrain information and image analysis to calculate the hydraulic radius and slope.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.5775,
+    "B": 0.4183,
+    "N": 0.84168,
+    "F": 0.82154,
+    "D": 1.0,
+    "A": 0.85,
+    "K": 0.92573
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4385,
+    "completion_tokens": 594,
+    "total_tokens": 4979,
+    "cached_calls": 1,
+    "seconds": 18.26
+   }
+  },
+  {
+   "iter": 4,
+   "target": "D",
+   "priorities": {
+    "N": 0.1537,
+    "F": 0.0655,
+    "D": 0.225,
+    "A": 0.1911,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and terrain information; identifying, by the at least one processor, an area of interest in the at least one image, the area of interest including the river; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river identified in the area of interest; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.56015,
+    "B": 0.4967,
+    "N": 0.86159,
+    "F": 0.92126,
+    "D": 0.5,
+    "A": 0.85,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5782,
+    "completion_tokens": 739,
+    "total_tokens": 6521,
+    "cached_calls": 1,
+    "seconds": 22.43
+   }
+  },
+  {
+   "iter": 5,
+   "target": "A",
+   "priorities": {
+    "N": 0.1537,
+    "F": 0.0655,
+    "D": 0.1125,
+    "A": 0.1911,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image that includes the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the method results in estimating the flow rate of water in the river without obtaining direct measurements, thereby facilitating easier determination of the water flow rate.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.56399,
+    "B": 0.43042,
+    "N": 0.77291,
+    "F": 0.81497,
+    "D": 1.0,
+    "A": 0.85,
+    "K": 0.91792
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7829,
+    "completion_tokens": 978,
+    "total_tokens": 8807,
+    "cached_calls": 1,
+    "seconds": 29.09
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "N",
+   "priorities": {
+    "N": 0.1537,
+    "F": 0.0655,
+    "D": 0.1125,
+    "A": 0.0955,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying, by the at least one processor, an area of interest in the at least one image that includes the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river; estimating, by the at least one processor, a degree of resistance of the river; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river, the hydraulic radius of the river, and the degree of resistance of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67952,
+    "B": 0.31222,
+    "N": 0.84139,
+    "F": 0.92764,
+    "D": 0.47857,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9128,
+    "completion_tokens": 1181,
+    "total_tokens": 10309,
+    "cached_calls": 1,
+    "seconds": 34.3
+   }
+  },
+  {
+   "iter": 7,
+   "target": "D",
+   "priorities": {
+    "N": 0.0768,
+    "F": 0.0655,
+    "D": 0.1125,
+    "A": 0.0955,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and terrain information; identifying, by the at least one processor, an area of interest in the at least one image that includes the river; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river identified in the area of interest; and estimating, by the at least one processor, a flow rate of water in the river based on the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.56093,
+    "B": 0.5179,
+    "N": 0.87155,
+    "F": 0.91523,
+    "D": 0.5,
+    "A": 0.85,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10525,
+    "completion_tokens": 1320,
+    "total_tokens": 11845,
+    "cached_calls": 1,
+    "seconds": 37.91
+   }
+  },
+  {
+   "iter": 8,
+   "target": "A",
+   "priorities": {
+    "N": 0.0768,
+    "F": 0.0655,
+    "D": 0.0562,
+    "A": 0.0955,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image that includes the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the method provides a technical effect of estimating the flow rate of water in the river without direct measurements by processing images and terrain data to calculate hydraulic parameters.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.57483,
+    "B": 0.42428,
+    "N": 0.82434,
+    "F": 0.82172,
+    "D": 1.0,
+    "A": 0.85,
+    "K": 0.92192
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 12019,
+    "completion_tokens": 1543,
+    "total_tokens": 13562,
+    "cached_calls": 1,
+    "seconds": 44.24
+   }
+  },
+  {
+   "iter": 9,
+   "target": "N",
+   "priorities": {
+    "N": 0.0768,
+    "F": 0.0655,
+    "D": 0.0562,
+    "A": 0.0478,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river and identifying, by the image analysis component, an area of interest in the at least one image that includes the river; receiving, by a river analysis component executable by the at least one processor, terrain information and the area of interest in the at least one image; identifying, by the river analysis component, a course of the river and a boundary of the river within the area of interest based on the terrain information; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the method further comprises estimating, by the river analysis component, a degree of resistance of the river and wherein the estimating the flow rate of water in the river is based on the degree of resistance of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.5961,
+    "B": 0.26011,
+    "N": 0.87134,
+    "F": 0.92832,
+    "D": 0.5,
+    "A": 0.85,
+    "K": 0.46918
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13318,
+    "completion_tokens": 1786,
+    "total_tokens": 15104,
+    "cached_calls": 1,
+    "seconds": 50.84
+   }
+  },
+  {
+   "iter": 10,
+   "target": "F",
+   "priorities": {
+    "N": 0.0384,
+    "F": 0.0655,
+    "D": 0.0562,
+    "A": 0.0478,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7133,
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15180,
+    "completion_tokens": 2000,
+    "total_tokens": 17180,
+    "cached_calls": 2,
+    "seconds": 56.96
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "D",
+   "priorities": {
+    "N": 0.0384,
+    "F": 0.0328,
+    "D": 0.0562,
+    "A": 0.0478,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and terrain information; identifying, by the at least one processor, an area of interest in the at least one image that includes the river; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river identified in the area of interest; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.56113,
+    "B": 0.50369,
+    "N": 0.87223,
+    "F": 0.91553,
+    "D": 0.5,
+    "A": 0.85,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 16577,
+    "completion_tokens": 2141,
+    "total_tokens": 18718,
+    "cached_calls": 2,
+    "seconds": 60.86
+   }
+  },
+  {
+   "iter": 12,
+   "target": "A",
+   "priorities": {
+    "N": 0.0384,
+    "F": 0.0328,
+    "D": 0.0281,
+    "A": 0.0478,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the flow rate estimation component estimates the flow rate of water in the river by applying a computational fluid dynamics model that incorporates the slope and hydraulic radius to simulate water flow conditions in the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.65203,
+    "B": 0.40499,
+    "N": 0.79095,
+    "F": 0.84061,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.93391
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18071,
+    "completion_tokens": 2375,
+    "total_tokens": 20446,
+    "cached_calls": 2,
+    "seconds": 66.55
+   }
+  },
+  {
+   "iter": 13,
+   "target": "N",
+   "priorities": {
+    "N": 0.0384,
+    "F": 0.0328,
+    "D": 0.0281,
+    "A": 0.0239,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying, by the at least one processor, an area of interest in the at least one image that includes the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river; estimating, by the at least one processor, a degree of resistance of the river; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river, the hydraulic radius of the river, and the degree of resistance of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67952,
+    "B": 0.31222,
+    "N": 0.84139,
+    "F": 0.92764,
+    "D": 0.47857,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 19370,
+    "completion_tokens": 2578,
+    "total_tokens": 21948,
+    "cached_calls": 2,
+    "seconds": 71.99
+   }
+  },
+  {
+   "iter": 14,
+   "target": "F",
+   "priorities": {
+    "N": 0.0192,
+    "F": 0.0328,
+    "D": 0.0281,
+    "A": 0.0239,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7133,
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 20679,
+    "completion_tokens": 2774,
+    "total_tokens": 23453,
+    "cached_calls": 2,
+    "seconds": 76.69
+   }
+  },
+  {
+   "iter": 15,
+   "target": "D",
+   "priorities": {
+    "N": 0.0192,
+    "F": 0.0164,
+    "D": 0.0281,
+    "A": 0.0239,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river and identifying, by the image analysis component, an area of interest in the at least one image that includes the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river within the area of interest; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67551,
+    "B": 0.40675,
+    "N": 0.86277,
+    "F": 0.93145,
+    "D": 0.43333,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 22629,
+    "completion_tokens": 2977,
+    "total_tokens": 25606,
+    "cached_calls": 3,
+    "seconds": 82.96
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "A",
+   "priorities": {
+    "N": 0.0192,
+    "F": 0.0164,
+    "D": 0.0141,
+    "A": 0.0239,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the hydraulic radius is determined by generating a model of a riverbed of the river based on a location of a thalweg of the river and determining a cross-sectional area of the river and a wetted perimeter of the river based on the model of the riverbed.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.52066,
+    "B": 0.38595,
+    "N": 0.78921,
+    "F": 0.85908,
+    "D": 0.75,
+    "A": 0.85,
+    "K": 0.94498
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 24123,
+    "completion_tokens": 3228,
+    "total_tokens": 27351,
+    "cached_calls": 3,
+    "seconds": 88.97
+   }
+  },
+  {
+   "iter": 17,
+   "target": "N",
+   "priorities": {
+    "N": 0.0192,
+    "F": 0.0164,
+    "D": 0.0141,
+    "A": 0.0119,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, an image including a river and identifying, by the at least one processor, an area of interest in the image that includes the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a course of the river and a boundary of the river based on the area of interest in the image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the method further comprises estimating, by the at least one processor, a degree of resistance of the river and adjusting the estimated flow rate based on the degree of resistance.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.62718,
+    "B": 0.3353,
+    "N": 0.84669,
+    "F": 0.92951,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.30696
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 25422,
+    "completion_tokens": 3431,
+    "total_tokens": 28853,
+    "cached_calls": 3,
+    "seconds": 94.39
+   }
+  },
+  {
+   "iter": 18,
+   "target": "F",
+   "priorities": {
+    "N": 0.0096,
+    "F": 0.0164,
+    "D": 0.0141,
+    "A": 0.0119,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7133,
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 26731,
+    "completion_tokens": 3627,
+    "total_tokens": 30358,
+    "cached_calls": 3,
+    "seconds": 99.42
+   }
+  },
+  {
+   "iter": 19,
+   "target": "D",
+   "priorities": {
+    "N": 0.0096,
+    "F": 0.0082,
+    "D": 0.0141,
+    "A": 0.0119,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river and identifying, by the image analysis component, an area of interest in the at least one image that includes the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river within the area of interest; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67551,
+    "B": 0.40675,
+    "N": 0.86277,
+    "F": 0.93145,
+    "D": 0.43333,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 28128,
+    "completion_tokens": 3812,
+    "total_tokens": 31940,
+    "cached_calls": 3,
+    "seconds": 104.62
+   }
+  },
+  {
+   "iter": 20,
+   "target": "A",
+   "priorities": {
+    "N": 0.0096,
+    "F": 0.0082,
+    "D": 0.007,
+    "A": 0.0119,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image that includes the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the method results in improved accuracy of flow rate estimation through automated processing of image and terrain data.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.57227,
+    "B": 0.44753,
+    "N": 0.80086,
+    "F": 0.83368,
+    "D": 1.0,
+    "A": 0.85,
+    "K": 0.92321
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 30175,
+    "completion_tokens": 4042,
+    "total_tokens": 34217,
+    "cached_calls": 4,
+    "seconds": 110.21
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "N",
+   "priorities": {
+    "N": 0.0096,
+    "F": 0.0082,
+    "D": 0.007,
+    "A": 0.006,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, and estimating, by the flow rate estimation component, a degree of resistance of the river, wherein the flow rate is estimated based on the degree of resistance.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.57109,
+    "B": 0.42631,
+    "N": 0.77416,
+    "F": 0.85188,
+    "D": 1.0,
+    "A": 0.85,
+    "K": 0.92061
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 31474,
+    "completion_tokens": 4268,
+    "total_tokens": 35742,
+    "cached_calls": 4,
+    "seconds": 116.83
+   }
+  },
+  {
+   "iter": 22,
+   "target": "F",
+   "priorities": {
+    "N": 0.0048,
+    "F": 0.0082,
+    "D": 0.007,
+    "A": 0.006,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7133,
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 32783,
+    "completion_tokens": 4464,
+    "total_tokens": 37247,
+    "cached_calls": 4,
+    "seconds": 121.95
+   }
+  },
+  {
+   "iter": 23,
+   "target": "D",
+   "priorities": {
+    "N": 0.0048,
+    "F": 0.0041,
+    "D": 0.007,
+    "A": 0.006,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river and identifying, by the image analysis component, an area of interest in the at least one image that includes the river; receiving, by a river analysis component executable by the at least one processor, terrain information; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river identified in the area of interest; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on the estimated slope of the river and the determined hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.58692,
+    "B": 0.48575,
+    "N": 0.87603,
+    "F": 0.92517,
+    "D": 0.47,
+    "A": 0.85,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 34180,
+    "completion_tokens": 4630,
+    "total_tokens": 38810,
+    "cached_calls": 4,
+    "seconds": 125.96
+   }
+  },
+  {
+   "iter": 24,
+   "target": "A",
+   "priorities": {
+    "N": 0.0048,
+    "F": 0.0041,
+    "D": 0.0035,
+    "A": 0.006,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the method provides a technical effect of estimating the flow rate of water in the river without direct measurements by leveraging terrain information and image analysis to calculate the hydraulic radius and slope.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.57626,
+    "B": 0.41059,
+    "N": 0.83342,
+    "F": 0.82838,
+    "D": 1.0,
+    "A": 0.85,
+    "K": 0.93052
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 35674,
+    "completion_tokens": 4861,
+    "total_tokens": 40535,
+    "cached_calls": 4,
+    "seconds": 132.93
+   }
+  },
+  {
+   "iter": 25,
+   "target": "N",
+   "priorities": {
+    "N": 0.0048,
+    "F": 0.0041,
+    "D": 0.0035,
+    "A": 0.003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying, by an image analysis component executable by the at least one processor, an area of interest in the at least one image that includes the river; receiving, by the at least one processor, terrain information and identifying, by a river analysis component executable by the at least one processor, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information and determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river without direct measurements; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the river analysis component estimates the hydraulic radius by determining a ratio of a cross-sectional area of the river to a wetted perimeter of the river and determines the cross-sectional area and the wetted perimeter based on a model of a riverbed generated by the river analysis component using a location of a thalweg of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.59204,
+    "B": 0.27954,
+    "N": 0.87999,
+    "F": 0.91198,
+    "D": 0.625,
+    "A": 0.85,
+    "K": 0.60676
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 37526,
+    "completion_tokens": 5142,
+    "total_tokens": 42668,
+    "cached_calls": 5,
+    "seconds": 140.01
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "F",
+   "priorities": {
+    "N": 0.0024,
+    "F": 0.0041,
+    "D": 0.0035,
+    "A": 0.003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7133,
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 38835,
+    "completion_tokens": 5338,
+    "total_tokens": 44173,
+    "cached_calls": 5,
+    "seconds": 145.75
+   }
+  },
+  {
+   "iter": 27,
+   "target": "D",
+   "priorities": {
+    "N": 0.0024,
+    "F": 0.002,
+    "D": 0.0035,
+    "A": 0.003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and terrain information; identifying, by the at least one processor, an area of interest in the at least one image that includes the river; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river identified in the area of interest; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.56113,
+    "B": 0.50369,
+    "N": 0.87223,
+    "F": 0.91553,
+    "D": 0.5,
+    "A": 0.85,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 40232,
+    "completion_tokens": 5479,
+    "total_tokens": 45711,
+    "cached_calls": 5,
+    "seconds": 149.14
+   }
+  },
+  {
+   "iter": 28,
+   "target": "A",
+   "priorities": {
+    "N": 0.0024,
+    "F": 0.002,
+    "D": 0.0018,
+    "A": 0.003,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image that includes the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river by generating a model of a riverbed of the river and determining a ratio of a cross-sectional area of the river to a wetted perimeter of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, thereby providing a technical solution for estimating river flow rate without direct measurements.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.64326,
+    "B": 0.41278,
+    "N": 0.79498,
+    "F": 0.79381,
+    "D": 0.75,
+    "A": 0.1875,
+    "K": 0.935
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 41726,
+    "completion_tokens": 5716,
+    "total_tokens": 47442,
+    "cached_calls": 5,
+    "seconds": 155.74
+   }
+  },
+  {
+   "iter": 29,
+   "target": "N",
+   "priorities": {
+    "N": 0.0024,
+    "F": 0.002,
+    "D": 0.0018,
+    "A": 0.0015,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying, by the at least one processor, an area of interest in the at least one image that includes the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the method further comprises estimating, by the at least one processor, a degree of resistance of the river and adjusting the estimated flow rate based on the degree of resistance.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.63084,
+    "B": 0.30618,
+    "N": 0.86706,
+    "F": 0.92745,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.30696
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 43025,
+    "completion_tokens": 5927,
+    "total_tokens": 48952,
+    "cached_calls": 5,
+    "seconds": 161.25
+   }
+  },
+  {
+   "iter": 30,
+   "target": "F",
+   "priorities": {
+    "N": 0.0012,
+    "F": 0.002,
+    "D": 0.0018,
+    "A": 0.0015,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7133,
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 44887,
+    "completion_tokens": 6141,
+    "total_tokens": 51028,
+    "cached_calls": 6,
+    "seconds": 167.42
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "D",
+   "priorities": {
+    "N": 0.0012,
+    "F": 0.001,
+    "D": 0.0018,
+    "A": 0.0015,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and terrain information; identifying, by the at least one processor, an area of interest in the at least one image that includes the river; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river identified in the area of interest; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.56113,
+    "B": 0.50369,
+    "N": 0.87223,
+    "F": 0.91553,
+    "D": 0.5,
+    "A": 0.85,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 46284,
+    "completion_tokens": 6282,
+    "total_tokens": 52566,
+    "cached_calls": 6,
+    "seconds": 171.3
+   }
+  },
+  {
+   "iter": 32,
+   "target": "A",
+   "priorities": {
+    "N": 0.0012,
+    "F": 0.001,
+    "D": 0.0009,
+    "A": 0.0015,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the river analysis component aligns the terrain information with the area of interest in the at least one image and the flow rate estimation component estimates the flow rate of water in the river by processing digital signals representing the terrain information and the at least one image to perform the identifying, estimating, and determining steps.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.55919,
+    "B": 0.35879,
+    "N": 0.7788,
+    "F": 0.83323,
+    "D": 1.0,
+    "A": 0.85,
+    "K": 0.96607
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 47778,
+    "completion_tokens": 6539,
+    "total_tokens": 54317,
+    "cached_calls": 6,
+    "seconds": 178.53
+   }
+  },
+  {
+   "iter": 33,
+   "target": "N",
+   "priorities": {
+    "N": 0.0012,
+    "F": 0.001,
+    "D": 0.0009,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, and estimating, by the flow rate estimation component, a degree of resistance of the river to modify the estimated flow rate based on the degree of resistance.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.56645,
+    "B": 0.43592,
+    "N": 0.75416,
+    "F": 0.84872,
+    "D": 1.0,
+    "A": 0.85,
+    "K": 0.92061
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 49077,
+    "completion_tokens": 6764,
+    "total_tokens": 55841,
+    "cached_calls": 6,
+    "seconds": 184.78
+   }
+  },
+  {
+   "iter": 34,
+   "target": "F",
+   "priorities": {
+    "N": 0.0006,
+    "F": 0.001,
+    "D": 0.0009,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7133,
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 50386,
+    "completion_tokens": 6960,
+    "total_tokens": 57346,
+    "cached_calls": 6,
+    "seconds": 190.18
+   }
+  },
+  {
+   "iter": 35,
+   "target": "D",
+   "priorities": {
+    "N": 0.0006,
+    "F": 0.0005,
+    "D": 0.0009,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and terrain information; identifying, by the at least one processor, an area of interest in the at least one image that includes the river; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on a boundary of the river and a course of the river identified in the area of interest; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.62943,
+    "B": 0.50369,
+    "N": 0.86534,
+    "F": 0.91526,
+    "D": 0.5,
+    "A": 0.85,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 52336,
+    "completion_tokens": 7119,
+    "total_tokens": 59455,
+    "cached_calls": 7,
+    "seconds": 194.37
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "A",
+   "priorities": {
+    "N": 0.0006,
+    "F": 0.0005,
+    "D": 0.0004,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the method results in improved accuracy of flow rate estimation without direct measurements.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.56541,
+    "B": 0.45196,
+    "N": 0.77532,
+    "F": 0.82236,
+    "D": 1.0,
+    "A": 0.85,
+    "K": 0.92061
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 53830,
+    "completion_tokens": 7330,
+    "total_tokens": 61160,
+    "cached_calls": 7,
+    "seconds": 200.9
+   }
+  },
+  {
+   "iter": 37,
+   "target": "N",
+   "priorities": {
+    "N": 0.0006,
+    "F": 0.0005,
+    "D": 0.0004,
+    "A": 0.0004,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and identifying, by the at least one processor, an area of interest in the at least one image that includes the river; receiving, by the at least one processor, terrain information; identifying, by the at least one processor, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river; estimating, by the at least one processor, a degree of resistance of the river; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river, the hydraulic radius of the river, and the degree of resistance of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67952,
+    "B": 0.31222,
+    "N": 0.84139,
+    "F": 0.92764,
+    "D": 0.47857,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 55129,
+    "completion_tokens": 7533,
+    "total_tokens": 62662,
+    "cached_calls": 7,
+    "seconds": 206.72
+   }
+  },
+  {
+   "iter": 38,
+   "target": "F",
+   "priorities": {
+    "N": 0.0003,
+    "F": 0.0005,
+    "D": 0.0004,
+    "A": 0.0004,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7133,
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 56438,
+    "completion_tokens": 7729,
+    "total_tokens": 64167,
+    "cached_calls": 7,
+    "seconds": 212.75
+   }
+  },
+  {
+   "iter": 39,
+   "target": "D",
+   "priorities": {
+    "N": 0.0003,
+    "F": 0.0003,
+    "D": 0.0004,
+    "A": 0.0004,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by at least one processor, at least one image including a river and terrain information; identifying, by the at least one processor, an area of interest in the at least one image that includes the river; estimating, by the at least one processor, a slope of the river based on the terrain information; determining, by the at least one processor, a hydraulic radius of the river based on the boundary of the river and the course of the river identified in the area of interest; and estimating, by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.56113,
+    "B": 0.50369,
+    "N": 0.87223,
+    "F": 0.91553,
+    "D": 0.5,
+    "A": 0.85,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 57835,
+    "completion_tokens": 7870,
+    "total_tokens": 65705,
+    "cached_calls": 7,
+    "seconds": 217.16
+   }
+  },
+  {
+   "iter": 40,
+   "target": "A",
+   "priorities": {
+    "N": 0.0003,
+    "F": 0.0003,
+    "D": 0.0002,
+    "A": 0.0004,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river, wherein the method provides for estimating the flow rate of water in the river without direct measurements.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.57073,
+    "B": 0.44534,
+    "N": 0.7698,
+    "F": 0.8416,
+    "D": 1.0,
+    "A": 0.85,
+    "K": 0.90776
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.7133024803245706,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 59882,
+    "completion_tokens": 8102,
+    "total_tokens": 67984,
+    "cached_calls": 8,
+    "seconds": 223.37
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 337.0,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1653,
+  "completion_tokens": 196,
+  "total_tokens": 1849,
+  "cached_calls": 0,
+  "seconds": 10.97
+ }
+}

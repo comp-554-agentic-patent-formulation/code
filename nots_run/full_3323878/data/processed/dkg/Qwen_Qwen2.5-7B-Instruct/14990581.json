@@ -1,0 +1,183 @@
+{
+ "problem": "To provide a device for accurately and conveniently transferring a measured amount of liquid soap into an under-counter dispenser container without requiring visual monitoring or manual holding.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "liquid soap",
+   "type": "material",
+   "essential": true,
+   "genus": "soap"
+  },
+  {
+   "id": "E2",
+   "name": "body member",
+   "type": "component",
+   "essential": true,
+   "genus": "container"
+  },
+  {
+   "id": "E3",
+   "name": "upper portion",
+   "type": "component",
+   "essential": true,
+   "genus": "portion"
+  },
+  {
+   "id": "E4",
+   "name": "inner volume",
+   "type": "component",
+   "essential": true,
+   "genus": "volume"
+  },
+  {
+   "id": "E5",
+   "name": "opening",
+   "type": "component",
+   "essential": true,
+   "genus": "opening"
+  },
+  {
+   "id": "E6",
+   "name": "window",
+   "type": "component",
+   "essential": false,
+   "genus": "indicator"
+  },
+  {
+   "id": "E7",
+   "name": "valve system",
+   "type": "component",
+   "essential": true,
+   "genus": "valve"
+  },
+  {
+   "id": "E8",
+   "name": "frustoconical shaped inner volume",
+   "type": "component",
+   "essential": true,
+   "genus": "volume"
+  },
+  {
+   "id": "E9",
+   "name": "fill port",
+   "type": "component",
+   "essential": true,
+   "genus": "port"
+  },
+  {
+   "id": "E10",
+   "name": "under-counter dispenser container",
+   "type": "component",
+   "essential": true,
+   "genus": "container"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "receives",
+   "subject": "E3",
+   "object": "E1",
+   "description": "The upper portion receives a measured amount of liquid soap.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "controls",
+   "subject": "E7",
+   "object": "E1",
+   "description": "The valve system controls the dispensing of the liquid soap.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "dispenses",
+   "subject": "E7",
+   "object": "E1",
+   "description": "The valve system dispenses the liquid soap into the under-counter dispenser container.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "fills",
+   "subject": "E10",
+   "object": "E1",
+   "description": "The under-counter dispenser container is filled with the liquid soap.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "aligns",
+   "subject": "null",
+   "object": "E2",
+   "description": "The filling device is aligned with the dispenser container.",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E3",
+   "relation": "has",
+   "target": "E4"
+  },
+  {
+   "source": "E4",
+   "relation": "accessible through",
+   "target": "E5"
+  },
+  {
+   "source": "E5",
+   "relation": "connects to",
+   "target": "E1"
+  },
+  {
+   "source": "E3",
+   "relation": "has",
+   "target": "E6"
+  },
+  {
+   "source": "E6",
+   "relation": "indicates",
+   "target": "E4"
+  },
+  {
+   "source": "E3",
+   "relation": "has",
+   "target": "E7"
+  },
+  {
+   "source": "E7",
+   "relation": "controls",
+   "target": "E1"
+  },
+  {
+   "source": "E7",
+   "relation": "connects to",
+   "target": "E8"
+  },
+  {
+   "source": "E8",
+   "relation": "connects to",
+   "target": "E9"
+  },
+  {
+   "source": "E9",
+   "relation": "connects to",
+   "target": "E10"
+  }
+ ],
+ "inventive_features": [
+  "Automated measurement and transfer of liquid soap",
+  "Valve system for controlled dispensing",
+  "Alignment mechanism for proper filling",
+  "No need for visual monitoring or manual holding"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 2800,
+  "completion_tokens": 915,
+  "total_tokens": 3715,
+  "cached_calls": 0,
+  "seconds": 44.25
+ }
+}

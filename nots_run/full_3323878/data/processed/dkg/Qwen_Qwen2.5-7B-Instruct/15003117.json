@@ -1,0 +1,150 @@
+{
+ "problem": "Provide easy access to a spare wheel stored in a motor vehicle's storage compartment.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "spare wheel",
+   "type": "component",
+   "essential": true,
+   "genus": "wheel"
+  },
+  {
+   "id": "E2",
+   "name": "holder",
+   "type": "component",
+   "essential": true,
+   "genus": "holder"
+  },
+  {
+   "id": "E3",
+   "name": "support",
+   "type": "component",
+   "essential": true,
+   "genus": "support"
+  },
+  {
+   "id": "E4",
+   "name": "motor vehicle",
+   "type": "actor",
+   "essential": true,
+   "genus": "vehicle"
+  },
+  {
+   "id": "E5",
+   "name": "storage compartment",
+   "type": "component",
+   "essential": true,
+   "genus": "compartment"
+  },
+  {
+   "id": "E6",
+   "name": "torsion bar",
+   "type": "component",
+   "essential": true,
+   "genus": "bar"
+  },
+  {
+   "id": "E7",
+   "name": "linkage",
+   "type": "component",
+   "essential": true,
+   "genus": "linkage"
+  },
+  {
+   "id": "E8",
+   "name": "base",
+   "type": "component",
+   "essential": true,
+   "genus": "base"
+  },
+  {
+   "id": "E9",
+   "name": "bracket",
+   "type": "component",
+   "essential": true,
+   "genus": "bracket"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "displace",
+   "subject": "E3",
+   "object": "null",
+   "description": "The support is displaceable between a wheel storage position and an access position.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "connect",
+   "subject": "null",
+   "object": "E6",
+   "description": "The torsion bar connects the support to the holder and biases the support toward the access position.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "engage",
+   "subject": "E6",
+   "object": "E7",
+   "description": "The torsion bar engages the flange of the linkage to provide a lifting force.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "bias",
+   "subject": "E6",
+   "object": "E3",
+   "description": "The torsion bar biases the support toward the access position.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "hold",
+   "subject": "E2",
+   "object": "E1",
+   "description": "The holder holds the spare wheel.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E3",
+   "relation": "displaceable between",
+   "target": "E5"
+  },
+  {
+   "source": "E6",
+   "relation": "connects",
+   "target": "E3"
+  },
+  {
+   "source": "E6",
+   "relation": "engages",
+   "target": "E7"
+  },
+  {
+   "source": "E6",
+   "relation": "biases",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "holds",
+   "target": "E1"
+  }
+ ],
+ "inventive_features": [
+  "Displaceable support with a linkage and base",
+  "Torsion bar for biasing the support towards the access position",
+  "Linkage with multiple links and hinges"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 2455,
+  "completion_tokens": 758,
+  "total_tokens": 3213,
+  "cached_calls": 0,
+  "seconds": 37.81
+ }
+}

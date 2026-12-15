@@ -1,0 +1,138 @@
+{
+ "problem": "To continuously bail crop material without interrupting the harvesting process.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "harvester",
+   "type": "component",
+   "essential": true,
+   "genus": "machine"
+  },
+  {
+   "id": "E2",
+   "name": "crop supply chamber",
+   "type": "component",
+   "essential": true,
+   "genus": "chamber"
+  },
+  {
+   "id": "E3",
+   "name": "bale chamber",
+   "type": "component",
+   "essential": true,
+   "genus": "chamber"
+  },
+  {
+   "id": "E4",
+   "name": "conveyor system",
+   "type": "component",
+   "essential": true,
+   "genus": "system"
+  },
+  {
+   "id": "E5",
+   "name": "control plate",
+   "type": "component",
+   "essential": true,
+   "genus": "plate"
+  },
+  {
+   "id": "E6",
+   "name": "pickup assembly",
+   "type": "component",
+   "essential": true,
+   "genus": "assembly"
+  },
+  {
+   "id": "E7",
+   "name": "crop material",
+   "type": "material",
+   "essential": true,
+   "genus": "material"
+  },
+  {
+   "id": "E8",
+   "name": "bale",
+   "type": "material",
+   "essential": false,
+   "genus": "product"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "comprises",
+   "subject": null,
+   "object": "E1",
+   "description": "The harvester includes various components.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "positions",
+   "subject": "E2",
+   "object": null,
+   "description": "The crop supply chamber is placed in front of the bale chamber.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "receives",
+   "subject": "E4",
+   "object": "E7",
+   "description": "The conveyor system receives crop material from the pickup assembly.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "transports",
+   "subject": "E4",
+   "object": "E3",
+   "description": "The conveyor system transports crop material into the bale chamber.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "controls",
+   "subject": "E5",
+   "object": "E2",
+   "description": "The control plate regulates the storage volume in the crop supply chamber.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E2",
+   "relation": "contains",
+   "target": "E7"
+  },
+  {
+   "source": "E2",
+   "relation": "defines",
+   "target": "E8"
+  },
+  {
+   "source": "E3",
+   "relation": "receives",
+   "target": "E7"
+  },
+  {
+   "source": "E4",
+   "relation": "rotates",
+   "target": "E7"
+  }
+ ],
+ "inventive_features": [
+  "Continuous bailing of crop material",
+  "Crop supply chamber with variable storage volume",
+  "Controlled entry and exit of crop material using a control plate"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3224,
+  "completion_tokens": 681,
+  "total_tokens": 3905,
+  "cached_calls": 0,
+  "seconds": 31.31
+ }
+}

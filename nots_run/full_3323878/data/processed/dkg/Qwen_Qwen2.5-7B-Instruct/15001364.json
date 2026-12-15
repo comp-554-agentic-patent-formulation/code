@@ -1,0 +1,165 @@
+{
+ "problem": "The limited patterning window of work function metals due to the presence of a barrier layer between the high-k dielectric layer and the work function metal layer makes it difficult to control the threshold values of transistors, leading to device performance issues.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "high-k dielectric layer",
+   "type": "material",
+   "essential": true,
+   "genus": "dielectric"
+  },
+  {
+   "id": "E2",
+   "name": "work function metal layer",
+   "type": "material",
+   "essential": true,
+   "genus": "metal"
+  },
+  {
+   "id": "E3",
+   "name": "barrier layer",
+   "type": "material",
+   "essential": false,
+   "genus": "layer"
+  },
+  {
+   "id": "E4",
+   "name": "substrate",
+   "type": "material",
+   "essential": true,
+   "genus": "substrate"
+  },
+  {
+   "id": "E5",
+   "name": "first device region",
+   "type": "component",
+   "essential": true,
+   "genus": "region"
+  },
+  {
+   "id": "E6",
+   "name": "second device region",
+   "type": "component",
+   "essential": true,
+   "genus": "region"
+  },
+  {
+   "id": "E7",
+   "name": "channel region",
+   "type": "component",
+   "essential": true,
+   "genus": "region"
+  },
+  {
+   "id": "E8",
+   "name": "source/drain regions",
+   "type": "component",
+   "essential": true,
+   "genus": "regions"
+  },
+  {
+   "id": "E9",
+   "name": "gate structures",
+   "type": "component",
+   "essential": true,
+   "genus": "structure"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "forming",
+   "subject": "E4",
+   "object": "E1",
+   "description": "Forming a high-k dielectric layer over a substrate.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "directly forming",
+   "subject": "null",
+   "object": "E2",
+   "description": "Directly forming a work function metal layer on the high-k dielectric layer.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "patterning",
+   "subject": "E2",
+   "object": "E5",
+   "description": "Patterning the work function metal layer to be left within a first gate region of a first device region.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "removing",
+   "subject": "E2",
+   "object": "E6",
+   "description": "Removing the work function metal layer within a second gate region of a second device region.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "improving",
+   "subject": "null",
+   "object": "E2",
+   "description": "Improving the patterning window of the work function metal layer by patterning it directly on the high-k dielectric layer.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "disposed on",
+   "target": "E4"
+  },
+  {
+   "source": "E2",
+   "relation": "disposed on",
+   "target": "E1"
+  },
+  {
+   "source": "E2",
+   "relation": "left within",
+   "target": "E5"
+  },
+  {
+   "source": "E2",
+   "relation": "removed within",
+   "target": "E6"
+  },
+  {
+   "source": "E5",
+   "relation": "part of",
+   "target": "E7"
+  },
+  {
+   "source": "E6",
+   "relation": "part of",
+   "target": "E8"
+  },
+  {
+   "source": "E5",
+   "relation": "part of",
+   "target": "E9"
+  },
+  {
+   "source": "E6",
+   "relation": "part of",
+   "target": "E9"
+  }
+ ],
+ "inventive_features": [
+  "Directly forming the work function metal layer on the high-k dielectric layer",
+  "Using the high-k dielectric layer as an etch stop layer for patterning the work function metal layer",
+  "Improving the patterning window of the work function metal layer"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3962,
+  "completion_tokens": 912,
+  "total_tokens": 4874,
+  "cached_calls": 0,
+  "seconds": 44.05
+ }
+}

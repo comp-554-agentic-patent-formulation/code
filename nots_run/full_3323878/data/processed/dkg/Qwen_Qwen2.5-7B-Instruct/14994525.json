@@ -1,0 +1,123 @@
+{
+ "problem": "Increase the speed of programming non-volatile memory cells.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "memory cell",
+   "type": "component",
+   "essential": true,
+   "genus": "cell"
+  },
+  {
+   "id": "E2",
+   "name": "NAND string",
+   "type": "component",
+   "essential": true,
+   "genus": "string"
+  },
+  {
+   "id": "E3",
+   "name": "bit line",
+   "type": "component",
+   "essential": true,
+   "genus": "line"
+  },
+  {
+   "id": "E4",
+   "name": "word line",
+   "type": "component",
+   "essential": true,
+   "genus": "line"
+  },
+  {
+   "id": "E5",
+   "name": "control circuit",
+   "type": "component",
+   "essential": true,
+   "genus": "circuit"
+  },
+  {
+   "id": "E6",
+   "name": "select gate",
+   "type": "component",
+   "essential": true,
+   "genus": "gate"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "connect",
+   "subject": "E3",
+   "object": "E2",
+   "description": "Connects bit line to NAND string.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "connect",
+   "subject": "E4",
+   "object": "E2",
+   "description": "Connects word line to NAND string via select gate.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "program",
+   "subject": "E5",
+   "object": "E1",
+   "description": "Concurrently programs multiple memory cells on multiple NAND strings.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "control",
+   "subject": "E5",
+   "object": "E2",
+   "description": "Controls the power and voltages supplied to the bit lines during memory operations.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "control",
+   "subject": "E5",
+   "object": "E4",
+   "description": "Controls the power and voltages supplied to the word lines during memory operations.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E2",
+   "relation": "connected to",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "connected to",
+   "target": "E4"
+  },
+  {
+   "source": "E5",
+   "relation": "controls",
+   "target": "E2"
+  },
+  {
+   "source": "E5",
+   "relation": "controls",
+   "target": "E4"
+  }
+ ],
+ "inventive_features": [
+  "concurrent programming of multiple memory cells on multiple NAND strings",
+  "use of select gates connected to different select lines"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3609,
+  "completion_tokens": 607,
+  "total_tokens": 4216,
+  "cached_calls": 0,
+  "seconds": 27.82
+ }
+}

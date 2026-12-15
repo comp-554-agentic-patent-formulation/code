@@ -1,0 +1,129 @@
+{
+ "problem": "To stabilize clays within a subterranean formation to prevent permeability losses and enhance hydrocarbon extraction.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "treatment fluid",
+   "type": "component",
+   "essential": true,
+   "genus": "fluid"
+  },
+  {
+   "id": "E2",
+   "name": "anionic silica particles",
+   "type": "component",
+   "essential": true,
+   "genus": "particle"
+  },
+  {
+   "id": "E3",
+   "name": "cationic silica particles",
+   "type": "component",
+   "essential": true,
+   "genus": "particle"
+  },
+  {
+   "id": "E4",
+   "name": "base material",
+   "type": "component",
+   "essential": true,
+   "genus": "material"
+  },
+  {
+   "id": "E5",
+   "name": "clay particles",
+   "type": "component",
+   "essential": true,
+   "genus": "particle"
+  },
+  {
+   "id": "E6",
+   "name": "subterranean formation",
+   "type": "material",
+   "essential": true,
+   "genus": "formation"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "forming",
+   "subject": "E1",
+   "object": null,
+   "description": "Form at least one treatment fluid containing anionic silica particles, cationic silica particles, and at least one base material.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "providing",
+   "subject": "E1",
+   "object": "E6",
+   "description": "Provide the treatment fluid into a subterranean formation containing clay particles.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "attaching",
+   "subject": "E2",
+   "object": "E5",
+   "description": "Attach at least some of the anionic silica particles to surfaces of the clay particles.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "attaching",
+   "subject": "E3",
+   "object": "E5",
+   "description": "Attach at least some of the cationic silica particles to surfaces of the clay particles.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "stabilizing",
+   "subject": null,
+   "object": "E5",
+   "description": "Stabilize the clay particles by attaching the silica particles to their surfaces.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E4"
+  },
+  {
+   "source": "E2",
+   "relation": "attaches to",
+   "target": "E5"
+  },
+  {
+   "source": "E3",
+   "relation": "attaches to",
+   "target": "E5"
+  }
+ ],
+ "inventive_features": [
+  "Use of both anionic and cationic silica particles in a single treatment fluid or in separate fluids",
+  "Attachment of silica particles to positively-charged surfaces of clay particles to stabilize them",
+  "Formation of stabilized clay particles that do not swell substantially upon contact with an aqueous material"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3654,
+  "completion_tokens": 712,
+  "total_tokens": 4366,
+  "cached_calls": 0,
+  "seconds": 31.38
+ }
+}

@@ -1,0 +1,1744 @@
+{
+ "patent_id": "15008412",
+ "condition": "drop_B",
+ "active": [
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: identifying a user; receiving a conversion selection from the user; automatically selecting a subset of conversion functions based on user preferences; converting data associated with a control system in accordance with the selected subset of conversion functions; presenting the converted data to the user via a user interface; and allowing the user to add, modify, or remove conversion functions.",
+  "U": 0.725209723704159,
+  "U_all": 0.738291071835587,
+  "scores": {
+   "B": 0.8037,
+   "N": 0.75238,
+   "F": 0.91367,
+   "D": 0.61,
+   "A": 0.65,
+   "K": 0.0
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+ "final_U": 0.842145214430834,
+ "final_U_all": 0.8259840613694687,
+ "iterations": 40,
+ "converged_at": 26,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 55386,
+  "completion_tokens": 5117,
+  "total_tokens": 60503,
+  "cached_calls": 14,
+  "seconds": 145.27
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "A",
+   "priorities": {
+    "N": 0.2476,
+    "F": 0.0863,
+    "D": 0.39,
+    "A": 0.65,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: identifying a user using a converter component; automatically selecting a subset of conversion functions based on user preferences using the converter component; converting data associated with a control system in accordance with the selected subset of conversion functions using the converter component; presenting the converted data to the user via a user interface using the converter component; and allowing the user to add, modify, or remove conversion functions using the converter component.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.72707,
+    "B": 0.80892,
+    "N": 0.84015,
+    "F": 0.91272,
+    "D": 0.6125,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: identifying a user using a converter component; automatically selecting a subset of conversion functions based on user preferences using the converter component; converting data associated with a control system in accordance with the selected subset of conversion functions using the converter component; presenting the converted data to the user via a user interface using the converter component; and allowing the user to add, modify, or remove conversion functions using the converter component.",
+   "U": 0.7270744466631449,
+   "U_all": 0.7407151980995653,
+   "scores": {
+    "B": 0.80892,
+    "N": 0.84015,
+    "F": 0.91272,
+    "D": 0.6125,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1306,
+    "completion_tokens": 87,
+    "total_tokens": 1393,
+    "cached_calls": 1,
+    "seconds": 2.94
+   }
+  },
+  {
+   "iter": 2,
+   "target": "A",
+   "priorities": {
+    "N": 0.1598,
+    "F": 0.0873,
+    "D": 0.3875,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: identifying a user using a converter component; automatically selecting a subset of conversion functions based on user preferences using the converter component, wherein the converter component selects the subset of conversion functions from a plurality of conversion functions stored in a memory; converting data associated with a control system in accordance with the selected subset of conversion functions using the converter component, wherein the converter component performs the conversion by processing the data using the selected conversion functions; presenting the converted data to the user via a user interface using the converter component, wherein the converter component generates and displays the converted data on the user interface; and allowing the user to add, modify, or remove conversion functions using the converter component, wherein the converter component updates the plurality of conversion functions stored in the memory based on user input.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.63252,
+    "B": 0.50858,
+    "N": 0.86343,
+    "F": 0.89762,
+    "D": 0.525,
+    "A": 0.73,
+    "K": 0.39347
+   },
+   "claim": "A computer-implemented method comprising: identifying a user using a converter component; automatically selecting a subset of conversion functions based on user preferences using the converter component; converting data associated with a control system in accordance with the selected subset of conversion functions using the converter component; presenting the converted data to the user via a user interface using the converter component; and allowing the user to add, modify, or remove conversion functions using the converter component.",
+   "U": 0.7270744466631449,
+   "U_all": 0.7407151980995653,
+   "scores": {
+    "B": 0.80892,
+    "N": 0.84015,
+    "F": 0.91272,
+    "D": 0.6125,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2640,
+    "completion_tokens": 246,
+    "total_tokens": 2886,
+    "cached_calls": 2,
+    "seconds": 7.3
+   }
+  },
+  {
+   "iter": 3,
+   "target": "D",
+   "priorities": {
+    "N": 0.1598,
+    "F": 0.0873,
+    "D": 0.3875,
+    "A": 0.365,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a user identification from the converter component; automatically selecting a subset of conversion functions based on user preferences using the converter component; converting data associated with a control system in accordance with the selected subset of conversion functions using the converter component; presenting the converted data to the user via a user interface using the converter component; and allowing the user to add, modify, or remove conversion functions using the converter component.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66682,
+    "B": 0.8074,
+    "N": 0.83954,
+    "F": 0.89116,
+    "D": 0.7,
+    "A": 0.61,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: identifying a user using a converter component; automatically selecting a subset of conversion functions based on user preferences using the converter component; converting data associated with a control system in accordance with the selected subset of conversion functions using the converter component; presenting the converted data to the user via a user interface using the converter component; and allowing the user to add, modify, or remove conversion functions using the converter component.",
+   "U": 0.7270744466631449,
+   "U_all": 0.7407151980995653,
+   "scores": {
+    "B": 0.80892,
+    "N": 0.84015,
+    "F": 0.91272,
+    "D": 0.6125,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 3901,
+    "completion_tokens": 334,
+    "total_tokens": 4235,
+    "cached_calls": 3,
+    "seconds": 9.88
+   }
+  },
+  {
+   "iter": 4,
+   "target": "A",
+   "priorities": {
+    "N": 0.1598,
+    "F": 0.0873,
+    "D": 0.1937,
+    "A": 0.365,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: identifying a user using a converter component; automatically selecting a subset of conversion functions based on user preferences using the converter component, wherein the converter component receives a conversion selection from the user and automatically selects a specified subset of engineering unit (EU) conversions and/or language conversions to employ in relation to the user; converting data associated with a control system in accordance with the selected subset of conversion functions using the converter component, wherein the converter component converts the data associated with the control system in accordance with the subset of conversion functions; presenting the converted data to the user via a user interface using the converter component, wherein the converter component presents a pre-populated table of EU conversions associated with the subset and allows the user to add, modify, or remove conversion functions.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.65029,
+    "B": 0.57461,
+    "N": 0.96075,
+    "F": 0.96973,
+    "D": 0.53333,
+    "A": 0.85,
+    "K": 0.36237
+   },
+   "claim": "A computer-implemented method comprising: identifying a user using a converter component; automatically selecting a subset of conversion functions based on user preferences using the converter component; converting data associated with a control system in accordance with the selected subset of conversion functions using the converter component; presenting the converted data to the user via a user interface using the converter component; and allowing the user to add, modify, or remove conversion functions using the converter component.",
+   "U": 0.7270744466631449,
+   "U_all": 0.7407151980995653,
+   "scores": {
+    "B": 0.80892,
+    "N": 0.84015,
+    "F": 0.91272,
+    "D": 0.6125,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5235,
+    "completion_tokens": 491,
+    "total_tokens": 5726,
+    "cached_calls": 4,
+    "seconds": 14.45
+   }
+  },
+  {
+   "iter": 5,
+   "target": "D",
+   "priorities": {
+    "N": 0.1598,
+    "F": 0.0873,
+    "D": 0.1937,
+    "A": 0.1825,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification information from a user using a converter component; automatically selecting a subset of conversion functions based on the received identification information using the converter component; converting data associated with a control system in accordance with the selected subset of conversion functions using the converter component; presenting the converted data to the user via a user interface using the converter component; and allowing the user to add, modify, or remove conversion functions using the converter component.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.7294,
+    "B": 0.80113,
+    "N": 0.81048,
+    "F": 0.86651,
+    "D": 0.7,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification information from a user using a converter component; automatically selecting a subset of conversion functions based on the received identification information using the converter component; converting data associated with a control system in accordance with the selected subset of conversion functions using the converter component; presenting the converted data to the user via a user interface using the converter component; and allowing the user to add, modify, or remove conversion functions using the converter component.",
+   "U": 0.7293977382980306,
+   "U_all": 0.741352809423841,
+   "scores": {
+    "B": 0.80113,
+    "N": 0.81048,
+    "F": 0.86651,
+    "D": 0.7,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 6964,
+    "completion_tokens": 707,
+    "total_tokens": 7671,
+    "cached_calls": 6,
+    "seconds": 20.36
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'converter component'",
+     "missing article before 'user'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "D",
+   "priorities": {
+    "N": 0.1895,
+    "F": 0.1335,
+    "D": 0.3,
+    "A": 0.1825,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; identifying a subset of conversion functions based on the received conversion selection; converting data associated with a control system in accordance with the identified subset of conversion functions; presenting the converted data to the user via the user interface; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.75125,
+    "B": 0.81903,
+    "N": 0.72682,
+    "F": 0.86943,
+    "D": 0.77,
+    "A": 0.61,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; identifying a subset of conversion functions based on the received conversion selection; converting data associated with a control system in accordance with the identified subset of conversion functions; presenting the converted data to the user via the user interface; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.7512507229226244,
+   "U_all": 0.7625473074076622,
+   "scores": {
+    "B": 0.81903,
+    "N": 0.72682,
+    "F": 0.86943,
+    "D": 0.77,
+    "A": 0.61,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 8223,
+    "completion_tokens": 787,
+    "total_tokens": 9010,
+    "cached_calls": 7,
+    "seconds": 22.81
+   }
+  },
+  {
+   "iter": 7,
+   "target": "N",
+   "priorities": {
+    "N": 0.2732,
+    "F": 0.1306,
+    "D": 0.23,
+    "A": 0.1525,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; identifying a subset of conversion functions, including automatic selection of engineering unit and language conversions based on user preferences, and presenting a pre-populated table of such conversions to the user; converting data associated with a control system in accordance with the identified subset of conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.76768,
+    "B": 0.83642,
+    "N": 0.7877,
+    "F": 0.88818,
+    "D": 0.7125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; identifying a subset of conversion functions, including automatic selection of engineering unit and language conversions based on user preferences, and presenting a pre-populated table of such conversions to the user; converting data associated with a control system in accordance with the identified subset of conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.767676088801996,
+   "U_all": 0.7791332603344894,
+   "scores": {
+    "B": 0.83642,
+    "N": 0.7877,
+    "F": 0.88818,
+    "D": 0.7125,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 9464,
+    "completion_tokens": 877,
+    "total_tokens": 10341,
+    "cached_calls": 8,
+    "seconds": 25.14
+   }
+  },
+  {
+   "iter": 8,
+   "target": "D",
+   "priorities": {
+    "N": 0.2123,
+    "F": 0.1118,
+    "D": 0.2875,
+    "A": 0.1375,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; converting data associated with a control system in accordance with the selected conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.82664,
+    "B": 0.78844,
+    "N": 0.80336,
+    "F": 0.89233,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; converting data associated with a control system in accordance with the selected conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8266383073881334,
+   "U_all": 0.8202711365567965,
+   "scores": {
+    "B": 0.78844,
+    "N": 0.80336,
+    "F": 0.89233,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 10755,
+    "completion_tokens": 961,
+    "total_tokens": 11716,
+    "cached_calls": 9,
+    "seconds": 27.6
+   }
+  },
+  {
+   "iter": 9,
+   "target": "N",
+   "priorities": {
+    "N": 0.1966,
+    "F": 0.1077,
+    "D": 0.1625,
+    "A": 0.1,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: identifying a user via a converter component; receiving a conversion selection from the user; automatically selecting a subset of conversion functions based on user preferences, wherein the subset includes automatic selection of engineering unit and language conversions; converting data associated with a control system in accordance with the selected subset of conversion functions; and presenting the converted data to the user via a user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71824,
+    "B": 0.76373,
+    "N": 0.79426,
+    "F": 0.91446,
+    "D": 0.6125,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; converting data associated with a control system in accordance with the selected conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8266383073881334,
+   "U_all": 0.8202711365567965,
+   "scores": {
+    "B": 0.78844,
+    "N": 0.80336,
+    "F": 0.89233,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 12000,
+    "completion_tokens": 1040,
+    "total_tokens": 13040,
+    "cached_calls": 9,
+    "seconds": 29.66
+   }
+  },
+  {
+   "iter": 10,
+   "target": "D",
+   "priorities": {
+    "N": 0.0983,
+    "F": 0.1077,
+    "D": 0.1625,
+    "A": 0.1,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: identifying a user via a user interface; receiving a conversion selection from the user via the user interface; automatically selecting a subset of conversion functions based on user preferences, wherein the conversion functions include automatic selection of engineering unit and language conversions; converting data associated with a control system in accordance with the selected subset of conversion functions; and presenting the converted data to the user via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75209,
+    "B": 0.7566,
+    "N": 0.73415,
+    "F": 0.91881,
+    "D": 0.8375,
+    "A": 0.73,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; converting data associated with a control system in accordance with the selected conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8266383073881334,
+   "U_all": 0.8202711365567965,
+   "scores": {
+    "B": 0.78844,
+    "N": 0.80336,
+    "F": 0.89233,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 13711,
+    "completion_tokens": 1142,
+    "total_tokens": 14853,
+    "cached_calls": 10,
+    "seconds": 32.58
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "F",
+   "priorities": {
+    "N": 0.0983,
+    "F": 0.1077,
+    "D": 0.0812,
+    "A": 0.1,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: identifying a user via a converter component; receiving a conversion selection from the user via a user interface; automatically selecting a subset of conversion functions based on user preferences via the converter component, wherein the subset of conversion functions comprises a specified subset of engineering unit (EU) conversions and/or language conversions; converting data associated with a control system in accordance with the selected subset of conversion functions via the converter component; and presenting the converted data to the user via the user interface, wherein the converter component presents a pre-populated table of conversion functions to the user and allows the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70368,
+    "B": 0.63513,
+    "N": 0.92478,
+    "F": 0.95711,
+    "D": 0.65,
+    "A": 0.73,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; converting data associated with a control system in accordance with the selected conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8266383073881334,
+   "U_all": 0.8202711365567965,
+   "scores": {
+    "B": 0.78844,
+    "N": 0.80336,
+    "F": 0.89233,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 14972,
+    "completion_tokens": 1276,
+    "total_tokens": 16248,
+    "cached_calls": 10,
+    "seconds": 36.03
+   }
+  },
+  {
+   "iter": 12,
+   "target": "A",
+   "priorities": {
+    "N": 0.0983,
+    "F": 0.0538,
+    "D": 0.0812,
+    "A": 0.1,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to convert data associated with a control system in accordance with the selected conversion functions, thereby transforming raw data into formatted data suitable for display or further processing; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81945,
+    "B": 0.75986,
+    "N": 0.87633,
+    "F": 0.86468,
+    "D": 0.9375,
+    "A": 0.4,
+    "K": 0.18127
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; converting data associated with a control system in accordance with the selected conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8266383073881334,
+   "U_all": 0.8202711365567965,
+   "scores": {
+    "B": 0.78844,
+    "N": 0.80336,
+    "F": 0.89233,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 16251,
+    "completion_tokens": 1379,
+    "total_tokens": 17630,
+    "cached_calls": 10,
+    "seconds": 39.29
+   }
+  },
+  {
+   "iter": 13,
+   "target": "N",
+   "priorities": {
+    "N": 0.0983,
+    "F": 0.0538,
+    "D": 0.0812,
+    "A": 0.05,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: identifying a user by a converter component; receiving a conversion selection from the user via a user interface; automatically selecting a subset of conversion functions based on user preferences, wherein the subset includes automatic selection of engineering unit and language conversions; presenting a pre-populated table of conversion functions to the user via the user interface, wherein the table includes the selected subset; converting data associated with a control system in accordance with the selected subset of conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77983,
+    "B": 0.65133,
+    "N": 0.80752,
+    "F": 0.92162,
+    "D": 0.72,
+    "A": 0.55,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; converting data associated with a control system in accordance with the selected conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8266383073881334,
+   "U_all": 0.8202711365567965,
+   "scores": {
+    "B": 0.78844,
+    "N": 0.80336,
+    "F": 0.89233,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 17496,
+    "completion_tokens": 1492,
+    "total_tokens": 18988,
+    "cached_calls": 10,
+    "seconds": 42.21
+   }
+  },
+  {
+   "iter": 14,
+   "target": "D",
+   "priorities": {
+    "N": 0.0492,
+    "F": 0.0538,
+    "D": 0.0812,
+    "A": 0.05,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; identifying a subset of conversion functions based on user preferences, wherein the conversion functions include automatic selection of engineering unit and language conversions; converting data associated with a control system in accordance with the identified subset of conversion functions; and presenting the converted data to the user via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7343,
+    "B": 0.79529,
+    "N": 0.7635,
+    "F": 0.89553,
+    "D": 0.7125,
+    "A": 0.7,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; converting data associated with a control system in accordance with the selected conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8266383073881334,
+   "U_all": 0.8202711365567965,
+   "scores": {
+    "B": 0.78844,
+    "N": 0.80336,
+    "F": 0.89233,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 18747,
+    "completion_tokens": 1567,
+    "total_tokens": 20314,
+    "cached_calls": 10,
+    "seconds": 44.49
+   }
+  },
+  {
+   "iter": 15,
+   "target": "F",
+   "priorities": {
+    "N": 0.0492,
+    "F": 0.0538,
+    "D": 0.0406,
+    "A": 0.05,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: identifying a user via a converter component; receiving a conversion selection from the user via a user interface; automatically selecting a subset of conversion functions comprising engineering unit (EU) conversions and/or language conversions based on user preferences via the converter component; converting data associated with a control system in accordance with the selected subset of conversion functions via the converter component; and presenting the converted data to the user via the user interface, wherein the method further comprises allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70892,
+    "B": 0.71958,
+    "N": 0.88773,
+    "F": 0.95783,
+    "D": 0.7125,
+    "A": 0.73,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; converting data associated with a control system in accordance with the selected conversion functions; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8266383073881334,
+   "U_all": 0.8202711365567965,
+   "scores": {
+    "B": 0.78844,
+    "N": 0.80336,
+    "F": 0.89233,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 20468,
+    "completion_tokens": 1696,
+    "total_tokens": 22164,
+    "cached_calls": 11,
+    "seconds": 47.76
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "A",
+   "priorities": {
+    "N": 0.0492,
+    "F": 0.0269,
+    "D": 0.0406,
+    "A": 0.05,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to convert data associated with a control system in accordance with the selected conversion functions, thereby generating converted data; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.84016,
+    "B": 0.77492,
+    "N": 0.86576,
+    "F": 0.89754,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to convert data associated with a control system in accordance with the selected conversion functions, thereby generating converted data; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8401600038674119,
+   "U_all": 0.8292874978379414,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.86576,
+    "F": 0.89754,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 21747,
+    "completion_tokens": 1790,
+    "total_tokens": 23537,
+    "cached_calls": 11,
+    "seconds": 50.49
+   }
+  },
+  {
+   "iter": 17,
+   "target": "A",
+   "priorities": {
+    "N": 0.0336,
+    "F": 0.0256,
+    "D": 0.0406,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions, convert data associated with a control system in accordance with the identified subset, thereby generating converted data; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8392,
+    "B": 0.76675,
+    "N": 0.86057,
+    "F": 0.89791,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to convert data associated with a control system in accordance with the selected conversion functions, thereby generating converted data; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8401600038674119,
+   "U_all": 0.8292874978379414,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.86576,
+    "F": 0.89754,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 23045,
+    "completion_tokens": 1890,
+    "total_tokens": 24935,
+    "cached_calls": 11,
+    "seconds": 52.99
+   }
+  },
+  {
+   "iter": 18,
+   "target": "A",
+   "priorities": {
+    "N": 0.0336,
+    "F": 0.0256,
+    "D": 0.0406,
+    "A": 0.2,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a user, receive the conversion selection, automatically select a subset of conversion functions based on user preferences, convert data associated with a control system in accordance with the selected subset of conversion functions, thereby generating converted data, and present the converted data to the user via the user interface; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80683,
+    "B": 0.71451,
+    "N": 0.82485,
+    "F": 0.89299,
+    "D": 0.9375,
+    "A": 0.4,
+    "K": 0.2212
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to convert data associated with a control system in accordance with the selected conversion functions, thereby generating converted data; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8401600038674119,
+   "U_all": 0.8292874978379414,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.86576,
+    "F": 0.89754,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 24343,
+    "completion_tokens": 2020,
+    "total_tokens": 26363,
+    "cached_calls": 11,
+    "seconds": 56.42
+   }
+  },
+  {
+   "iter": 19,
+   "target": "A",
+   "priorities": {
+    "N": 0.0336,
+    "F": 0.0256,
+    "D": 0.0406,
+    "A": 0.1,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a user, receive the conversion selection, automatically select a subset of conversion functions based on user preferences, convert data associated with a control system in accordance with the selected subset of conversion functions, thereby generating converted data; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8227,
+    "B": 0.73936,
+    "N": 0.83113,
+    "F": 0.89363,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.04877
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to convert data associated with a control system in accordance with the selected conversion functions, thereby generating converted data; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8401600038674119,
+   "U_all": 0.8292874978379414,
+   "scores": {
+    "B": 0.77492,
+    "N": 0.86576,
+    "F": 0.89754,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 25641,
+    "completion_tokens": 2137,
+    "total_tokens": 27778,
+    "cached_calls": 11,
+    "seconds": 59.87
+   }
+  },
+  {
+   "iter": 20,
+   "target": "A",
+   "priorities": {
+    "N": 0.0336,
+    "F": 0.0256,
+    "D": 0.0406,
+    "A": 0.05,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions, thereby generating converted data; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.84032,
+    "B": 0.75986,
+    "N": 0.86595,
+    "F": 0.89817,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions, thereby generating converted data; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8403235387512412,
+   "U_all": 0.826913748646816,
+   "scores": {
+    "B": 0.75986,
+    "N": 0.86595,
+    "F": 0.89817,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 27418,
+    "completion_tokens": 2369,
+    "total_tokens": 29787,
+    "cached_calls": 11,
+    "seconds": 66.38
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'pre-populated'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "A",
+   "priorities": {
+    "N": 0.0335,
+    "F": 0.0255,
+    "D": 0.0406,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions, convert data associated with a control system in accordance with the identified subset of conversion functions, thereby generating converted data, which is then processed by a control system component to perform a control operation; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82502,
+    "B": 0.73539,
+    "N": 0.8641,
+    "F": 0.90348,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.07996
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions, thereby generating converted data; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.8403235387512412,
+   "U_all": 0.826913748646816,
+   "scores": {
+    "B": 0.75986,
+    "N": 0.86595,
+    "F": 0.89817,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 28734,
+    "completion_tokens": 2487,
+    "total_tokens": 31221,
+    "cached_calls": 11,
+    "seconds": 69.85
+   }
+  },
+  {
+   "iter": 22,
+   "target": "A",
+   "priorities": {
+    "N": 0.0335,
+    "F": 0.0255,
+    "D": 0.0406,
+    "A": 0.2,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.84215,
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 30050,
+    "completion_tokens": 2598,
+    "total_tokens": 32648,
+    "cached_calls": 11,
+    "seconds": 73.54
+   }
+  },
+  {
+   "iter": 23,
+   "target": "A",
+   "priorities": {
+    "N": 0.0327,
+    "F": 0.024,
+    "D": 0.0406,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface, wherein the converter component automatically selects the subset of conversion functions based on the user preferences and the converter component updates the data in the control system with the converted data.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79812,
+    "B": 0.6349,
+    "N": 0.87317,
+    "F": 0.9099,
+    "D": 0.8375,
+    "A": 0.55,
+    "K": 0.07996
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 31382,
+    "completion_tokens": 2741,
+    "total_tokens": 34123,
+    "cached_calls": 11,
+    "seconds": 77.56
+   }
+  },
+  {
+   "iter": 24,
+   "target": "A",
+   "priorities": {
+    "N": 0.0327,
+    "F": 0.024,
+    "D": 0.0406,
+    "A": 0.2,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and presenting the converted data to the user via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77856,
+    "B": 0.88174,
+    "N": 0.7932,
+    "F": 0.88296,
+    "D": 0.86667,
+    "A": 0.65,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 32714,
+    "completion_tokens": 2816,
+    "total_tokens": 35530,
+    "cached_calls": 11,
+    "seconds": 79.59
+   }
+  },
+  {
+   "iter": 25,
+   "target": "A",
+   "priorities": {
+    "N": 0.0327,
+    "F": 0.024,
+    "D": 0.0406,
+    "A": 0.1,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions, convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface; wherein the converter component identifies a user, receives a conversion selection from the user, automatically selects a specified subset of engineering unit conversions and/or language conversions based on user preferences, converts the data associated with the control system in accordance with the subset, and presents the converted data to the user via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72902,
+    "B": 0.55077,
+    "N": 0.82664,
+    "F": 0.91294,
+    "D": 0.8375,
+    "A": 0.49,
+    "K": 0.44196
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 34533,
+    "completion_tokens": 3125,
+    "total_tokens": 37658,
+    "cached_calls": 11,
+    "seconds": 88.3
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'pre-populated'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "A",
+   "priorities": {
+    "N": 0.0327,
+    "F": 0.024,
+    "D": 0.0406,
+    "A": 0.05,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system with the converted data; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82892,
+    "B": 0.73739,
+    "N": 0.86758,
+    "F": 0.90402,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 35865,
+    "completion_tokens": 3240,
+    "total_tokens": 39105,
+    "cached_calls": 11,
+    "seconds": 91.63
+   }
+  },
+  {
+   "iter": 27,
+   "target": "D",
+   "priorities": {
+    "N": 0.0327,
+    "F": 0.024,
+    "D": 0.0406,
+    "A": 0.025,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; identifying a subset of conversion functions based on user preferences using a converter component; converting data associated with a control system in accordance with the identified subset of conversion functions to generate converted data using the converter component; and presenting the converted data to the user via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73385,
+    "B": 0.8519,
+    "N": 0.77078,
+    "F": 0.88599,
+    "D": 0.7125,
+    "A": 0.7,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 37143,
+    "completion_tokens": 3313,
+    "total_tokens": 40456,
+    "cached_calls": 11,
+    "seconds": 93.71
+   }
+  },
+  {
+   "iter": 28,
+   "target": "N",
+   "priorities": {
+    "N": 0.0327,
+    "F": 0.024,
+    "D": 0.0203,
+    "A": 0.025,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; using a converter component to automatically select a subset of conversion functions based on user preferences, including automatic selection of engineering unit and language conversions, to convert data associated with a control system and generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81354,
+    "B": 0.87041,
+    "N": 0.8728,
+    "F": 0.8582,
+    "D": 0.86667,
+    "A": 0.45,
+    "K": 0.07996
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 38415,
+    "completion_tokens": 3400,
+    "total_tokens": 41815,
+    "cached_calls": 11,
+    "seconds": 96.48
+   }
+  },
+  {
+   "iter": 29,
+   "target": "A",
+   "priorities": {
+    "N": 0.0164,
+    "F": 0.024,
+    "D": 0.0203,
+    "A": 0.025,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions, identify a user, and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82972,
+    "B": 0.73936,
+    "N": 0.85991,
+    "F": 0.89993,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.04877
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 39747,
+    "completion_tokens": 3516,
+    "total_tokens": 43263,
+    "cached_calls": 11,
+    "seconds": 99.44
+   }
+  },
+  {
+   "iter": 30,
+   "target": "F",
+   "priorities": {
+    "N": 0.0164,
+    "F": 0.024,
+    "D": 0.0203,
+    "A": 0.0125,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; identifying a user by a converter component; automatically selecting a subset of conversion functions based on user preferences by the converter component, wherein the subset of conversion functions includes engineering unit (EU) and language conversions; converting data associated with a control system in accordance with the identified subset of conversion functions to generate converted data by the converter component, thereby updating the data in the control system; and presenting the converted data to the user via the user interface by the converter component; and allowing the user to add, modify, or remove conversion functions via the user interface by the converter component.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79292,
+    "B": 0.65268,
+    "N": 0.88132,
+    "F": 0.96327,
+    "D": 0.77,
+    "A": 0.65,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 41522,
+    "completion_tokens": 3786,
+    "total_tokens": 45308,
+    "cached_calls": 12,
+    "seconds": 107.5
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'pre-populated'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "D",
+   "priorities": {
+    "N": 0.0164,
+    "F": 0.012,
+    "D": 0.0203,
+    "A": 0.0125,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; identifying a subset of conversion functions based on user preferences, wherein the conversion functions include automatic selection of engineering unit and language conversions; converting data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and presenting the converted data to the user via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73942,
+    "B": 0.77806,
+    "N": 0.78476,
+    "F": 0.89983,
+    "D": 0.7125,
+    "A": 0.7,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 42800,
+    "completion_tokens": 3874,
+    "total_tokens": 46674,
+    "cached_calls": 12,
+    "seconds": 110.36
+   }
+  },
+  {
+   "iter": 32,
+   "target": "N",
+   "priorities": {
+    "N": 0.0164,
+    "F": 0.012,
+    "D": 0.0102,
+    "A": 0.0125,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; using a converter component to automatically select a subset of conversion functions based on user preferences, wherein the subset includes engineering unit and language conversions, to convert data associated with a control system, thereby generating converted data, and presenting the converted data to the user via the user interface; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.82991,
+    "B": 0.80899,
+    "N": 0.85549,
+    "F": 0.88337,
+    "D": 1.0,
+    "A": 0.45,
+    "K": 0.13929
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 44072,
+    "completion_tokens": 3966,
+    "total_tokens": 48038,
+    "cached_calls": 12,
+    "seconds": 113.17
+   }
+  },
+  {
+   "iter": 33,
+   "target": "A",
+   "priorities": {
+    "N": 0.0082,
+    "F": 0.012,
+    "D": 0.0102,
+    "A": 0.0125,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; using a converter component to identify a subset of conversion functions, including automatic selection of engineering unit and language conversions based on user preferences, and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78724,
+    "B": 0.85787,
+    "N": 0.83805,
+    "F": 0.87629,
+    "D": 0.86667,
+    "A": 0.45,
+    "K": 0.1948
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 45404,
+    "completion_tokens": 4061,
+    "total_tokens": 49465,
+    "cached_calls": 12,
+    "seconds": 116.14
+   }
+  },
+  {
+   "iter": 34,
+   "target": "F",
+   "priorities": {
+    "N": 0.0082,
+    "F": 0.012,
+    "D": 0.0102,
+    "A": 0.0063,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: identifying a user via a converter component; receiving a conversion selection from the user via a user interface; automatically selecting a subset of conversion functions based on user preferences using the converter component, wherein the subset of conversion functions includes engineering unit (EU) and language conversions; converting data associated with a control system in accordance with the selected subset of conversion functions to generate converted data using the converter component; and presenting the converted data to the user via the user interface; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79708,
+    "B": 0.68661,
+    "N": 0.90656,
+    "F": 0.95885,
+    "D": 0.77,
+    "A": 0.65,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 46692,
+    "completion_tokens": 4177,
+    "total_tokens": 50869,
+    "cached_calls": 12,
+    "seconds": 119.21
+   }
+  },
+  {
+   "iter": 35,
+   "target": "D",
+   "priorities": {
+    "N": 0.0082,
+    "F": 0.006,
+    "D": 0.0102,
+    "A": 0.0063,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; identifying a subset of conversion functions based on user preferences using a converter component; converting data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and presenting the converted data to the user via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73329,
+    "B": 0.84653,
+    "N": 0.76764,
+    "F": 0.8863,
+    "D": 0.7125,
+    "A": 0.7,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 48457,
+    "completion_tokens": 4392,
+    "total_tokens": 52849,
+    "cached_calls": 13,
+    "seconds": 125.31
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'pre-populated'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "N",
+   "priorities": {
+    "N": 0.0082,
+    "F": 0.006,
+    "D": 0.0051,
+    "A": 0.0063,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; using a converter component to automatically select a subset of conversion functions based on user preferences, wherein the subset includes automatic selection of engineering unit and language conversions, and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7818,
+    "B": 0.79583,
+    "N": 0.86067,
+    "F": 0.87838,
+    "D": 0.86667,
+    "A": 0.45,
+    "K": 0.24673
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 49729,
+    "completion_tokens": 4491,
+    "total_tokens": 54220,
+    "cached_calls": 13,
+    "seconds": 127.79
+   }
+  },
+  {
+   "iter": 37,
+   "target": "A",
+   "priorities": {
+    "N": 0.0041,
+    "F": 0.006,
+    "D": 0.0051,
+    "A": 0.0063,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface; wherein the converter component identifies a user, receives a conversion selection from the user, automatically selects a subset of conversion functions based on user preferences, converts the data associated with the control system in accordance with the selected subset of conversion functions, and presents the converted data to the user via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77608,
+    "B": 0.55077,
+    "N": 0.83292,
+    "F": 0.90808,
+    "D": 0.8375,
+    "A": 0.49,
+    "K": 0.20811
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 51061,
+    "completion_tokens": 4661,
+    "total_tokens": 55722,
+    "cached_calls": 13,
+    "seconds": 132.49
+   }
+  },
+  {
+   "iter": 38,
+   "target": "F",
+   "priorities": {
+    "N": 0.0041,
+    "F": 0.006,
+    "D": 0.0051,
+    "A": 0.0031,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: identifying a user via a user interface; receiving a conversion selection from the user via the user interface; automatically selecting a subset of conversion functions based on user preferences using a converter component, wherein the subset of conversion functions includes engineering unit (EU) and language conversions; converting data associated with a control system in accordance with the selected subset of conversion functions to generate converted data using the converter component; presenting the converted data to the user via the user interface; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.81249,
+    "B": 0.68858,
+    "N": 0.884,
+    "F": 0.95846,
+    "D": 0.87,
+    "A": 0.65,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 52349,
+    "completion_tokens": 4776,
+    "total_tokens": 57125,
+    "cached_calls": 13,
+    "seconds": 135.78
+   }
+  },
+  {
+   "iter": 39,
+   "target": "D",
+   "priorities": {
+    "N": 0.0041,
+    "F": 0.003,
+    "D": 0.0051,
+    "A": 0.0031,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; identifying a subset of conversion functions based on user preferences using a converter component; converting data associated with a control system in accordance with the identified subset of conversion functions to generate converted data using the converter component; and presenting the converted data to the user via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73385,
+    "B": 0.8519,
+    "N": 0.77078,
+    "F": 0.88599,
+    "D": 0.7125,
+    "A": 0.7,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 53627,
+    "completion_tokens": 4849,
+    "total_tokens": 58476,
+    "cached_calls": 13,
+    "seconds": 138.19
+   }
+  },
+  {
+   "iter": 40,
+   "target": "N",
+   "priorities": {
+    "N": 0.0041,
+    "F": 0.003,
+    "D": 0.0025,
+    "A": 0.0031,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; identifying a subset of conversion functions usable to convert data associated with a control system based at least in part on user preferences, wherein the subset of conversion functions includes automatic selection of engineering unit and language conversions; using a converter component to convert the data associated with the control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and presenting the converted data to the user via the user interface, wherein the method further comprises allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75029,
+    "B": 0.6246,
+    "N": 0.84094,
+    "F": 0.89799,
+    "D": 0.7125,
+    "A": 0.7,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving a conversion selection from a user via a user interface; presenting a pre-populated table of conversion functions to the user, wherein the conversion functions include automatic selection of engineering unit and language conversions based on user preferences; using a converter component to identify a subset of conversion functions and convert data associated with a control system in accordance with the identified subset of conversion functions to generate converted data, thereby updating the data in the control system; and allowing the user to add, modify, or remove conversion functions via the user interface.",
+   "U": 0.842145214430834,
+   "U_all": 0.8259840613694687,
+   "scores": {
+    "B": 0.74518,
+    "N": 0.86915,
+    "F": 0.90408,
+    "D": 0.8375,
+    "A": 0.4,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 55386,
+    "completion_tokens": 5117,
+    "total_tokens": 60503,
+    "cached_calls": 14,
+    "seconds": 145.27
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'pre-populated'"
+    ],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 297.7,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1729,
+  "completion_tokens": 75,
+  "total_tokens": 1804,
+  "cached_calls": 0,
+  "seconds": 5.8
+ }
+}

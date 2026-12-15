@@ -1,0 +1,163 @@
+{
+ "problem": "To improve overall characteristics including residual image of the scintillator layer in a radiation detector.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "photoelectric conversion substrate",
+   "type": "component",
+   "essential": true,
+   "genus": "substrate"
+  },
+  {
+   "id": "E2",
+   "name": "scintillator layer",
+   "type": "component",
+   "essential": true,
+   "genus": "layer"
+  },
+  {
+   "id": "E3",
+   "name": "phosphor",
+   "type": "material",
+   "essential": true,
+   "genus": "material"
+  },
+  {
+   "id": "E4",
+   "name": "CsI",
+   "type": "material",
+   "essential": true,
+   "genus": "halide"
+  },
+  {
+   "id": "E5",
+   "name": "Tl",
+   "type": "material",
+   "essential": true,
+   "genus": "activator"
+  },
+  {
+   "id": "E6",
+   "name": "support substrate",
+   "type": "component",
+   "essential": false,
+   "genus": "substrate"
+  },
+  {
+   "id": "E7",
+   "name": "control electrode",
+   "type": "component",
+   "essential": false,
+   "genus": "electrode"
+  },
+  {
+   "id": "E8",
+   "name": "read electrode",
+   "type": "component",
+   "essential": false,
+   "genus": "electrode"
+  },
+  {
+   "id": "E9",
+   "name": "pixel electrode",
+   "type": "component",
+   "essential": false,
+   "genus": "electrode"
+  },
+  {
+   "id": "E10",
+   "name": "photoelectric conversion element",
+   "type": "component",
+   "essential": false,
+   "genus": "element"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "converting",
+   "subject": "E1",
+   "object": "E2",
+   "description": "converts light to an electrical signal",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "converting",
+   "subject": "E2",
+   "object": "E10",
+   "description": "converts externally incident radiation to light",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "forming",
+   "subject": null,
+   "object": "E3",
+   "description": "forms a phosphor containing Tl as an activator in CsI",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "depositing",
+   "subject": "E3",
+   "object": "E1",
+   "description": "deposits a high-brightness fluorescent material in a columnar shape",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "stacking",
+   "subject": "E4",
+   "object": "E1",
+   "description": "stacks a reflective layer on the scintillator layer",
+   "essential": false
+  },
+  {
+   "id": "A6",
+   "verb": "stacking",
+   "subject": "E5",
+   "object": "E3",
+   "description": "stacks a protective layer on the reflective layer",
+   "essential": false
+  },
+  {
+   "id": "A7",
+   "verb": "stacking",
+   "subject": "E6",
+   "object": "E1",
+   "description": "stacks a support substrate on the photoelectric conversion substrate",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E2",
+   "relation": "made of",
+   "target": "E3"
+  },
+  {
+   "source": "E3",
+   "relation": "contains",
+   "target": "E4"
+  },
+  {
+   "source": "E4",
+   "relation": "contains",
+   "target": "E5"
+  }
+ ],
+ "inventive_features": [
+  "Phosphor containing Tl as an activator in CsI",
+  "Activator concentration of 1.6 mass %\u00b10.4 mass %",
+  "Concentration distribution of activator within \u00b115%"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3745,
+  "completion_tokens": 861,
+  "total_tokens": 4606,
+  "cached_calls": 0,
+  "seconds": 29.63
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "problem": "To provide a golf ball coating composition that ensures workability such as pot life while maintaining adhesion property, yellowing resistance, and eliminates the need for an adhesion pretreatment step.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "carboxylic branched chain-cutting agent",
+   "type": "component",
+   "essential": true,
+   "genus": "compound"
+  },
+  {
+   "id": "E2",
+   "name": "golf ball cover ionomer resin",
+   "type": "material",
+   "essential": true,
+   "genus": "resin"
+  },
+  {
+   "id": "E3",
+   "name": "coating resin",
+   "type": "material",
+   "essential": true,
+   "genus": "resin"
+  },
+  {
+   "id": "E4",
+   "name": "adhesion pretreatment step",
+   "type": "action",
+   "essential": false,
+   "genus": "treatment"
+  },
+  {
+   "id": "E5",
+   "name": "top coating",
+   "type": "action",
+   "essential": true,
+   "genus": "coating"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "comprises",
+   "subject": null,
+   "object": "E1",
+   "description": "The carboxylic branched chain-cutting agent comprises a compound represented by formula 1.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "comprises",
+   "subject": "E2",
+   "object": "E1",
+   "description": "The golf ball cover ionomer resin comprises the carboxylic branched chain-cutting agent.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "contains",
+   "subject": "E3",
+   "object": "E1",
+   "description": "The coating resin contains the carboxylic branched chain-cutting agent.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "forms",
+   "subject": "E1",
+   "object": "bridge",
+   "description": "The carboxylic branched chain-cutting agent forms a bridge between the cover resin and the coating resin.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "omits",
+   "subject": "E4",
+   "object": null,
+   "description": "The method omits the adhesion pretreatment step.",
+   "essential": false
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "cleaves",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "forms",
+   "target": "bridge"
+  },
+  {
+   "source": "E3",
+   "relation": "contains",
+   "target": "E1"
+  }
+ ],
+ "inventive_features": [
+  "Ensures workability such as pot life while maintaining adhesion property and yellowing resistance",
+  "Eliminates the need for an adhesion pretreatment step"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3632,
+  "completion_tokens": 633,
+  "total_tokens": 4265,
+  "cached_calls": 0,
+  "seconds": 29.08
+ }
+}

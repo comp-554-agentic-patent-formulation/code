@@ -1,0 +1,226 @@
+{
+ "patent_id": "14991389",
+ "condition": "self_refine",
+ "initial": {
+  "claim": "A computer-implemented method comprising: capturing an image including a code symbol with a camera; displaying the image on a visual display; determining whether the code symbol in the image is readable by a processor; displaying a positive indicator overlaying the code symbol on the visual display when the processor determines that the code symbol is readable; and reading the code symbol in the image in response to a selection input received from a user interface system.",
+  "U": 0.8629365233434917,
+  "U_all": 0.8629365233434917,
+  "scores": {
+   "B": 0.80892,
+   "N": 0.76237,
+   "F": 0.96383,
+   "D": 0.95,
+   "A": 0.3075,
+   "K": 0.0
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display of a mobile device; determining whether the QR code symbol in the image is readable by the processor; displaying a positive visual overlay, which is a green rectangle, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable, and displaying a negative visual overlay, which is a red rectangle, when the processor determines that the QR code symbol is not readable, and prompting the user to reposition or rescan the QR code symbol when the processor determines that the QR code symbol is not readable.",
+ "final_U": 0.6705800161211487,
+ "final_U_all": 0.6705800161211487,
+ "iterations": 8,
+ "stopped_by_model": false,
+ "usage": {
+  "calls": 16,
+  "prompt_tokens": 8311,
+  "completion_tokens": 3172,
+  "total_tokens": 11483,
+  "cached_calls": 0,
+  "seconds": 84.27
+ },
+ "history": [
+  {
+   "iter": 1,
+   "feedback": "Scope: The claim is somewhat broad but could be more specific. Consider adding details about the positive indicator (e.g., its appearance or function) and the nature of the code symbol (e.g., QR code, barcode). This would align better with the inventive features mentioned in the summary.\n\nClarity and Definiteness: The claim is clear and definite. However, consider specifying what constitutes a \"positive indicator\" to enhance clarity.\n\nAntecedent Basis: The claim has good antecedent basis. Each element is clearly linked to the previous elements.\n\nSupport in the Disclosure: The claim is supported by the disclosure. All elements are described in the problem and solution sections.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas. It involves improvements in user interface and interaction with code symbols, which are concrete technical solutions.\n\nFeedback: Consider specifying the nature of the positive indicator and the type of code symbol. Otherwise, the claim is well-drafted.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display; determining whether the QR code symbol in the image is readable by a processor; displaying a positive indicator, which is a green border, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable; and reading the QR code symbol in the image in response to a selection input received from a user interface system.",
+   "U": 0.8493798598113749,
+   "U_all": 0.8493798598113749,
+   "scores": {
+    "B": 0.79286,
+    "N": 0.77224,
+    "F": 0.88868,
+    "D": 0.95,
+    "A": 0.3075,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 921,
+    "completion_tokens": 307,
+    "total_tokens": 1228,
+    "cached_calls": 0,
+    "seconds": 8.95
+   }
+  },
+  {
+   "iter": 2,
+   "feedback": "Scope: The claim is broader than necessary. It should be limited to the inventive features mentioned in the summary, such as the use of positive and negative indicators and user selection. Consider removing the step of reading the QR code symbol if it is not supported by the inventive features.\n\nClarity and Definiteness: The term \"positive indicator\" is clear but \"green border\" is more specific and preferred. Ensure consistency.\n\nAntecedent Basis: The term \"processor\" is used without clear antecedent basis in the first sentence. Add \"the processor\" to clarify.\n\nSupport in the Disclosure: The claim steps are supported by the disclosure, but the step of reading the QR code symbol may not be directly supported by the inventive features described.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and is likely eligible under 35 U.S.C. \u00a7 101.\n\nRevised Claim:\nA computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display; determining whether the QR code symbol in the image is readable by the processor; displaying a positive indicator, which is a green border, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable; and receiving a selection input from a user interface system to read the QR code symbol.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display; determining whether the QR code symbol in the image is readable by the processor; displaying a positive indicator, which is a green border, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable; and receiving a selection input from a user interface system to read the QR code symbol.",
+   "U": 0.8039629374022764,
+   "U_all": 0.8039629374022764,
+   "scores": {
+    "B": 0.80113,
+    "N": 0.77453,
+    "F": 0.88909,
+    "D": 0.95,
+    "A": 0.3075,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 1939,
+    "completion_tokens": 682,
+    "total_tokens": 2621,
+    "cached_calls": 0,
+    "seconds": 19.8
+   }
+  },
+  {
+   "iter": 3,
+   "feedback": "**Scope:** The claim is somewhat broad but could be more specific. Consider narrowing the scope by specifying the type of QR code symbol or adding steps related to the inventive features like the positive and negative indicators.\n\n**Clarity and Definiteness:** The claim is clear and definite. However, \"green border\" should be defined or replaced with a more generic term like \"positive indicator.\"\n\n**Antecedent Basis:** The claim has good antecedent basis. \"Processor,\" \"camera,\" and \"visual display\" are all clearly referenced earlier in the claim.\n\n**Support in the Disclosure:** The claim is supported by the disclosure. All elements are described in the invention summary.\n\n**Patent-Eligibility:** The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas. However, ensure that the claim does not preempt all possible implementations of the invention.\n\n**Actionable Feedback:**\n1. Specify the type of QR code symbol (e.g., \"QR code symbol\").\n2. Consider adding steps related to the positive and negative indicators.\n3. Replace \"green border\" with \"positive indicator.\"\n\n**Revised Claim:**\nA computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display; determining whether the QR code symbol in the image is readable by the processor; displaying a positive indicator, which is a visual overlay, overlaying the QR code symbol on the visual display when the p",
+   "claim": "A computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display; determining whether the QR code symbol in the image is readable by the processor; displaying a positive indicator, which is a visual overlay, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable; and receiving a selection input from a user interface system to read the QR code symbol, wherein the method further comprises displaying a negative indicator, which is a red border, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is not readable.",
+   "U": 0.7463841792595876,
+   "U_all": 0.7463841792595876,
+   "scores": {
+    "B": 0.6782,
+    "N": 0.82295,
+    "F": 0.90005,
+    "D": 0.95,
+    "A": 0.3075,
+    "K": 0.5654
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 2994,
+    "completion_tokens": 1143,
+    "total_tokens": 4137,
+    "cached_calls": 0,
+    "seconds": 32.65
+   }
+  },
+  {
+   "iter": 4,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to focus more on the inventive features. Consider removing the step of displaying a negative indicator since it is not mentioned as an inventive feature in the summary.\n\nClarity and Definiteness: Clear and definite, though \"visual overlay\" and \"red border\" should be defined or replaced with more precise terms if necessary.\n\nAntecedent Basis: Proper antecedent basis for all elements.\n\nSupport in the Disclosure: Well-supported.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\nRevised Claim:\nA computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display; determining whether the QR code symbol in the image is readable by the processor; displaying a positive indicator, which is a visual overlay, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable; and receiving a selection input from a user interface system to read the QR code symbol.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display; determining whether the QR code symbol in the image is readable by the processor; displaying a positive indicator, which is a visual overlay, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable; and receiving a selection input from a user interface system to read the QR code symbol.",
+   "U": 0.8098563593328767,
+   "U_all": 0.8098563593328767,
+   "scores": {
+    "B": 0.80113,
+    "N": 0.78546,
+    "F": 0.91352,
+    "D": 0.95,
+    "A": 0.3075,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 4028,
+    "completion_tokens": 1466,
+    "total_tokens": 5494,
+    "cached_calls": 0,
+    "seconds": 41.42
+   }
+  },
+  {
+   "iter": 5,
+   "feedback": "**Scope:** The claim is somewhat broad but could be more specific. Consider adding details about the positive indicator (e.g., its appearance, duration) and the user interface system (e.g., touch screen, buttons). This would align better with the inventive features mentioned in the summary.\n\n**Clarity and Definiteness:** The claim is clear and definite. However, \"visual overlay\" could be more specific (e.g., color, shape).\n\n**Antecedent Basis:** The term \"processor\" is used without prior introduction, which might need clarification. It\u2019s implied but not explicitly stated.\n\n**Support in the Disclosure:** The claim is supported by the disclosure, but the specific details about the positive indicator and user interface system should be included or referenced.\n\n**Patent-Eligibility:** The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena. However, ensure that the claim does not overly rely on well-understood, routine, conventional activity in the field.\n\n**Actionable Feedback:**\n1. Add more detail about the positive indicator (e.g., color, shape).\n2. Ensure the processor is properly introduced.\n3. Consider adding a step for displaying a negative indicator when the code symbol is not readable.\n\n**Revised Claim:**\nA computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display; determining whether the QR code symbol in the i",
+   "claim": "A computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display; determining whether the QR code symbol in the image is readable by the processor; displaying a positive visual overlay, which is a green rectangle, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable, and displaying a negative visual overlay, which is a red rectangle, when the processor determines that the QR code symbol is not readable; and receiving a selection input from a user interface system, such as a touch screen, to read the QR code symbol.",
+   "U": 0.7373315763457112,
+   "U_all": 0.7373315763457112,
+   "scores": {
+    "B": 0.74662,
+    "N": 0.81496,
+    "F": 0.86998,
+    "D": 0.95,
+    "A": 0.3075,
+    "K": 0.65006
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 5145,
+    "completion_tokens": 1984,
+    "total_tokens": 7129,
+    "cached_calls": 0,
+    "seconds": 55.48
+   }
+  },
+  {
+   "iter": 6,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be more specific about the nature of the \"positive\" and \"negative\" visual overlays. Consider specifying that they are green and red rectangles, respectively, to align with the invention summary.\n\nClarity and Definiteness: The claim is clear and definite, though it would be better to explicitly state that the \"visual display\" is part of the mobile device or system.\n\nAntecedent Basis: The term \"processor\" has antecedent basis in the claim, but \"visual display\" should be clearly linked to the mobile device or system to avoid ambiguity.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure, which describes the essential elements and actions.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to abstract ideas or natural phenomena, thus it is likely eligible.\n\nActionable Feedback:\n1. Specify the nature of the positive and negative visual overlays.\n2. Clarify the relationship between the \"visual display\" and the mobile device/system.\n\nRevised Claim:\nA computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display of a mobile device; determining whether the QR code symbol in the image is readable by the processor; displaying a positive visual overlay, which is a green rectangle, overlaying the QR code symbol on the visual display when the processor determin",
+   "claim": "A computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display of a mobile device; determining whether the QR code symbol in the image is readable by the processor; displaying a positive visual overlay, which is a green rectangle, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable, and displaying a negative visual overlay, which is a red rectangle, when the processor determines that the QR code symbol is not readable; and receiving a selection input from a user interface system, such as a touch screen, to read the QR code symbol.",
+   "U": 0.7128154703022661,
+   "U_all": 0.7128154703022661,
+   "scores": {
+    "B": 0.73794,
+    "N": 0.82492,
+    "F": 0.8716,
+    "D": 0.8,
+    "A": 0.3075,
+    "K": 0.65006
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 6293,
+    "completion_tokens": 2469,
+    "total_tokens": 8762,
+    "cached_calls": 0,
+    "seconds": 68.19
+   }
+  },
+  {
+   "iter": 7,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be slightly narrowed to better reflect the inventive features. Consider removing the step of \"receiving a selection input\" since it is not explicitly mentioned in the summary as an inventive feature.\n\nClarity and Definiteness: The claim is clear and definite.\n\nAntecedent Basis: The term \"processor\" has adequate antecedent basis.\n\nSupport in the Disclosure: The claim steps are well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea without significantly more.\n\nRevised Claim:\nA computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display of a mobile device; determining whether the QR code symbol in the image is readable by the processor; displaying a positive visual overlay, which is a green rectangle, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable, and displaying a negative visual overlay, which is a red rectangle, when the processor determines that the QR code symbol is not readable.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display of a mobile device; determining whether the QR code symbol in the image is readable by the processor; displaying a positive visual overlay, which is a green rectangle, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable, and displaying a negative visual overlay, which is a red rectangle, when the processor determines that the QR code symbol is not readable.",
+   "U": 0.752418416041644,
+   "U_all": 0.752418416041644,
+   "scores": {
+    "B": 0.80797,
+    "N": 0.76921,
+    "F": 0.84895,
+    "D": 0.9375,
+    "A": 0.3375,
+    "K": 0.51162
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 7333,
+    "completion_tokens": 2814,
+    "total_tokens": 10147,
+    "cached_calls": 0,
+    "seconds": 76.18
+   }
+  },
+  {
+   "iter": 8,
+   "feedback": "Scope: The claim is broadly supported by the disclosure but could be more specific about the actions taken when the QR code is not readable. Consider adding steps such as prompting the user to reposition or rescan the QR code.\n\nClarity and Definiteness: The claim is clear and definite. However, \"positive visual overlay\" and \"negative visual overlay\" could be more descriptive to avoid any ambiguity.\n\nAntecedent Basis: The claim has good antecedent basis, but \"processor\" should be clearly linked to the actions it performs.\n\nSupport in the Disclosure: The claim is well-supported by the disclosure.\n\nPatent-Eligibility: The claim appears to be directed to a practical application and does not appear to be directed to an abstract idea. However, ensure that the claim does not preempt all possible implementations of the invention.\n\nActionable Feedback: \n1. Add a step for handling unreadable QR codes, e.g., prompting the user.\n2. Make \"positive visual overlay\" and \"negative visual overlay\" more descriptive.\n3. Ensure \"processor\" is clearly linked to its actions.\n\nSTOP",
+   "claim": "A computer-implemented method comprising: capturing an image including a QR code symbol with a camera; displaying the image on a visual display of a mobile device; determining whether the QR code symbol in the image is readable by the processor; displaying a positive visual overlay, which is a green rectangle, overlaying the QR code symbol on the visual display when the processor determines that the QR code symbol is readable, and displaying a negative visual overlay, which is a red rectangle, when the processor determines that the QR code symbol is not readable, and prompting the user to reposition or rescan the QR code symbol when the processor determines that the QR code symbol is not readable.",
+   "U": 0.6705800161211487,
+   "U_all": 0.6705800161211487,
+   "scores": {
+    "B": 0.75876,
+    "N": 0.78155,
+    "F": 0.8346,
+    "D": 0.7875,
+    "A": 0.3375,
+    "K": 0.80144
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 8311,
+    "completion_tokens": 3172,
+    "total_tokens": 11483,
+    "cached_calls": 0,
+    "seconds": 84.27
+   }
+  }
+ ],
+ "wall_seconds": 87.8,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1835,
+  "completion_tokens": 86,
+  "total_tokens": 1921,
+  "cached_calls": 0,
+  "seconds": 2.42
+ }
+}

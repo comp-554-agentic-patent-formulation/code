@@ -1,0 +1,155 @@
+{
+ "problem": "To provide a mechanism for connecting electronic devices that can both mechanically and electrically engage with minimal user intervention.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "housing",
+   "type": "component",
+   "essential": true,
+   "genus": "enclosure"
+  },
+  {
+   "id": "E2",
+   "name": "magnets",
+   "type": "component",
+   "essential": true,
+   "genus": "magnet"
+  },
+  {
+   "id": "E3",
+   "name": "channels",
+   "type": "component",
+   "essential": true,
+   "genus": "path"
+  },
+  {
+   "id": "E4",
+   "name": "contact assembly",
+   "type": "component",
+   "essential": true,
+   "genus": "assembly"
+  },
+  {
+   "id": "E5",
+   "name": "terminals",
+   "type": "data",
+   "essential": true,
+   "genus": "electrical_connection"
+  },
+  {
+   "id": "E6",
+   "name": "leads",
+   "type": "component",
+   "essential": true,
+   "genus": "conductor"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "receiving",
+   "subject": null,
+   "object": "E1",
+   "description": "Receiving a housing with channels and magnets.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "moving",
+   "subject": "E2",
+   "object": "E1",
+   "description": "Moving magnets within the housing along channels.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "sliding",
+   "subject": "E4",
+   "object": "E1",
+   "description": "Sliding a contact assembly within the housing along a channel.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "forming",
+   "subject": "E4",
+   "object": "E5",
+   "description": "Forming an electrical connection between terminals and leads.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "drawing",
+   "subject": "E2",
+   "object": "E6",
+   "description": "Drawing magnets towards each other to create a magnetic field.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "defines",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E4"
+  },
+  {
+   "source": "E1",
+   "relation": "defines",
+   "target": "E5"
+  },
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E6"
+  },
+  {
+   "source": "E2",
+   "relation": "slides_along",
+   "target": "E3"
+  },
+  {
+   "source": "E4",
+   "relation": "slides_along",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "forms_magnetic_field_with",
+   "target": "E2"
+  },
+  {
+   "source": "E4",
+   "relation": "connects_to",
+   "target": "E5"
+  },
+  {
+   "source": "E2",
+   "relation": "connects_to",
+   "target": "E6"
+  }
+ ],
+ "inventive_features": [
+  "Movable magnetic contact assembly",
+  "Channels guiding the movement of magnets and contact assembly",
+  "Magnets forming a magnetic field to hold the devices together",
+  "Mechanical and electrical connection through magnets"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3756,
+  "completion_tokens": 762,
+  "total_tokens": 4518,
+  "cached_calls": 0,
+  "seconds": 27.07
+ }
+}

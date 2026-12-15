@@ -1,0 +1,1526 @@
+{
+ "patent_id": "14994525",
+ "condition": "opv_round_robin",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "round_robin",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to multiple NAND strings via their respective different select gates; and controlling the power and voltages supplied to the bit lines and the word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+  "U": 0.7065874648471026,
+  "U_all": 0.7065874648471026,
+  "scores": {
+   "B": 0.89657,
+   "N": 0.8668,
+   "F": 0.86691,
+   "D": 0.48333,
+   "A": 0.3875,
+   "K": 0.48658
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: connecting a common bit line to multiple strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+ "final_U": 0.8438291921135854,
+ "final_U_all": 0.8438291921135854,
+ "iterations": 40,
+ "converged_at": 23,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 53352,
+  "completion_tokens": 3231,
+  "total_tokens": 56583,
+  "cached_calls": 2,
+  "seconds": 99.54
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common line to multiple strings; connecting a common line to multiple strings via their respective different select gates; and controlling the power and voltages supplied to the lines during concurrent programming of multiple cells on the multiple strings.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.7675,
+    "B": 0.90804,
+    "N": 0.92972,
+    "F": 0.83823,
+    "D": 0.6,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: connecting a common line to multiple strings; connecting a common line to multiple strings via their respective different select gates; and controlling the power and voltages supplied to the lines during concurrent programming of multiple cells on the multiple strings.",
+   "U": 0.7675030791235143,
+   "U_all": 0.7675030791235143,
+   "scores": {
+    "B": 0.90804,
+    "N": 0.92972,
+    "F": 0.83823,
+    "D": 0.6,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1306,
+    "completion_tokens": 52,
+    "total_tokens": 1358,
+    "cached_calls": 0,
+    "seconds": 1.79
+   }
+  },
+  {
+   "iter": 2,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting each of the multiple NAND strings to a respective different select gate via a corresponding word line; and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73151,
+    "B": 0.83897,
+    "N": 0.87423,
+    "F": 0.86347,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: connecting a common line to multiple strings; connecting a common line to multiple strings via their respective different select gates; and controlling the power and voltages supplied to the lines during concurrent programming of multiple cells on the multiple strings.",
+   "U": 0.7675030791235143,
+   "U_all": 0.7675030791235143,
+   "scores": {
+    "B": 0.90804,
+    "N": 0.92972,
+    "F": 0.83823,
+    "D": 0.6,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2528,
+    "completion_tokens": 117,
+    "total_tokens": 2645,
+    "cached_calls": 0,
+    "seconds": 3.51
+   }
+  },
+  {
+   "iter": 3,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: connecting a bit line to multiple NAND strings; connecting a word line to the multiple NAND strings via their respective different select gates; and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74977,
+    "B": 0.89989,
+    "N": 0.87421,
+    "F": 0.91217,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: connecting a common line to multiple strings; connecting a common line to multiple strings via their respective different select gates; and controlling the power and voltages supplied to the lines during concurrent programming of multiple cells on the multiple strings.",
+   "U": 0.7675030791235143,
+   "U_all": 0.7675030791235143,
+   "scores": {
+    "B": 0.90804,
+    "N": 0.92972,
+    "F": 0.83823,
+    "D": 0.6,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 3786,
+    "completion_tokens": 175,
+    "total_tokens": 3961,
+    "cached_calls": 0,
+    "seconds": 5.44
+   }
+  },
+  {
+   "iter": 4,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to the multiple NAND strings via their respective different select gates; and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74026,
+    "B": 0.89657,
+    "N": 0.8633,
+    "F": 0.86933,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: connecting a common line to multiple strings; connecting a common line to multiple strings via their respective different select gates; and controlling the power and voltages supplied to the lines during concurrent programming of multiple cells on the multiple strings.",
+   "U": 0.7675030791235143,
+   "U_all": 0.7675030791235143,
+   "scores": {
+    "B": 0.90804,
+    "N": 0.92972,
+    "F": 0.83823,
+    "D": 0.6,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5014,
+    "completion_tokens": 238,
+    "total_tokens": 5252,
+    "cached_calls": 0,
+    "seconds": 7.39
+   }
+  },
+  {
+   "iter": 5,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting each of the multiple NAND strings to a common word line via their respective different select gates; and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72983,
+    "B": 0.83897,
+    "N": 0.86371,
+    "F": 0.86396,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: connecting a common line to strings; connecting a common line to strings via their respective different select gates; and controlling the power and voltages supplied to the lines during concurrent programming of multiple cells on the strings.",
+   "U": 0.7706003937995461,
+   "U_all": 0.7706003937995461,
+   "scores": {
+    "B": 0.91084,
+    "N": 0.92442,
+    "F": 0.85931,
+    "D": 0.6,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 6655,
+    "completion_tokens": 388,
+    "total_tokens": 7043,
+    "cached_calls": 0,
+    "seconds": 11.32
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'common'",
+     "redundant 'multiple' before 'strings'"
+    ],
+    "applied": true,
+    "U_before": 0.7675,
+    "U_after": 0.7706
+   }
+  },
+  {
+   "iter": 6,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings; connecting a common word line to the multiple NAND strings via their respective different select gates; and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74026,
+    "B": 0.89657,
+    "N": 0.8633,
+    "F": 0.86933,
+    "D": 0.48333,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: connecting a common line to strings; connecting a common line to strings via their respective different select gates; and controlling the power and voltages supplied to the lines during concurrent programming of multiple cells on the strings.",
+   "U": 0.7706003937995461,
+   "U_all": 0.7706003937995461,
+   "scores": {
+    "B": 0.91084,
+    "N": 0.92442,
+    "F": 0.85931,
+    "D": 0.6,
+    "A": 0.3875,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 7901,
+    "completion_tokens": 451,
+    "total_tokens": 8352,
+    "cached_calls": 0,
+    "seconds": 12.88
+   }
+  },
+  {
+   "iter": 7,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common line to strings via different select gates; and controlling power and voltages supplied to the lines during concurrent programming of multiple cells on the strings.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.80481,
+    "B": 0.95686,
+    "N": 0.96504,
+    "F": 0.79447,
+    "D": 0.6,
+    "A": 0.4875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: connecting a common line to strings via different select gates; and controlling power and voltages supplied to the lines during concurrent programming of multiple cells on the strings.",
+   "U": 0.804811623443169,
+   "U_all": 0.804811623443169,
+   "scores": {
+    "B": 0.95686,
+    "N": 0.96504,
+    "F": 0.79447,
+    "D": 0.6,
+    "A": 0.4875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 9193,
+    "completion_tokens": 490,
+    "total_tokens": 9683,
+    "cached_calls": 0,
+    "seconds": 14.05
+   }
+  },
+  {
+   "iter": 8,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings via their respective different select gates, each NAND string including multiple memory cells connected to a common word line via a different select gate; and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73854,
+    "B": 0.92534,
+    "N": 0.85824,
+    "F": 0.86862,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: connecting a common line to strings via different select gates; and controlling power and voltages supplied to the lines during concurrent programming of multiple cells on the strings.",
+   "U": 0.804811623443169,
+   "U_all": 0.804811623443169,
+   "scores": {
+    "B": 0.95686,
+    "N": 0.96504,
+    "F": 0.79447,
+    "D": 0.6,
+    "A": 0.4875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 10401,
+    "completion_tokens": 561,
+    "total_tokens": 10962,
+    "cached_calls": 0,
+    "seconds": 16.86
+   }
+  },
+  {
+   "iter": 9,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: connecting a bit line to a plurality of NAND strings via their respective select gates; connecting a word line to the plurality of NAND strings via their respective select gates; and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the plurality of NAND strings.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70837,
+    "B": 0.89069,
+    "N": 0.83742,
+    "F": 0.90975,
+    "D": 0.48333,
+    "A": 0.5875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: connecting a common line to strings via different select gates; and controlling power and voltages supplied to the lines during concurrent programming of multiple cells on the strings.",
+   "U": 0.804811623443169,
+   "U_all": 0.804811623443169,
+   "scores": {
+    "B": 0.95686,
+    "N": 0.96504,
+    "F": 0.79447,
+    "D": 0.6,
+    "A": 0.4875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 11643,
+    "completion_tokens": 627,
+    "total_tokens": 12270,
+    "cached_calls": 0,
+    "seconds": 18.87
+   }
+  },
+  {
+   "iter": 10,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings via their respective different select gates; and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71865,
+    "B": 0.94545,
+    "N": 0.8782,
+    "F": 0.83425,
+    "D": 0.425,
+    "A": 0.4875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: connecting a common line to a plurality of strings via different select gates; and controlling power and voltages supplied to the lines during concurrent programming of multiple cells on the strings.",
+   "U": 0.7994703713923023,
+   "U_all": 0.7994703713923023,
+   "scores": {
+    "B": 0.95444,
+    "N": 0.94427,
+    "F": 0.78562,
+    "D": 0.6,
+    "A": 0.4875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 13232,
+    "completion_tokens": 752,
+    "total_tokens": 13984,
+    "cached_calls": 0,
+    "seconds": 22.09
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'common'",
+     "missing article before 'strings'"
+    ],
+    "applied": true,
+    "U_before": 0.80481,
+    "U_after": 0.79947
+   }
+  },
+  {
+   "iter": 11,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each NAND string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple NAND strings through their respective select gates.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.83071,
+    "B": 0.93934,
+    "N": 0.91858,
+    "F": 0.82393,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.11012
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each NAND string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.8307053885649124,
+   "U_all": 0.8307053885649124,
+   "scores": {
+    "B": 0.93934,
+    "N": 0.91858,
+    "F": 0.82393,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.11012
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 14476,
+    "completion_tokens": 811,
+    "total_tokens": 15287,
+    "cached_calls": 0,
+    "seconds": 24.15
+   }
+  },
+  {
+   "iter": 12,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each NAND string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76435,
+    "B": 0.93718,
+    "N": 0.88609,
+    "F": 0.83963,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.13929
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each NAND string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.8307053885649124,
+   "U_all": 0.8307053885649124,
+   "scores": {
+    "B": 0.93934,
+    "N": 0.91858,
+    "F": 0.82393,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.11012
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 15731,
+    "completion_tokens": 872,
+    "total_tokens": 16603,
+    "cached_calls": 0,
+    "seconds": 26.03
+   }
+  },
+  {
+   "iter": 13,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.83957,
+    "B": 0.94247,
+    "N": 0.93344,
+    "F": 0.81351,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+   "U": 0.839570099861648,
+   "U_all": 0.839570099861648,
+   "scores": {
+    "B": 0.94247,
+    "N": 0.93344,
+    "F": 0.81351,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 17033,
+    "completion_tokens": 928,
+    "total_tokens": 17961,
+    "cached_calls": 0,
+    "seconds": 27.51
+   }
+  },
+  {
+   "iter": 14,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each NAND string including multiple memory cells connected to a common word line via their respective select gates, and controlling power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73197,
+    "B": 0.92012,
+    "N": 0.85828,
+    "F": 0.86933,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.31841
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+   "U": 0.839570099861648,
+   "U_all": 0.839570099861648,
+   "scores": {
+    "B": 0.94247,
+    "N": 0.93344,
+    "F": 0.81351,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 18259,
+    "completion_tokens": 1003,
+    "total_tokens": 19262,
+    "cached_calls": 0,
+    "seconds": 29.69
+   }
+  },
+  {
+   "iter": 15,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each NAND string including multiple memory cells connected to a common word line via their respective different select gates, and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71002,
+    "B": 0.92534,
+    "N": 0.87105,
+    "F": 0.88782,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 19904,
+    "completion_tokens": 1158,
+    "total_tokens": 21062,
+    "cached_calls": 0,
+    "seconds": 35.29
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": true,
+    "U_before": 0.83957,
+    "U_after": 0.76487
+   }
+  },
+  {
+   "iter": 16,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling the power and voltages supplied to the bit lines by the control circuit during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70111,
+    "B": 0.93265,
+    "N": 0.88186,
+    "F": 0.85374,
+    "D": 0.25,
+    "A": 0.125,
+    "K": 0.5866
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 21190,
+    "completion_tokens": 1223,
+    "total_tokens": 22413,
+    "cached_calls": 0,
+    "seconds": 37.46
+   }
+  },
+  {
+   "iter": 17,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and using one or more control circuits to concurrently program multiple memory cells on the multiple NAND strings through their respective select gates while controlling power and voltages supplied to the bit lines and word lines.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73907,
+    "B": 0.92785,
+    "N": 0.83605,
+    "F": 0.85477,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.24673
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 22440,
+    "completion_tokens": 1292,
+    "total_tokens": 23732,
+    "cached_calls": 0,
+    "seconds": 39.47
+   }
+  },
+  {
+   "iter": 18,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each NAND string including multiple memory cells, and controlling power and voltages supplied to the bit lines to concurrently program multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76147,
+    "B": 0.93827,
+    "N": 0.84714,
+    "F": 0.84576,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 23696,
+    "completion_tokens": 1352,
+    "total_tokens": 25048,
+    "cached_calls": 0,
+    "seconds": 41.04
+   }
+  },
+  {
+   "iter": 19,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.83957,
+    "B": 0.94247,
+    "N": 0.93344,
+    "F": 0.81351,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+   "U": 0.839570099861648,
+   "U_all": 0.839570099861648,
+   "scores": {
+    "B": 0.94247,
+    "N": 0.93344,
+    "F": 0.81351,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 24999,
+    "completion_tokens": 1408,
+    "total_tokens": 26407,
+    "cached_calls": 0,
+    "seconds": 43.09
+   }
+  },
+  {
+   "iter": 20,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75866,
+    "B": 0.93495,
+    "N": 0.86989,
+    "F": 0.85213,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.16751
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 26616,
+    "completion_tokens": 1557,
+    "total_tokens": 28173,
+    "cached_calls": 1,
+    "seconds": 48.24
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": true,
+    "U_before": 0.83957,
+    "U_after": 0.76487
+   }
+  },
+  {
+   "iter": 21,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells and a word line, and controlling power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates by one or more control circuits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74601,
+    "B": 0.92406,
+    "N": 0.89834,
+    "F": 0.88645,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.29531
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 27874,
+    "completion_tokens": 1627,
+    "total_tokens": 29501,
+    "cached_calls": 1,
+    "seconds": 50.5
+   }
+  },
+  {
+   "iter": 22,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling the power and voltages supplied to the bit lines and the word lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71532,
+    "B": 0.93265,
+    "N": 0.87192,
+    "F": 0.84788,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.42305
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 29160,
+    "completion_tokens": 1692,
+    "total_tokens": 30852,
+    "cached_calls": 1,
+    "seconds": 52.54
+   }
+  },
+  {
+   "iter": 23,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and using one or more control circuits to concurrently program multiple memory cells on the multiple NAND strings through their respective select gates while controlling the power and voltages supplied to the bit lines and word lines.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70217,
+    "B": 0.9266,
+    "N": 0.83881,
+    "F": 0.85428,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.46918
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 30410,
+    "completion_tokens": 1762,
+    "total_tokens": 32172,
+    "cached_calls": 1,
+    "seconds": 54.85
+   }
+  },
+  {
+   "iter": 24,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each NAND string including multiple memory cells, and controlling the power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72139,
+    "B": 0.93607,
+    "N": 0.88348,
+    "F": 0.83977,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.39347
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 31666,
+    "completion_tokens": 1824,
+    "total_tokens": 33490,
+    "cached_calls": 1,
+    "seconds": 57.3
+   }
+  },
+  {
+   "iter": 25,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.83957,
+    "B": 0.94247,
+    "N": 0.93344,
+    "F": 0.81351,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 33360,
+    "completion_tokens": 1966,
+    "total_tokens": 35326,
+    "cached_calls": 2,
+    "seconds": 62.29
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": true,
+    "U_before": 0.83957,
+    "U_after": 0.76487
+   }
+  },
+  {
+   "iter": 26,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and connecting a common word line to the multiple NAND strings via their respective different select gates, and controlling power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72494,
+    "B": 0.91318,
+    "N": 0.87416,
+    "F": 0.87271,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.37291
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 34590,
+    "completion_tokens": 2047,
+    "total_tokens": 36637,
+    "cached_calls": 2,
+    "seconds": 64.57
+   }
+  },
+  {
+   "iter": 27,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells and a word line, and controlling power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates by one or more control circuits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74601,
+    "B": 0.92406,
+    "N": 0.89834,
+    "F": 0.88645,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.29531
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 35848,
+    "completion_tokens": 2117,
+    "total_tokens": 37965,
+    "cached_calls": 2,
+    "seconds": 66.75
+   }
+  },
+  {
+   "iter": 28,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling the power and voltages supplied to the bit lines by the control circuit during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70111,
+    "B": 0.93265,
+    "N": 0.88186,
+    "F": 0.85374,
+    "D": 0.25,
+    "A": 0.125,
+    "K": 0.5866
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 37134,
+    "completion_tokens": 2182,
+    "total_tokens": 39316,
+    "cached_calls": 2,
+    "seconds": 68.76
+   }
+  },
+  {
+   "iter": 29,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates, thereby increasing the speed of programming the memory cells.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69424,
+    "B": 0.92277,
+    "N": 0.84345,
+    "F": 0.84993,
+    "D": 0.25,
+    "A": 0.0625,
+    "K": 0.6382
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7648651340166732,
+   "U_all": 0.7648651340166732,
+   "scores": {
+    "B": 0.93827,
+    "N": 0.87564,
+    "F": 0.83761,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.12483
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 38384,
+    "completion_tokens": 2256,
+    "total_tokens": 40640,
+    "cached_calls": 2,
+    "seconds": 71.14
+   }
+  },
+  {
+   "iter": 30,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling the power and voltages supplied to the bit lines to concurrently program multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7175,
+    "B": 0.93827,
+    "N": 0.8378,
+    "F": 0.83937,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.37291
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the plurality of NAND strings through their respective select gates.",
+   "U": 0.7555352851186093,
+   "U_all": 0.7555352851186093,
+   "scores": {
+    "B": 0.93381,
+    "N": 0.86218,
+    "F": 0.856,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.18127
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 40035,
+    "completion_tokens": 2418,
+    "total_tokens": 42453,
+    "cached_calls": 2,
+    "seconds": 75.6
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing antecedent for 'bit lines'",
+     "missing antecedent for 'NAND strings'"
+    ],
+    "applied": true,
+    "U_before": 0.76487,
+    "U_after": 0.75554
+   }
+  },
+  {
+   "iter": 31,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the lines during concurrent programming of multiple cells on the plurality of strings through their respective select gates.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.83816,
+    "B": 0.94247,
+    "N": 0.91474,
+    "F": 0.82374,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the lines during concurrent programming of multiple cells on the plurality of strings through their respective select gates.",
+   "U": 0.8381587251239032,
+   "U_all": 0.8381587251239032,
+   "scores": {
+    "B": 0.94247,
+    "N": 0.91474,
+    "F": 0.82374,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 41342,
+    "completion_tokens": 2474,
+    "total_tokens": 43816,
+    "cached_calls": 2,
+    "seconds": 77.34
+   }
+  },
+  {
+   "iter": 32,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the lines during concurrent programming of multiple memory cells on the plurality of NAND strings through their respective select gates by one or more control circuits.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75215,
+    "B": 0.93147,
+    "N": 0.87716,
+    "F": 0.84985,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.20811
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the lines during concurrent programming of multiple cells on the plurality of strings through their respective select gates.",
+   "U": 0.8381587251239032,
+   "U_all": 0.8381587251239032,
+   "scores": {
+    "B": 0.94247,
+    "N": 0.91474,
+    "F": 0.82374,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 42578,
+    "completion_tokens": 2540,
+    "total_tokens": 45118,
+    "cached_calls": 2,
+    "seconds": 78.94
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each NAND string including multiple memory cells and a word line, and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the plurality of NAND strings via their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7144,
+    "B": 0.92785,
+    "N": 0.87942,
+    "F": 0.88581,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.46918
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the lines during concurrent programming of multiple cells on the plurality of strings through their respective select gates.",
+   "U": 0.8381587251239032,
+   "U_all": 0.8381587251239032,
+   "scores": {
+    "B": 0.94247,
+    "N": 0.91474,
+    "F": 0.82374,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 43832,
+    "completion_tokens": 2607,
+    "total_tokens": 46439,
+    "cached_calls": 2,
+    "seconds": 80.96
+   }
+  },
+  {
+   "iter": 34,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and concurrently programming multiple memory cells on the plurality of NAND strings by applying programming voltages to the common bit line and the common word lines connected to the respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73965,
+    "B": 0.93265,
+    "N": 0.7965,
+    "F": 0.84104,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.1948
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the lines during concurrent programming of multiple cells on the plurality of strings through their respective select gates.",
+   "U": 0.8381587251239032,
+   "U_all": 0.8381587251239032,
+   "scores": {
+    "B": 0.94247,
+    "N": 0.91474,
+    "F": 0.82374,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.06449
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 45064,
+    "completion_tokens": 2672,
+    "total_tokens": 47736,
+    "cached_calls": 2,
+    "seconds": 82.83
+   }
+  },
+  {
+   "iter": 35,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates, thereby increasing the speed of programming.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72784,
+    "B": 0.92785,
+    "N": 0.86722,
+    "F": 0.84471,
+    "D": 0.25,
+    "A": 0.0625,
+    "K": 0.46026
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to a plurality of NAND strings via different select gates, each string including multiple memory cells, and controlling power and voltages supplied to the lines during concurrent programming of multiple memory cells on the plurality of strings through their respective select gates.",
+   "U": 0.7662354102394767,
+   "U_all": 0.7662354102394767,
+   "scores": {
+    "B": 0.93934,
+    "N": 0.8626,
+    "F": 0.84309,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.11012
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 46701,
+    "completion_tokens": 2827,
+    "total_tokens": 49528,
+    "cached_calls": 2,
+    "seconds": 87.47
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'"
+    ],
+    "applied": true,
+    "U_before": 0.83816,
+    "U_after": 0.76624
+   }
+  },
+  {
+   "iter": 36,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings via different select gates, each NAND string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.76655,
+    "B": 0.93934,
+    "N": 0.88492,
+    "F": 0.82266,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.11012
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings via different select gates, each NAND string including multiple memory cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "U": 0.7665498078386177,
+   "U_all": 0.7665498078386177,
+   "scores": {
+    "B": 0.93934,
+    "N": 0.88492,
+    "F": 0.82266,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.11012
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 47956,
+    "completion_tokens": 2886,
+    "total_tokens": 50842,
+    "cached_calls": 2,
+    "seconds": 88.86
+   }
+  },
+  {
+   "iter": 37,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to multiple strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.84383,
+    "B": 0.94447,
+    "N": 0.94391,
+    "F": 0.79487,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+   "U": 0.8438291921135854,
+   "U_all": 0.8438291921135854,
+   "scores": {
+    "B": 0.94447,
+    "N": 0.94391,
+    "F": 0.79487,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 49258,
+    "completion_tokens": 2940,
+    "total_tokens": 52198,
+    "cached_calls": 2,
+    "seconds": 90.43
+   }
+  },
+  {
+   "iter": 38,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings via different select gates, each NAND string including multiple memory cells connected to a common word line via their respective select gates, and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70645,
+    "B": 0.92785,
+    "N": 0.85837,
+    "F": 0.85021,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.46026
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+   "U": 0.8438291921135854,
+   "U_all": 0.8438291921135854,
+   "scores": {
+    "B": 0.94447,
+    "N": 0.94391,
+    "F": 0.79487,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 50481,
+    "completion_tokens": 3009,
+    "total_tokens": 53490,
+    "cached_calls": 2,
+    "seconds": 92.42
+   }
+  },
+  {
+   "iter": 39,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A method comprising: connecting a common bit line to multiple NAND strings via different select gates, each NAND string including multiple memory cells and a word line, and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings through their respective select gates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72278,
+    "B": 0.93147,
+    "N": 0.91447,
+    "F": 0.87019,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.44196
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+   "U": 0.8438291921135854,
+   "U_all": 0.8438291921135854,
+   "scores": {
+    "B": 0.94447,
+    "N": 0.94391,
+    "F": 0.79487,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 51733,
+    "completion_tokens": 3073,
+    "total_tokens": 54806,
+    "cached_calls": 2,
+    "seconds": 94.48
+   }
+  },
+  {
+   "iter": 40,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: connecting a common bit line to multiple NAND strings via different select gates, each NAND string including multiple memory cells connected to a common word line via their respective different select gates, and controlling the power and voltages supplied to the bit lines and word lines during concurrent programming of multiple memory cells on the multiple NAND strings.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70511,
+    "B": 0.9266,
+    "N": 0.85953,
+    "F": 0.85119,
+    "D": 0.25,
+    "A": 0.1875,
+    "K": 0.46918
+   },
+   "claim": "A computer-implemented method comprising: connecting a common bit line to multiple strings via different select gates, each string including multiple cells, and controlling power and voltages supplied to the bit lines during concurrent programming of multiple cells on the multiple strings through their respective select gates.",
+   "U": 0.8438291921135854,
+   "U_all": 0.8438291921135854,
+   "scores": {
+    "B": 0.94447,
+    "N": 0.94391,
+    "F": 0.79487,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.03278
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 53352,
+    "completion_tokens": 3231,
+    "total_tokens": 56583,
+    "cached_calls": 2,
+    "seconds": 99.54
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'common bit line'",
+     "missing article before 'multiple strings'"
+    ],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 310.8,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1857,
+  "completion_tokens": 63,
+  "total_tokens": 1920,
+  "cached_calls": 0,
+  "seconds": 5.12
+ }
+}

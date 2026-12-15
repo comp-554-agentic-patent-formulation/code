@@ -1,0 +1,140 @@
+{
+ "problem": "The current PaaS systems require cartridges to be generated and maintained by the PaaS system itself, limiting flexibility and adaptability.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "cartridge",
+   "type": "component",
+   "essential": true,
+   "genus": "software component"
+  },
+  {
+   "id": "E2",
+   "name": "cartridge manifest",
+   "type": "data",
+   "essential": true,
+   "genus": "metadata"
+  },
+  {
+   "id": "E3",
+   "name": "broker server",
+   "type": "actor",
+   "essential": true,
+   "genus": "server"
+  },
+  {
+   "id": "E4",
+   "name": "node",
+   "type": "component",
+   "essential": true,
+   "genus": "computing resource"
+  },
+  {
+   "id": "E5",
+   "name": "cloud",
+   "type": "component",
+   "essential": false,
+   "genus": "network infrastructure"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "receiving",
+   "subject": null,
+   "object": "E3",
+   "description": "The broker server receives identification of a cartridge manifest.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "downloading",
+   "subject": "E3",
+   "object": "E1",
+   "description": "The broker server downloads the identified cartridge manifest.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "parsing",
+   "subject": "E3",
+   "object": "E2",
+   "description": "The broker server parses the downloaded cartridge manifest.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "determining",
+   "subject": "E3",
+   "object": "E4",
+   "description": "The broker server determines a source location of files of the cartridge.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "obtaining",
+   "subject": "E3",
+   "object": "E1",
+   "description": "The broker server obtains the downloadable cartridge from the source location.",
+   "essential": true
+  },
+  {
+   "id": "A6",
+   "verb": "deploying",
+   "subject": "E3",
+   "object": "E4",
+   "description": "The broker server deploys the obtained downloadable cartridge to a node.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "contains",
+   "target": "E2"
+  },
+  {
+   "source": "E3",
+   "relation": "manages",
+   "target": "E4"
+  },
+  {
+   "source": "E3",
+   "relation": "downloads",
+   "target": "E2"
+  },
+  {
+   "source": "E3",
+   "relation": "parses",
+   "target": "E2"
+  },
+  {
+   "source": "E3",
+   "relation": "determines",
+   "target": "E4"
+  },
+  {
+   "source": "E3",
+   "relation": "obtains",
+   "target": "E1"
+  },
+  {
+   "source": "E3",
+   "relation": "deploys",
+   "target": "E4"
+  }
+ ],
+ "inventive_features": [
+  "Downloadable cartridges that are created outside of the PaaS system",
+  "Cartridges do not need to be maintained on a cartridge library or repository of a node before being deployed",
+  "Flexibility and adaptability of the PaaS systems"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3946,
+  "completion_tokens": 731,
+  "total_tokens": 4677,
+  "cached_calls": 0,
+  "seconds": 22.67
+ }
+}

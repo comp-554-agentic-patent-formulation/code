@@ -1,0 +1,4370 @@
+{
+ "patent_id": "15009574",
+ "condition": "full",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest to determine a source location of files of the cartridge by the broker server; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+  "U": 0.7289176382532195,
+  "U_all": 0.7289176382532195,
+  "scores": {
+   "B": 0.81481,
+   "N": 0.73512,
+   "F": 0.94705,
+   "D": 0.53,
+   "A": 0.37,
+   "K": 0.28347
+  }
+ },
+ "final_claim": "A method comprising: receiving an identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node.",
+ "final_U": 0.8121452549434149,
+ "final_U_all": 0.8121452549434149,
+ "iterations": 100,
+ "converged_at": 19,
+ "usage": {
+  "calls": 120,
+  "prompt_tokens": 156337,
+  "completion_tokens": 10347,
+  "total_tokens": 166684,
+  "cached_calls": 14,
+  "seconds": 287.36
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "D",
+   "priorities": {
+    "B": 0.1852,
+    "N": 0.2649,
+    "F": 0.053,
+    "D": 0.47,
+    "A": 0.37,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of the cartridge; obtaining the downloadable cartridge from the determined source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72781,
+    "B": 0.81337,
+    "N": 0.72993,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest to determine a source location of files of the cartridge by the broker server; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7289176382532195,
+   "U_all": 0.7289176382532195,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.73512,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1470,
+    "completion_tokens": 85,
+    "total_tokens": 1555,
+    "cached_calls": 0,
+    "seconds": 2.3
+   }
+  },
+  {
+   "iter": 2,
+   "target": "A",
+   "priorities": {
+    "B": 0.1852,
+    "N": 0.2649,
+    "F": 0.053,
+    "D": 0.235,
+    "A": 0.37,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of the cartridge, wherein parsing the cartridge manifest comprises identifying file paths and URLs for the files of the cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71198,
+    "B": 0.73236,
+    "N": 0.73911,
+    "F": 0.9239,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest to determine a source location of files of the cartridge by the broker server; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7289176382532195,
+   "U_all": 0.7289176382532195,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.73512,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2954,
+    "completion_tokens": 187,
+    "total_tokens": 3141,
+    "cached_calls": 0,
+    "seconds": 5.81
+   }
+  },
+  {
+   "iter": 3,
+   "target": "K",
+   "priorities": {
+    "B": 0.1852,
+    "N": 0.2649,
+    "F": 0.053,
+    "D": 0.235,
+    "A": 0.185,
+    "K": 0.2835
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.77548,
+    "B": 0.81481,
+    "N": 0.73103,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.775481418176614,
+   "U_all": 0.775481418176614,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.73103,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4426,
+    "completion_tokens": 271,
+    "total_tokens": 4697,
+    "cached_calls": 0,
+    "seconds": 8.3
+   }
+  },
+  {
+   "iter": 4,
+   "target": "N",
+   "priorities": {
+    "B": 0.1852,
+    "N": 0.269,
+    "F": 0.053,
+    "D": 0.235,
+    "A": 0.185,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a downloadable cartridge created outside of the multi-tenant PaaS system; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of the multi-tenant PaaS system by the broker server, thereby enhancing the flexibility and adaptability of the multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70866,
+    "B": 0.78411,
+    "N": 0.84605,
+    "F": 0.94839,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.775481418176614,
+   "U_all": 0.775481418176614,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.73103,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5878,
+    "completion_tokens": 382,
+    "total_tokens": 6260,
+    "cached_calls": 0,
+    "seconds": 11.33
+   }
+  },
+  {
+   "iter": 5,
+   "target": "D",
+   "priorities": {
+    "B": 0.1852,
+    "N": 0.1345,
+    "F": 0.053,
+    "D": 0.235,
+    "A": 0.185,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge, wherein parsing comprises extracting information from the manifest to identify a URL of a remote server hosting the cartridge files; obtaining the downloadable cartridge from the remote server identified by the URL by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75514,
+    "B": 0.71958,
+    "N": 0.73079,
+    "F": 0.92046,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.775481418176614,
+   "U_all": 0.775481418176614,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.73103,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7803,
+    "completion_tokens": 509,
+    "total_tokens": 8312,
+    "cached_calls": 0,
+    "seconds": 14.99
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "B",
+   "priorities": {
+    "B": 0.1852,
+    "N": 0.1345,
+    "F": 0.053,
+    "D": 0.1175,
+    "A": 0.185,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a computing resource of a network infrastructure by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72919,
+    "B": 0.81481,
+    "N": 0.59396,
+    "F": 0.92634,
+    "D": 0.53,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.775481418176614,
+   "U_all": 0.775481418176614,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.73103,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9346,
+    "completion_tokens": 590,
+    "total_tokens": 9936,
+    "cached_calls": 0,
+    "seconds": 17.35
+   }
+  },
+  {
+   "iter": 7,
+   "target": "A",
+   "priorities": {
+    "B": 0.0926,
+    "N": 0.1345,
+    "F": 0.053,
+    "D": 0.1175,
+    "A": 0.185,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge, wherein parsing the downloaded cartridge manifest comprises identifying a URL of a remote server hosting the files of the cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70943,
+    "B": 0.727,
+    "N": 0.71696,
+    "F": 0.93608,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.775481418176614,
+   "U_all": 0.775481418176614,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.73103,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10830,
+    "completion_tokens": 695,
+    "total_tokens": 11525,
+    "cached_calls": 0,
+    "seconds": 20.66
+   }
+  },
+  {
+   "iter": 8,
+   "target": "N",
+   "priorities": {
+    "B": 0.0926,
+    "N": 0.1345,
+    "F": 0.053,
+    "D": 0.1175,
+    "A": 0.0925,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server, thereby enhancing the flexibility and adaptability of the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74264,
+    "B": 0.79951,
+    "N": 0.83167,
+    "F": 0.94811,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.775481418176614,
+   "U_all": 0.775481418176614,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.73103,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 12282,
+    "completion_tokens": 792,
+    "total_tokens": 13074,
+    "cached_calls": 0,
+    "seconds": 23.24
+   }
+  },
+  {
+   "iter": 9,
+   "target": "D",
+   "priorities": {
+    "B": 0.0926,
+    "N": 0.0672,
+    "F": 0.053,
+    "D": 0.1175,
+    "A": 0.0925,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78726,
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13752,
+    "completion_tokens": 877,
+    "total_tokens": 14629,
+    "cached_calls": 0,
+    "seconds": 25.59
+   }
+  },
+  {
+   "iter": 10,
+   "target": "D",
+   "priorities": {
+    "B": 0.0933,
+    "N": 0.0667,
+    "F": 0.053,
+    "D": 0.4,
+    "A": 0.0925,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70552,
+    "B": 0.80892,
+    "N": 0.73565,
+    "F": 0.94512,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15660,
+    "completion_tokens": 983,
+    "total_tokens": 16643,
+    "cached_calls": 0,
+    "seconds": 28.41
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "D",
+   "priorities": {
+    "B": 0.0933,
+    "N": 0.0667,
+    "F": 0.053,
+    "D": 0.2,
+    "A": 0.0925,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70552,
+    "B": 0.80892,
+    "N": 0.73565,
+    "F": 0.94512,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 17112,
+    "completion_tokens": 1071,
+    "total_tokens": 18183,
+    "cached_calls": 0,
+    "seconds": 30.87
+   }
+  },
+  {
+   "iter": 12,
+   "target": "D",
+   "priorities": {
+    "B": 0.0933,
+    "N": 0.0667,
+    "F": 0.053,
+    "D": 0.1,
+    "A": 0.0925,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70552,
+    "B": 0.80892,
+    "N": 0.73565,
+    "F": 0.94512,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 18564,
+    "completion_tokens": 1159,
+    "total_tokens": 19723,
+    "cached_calls": 0,
+    "seconds": 33.72
+   }
+  },
+  {
+   "iter": 13,
+   "target": "B",
+   "priorities": {
+    "B": 0.0933,
+    "N": 0.0667,
+    "F": 0.053,
+    "D": 0.05,
+    "A": 0.0925,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant network infrastructure by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75735,
+    "B": 0.81481,
+    "N": 0.62226,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 20108,
+    "completion_tokens": 1242,
+    "total_tokens": 21350,
+    "cached_calls": 0,
+    "seconds": 36.17
+   }
+  },
+  {
+   "iter": 14,
+   "target": "A",
+   "priorities": {
+    "B": 0.0467,
+    "N": 0.0667,
+    "F": 0.053,
+    "D": 0.05,
+    "A": 0.0925,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a manifest parser to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a file downloader by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment manager by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78115,
+    "B": 0.79455,
+    "N": 0.74283,
+    "F": 0.91953,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 21594,
+    "completion_tokens": 1339,
+    "total_tokens": 22933,
+    "cached_calls": 0,
+    "seconds": 38.77
+   }
+  },
+  {
+   "iter": 15,
+   "target": "N",
+   "priorities": {
+    "B": 0.0467,
+    "N": 0.0667,
+    "F": 0.053,
+    "D": 0.05,
+    "A": 0.0462,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge that is created outside of the multi-tenant PaaS system; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of the multi-tenant PaaS system by the broker server, thereby enhancing the flexibility and adaptability of the multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71619,
+    "B": 0.77863,
+    "N": 0.82669,
+    "F": 0.94839,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 23505,
+    "completion_tokens": 1471,
+    "total_tokens": 24976,
+    "cached_calls": 1,
+    "seconds": 42.06
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "F",
+   "priorities": {
+    "B": 0.0467,
+    "N": 0.0334,
+    "F": 0.053,
+    "D": 0.05,
+    "A": 0.0462,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77548,
+    "B": 0.81481,
+    "N": 0.73103,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 24956,
+    "completion_tokens": 1555,
+    "total_tokens": 26511,
+    "cached_calls": 1,
+    "seconds": 44.76
+   }
+  },
+  {
+   "iter": 17,
+   "target": "D",
+   "priorities": {
+    "B": 0.0467,
+    "N": 0.0334,
+    "F": 0.0265,
+    "D": 0.05,
+    "A": 0.0462,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70552,
+    "B": 0.80892,
+    "N": 0.73565,
+    "F": 0.94512,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 26408,
+    "completion_tokens": 1643,
+    "total_tokens": 28051,
+    "cached_calls": 1,
+    "seconds": 47.18
+   }
+  },
+  {
+   "iter": 18,
+   "target": "B",
+   "priorities": {
+    "B": 0.0467,
+    "N": 0.0334,
+    "F": 0.0265,
+    "D": 0.025,
+    "A": 0.0462,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a computing resource of a network infrastructure by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72919,
+    "B": 0.81481,
+    "N": 0.59396,
+    "F": 0.92634,
+    "D": 0.53,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 27952,
+    "completion_tokens": 1724,
+    "total_tokens": 29676,
+    "cached_calls": 1,
+    "seconds": 49.77
+   }
+  },
+  {
+   "iter": 19,
+   "target": "A",
+   "priorities": {
+    "B": 0.0233,
+    "N": 0.0334,
+    "F": 0.0265,
+    "D": 0.025,
+    "A": 0.0462,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a parsing module to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a cartridge retrieval module by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment module by the broker server, thereby enabling the deployment of cartridges created outside of the PaaS system and enhancing flexibility and adaptability of the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73604,
+    "B": 0.75296,
+    "N": 0.82283,
+    "F": 0.91742,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.30696
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 29438,
+    "completion_tokens": 1847,
+    "total_tokens": 31285,
+    "cached_calls": 1,
+    "seconds": 53.15
+   }
+  },
+  {
+   "iter": 20,
+   "target": "N",
+   "priorities": {
+    "B": 0.0233,
+    "N": 0.0334,
+    "F": 0.0265,
+    "D": 0.025,
+    "A": 0.0231,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge created outside of a multi-tenant Platform-as-a-Service (PaaS) system; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of the multi-tenant PaaS system by the broker server, thereby enhancing the flexibility and adaptability of the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75987,
+    "B": 0.78411,
+    "N": 0.8799,
+    "F": 0.94866,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 31349,
+    "completion_tokens": 1980,
+    "total_tokens": 33329,
+    "cached_calls": 2,
+    "seconds": 56.39
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "F",
+   "priorities": {
+    "B": 0.0233,
+    "N": 0.0167,
+    "F": 0.0265,
+    "D": 0.025,
+    "A": 0.0231,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77548,
+    "B": 0.81481,
+    "N": 0.73103,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 32800,
+    "completion_tokens": 2064,
+    "total_tokens": 34864,
+    "cached_calls": 2,
+    "seconds": 58.89
+   }
+  },
+  {
+   "iter": 22,
+   "target": "D",
+   "priorities": {
+    "B": 0.0233,
+    "N": 0.0167,
+    "F": 0.0132,
+    "D": 0.025,
+    "A": 0.0231,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by a broker server, identification of a cartridge manifest; causing, by the broker server, downloading of the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a cartridge; causing, by the broker server, obtaining of the downloadable cartridge from the determined source location; and causing, by the broker server, deployment of the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77444,
+    "B": 0.80113,
+    "N": 0.70603,
+    "F": 0.90951,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 34252,
+    "completion_tokens": 2167,
+    "total_tokens": 36419,
+    "cached_calls": 2,
+    "seconds": 61.73
+   }
+  },
+  {
+   "iter": 23,
+   "target": "B",
+   "priorities": {
+    "B": 0.0233,
+    "N": 0.0167,
+    "F": 0.0132,
+    "D": 0.0125,
+    "A": 0.0231,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a metadata of a cartridge by a server; downloading the identified metadata by the server; parsing the downloaded metadata to determine a source location of files of the cartridge; obtaining the downloadable cartridge from the source location by the server; and deploying the obtained downloadable cartridge to a computing resource of a multi-tenant network infrastructure by the server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70429,
+    "B": 0.8244,
+    "N": 0.53425,
+    "F": 0.82711,
+    "D": 0.53,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 35796,
+    "completion_tokens": 2243,
+    "total_tokens": 38039,
+    "cached_calls": 2,
+    "seconds": 63.76
+   }
+  },
+  {
+   "iter": 24,
+   "target": "A",
+   "priorities": {
+    "B": 0.0117,
+    "N": 0.0167,
+    "F": 0.0132,
+    "D": 0.0125,
+    "A": 0.0231,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a manifest parser to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a file downloader; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment manager.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78172,
+    "B": 0.8074,
+    "N": 0.73708,
+    "F": 0.91586,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 37282,
+    "completion_tokens": 2332,
+    "total_tokens": 39614,
+    "cached_calls": 2,
+    "seconds": 66.19
+   }
+  },
+  {
+   "iter": 25,
+   "target": "N",
+   "priorities": {
+    "B": 0.0117,
+    "N": 0.0167,
+    "F": 0.0132,
+    "D": 0.0125,
+    "A": 0.0116,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by a broker server, identification of a cartridge manifest; downloading, by the broker server, the identified cartridge manifest; parsing, by the broker server, the downloaded cartridge manifest to determine a source location of files of a cartridge created outside of a multi-tenant Platform-as-a-Service (PaaS) system; obtaining, by the broker server, the downloadable cartridge from the source location; and deploying, by the broker server, the obtained downloadable cartridge to a node of the multi-tenant PaaS system, thereby enhancing the flexibility and adaptability of the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74263,
+    "B": 0.7859,
+    "N": 0.88233,
+    "F": 0.91101,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 39193,
+    "completion_tokens": 2474,
+    "total_tokens": 41667,
+    "cached_calls": 3,
+    "seconds": 69.69
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "F",
+   "priorities": {
+    "B": 0.0117,
+    "N": 0.0083,
+    "F": 0.0132,
+    "D": 0.0125,
+    "A": 0.0116,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: the broker server receiving identification of a cartridge manifest; the broker server downloading the identified cartridge manifest; the broker server parsing the downloaded cartridge manifest to determine a source location of files of the cartridge; the broker server obtaining the downloadable cartridge from the source location; and the broker server deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69824,
+    "B": 0.82175,
+    "N": 0.70502,
+    "F": 0.91926,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 40644,
+    "completion_tokens": 2553,
+    "total_tokens": 43197,
+    "cached_calls": 3,
+    "seconds": 71.52
+   }
+  },
+  {
+   "iter": 27,
+   "target": "D",
+   "priorities": {
+    "B": 0.0117,
+    "N": 0.0083,
+    "F": 0.0066,
+    "D": 0.0125,
+    "A": 0.0116,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70552,
+    "B": 0.80892,
+    "N": 0.73565,
+    "F": 0.94512,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 42096,
+    "completion_tokens": 2641,
+    "total_tokens": 44737,
+    "cached_calls": 3,
+    "seconds": 74.5
+   }
+  },
+  {
+   "iter": 28,
+   "target": "B",
+   "priorities": {
+    "B": 0.0117,
+    "N": 0.0083,
+    "F": 0.0066,
+    "D": 0.0063,
+    "A": 0.0116,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a computing resource of a network infrastructure by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72919,
+    "B": 0.81481,
+    "N": 0.59396,
+    "F": 0.92634,
+    "D": 0.53,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 43640,
+    "completion_tokens": 2722,
+    "total_tokens": 46362,
+    "cached_calls": 3,
+    "seconds": 76.9
+   }
+  },
+  {
+   "iter": 29,
+   "target": "A",
+   "priorities": {
+    "B": 0.0058,
+    "N": 0.0083,
+    "F": 0.0066,
+    "D": 0.0063,
+    "A": 0.0116,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a parsing module to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a file retrieval module by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment module by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77626,
+    "B": 0.79286,
+    "N": 0.72788,
+    "F": 0.90684,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 45126,
+    "completion_tokens": 2820,
+    "total_tokens": 47946,
+    "cached_calls": 3,
+    "seconds": 79.72
+   }
+  },
+  {
+   "iter": 30,
+   "target": "N",
+   "priorities": {
+    "B": 0.0058,
+    "N": 0.0083,
+    "F": 0.0066,
+    "D": 0.0063,
+    "A": 0.0058,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge created outside of the multi-tenant PaaS system; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of the multi-tenant PaaS system by the broker server, thereby enhancing the flexibility and adaptability of the multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71765,
+    "B": 0.78411,
+    "N": 0.82998,
+    "F": 0.94839,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 47037,
+    "completion_tokens": 2949,
+    "total_tokens": 49986,
+    "cached_calls": 4,
+    "seconds": 83.01
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "F",
+   "priorities": {
+    "B": 0.0058,
+    "N": 0.0042,
+    "F": 0.0066,
+    "D": 0.0063,
+    "A": 0.0058,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77548,
+    "B": 0.81481,
+    "N": 0.73103,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 48488,
+    "completion_tokens": 3033,
+    "total_tokens": 51521,
+    "cached_calls": 4,
+    "seconds": 85.23
+   }
+  },
+  {
+   "iter": 32,
+   "target": "D",
+   "priorities": {
+    "B": 0.0058,
+    "N": 0.0042,
+    "F": 0.0033,
+    "D": 0.0063,
+    "A": 0.0058,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by a broker server, identification of a cartridge manifest; causing, by the broker server, downloading of the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a cartridge; causing, by the broker server, obtaining of the downloadable cartridge from the source location; and causing, by the broker server, deployment of the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77522,
+    "B": 0.80272,
+    "N": 0.70854,
+    "F": 0.91004,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 49940,
+    "completion_tokens": 3135,
+    "total_tokens": 53075,
+    "cached_calls": 4,
+    "seconds": 88.14
+   }
+  },
+  {
+   "iter": 33,
+   "target": "B",
+   "priorities": {
+    "B": 0.0058,
+    "N": 0.0042,
+    "F": 0.0033,
+    "D": 0.0031,
+    "A": 0.0058,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant network infrastructure by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75735,
+    "B": 0.81481,
+    "N": 0.62226,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 51484,
+    "completion_tokens": 3218,
+    "total_tokens": 54702,
+    "cached_calls": 4,
+    "seconds": 90.39
+   }
+  },
+  {
+   "iter": 34,
+   "target": "A",
+   "priorities": {
+    "B": 0.0029,
+    "N": 0.0042,
+    "F": 0.0033,
+    "D": 0.0031,
+    "A": 0.0058,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a parsing module to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a file retrieval module by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment module by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77626,
+    "B": 0.79286,
+    "N": 0.72788,
+    "F": 0.90684,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 52970,
+    "completion_tokens": 3316,
+    "total_tokens": 56286,
+    "cached_calls": 4,
+    "seconds": 92.9
+   }
+  },
+  {
+   "iter": 35,
+   "target": "N",
+   "priorities": {
+    "B": 0.0029,
+    "N": 0.0042,
+    "F": 0.0033,
+    "D": 0.0031,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by a broker server, identification of a cartridge manifest; downloading, by the broker server, the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a cartridge created outside of a multi-tenant Platform-as-a-Service (PaaS) system; obtaining, by the broker server, the downloadable cartridge from the source location; and deploying, by the broker server, the obtained downloadable cartridge to a node of the multi-tenant PaaS system, thereby enhancing the flexibility and adaptability of the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75113,
+    "B": 0.7823,
+    "N": 0.86692,
+    "F": 0.91101,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 54881,
+    "completion_tokens": 3460,
+    "total_tokens": 58341,
+    "cached_calls": 5,
+    "seconds": 96.52
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "F",
+   "priorities": {
+    "B": 0.0029,
+    "N": 0.0021,
+    "F": 0.0033,
+    "D": 0.0031,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77548,
+    "B": 0.81481,
+    "N": 0.73103,
+    "F": 0.94705,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 56332,
+    "completion_tokens": 3544,
+    "total_tokens": 59876,
+    "cached_calls": 5,
+    "seconds": 98.88
+   }
+  },
+  {
+   "iter": 37,
+   "target": "D",
+   "priorities": {
+    "B": 0.0029,
+    "N": 0.0021,
+    "F": 0.0017,
+    "D": 0.0031,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving, by a broker server, identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73708,
+    "B": 0.80892,
+    "N": 0.72145,
+    "F": 0.94556,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 57784,
+    "completion_tokens": 3634,
+    "total_tokens": 61418,
+    "cached_calls": 5,
+    "seconds": 101.38
+   }
+  },
+  {
+   "iter": 38,
+   "target": "B",
+   "priorities": {
+    "B": 0.0029,
+    "N": 0.0021,
+    "F": 0.0017,
+    "D": 0.0016,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a computing resource of a network infrastructure by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72919,
+    "B": 0.81481,
+    "N": 0.59396,
+    "F": 0.92634,
+    "D": 0.53,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 59328,
+    "completion_tokens": 3715,
+    "total_tokens": 63043,
+    "cached_calls": 5,
+    "seconds": 103.71
+   }
+  },
+  {
+   "iter": 39,
+   "target": "A",
+   "priorities": {
+    "B": 0.0015,
+    "N": 0.0021,
+    "F": 0.0017,
+    "D": 0.0016,
+    "A": 0.0029,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a parsing module to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a file retrieval module by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment module by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77626,
+    "B": 0.79286,
+    "N": 0.72788,
+    "F": 0.90684,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 60814,
+    "completion_tokens": 3813,
+    "total_tokens": 64627,
+    "cached_calls": 5,
+    "seconds": 106.37
+   }
+  },
+  {
+   "iter": 40,
+   "target": "N",
+   "priorities": {
+    "B": 0.0015,
+    "N": 0.0021,
+    "F": 0.0017,
+    "D": 0.0016,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge that is created outside of the multi-tenant PaaS system; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of the multi-tenant PaaS system by the broker server, thereby enhancing the flexibility and adaptability of the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71935,
+    "B": 0.78047,
+    "N": 0.84382,
+    "F": 0.94839,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7872577713031587,
+   "U_all": 0.7872577713031587,
+   "scores": {
+    "B": 0.81337,
+    "N": 0.73313,
+    "F": 0.94705,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 62725,
+    "completion_tokens": 3942,
+    "total_tokens": 66667,
+    "cached_calls": 6,
+    "seconds": 109.54
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 41,
+   "target": "F",
+   "priorities": {
+    "B": 0.0015,
+    "N": 0.001,
+    "F": 0.0017,
+    "D": 0.0016,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.78759,
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7875909426063639,
+   "U_all": 0.7875909426063639,
+   "scores": {
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 49,
+    "prompt_tokens": 64176,
+    "completion_tokens": 4023,
+    "total_tokens": 68199,
+    "cached_calls": 6,
+    "seconds": 111.84
+   }
+  },
+  {
+   "iter": 42,
+   "target": "F",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0455,
+    "D": 0.0018,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78759,
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7875909426063639,
+   "U_all": 0.7875909426063639,
+   "scores": {
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 50,
+    "prompt_tokens": 65618,
+    "completion_tokens": 4104,
+    "total_tokens": 69722,
+    "cached_calls": 6,
+    "seconds": 114.01
+   }
+  },
+  {
+   "iter": 43,
+   "target": "F",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0228,
+    "D": 0.0018,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78759,
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7875909426063639,
+   "U_all": 0.7875909426063639,
+   "scores": {
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 51,
+    "prompt_tokens": 67060,
+    "completion_tokens": 4185,
+    "total_tokens": 71245,
+    "cached_calls": 6,
+    "seconds": 116.01
+   }
+  },
+  {
+   "iter": 44,
+   "target": "F",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0114,
+    "D": 0.0018,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78759,
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7875909426063639,
+   "U_all": 0.7875909426063639,
+   "scores": {
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 52,
+    "prompt_tokens": 68502,
+    "completion_tokens": 4266,
+    "total_tokens": 72768,
+    "cached_calls": 6,
+    "seconds": 117.94
+   }
+  },
+  {
+   "iter": 45,
+   "target": "F",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0057,
+    "D": 0.0018,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78759,
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7875909426063639,
+   "U_all": 0.7875909426063639,
+   "scores": {
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 54,
+    "prompt_tokens": 70396,
+    "completion_tokens": 4365,
+    "total_tokens": 74761,
+    "cached_calls": 6,
+    "seconds": 120.86
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 46,
+   "target": "F",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0028,
+    "D": 0.0018,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78759,
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.7875909426063639,
+   "U_all": 0.7875909426063639,
+   "scores": {
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 55,
+    "prompt_tokens": 71838,
+    "completion_tokens": 4446,
+    "total_tokens": 76284,
+    "cached_calls": 6,
+    "seconds": 123.02
+   }
+  },
+  {
+   "iter": 47,
+   "target": "D",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.0018,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.8005,
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 56,
+    "prompt_tokens": 73305,
+    "completion_tokens": 4528,
+    "total_tokens": 77833,
+    "cached_calls": 6,
+    "seconds": 126.0
+   }
+  },
+  {
+   "iter": 48,
+   "target": "D",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.4,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, identification of a cartridge manifest; causing, by the broker server, downloading of the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a cartridge; causing, by the broker server, obtaining of the downloadable cartridge from the determined source location; and causing, by the broker server, deployment of the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.77986,
+    "B": 0.80272,
+    "N": 0.75094,
+    "F": 0.89547,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 57,
+    "prompt_tokens": 74754,
+    "completion_tokens": 4628,
+    "total_tokens": 79382,
+    "cached_calls": 6,
+    "seconds": 129.08
+   }
+  },
+  {
+   "iter": 49,
+   "target": "D",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.2,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71573,
+    "B": 0.81042,
+    "N": 0.79937,
+    "F": 0.9412,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 58,
+    "prompt_tokens": 76203,
+    "completion_tokens": 4713,
+    "total_tokens": 80916,
+    "cached_calls": 6,
+    "seconds": 131.7
+   }
+  },
+  {
+   "iter": 50,
+   "target": "D",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.1,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server an identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74528,
+    "B": 0.80892,
+    "N": 0.7744,
+    "F": 0.94186,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 60,
+    "prompt_tokens": 78105,
+    "completion_tokens": 4817,
+    "total_tokens": 82922,
+    "cached_calls": 6,
+    "seconds": 134.59
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 51,
+   "target": "D",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.05,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71573,
+    "B": 0.81042,
+    "N": 0.79937,
+    "F": 0.9412,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 61,
+    "prompt_tokens": 79554,
+    "completion_tokens": 4902,
+    "total_tokens": 84456,
+    "cached_calls": 6,
+    "seconds": 136.7
+   }
+  },
+  {
+   "iter": 52,
+   "target": "D",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.025,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server an identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74528,
+    "B": 0.80892,
+    "N": 0.7744,
+    "F": 0.94186,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 62,
+    "prompt_tokens": 81003,
+    "completion_tokens": 4988,
+    "total_tokens": 85991,
+    "cached_calls": 6,
+    "seconds": 139.28
+   }
+  },
+  {
+   "iter": 53,
+   "target": "D",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.0125,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, identification of a cartridge manifest; causing, by the broker server, the cartridge manifest to be downloaded; causing, by the broker server, the cartridge manifest to be parsed to determine a source location of files of a cartridge; causing, by the broker server, the downloadable cartridge to be obtained from the determined source location; and causing, by the broker server, the obtained downloadable cartridge to be deployed to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78383,
+    "B": 0.79951,
+    "N": 0.75462,
+    "F": 0.91885,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 63,
+    "prompt_tokens": 82452,
+    "completion_tokens": 5090,
+    "total_tokens": 87542,
+    "cached_calls": 6,
+    "seconds": 142.12
+   }
+  },
+  {
+   "iter": 54,
+   "target": "D",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.0063,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71573,
+    "B": 0.81042,
+    "N": 0.79937,
+    "F": 0.9412,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 64,
+    "prompt_tokens": 83901,
+    "completion_tokens": 5175,
+    "total_tokens": 89076,
+    "cached_calls": 6,
+    "seconds": 144.48
+   }
+  },
+  {
+   "iter": 55,
+   "target": "D",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.0031,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71573,
+    "B": 0.81042,
+    "N": 0.79937,
+    "F": 0.9412,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 66,
+    "prompt_tokens": 85803,
+    "completion_tokens": 5278,
+    "total_tokens": 91081,
+    "cached_calls": 7,
+    "seconds": 147.46
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 56,
+   "target": "D",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.0016,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71573,
+    "B": 0.81042,
+    "N": 0.79937,
+    "F": 0.9412,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 67,
+    "prompt_tokens": 87252,
+    "completion_tokens": 5363,
+    "total_tokens": 92615,
+    "cached_calls": 7,
+    "seconds": 149.98
+   }
+  },
+  {
+   "iter": 57,
+   "target": "B",
+   "priorities": {
+    "B": 0.0014,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.0008,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a metadata of a software component by a server; downloading the identified metadata by the server; causing the server to parse the downloaded metadata to determine a source location of files of the software component; obtaining the downloadable software component from the source location by the server; and deploying the obtained downloadable software component to a computing resource of a multi-tenant network infrastructure by the server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68139,
+    "B": 0.81481,
+    "N": 0.42258,
+    "F": 0.74094,
+    "D": 0.6,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 68,
+    "prompt_tokens": 88793,
+    "completion_tokens": 5444,
+    "total_tokens": 94237,
+    "cached_calls": 7,
+    "seconds": 152.28
+   }
+  },
+  {
+   "iter": 58,
+   "target": "A",
+   "priorities": {
+    "B": 0.0007,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.0008,
+    "A": 0.0014,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a manifest parser to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a file downloader by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment agent by the broker server, thereby enhancing the flexibility and adaptability of the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75677,
+    "B": 0.77863,
+    "N": 0.88709,
+    "F": 0.92837,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 69,
+    "prompt_tokens": 90276,
+    "completion_tokens": 5551,
+    "total_tokens": 95827,
+    "cached_calls": 7,
+    "seconds": 155.15
+   }
+  },
+  {
+   "iter": 59,
+   "target": "F",
+   "priorities": {
+    "B": 0.0007,
+    "N": 0.0008,
+    "F": 0.0014,
+    "D": 0.0008,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78759,
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 70,
+    "prompt_tokens": 91719,
+    "completion_tokens": 5632,
+    "total_tokens": 97351,
+    "cached_calls": 7,
+    "seconds": 157.71
+   }
+  },
+  {
+   "iter": 60,
+   "target": "D",
+   "priorities": {
+    "B": 0.0007,
+    "N": 0.0008,
+    "F": 0.0007,
+    "D": 0.0008,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, identification of a cartridge manifest; causing, by the broker server, downloading of the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a cartridge; causing, by the broker server, obtaining of the downloadable cartridge from the source location; and causing, by the broker server, deployment of the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78085,
+    "B": 0.8043,
+    "N": 0.7548,
+    "F": 0.896,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 72,
+    "prompt_tokens": 93621,
+    "completion_tokens": 5749,
+    "total_tokens": 99370,
+    "cached_calls": 8,
+    "seconds": 160.85
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 61,
+   "target": "N",
+   "priorities": {
+    "B": 0.0007,
+    "N": 0.0008,
+    "F": 0.0007,
+    "D": 0.0004,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server, wherein the downloadable cartridge is created outside of the PaaS system and provides flexibility and adaptability to the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79802,
+    "B": 0.72517,
+    "N": 0.87848,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 73,
+    "prompt_tokens": 95073,
+    "completion_tokens": 5856,
+    "total_tokens": 100929,
+    "cached_calls": 8,
+    "seconds": 164.03
+   }
+  },
+  {
+   "iter": 62,
+   "target": "B",
+   "priorities": {
+    "B": 0.0007,
+    "N": 0.0004,
+    "F": 0.0007,
+    "D": 0.0004,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a metadata of a software component by a server; downloading the identified metadata by the server; parsing the downloaded metadata to determine a source location of files of the software component; obtaining the downloadable software component from the source location by the server; and deploying the obtained downloadable software component to a computing resource of a multi-tenant network infrastructure by the server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66943,
+    "B": 0.8204,
+    "N": 0.42044,
+    "F": 0.73571,
+    "D": 0.53,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 74,
+    "prompt_tokens": 96614,
+    "completion_tokens": 5933,
+    "total_tokens": 102547,
+    "cached_calls": 8,
+    "seconds": 166.08
+   }
+  },
+  {
+   "iter": 63,
+   "target": "A",
+   "priorities": {
+    "B": 0.0004,
+    "N": 0.0004,
+    "F": 0.0007,
+    "D": 0.0004,
+    "A": 0.0007,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a parsing module to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a file retrieval module by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment module by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78821,
+    "B": 0.79455,
+    "N": 0.79361,
+    "F": 0.91112,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 75,
+    "prompt_tokens": 98097,
+    "completion_tokens": 6028,
+    "total_tokens": 104125,
+    "cached_calls": 8,
+    "seconds": 168.85
+   }
+  },
+  {
+   "iter": 64,
+   "target": "F",
+   "priorities": {
+    "B": 0.0004,
+    "N": 0.0004,
+    "F": 0.0007,
+    "D": 0.0004,
+    "A": 0.0004,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8005,
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 76,
+    "prompt_tokens": 99540,
+    "completion_tokens": 6110,
+    "total_tokens": 105650,
+    "cached_calls": 8,
+    "seconds": 170.88
+   }
+  },
+  {
+   "iter": 65,
+   "target": "D",
+   "priorities": {
+    "B": 0.0004,
+    "N": 0.0004,
+    "F": 0.0004,
+    "D": 0.0004,
+    "A": 0.0004,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server an identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74528,
+    "B": 0.80892,
+    "N": 0.7744,
+    "F": 0.94186,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 78,
+    "prompt_tokens": 101442,
+    "completion_tokens": 6214,
+    "total_tokens": 107656,
+    "cached_calls": 9,
+    "seconds": 173.48
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 66,
+   "target": "N",
+   "priorities": {
+    "B": 0.0004,
+    "N": 0.0004,
+    "F": 0.0004,
+    "D": 0.0002,
+    "A": 0.0004,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge created outside of the PaaS system; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server, thereby enhancing flexibility and adaptability of the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7693,
+    "B": 0.78941,
+    "N": 0.92541,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 79,
+    "prompt_tokens": 102894,
+    "completion_tokens": 6316,
+    "total_tokens": 109210,
+    "cached_calls": 9,
+    "seconds": 176.92
+   }
+  },
+  {
+   "iter": 67,
+   "target": "B",
+   "priorities": {
+    "B": 0.0004,
+    "N": 0.0002,
+    "F": 0.0004,
+    "D": 0.0002,
+    "A": 0.0004,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a metadata of a software component by a server; downloading the identified metadata by the server; causing the server to parse the downloaded metadata to determine a source location of files of the software component; obtaining the downloadable software component from the source location by the server; and deploying the obtained downloadable software component to a computing resource of a multi-tenant network infrastructure by the server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68139,
+    "B": 0.81481,
+    "N": 0.42258,
+    "F": 0.74094,
+    "D": 0.6,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 80,
+    "prompt_tokens": 104435,
+    "completion_tokens": 6397,
+    "total_tokens": 110832,
+    "cached_calls": 9,
+    "seconds": 179.11
+   }
+  },
+  {
+   "iter": 68,
+   "target": "A",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0004,
+    "D": 0.0002,
+    "A": 0.0004,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a manifest parser to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a file downloader by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment manager by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79532,
+    "B": 0.79622,
+    "N": 0.82123,
+    "F": 0.92446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 81,
+    "prompt_tokens": 105918,
+    "completion_tokens": 6491,
+    "total_tokens": 112409,
+    "cached_calls": 9,
+    "seconds": 181.43
+   }
+  },
+  {
+   "iter": 69,
+   "target": "F",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0004,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78759,
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 82,
+    "prompt_tokens": 107361,
+    "completion_tokens": 6572,
+    "total_tokens": 113933,
+    "cached_calls": 9,
+    "seconds": 183.45
+   }
+  },
+  {
+   "iter": 70,
+   "target": "D",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0002,
+    "D": 0.0002,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, identification of a cartridge manifest; causing, by the broker server, downloading of the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a cartridge; causing, by the broker server, obtaining of the downloadable cartridge from the source location; and causing, by the broker server, deployment of the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78085,
+    "B": 0.8043,
+    "N": 0.7548,
+    "F": 0.896,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 84,
+    "prompt_tokens": 109263,
+    "completion_tokens": 6689,
+    "total_tokens": 115952,
+    "cached_calls": 10,
+    "seconds": 186.52
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 71,
+   "target": "N",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0002,
+    "F": 0.0002,
+    "D": 0.0001,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant Platform-as-a-Service (PaaS) system by the broker server, wherein the downloadable cartridges are created outside of the PaaS system, thereby enhancing the flexibility and adaptability of the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72102,
+    "B": 0.72517,
+    "N": 0.90306,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 85,
+    "prompt_tokens": 110715,
+    "completion_tokens": 6803,
+    "total_tokens": 117518,
+    "cached_calls": 10,
+    "seconds": 189.95
+   }
+  },
+  {
+   "iter": 72,
+   "target": "B",
+   "priorities": {
+    "B": 0.0002,
+    "N": 0.0001,
+    "F": 0.0002,
+    "D": 0.0001,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a metadata by a server; downloading the identified metadata by the server; causing the server to parse the downloaded metadata to determine a source location of files of a software component; obtaining the downloadable software component from the source location by the server; and deploying the obtained downloadable software component to a computing resource of a multi-tenant network infrastructure by the server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.6814,
+    "B": 0.8204,
+    "N": 0.42129,
+    "F": 0.73669,
+    "D": 0.6,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 86,
+    "prompt_tokens": 112256,
+    "completion_tokens": 6880,
+    "total_tokens": 119136,
+    "cached_calls": 10,
+    "seconds": 192.45
+   }
+  },
+  {
+   "iter": 73,
+   "target": "A",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0002,
+    "D": 0.0001,
+    "A": 0.0002,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a parsing module to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a file retrieval module by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment module by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78821,
+    "B": 0.79455,
+    "N": 0.79361,
+    "F": 0.91112,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 87,
+    "prompt_tokens": 113739,
+    "completion_tokens": 6975,
+    "total_tokens": 120714,
+    "cached_calls": 10,
+    "seconds": 194.94
+   }
+  },
+  {
+   "iter": 74,
+   "target": "F",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0002,
+    "D": 0.0001,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; parsing the downloaded cartridge manifest by the broker server to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78759,
+    "B": 0.81623,
+    "N": 0.79486,
+    "F": 0.95446,
+    "D": 0.53,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 88,
+    "prompt_tokens": 115182,
+    "completion_tokens": 7056,
+    "total_tokens": 122238,
+    "cached_calls": 10,
+    "seconds": 197.02
+   }
+  },
+  {
+   "iter": 75,
+   "target": "D",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0001,
+    "D": 0.0001,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71573,
+    "B": 0.81042,
+    "N": 0.79937,
+    "F": 0.9412,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 90,
+    "prompt_tokens": 117084,
+    "completion_tokens": 7159,
+    "total_tokens": 124243,
+    "cached_calls": 11,
+    "seconds": 199.47
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 76,
+   "target": "N",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0001,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant Platform-as-a-Service (PaaS) system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing fully-featured cartridges to be created and maintained externally and dynamically deployed on-the-fly without being stored in a cartridge library or repository of a node.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73896,
+    "B": 0.72968,
+    "N": 0.98623,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 91,
+    "prompt_tokens": 118536,
+    "completion_tokens": 7289,
+    "total_tokens": 125825,
+    "cached_calls": 11,
+    "seconds": 202.53
+   }
+  },
+  {
+   "iter": 77,
+   "target": "B",
+   "priorities": {
+    "B": 0.0001,
+    "N": 0.0,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a metadata of a software component by a server; downloading the identified metadata by the server; parsing the downloaded metadata to determine a source location of files of the software component; obtaining the downloadable software component from the source location by the server; and deploying the obtained downloadable software component to a computing resource of a multi-tenant network infrastructure by the server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66943,
+    "B": 0.8204,
+    "N": 0.42044,
+    "F": 0.73571,
+    "D": 0.53,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 92,
+    "prompt_tokens": 120077,
+    "completion_tokens": 7366,
+    "total_tokens": 127443,
+    "cached_calls": 11,
+    "seconds": 204.68
+   }
+  },
+  {
+   "iter": 78,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0001,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a manifest parser to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a file downloader by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment manager by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79532,
+    "B": 0.79622,
+    "N": 0.82123,
+    "F": 0.92446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 93,
+    "prompt_tokens": 121560,
+    "completion_tokens": 7460,
+    "total_tokens": 129020,
+    "cached_calls": 11,
+    "seconds": 206.84
+   }
+  },
+  {
+   "iter": 79,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0001,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8005,
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 94,
+    "prompt_tokens": 123003,
+    "completion_tokens": 7542,
+    "total_tokens": 130545,
+    "cached_calls": 11,
+    "seconds": 208.99
+   }
+  },
+  {
+   "iter": 80,
+   "target": "D",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71573,
+    "B": 0.81042,
+    "N": 0.79937,
+    "F": 0.9412,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 96,
+    "prompt_tokens": 124905,
+    "completion_tokens": 7645,
+    "total_tokens": 132550,
+    "cached_calls": 12,
+    "seconds": 211.49
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 81,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge created outside of the PaaS system; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server, thereby enhancing the flexibility and adaptability of the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73596,
+    "B": 0.78766,
+    "N": 0.93025,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 97,
+    "prompt_tokens": 126357,
+    "completion_tokens": 7748,
+    "total_tokens": 134105,
+    "cached_calls": 12,
+    "seconds": 214.58
+   }
+  },
+  {
+   "iter": 82,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a metadata by a server; downloading the identified metadata by the server; parsing the downloaded metadata to determine a source location of files of a software component; obtaining the downloadable software component from the source location by the server; and deploying the obtained downloadable software component to a computing resource of a multi-tenant network infrastructure by the server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66859,
+    "B": 0.8257,
+    "N": 0.41501,
+    "F": 0.7308,
+    "D": 0.53,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 98,
+    "prompt_tokens": 127898,
+    "completion_tokens": 7821,
+    "total_tokens": 135719,
+    "cached_calls": 12,
+    "seconds": 216.5
+   }
+  },
+  {
+   "iter": 83,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a manifest parser to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server using a file retrieval module; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server using a cartridge deployment module, thereby enabling the deployment of fully-featured cartridges that are not maintained or controlled by the PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75526,
+    "B": 0.76118,
+    "N": 0.89546,
+    "F": 0.92837,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 99,
+    "prompt_tokens": 129381,
+    "completion_tokens": 7938,
+    "total_tokens": 137319,
+    "cached_calls": 12,
+    "seconds": 219.87
+   }
+  },
+  {
+   "iter": 84,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8005,
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 100,
+    "prompt_tokens": 130824,
+    "completion_tokens": 8020,
+    "total_tokens": 138844,
+    "cached_calls": 12,
+    "seconds": 222.3
+   }
+  },
+  {
+   "iter": 85,
+   "target": "D",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server an identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74528,
+    "B": 0.80892,
+    "N": 0.7744,
+    "F": 0.94186,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 102,
+    "prompt_tokens": 132726,
+    "completion_tokens": 8124,
+    "total_tokens": 140850,
+    "cached_calls": 13,
+    "seconds": 225.19
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 86,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge created outside of a multi-tenant PaaS system; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of the multi-tenant PaaS system by the broker server, thereby enhancing the flexibility and adaptability of the multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76358,
+    "B": 0.78411,
+    "N": 0.89638,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.28347
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 103,
+    "prompt_tokens": 134178,
+    "completion_tokens": 8233,
+    "total_tokens": 142411,
+    "cached_calls": 13,
+    "seconds": 228.03
+   }
+  },
+  {
+   "iter": 87,
+   "target": "B",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a metadata of a software component by a server; downloading the identified metadata by the server; parsing the downloaded metadata to determine a source location of files of the software component; obtaining the downloadable software component from the source location by the server; and deploying the obtained downloadable software component to a computing resource of a multi-tenant network infrastructure by the server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66943,
+    "B": 0.8204,
+    "N": 0.42044,
+    "F": 0.73571,
+    "D": 0.53,
+    "A": 0.49,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 104,
+    "prompt_tokens": 135719,
+    "completion_tokens": 8310,
+    "total_tokens": 144029,
+    "cached_calls": 13,
+    "seconds": 230.08
+   }
+  },
+  {
+   "iter": 88,
+   "target": "A",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest using a parsing module to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location using a file retrieval module by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system using a deployment module by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.78821,
+    "B": 0.79455,
+    "N": 0.79361,
+    "F": 0.91112,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 105,
+    "prompt_tokens": 137202,
+    "completion_tokens": 8405,
+    "total_tokens": 145607,
+    "cached_calls": 13,
+    "seconds": 232.56
+   }
+  },
+  {
+   "iter": 89,
+   "target": "F",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.8005,
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 106,
+    "prompt_tokens": 138645,
+    "completion_tokens": 8487,
+    "total_tokens": 147132,
+    "cached_calls": 13,
+    "seconds": 235.48
+   }
+  },
+  {
+   "iter": 90,
+   "target": "D",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving at a broker server identification of a cartridge manifest; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; causing the broker server to obtain the downloadable cartridge from the source location; and causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant PaaS system.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71573,
+    "B": 0.81042,
+    "N": 0.79937,
+    "F": 0.9412,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a cartridge; obtaining the downloadable cartridge from the source location by the broker server; and deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server.",
+   "U": 0.8004975393364976,
+   "U_all": 0.8004975393364976,
+   "scores": {
+    "B": 0.81481,
+    "N": 0.80372,
+    "F": 0.95446,
+    "D": 0.6,
+    "A": 0.37,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 108,
+    "prompt_tokens": 140547,
+    "completion_tokens": 8590,
+    "total_tokens": 149137,
+    "cached_calls": 14,
+    "seconds": 238.31
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 91,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node before deployment.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.81251,
+    "B": 0.72547,
+    "N": 0.95996,
+    "F": 0.93964,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node before deployment.",
+   "U": 0.8125122385458763,
+   "U_all": 0.8125122385458763,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.95996,
+    "F": 0.93964,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 109,
+    "prompt_tokens": 141999,
+    "completion_tokens": 8713,
+    "total_tokens": 150712,
+    "cached_calls": 14,
+    "seconds": 241.5
+   }
+  },
+  {
+   "iter": 92,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.04,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving identification of a cartridge manifest by a broker server; causing the broker server to download the identified cartridge manifest; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; causing the broker server to obtain the downloadable cartridge from the source location; causing the broker server to deploy the obtained downloadable cartridge to a node of a multi-tenant Platform-as-a-Service (PaaS) system; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node before deployment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72725,
+    "B": 0.71685,
+    "N": 0.94361,
+    "F": 0.93964,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.48658
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node before deployment.",
+   "U": 0.8125122385458763,
+   "U_all": 0.8125122385458763,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.95996,
+    "F": 0.93964,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 110,
+    "prompt_tokens": 143483,
+    "completion_tokens": 8846,
+    "total_tokens": 152329,
+    "cached_calls": 14,
+    "seconds": 245.67
+   }
+  },
+  {
+   "iter": 93,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.02,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, identification of a cartridge manifest; downloading, by the broker server, the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining, by the broker server, the downloadable cartridge from the source location; deploying, by the broker server, the obtained downloadable cartridge to a node of a multi-tenant PaaS system; and enabling flexibility and adaptability of the PaaS system by facilitating deployment of fully-featured downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node before deployment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79652,
+    "B": 0.71685,
+    "N": 0.90974,
+    "F": 0.90253,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node before deployment.",
+   "U": 0.8125122385458763,
+   "U_all": 0.8125122385458763,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.95996,
+    "F": 0.93964,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 111,
+    "prompt_tokens": 144967,
+    "completion_tokens": 8985,
+    "total_tokens": 153952,
+    "cached_calls": 14,
+    "seconds": 249.44
+   }
+  },
+  {
+   "iter": 94,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.01,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, identification of a cartridge manifest; downloading, by the broker server, the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining, by the broker server, the downloadable cartridge from the source location; deploying, by the broker server, the obtained downloadable cartridge to a node of a multi-tenant PaaS system; and enhancing, by the broker server, flexibility and adaptability of the PaaS system by enabling deployment of downloadable cartridges created outside of the PaaS system without requiring maintenance on a cartridge library or repository of a node.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79487,
+    "B": 0.72334,
+    "N": 0.88783,
+    "F": 0.90805,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node before deployment.",
+   "U": 0.8125122385458763,
+   "U_all": 0.8125122385458763,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.95996,
+    "F": 0.93964,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 112,
+    "prompt_tokens": 146451,
+    "completion_tokens": 9121,
+    "total_tokens": 155572,
+    "cached_calls": 14,
+    "seconds": 253.1
+   }
+  },
+  {
+   "iter": 95,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.005,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, identification of a cartridge manifest; downloading, by the broker server, the identified cartridge manifest; parsing, by the broker server, the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining, by the broker server, the downloadable cartridge from the source location; deploying, by the broker server, the obtained downloadable cartridge to a node of a multi-tenant PaaS system; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node before deployment.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.80015,
+    "B": 0.72759,
+    "N": 0.92131,
+    "F": 0.902,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving an identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node.",
+   "U": 0.8121452549434149,
+   "U_all": 0.8121452549434149,
+   "scores": {
+    "B": 0.72759,
+    "N": 0.95587,
+    "F": 0.93941,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 114,
+    "prompt_tokens": 148429,
+    "completion_tokens": 9464,
+    "total_tokens": 157893,
+    "cached_calls": 14,
+    "seconds": 262.06
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'broker server'",
+     "missing article before 'broker server'",
+     "missing article before 'broker server'",
+     "missing article before 'broker server'",
+     "missing article before 'node'",
+     "missing article before 'broker server'",
+     "missing article before 'node'",
+     "missing article before 'broker server'",
+     "redundant phrase 'by allowing'"
+    ],
+    "applied": true,
+    "U_before": 0.81251,
+    "U_after": 0.81215
+   }
+  },
+  {
+   "iter": 96,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0028,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, an identification of a cartridge manifest; downloading, by the broker server, the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining, by the broker server, the downloadable cartridge from the source location; deploying, by the broker server, the obtained downloadable cartridge to a node of a multi-tenant Platform-as-a-Service (PaaS) system; and enhancing, by the broker server, flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74379,
+    "B": 0.71466,
+    "N": 0.87538,
+    "F": 0.90617,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.28347
+   },
+   "claim": "A method comprising: receiving an identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node.",
+   "U": 0.8121452549434149,
+   "U_all": 0.8121452549434149,
+   "scores": {
+    "B": 0.72759,
+    "N": 0.95587,
+    "F": 0.93941,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 115,
+    "prompt_tokens": 149912,
+    "completion_tokens": 9610,
+    "total_tokens": 159522,
+    "cached_calls": 14,
+    "seconds": 266.45
+   }
+  },
+  {
+   "iter": 97,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0014,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, an identification of a cartridge manifest; downloading, by the broker server, the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining, by the broker server, the downloadable cartridge from the source location; deploying, by the broker server, the obtained downloadable cartridge to a node of a multi-tenant Platform-as-a-Service (PaaS) system; and enhancing, by the broker server, flexibility and adaptability of the PaaS system by enabling deployment of fully-featured downloadable cartridges created outside of the PaaS system and not requiring maintenance on a cartridge library or repository of a node.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74818,
+    "B": 0.71466,
+    "N": 0.89954,
+    "F": 0.90836,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.28347
+   },
+   "claim": "A method comprising: receiving an identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node.",
+   "U": 0.8121452549434149,
+   "U_all": 0.8121452549434149,
+   "scores": {
+    "B": 0.72759,
+    "N": 0.95587,
+    "F": 0.93941,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 116,
+    "prompt_tokens": 151395,
+    "completion_tokens": 9758,
+    "total_tokens": 161153,
+    "cached_calls": 14,
+    "seconds": 270.6
+   }
+  },
+  {
+   "iter": 98,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0007,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, an identification of a cartridge manifest; downloading, by the broker server, the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining, by the broker server, the downloadable cartridge from the source location; deploying, by the broker server, the obtained downloadable cartridge to a node of a multi-tenant PaaS system; and enhancing, by the broker server, flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79053,
+    "B": 0.71685,
+    "N": 0.87014,
+    "F": 0.90617,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving an identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node.",
+   "U": 0.8121452549434149,
+   "U_all": 0.8121452549434149,
+   "scores": {
+    "B": 0.72759,
+    "N": 0.95587,
+    "F": 0.93941,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 117,
+    "prompt_tokens": 152878,
+    "completion_tokens": 9897,
+    "total_tokens": 162775,
+    "cached_calls": 14,
+    "seconds": 274.0
+   }
+  },
+  {
+   "iter": 99,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0003,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, an identification of a cartridge manifest; downloading, by the broker server, the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining, by the broker server, the downloadable cartridge from the source location; deploying, by the broker server, the obtained downloadable cartridge to a node of a multi-tenant PaaS system; and enhancing flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79626,
+    "B": 0.72547,
+    "N": 0.90008,
+    "F": 0.90204,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving an identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node.",
+   "U": 0.8121452549434149,
+   "U_all": 0.8121452549434149,
+   "scores": {
+    "B": 0.72759,
+    "N": 0.95587,
+    "F": 0.93941,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 118,
+    "prompt_tokens": 154361,
+    "completion_tokens": 10030,
+    "total_tokens": 164391,
+    "cached_calls": 14,
+    "seconds": 278.45
+   }
+  },
+  {
+   "iter": 100,
+   "target": "N",
+   "priorities": {
+    "B": 0.0,
+    "N": 0.0002,
+    "F": 0.0,
+    "D": 0.0,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "candidate": "A method comprising: receiving, by a broker server, an identification of a cartridge manifest; downloading, by the broker server, the identified cartridge manifest; causing, by the broker server, parsing of the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining, by the broker server, the downloadable cartridge from the source location; deploying, by the broker server, the obtained downloadable cartridge to a node of a multi-tenant PaaS system; and enabling, by the broker server, flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.79336,
+    "B": 0.71685,
+    "N": 0.89073,
+    "F": 0.90261,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "claim": "A method comprising: receiving an identification of a cartridge manifest by a broker server; downloading the identified cartridge manifest by the broker server; causing the broker server to parse the downloaded cartridge manifest to determine a source location of files of a downloadable cartridge; obtaining the downloadable cartridge from the source location by the broker server; deploying the obtained downloadable cartridge to a node of a multi-tenant PaaS system by the broker server; and enabling flexibility and adaptability of the PaaS system by allowing downloadable cartridges that are created outside of the PaaS system and do not require maintenance on a cartridge library or repository of a node.",
+   "U": 0.8121452549434149,
+   "U_all": 0.8121452549434149,
+   "scores": {
+    "B": 0.72759,
+    "N": 0.95587,
+    "F": 0.93941,
+    "D": 0.6,
+    "A": 0.35,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 120,
+    "prompt_tokens": 156337,
+    "completion_tokens": 10347,
+    "total_tokens": 166684,
+    "cached_calls": 14,
+    "seconds": 287.36
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'broker server'",
+     "missing article before 'broker server'",
+     "missing article before 'broker server'",
+     "missing article before 'broker server'",
+     "missing article before 'node'"
+    ],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 587.9,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 2057,
+  "completion_tokens": 84,
+  "total_tokens": 2141,
+  "cached_calls": 0,
+  "seconds": 3.06
+ }
+}

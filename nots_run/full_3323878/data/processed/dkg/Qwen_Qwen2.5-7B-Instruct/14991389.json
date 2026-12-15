@@ -1,0 +1,163 @@
+{
+ "problem": "To improve the user interface for reading code symbols on a mobile device.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "camera",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E2",
+   "name": "processor",
+   "type": "component",
+   "essential": true,
+   "genus": "device"
+  },
+  {
+   "id": "E3",
+   "name": "visual display",
+   "type": "component",
+   "essential": true,
+   "genus": "display"
+  },
+  {
+   "id": "E4",
+   "name": "code symbol",
+   "type": "data",
+   "essential": true,
+   "genus": "symbol"
+  },
+  {
+   "id": "E5",
+   "name": "positive indicator",
+   "type": "signal",
+   "essential": false,
+   "genus": "overlay"
+  },
+  {
+   "id": "E6",
+   "name": "negative indicator",
+   "type": "signal",
+   "essential": false,
+   "genus": "overlay"
+  },
+  {
+   "id": "E7",
+   "name": "user interface system",
+   "type": "component",
+   "essential": true,
+   "genus": "system"
+  },
+  {
+   "id": "E8",
+   "name": "database",
+   "type": "data",
+   "essential": false,
+   "genus": "repository"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "capturing",
+   "subject": "E1",
+   "object": "E4",
+   "description": "The processor captures an image including a code symbol.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "displaying",
+   "subject": "E2",
+   "object": "E3",
+   "description": "The processor displays the image on the visual display.",
+   "essential": true
+  },
+  {
+   "id": "A3",
+   "verb": "determining",
+   "subject": "E2",
+   "object": "E4",
+   "description": "The processor determines whether the code symbol in the image is readable by the processor.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "displaying",
+   "subject": "E2",
+   "object": "E5",
+   "description": "When the processor determines that the code symbol is readable, a positive indicator is displayed overlaying the code symbol.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "reading",
+   "subject": "E2",
+   "object": "E4",
+   "description": "The processor reads the code symbol in the image in response to a selection input received from the user interface system.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E2",
+   "relation": "communicatively coupled to",
+   "target": "E1"
+  },
+  {
+   "source": "E2",
+   "relation": "communicatively coupled to",
+   "target": "E3"
+  },
+  {
+   "source": "E2",
+   "relation": "communicatively coupled to",
+   "target": "E7"
+  },
+  {
+   "source": "E2",
+   "relation": "configured for",
+   "target": "A1"
+  },
+  {
+   "source": "E2",
+   "relation": "configured for",
+   "target": "A2"
+  },
+  {
+   "source": "E2",
+   "relation": "configured for",
+   "target": "A3"
+  },
+  {
+   "source": "E2",
+   "relation": "configured for",
+   "target": "A4"
+  },
+  {
+   "source": "E2",
+   "relation": "configured for",
+   "target": "A5"
+  },
+  {
+   "source": "E7",
+   "relation": "includes",
+   "target": "E3"
+  }
+ ],
+ "inventive_features": [
+  "Positive and negative indicators overlaying the code symbol",
+  "User selection of the code symbol to read",
+  "Real-time video feed for the user to determine the code symbol in the field of view"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3504,
+  "completion_tokens": 831,
+  "total_tokens": 4335,
+  "cached_calls": 0,
+  "seconds": 29.84
+ }
+}

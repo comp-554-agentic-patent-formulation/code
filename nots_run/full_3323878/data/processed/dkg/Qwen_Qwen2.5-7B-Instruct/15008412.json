@@ -1,0 +1,127 @@
+{
+ "problem": "Efficiently managing the conversion of data associated with a control system from one engineering unit type to another and/or from one language to another based on user preferences.",
+ "entities": [
+  {
+   "id": "E1",
+   "name": "converter component",
+   "type": "component",
+   "essential": true,
+   "genus": "converter"
+  },
+  {
+   "id": "E2",
+   "name": "user",
+   "type": "actor",
+   "essential": true,
+   "genus": "person"
+  },
+  {
+   "id": "E3",
+   "name": "control system",
+   "type": "component",
+   "essential": true,
+   "genus": "system"
+  },
+  {
+   "id": "E4",
+   "name": "engineering unit (EU)",
+   "type": "parameter",
+   "essential": true,
+   "genus": "unit"
+  },
+  {
+   "id": "E5",
+   "name": "language",
+   "type": "parameter",
+   "essential": true,
+   "genus": "language"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A1",
+   "verb": "identify",
+   "subject": "E2",
+   "object": "null",
+   "description": "The converter component identifies a user.",
+   "essential": true
+  },
+  {
+   "id": "A2",
+   "verb": "receive",
+   "subject": "null",
+   "object": "E2",
+   "description": "The converter component receives a conversion selection from the user.",
+   "essential": false
+  },
+  {
+   "id": "A3",
+   "verb": "select",
+   "subject": "E1",
+   "object": "subset of conversion functions",
+   "description": "The converter component automatically selects a subset of conversion functions based on user preferences.",
+   "essential": true
+  },
+  {
+   "id": "A4",
+   "verb": "convert",
+   "subject": "E1",
+   "object": "subset of items of data",
+   "description": "The converter component converts the data associated with the control system in accordance with the selected subset of conversion functions.",
+   "essential": true
+  },
+  {
+   "id": "A5",
+   "verb": "present",
+   "subject": "E1",
+   "object": "converted data",
+   "description": "The converter component presents the converted data to the user via the user interface.",
+   "essential": true
+  }
+ ],
+ "relations": [
+  {
+   "source": "E1",
+   "relation": "manages",
+   "target": "E3"
+  },
+  {
+   "source": "E1",
+   "relation": "identifies",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "receives",
+   "target": "E2"
+  },
+  {
+   "source": "E1",
+   "relation": "selects",
+   "target": "subset of conversion functions"
+  },
+  {
+   "source": "E1",
+   "relation": "converts",
+   "target": "subset of items of data"
+  },
+  {
+   "source": "E1",
+   "relation": "presents",
+   "target": "converted data"
+  }
+ ],
+ "inventive_features": [
+  "Automatic selection of EU and language conversions based on user preferences",
+  "Presentation of pre-populated conversion tables for user selection",
+  "Allowance for user to add, modify, or remove conversion functions"
+ ],
+ "_usage": {
+  "calls": 1,
+  "prompt_tokens": 3284,
+  "completion_tokens": 673,
+  "total_tokens": 3957,
+  "cached_calls": 0,
+  "seconds": 30.86
+ }
+}

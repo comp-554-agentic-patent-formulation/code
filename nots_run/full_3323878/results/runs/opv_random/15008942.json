@@ -1,0 +1,1492 @@
+{
+ "patent_id": "15008942",
+ "condition": "opv_random",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "random",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+  "U": 0.6532102682593345,
+  "U_all": 0.6532102682593345,
+  "scores": {
+   "B": 0.35275,
+   "N": 0.8463,
+   "F": 0.9345,
+   "D": 0.55,
+   "A": 0.76429,
+   "K": 0.0
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information; identifying an area of interest in the image that includes the river; estimating a slope of the river based on the terrain information; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating a flow rate of water in the river based on the slope and hydraulic radius.",
+ "final_U": 0.7686373026999186,
+ "final_U_all": 0.7686373026999186,
+ "iterations": 40,
+ "converged_at": 15,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 55629,
+  "completion_tokens": 5706,
+  "total_tokens": 61335,
+  "cached_calls": 5,
+  "seconds": 174.0
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river, identifying, by the image analysis component, an area of interest in the at least one image that includes the river, receiving, by a river analysis component executable by the at least one processor, terrain information, identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image, estimating, by the river analysis component, a slope of the river based on the terrain information, determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river by generating a model of a riverbed of the river and determining a ratio of a cross-sectional area of the river to a wetted perimeter of the river, and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.5089,
+    "B": 0.43797,
+    "N": 0.79316,
+    "F": 0.84155,
+    "D": 0.75,
+    "A": 0.85,
+    "K": 0.91927
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.6532102682593345,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1494,
+    "completion_tokens": 223,
+    "total_tokens": 1717,
+    "cached_calls": 1,
+    "seconds": 6.71
+   }
+  },
+  {
+   "iter": 2,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.65321,
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by an image analysis component executable by at least one processor, at least one image including a river; identifying, by the image analysis component, an area of interest in the at least one image, the area of interest including the river; receiving, by a river analysis component executable by the at least one processor, terrain information; identifying, by the river analysis component, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the river analysis component, a slope of the river based on the terrain information; determining, by the river analysis component, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by a flow rate estimation component executable by the at least one processor, a flow rate of water in the river based on at least the slope of the river and the hydraulic radius of the river.",
+   "U": 0.6532102682593345,
+   "U_all": 0.6532102682593345,
+   "scores": {
+    "B": 0.35275,
+    "N": 0.8463,
+    "F": 0.9345,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2803,
+    "completion_tokens": 419,
+    "total_tokens": 3222,
+    "cached_calls": 1,
+    "seconds": 12.03
+   }
+  },
+  {
+   "iter": 3,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, at least one image including a river and identifying, by the processor, an area of interest in the at least one image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope of the river and the hydraulic radius of the river.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.66112,
+    "B": 0.54338,
+    "N": 0.82923,
+    "F": 0.92747,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, at least one image including a river and identifying, by the processor, an area of interest in the at least one image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope of the river and the hydraulic radius of the river.",
+   "U": 0.6611239783016507,
+   "U_all": 0.6611239783016507,
+   "scores": {
+    "B": 0.54338,
+    "N": 0.82923,
+    "F": 0.92747,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4128,
+    "completion_tokens": 574,
+    "total_tokens": 4702,
+    "cached_calls": 1,
+    "seconds": 17.36
+   }
+  },
+  {
+   "iter": 4,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, at least one image including a river and identifying, by the processor, an area of interest in the at least one image that includes the river; receiving, by the processor, terrain information; estimating, by the processor, a slope of the river based on the terrain information by calculating a change in elevation over a known distance within the area of interest; determining, by the processor, a hydraulic radius of the river based on the boundary of the river and the course of the river by measuring the width and depth of the river within the area of interest; and estimating, by the processor, a flow rate of water in the river based on the slope of the river and the hydraulic radius of the river by applying a formula relating these parameters.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.58179,
+    "B": 0.57818,
+    "N": 0.88065,
+    "F": 0.8985,
+    "D": 0.47,
+    "A": 0.85,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, at least one image including a river and identifying, by the processor, an area of interest in the at least one image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course of the river and a boundary of the river based on the area of interest in the at least one image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary of the river and the course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope of the river and the hydraulic radius of the river.",
+   "U": 0.6611239783016507,
+   "U_all": 0.6611239783016507,
+   "scores": {
+    "B": 0.54338,
+    "N": 0.82923,
+    "F": 0.92747,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5468,
+    "completion_tokens": 735,
+    "total_tokens": 6203,
+    "cached_calls": 1,
+    "seconds": 21.95
+   }
+  },
+  {
+   "iter": 5,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.69122,
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7242,
+    "completion_tokens": 886,
+    "total_tokens": 8128,
+    "cached_calls": 1,
+    "seconds": 26.34
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a water body and identifying, by the processor, a region of interest in the image that includes the water body; receiving, by the processor, geographical data; identifying, by the processor, a course and a boundary of the water body based on the region of interest in the image; estimating, by the processor, a slope of the water body based on the geographical data; determining, by the processor, a hydraulic radius of the water body based on the boundary and course of the water body; and estimating, by the processor, a flow rate of water in the water body based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67093,
+    "B": 0.71022,
+    "N": 0.82642,
+    "F": 0.82229,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 8570,
+    "completion_tokens": 1026,
+    "total_tokens": 9596,
+    "cached_calls": 1,
+    "seconds": 30.71
+   }
+  },
+  {
+   "iter": 7,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69122,
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 9821,
+    "completion_tokens": 1159,
+    "total_tokens": 10980,
+    "cached_calls": 1,
+    "seconds": 35.49
+   }
+  },
+  {
+   "iter": 8,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information by calculating a difference in elevation between upstream and downstream points of the river; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river by calculating a ratio of a cross-sectional area of the river to its wetted perimeter; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius by applying a Manning's equation.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69018,
+    "B": 0.64583,
+    "N": 0.92102,
+    "F": 0.90759,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 11128,
+    "completion_tokens": 1329,
+    "total_tokens": 12457,
+    "cached_calls": 1,
+    "seconds": 41.75
+   }
+  },
+  {
+   "iter": 9,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image using an image analysis component; estimating, by the processor, a slope of the river based on the terrain information using a river analysis component; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river using the river analysis component; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius using a flow rate estimation component, wherein the technical effect is enabling the determination of the flow rate of water in the river without direct measurements.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.58749,
+    "B": 0.57305,
+    "N": 0.90589,
+    "F": 0.90698,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.52763
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 12518,
+    "completion_tokens": 1504,
+    "total_tokens": 14022,
+    "cached_calls": 1,
+    "seconds": 47.35
+   }
+  },
+  {
+   "iter": 10,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a water body and identifying, by the processor, a region of interest in the image that includes the water body; receiving, by the processor, geographical data; identifying, by the processor, a course and a boundary of the water body based on the region of interest in the image; estimating, by the processor, a slope of the water body based on the geographical data; determining, by the processor, a hydraulic radius of the water body based on the boundary and course of the water body; and estimating, by the processor, a flow rate of water in the water body based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67093,
+    "B": 0.71022,
+    "N": 0.82642,
+    "F": 0.82229,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 14336,
+    "completion_tokens": 1662,
+    "total_tokens": 15998,
+    "cached_calls": 2,
+    "seconds": 53.07
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river using a model of the riverbed generated from a location of a thalweg of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.64549,
+    "B": 0.68958,
+    "N": 0.86862,
+    "F": 0.93155,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 15726,
+    "completion_tokens": 1814,
+    "total_tokens": 17540,
+    "cached_calls": 2,
+    "seconds": 57.98
+   }
+  },
+  {
+   "iter": 12,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69122,
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 16988,
+    "completion_tokens": 1947,
+    "total_tokens": 18935,
+    "cached_calls": 2,
+    "seconds": 62.25
+   }
+  },
+  {
+   "iter": 13,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river using a model of the riverbed generated from a location of a thalweg of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.64549,
+    "B": 0.68958,
+    "N": 0.86862,
+    "F": 0.93155,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 18378,
+    "completion_tokens": 2099,
+    "total_tokens": 20477,
+    "cached_calls": 2,
+    "seconds": 67.16
+   }
+  },
+  {
+   "iter": 14,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information by analyzing changes in elevation along the course of the river; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river by calculating the ratio of the cross-sectional area of the river to its wetted perimeter; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius by applying a hydraulic formula.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.64676,
+    "B": 0.65327,
+    "N": 0.91521,
+    "F": 0.9289,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 19685,
+    "completion_tokens": 2265,
+    "total_tokens": 21950,
+    "cached_calls": 2,
+    "seconds": 72.41
+   }
+  },
+  {
+   "iter": 15,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river identified in the area of interest; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.64769,
+    "B": 0.77863,
+    "N": 0.84052,
+    "F": 0.93046,
+    "D": 0.47,
+    "A": 0.85,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 21482,
+    "completion_tokens": 2398,
+    "total_tokens": 23880,
+    "cached_calls": 3,
+    "seconds": 75.87
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image using a segmentation algorithm; estimating, by the processor, a slope of the river based on the terrain information using a digital elevation model; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river by generating a model of the riverbed and calculating the ratio of the cross-sectional area to the wetted perimeter; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius using a Manning's equation, thereby facilitating the determination of the flow rate of water in the river without direct measurements.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.57007,
+    "B": 0.61088,
+    "N": 0.97154,
+    "F": 0.90777,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.7364
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.6912193875837903,
+   "U_all": 0.6912193875837903,
+   "scores": {
+    "B": 0.72547,
+    "N": 0.82472,
+    "F": 0.93046,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 22872,
+    "completion_tokens": 2584,
+    "total_tokens": 25456,
+    "cached_calls": 3,
+    "seconds": 82.09
+   }
+  },
+  {
+   "iter": 17,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest (AOI) in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the AOI in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.7102,
+    "B": 0.72759,
+    "N": 0.93048,
+    "F": 0.93647,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest (AOI) in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the AOI in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7102009003359676,
+   "U_all": 0.7102009003359676,
+   "scores": {
+    "B": 0.72759,
+    "N": 0.93048,
+    "F": 0.93647,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 24123,
+    "completion_tokens": 2720,
+    "total_tokens": 26843,
+    "cached_calls": 3,
+    "seconds": 85.77
+   }
+  },
+  {
+   "iter": 18,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest (AOI) in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the AOI in the image using a segmentation algorithm executed by the processor; estimating, by the processor, a slope of the river based on the terrain information using a digital elevation model (DEM) processed by the processor; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river using a computational fluid dynamics (CFD) model executed by the processor; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius using a Manning's equation executed by the processor, thereby providing a technical effect of automatically determining the flow rate of water in a river without direct measurements.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7014,
+    "B": 0.59358,
+    "N": 1.0,
+    "F": 0.8808,
+    "D": 0.51667,
+    "A": 0.6875,
+    "K": 0.09516
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest (AOI) in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the AOI in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7102009003359676,
+   "U_all": 0.7102009003359676,
+   "scores": {
+    "B": 0.72759,
+    "N": 0.93048,
+    "F": 0.93647,
+    "D": 0.51667,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 25519,
+    "completion_tokens": 2919,
+    "total_tokens": 28438,
+    "cached_calls": 3,
+    "seconds": 92.16
+   }
+  },
+  {
+   "iter": 19,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest (AOI) in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river within the AOI; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius; wherein the method further comprises: capturing, by a camera, the image of the river; and inputting, by a user, the terrain information.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.72208,
+    "B": 0.58142,
+    "N": 0.95088,
+    "F": 0.921,
+    "D": 0.53333,
+    "A": 0.65417,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest (AOI) in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river within the AOI; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius; wherein the method further comprises: capturing, by a camera, the image of the river; and inputting, by a user, the terrain information.",
+   "U": 0.722078685842261,
+   "U_all": 0.722078685842261,
+   "scores": {
+    "B": 0.58142,
+    "N": 0.95088,
+    "F": 0.921,
+    "D": 0.53333,
+    "A": 0.65417,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 26829,
+    "completion_tokens": 3081,
+    "total_tokens": 29910,
+    "cached_calls": 3,
+    "seconds": 98.22
+   }
+  },
+  {
+   "iter": 20,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, a region of interest in the image that includes the river; receiving, by the processor, geographical data; identifying, by the processor, a course and a boundary of the river within the region of interest; estimating, by the processor, a slope of the river based on the geographical data; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66447,
+    "B": 0.73383,
+    "N": 0.79638,
+    "F": 0.87331,
+    "D": 0.43333,
+    "A": 0.85,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest (AOI) in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river within the AOI; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius; wherein the method further comprises: capturing, by a camera, the image of the river; and inputting, by a user, the terrain information.",
+   "U": 0.722078685842261,
+   "U_all": 0.722078685842261,
+   "scores": {
+    "B": 0.58142,
+    "N": 0.95088,
+    "F": 0.921,
+    "D": 0.53333,
+    "A": 0.65417,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 28706,
+    "completion_tokens": 3228,
+    "total_tokens": 31934,
+    "cached_calls": 3,
+    "seconds": 102.46
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest (AOI) in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river within the AOI; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river by generating a model of the riverbed and calculating a ratio of a cross-sectional area to a wetted perimeter; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius; wherein the method further comprises: capturing, by a camera, the image of the river; and inputting, by a user, the terrain information.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66611,
+    "B": 0.53504,
+    "N": 0.94145,
+    "F": 0.9245,
+    "D": 0.53333,
+    "A": 0.65417,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: receiving, by a processor, an image including a river and identifying, by the processor, an area of interest (AOI) in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river within the AOI; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius; wherein the method further comprises: capturing, by a camera, the image of the river; and inputting, by a user, the terrain information.",
+   "U": 0.722078685842261,
+   "U_all": 0.722078685842261,
+   "scores": {
+    "B": 0.58142,
+    "N": 0.95088,
+    "F": 0.921,
+    "D": 0.53333,
+    "A": 0.65417,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 29971,
+    "completion_tokens": 3412,
+    "total_tokens": 33383,
+    "cached_calls": 3,
+    "seconds": 108.09
+   }
+  },
+  {
+   "iter": 22,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.76084,
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 31328,
+    "completion_tokens": 3530,
+    "total_tokens": 34858,
+    "cached_calls": 3,
+    "seconds": 111.06
+   }
+  },
+  {
+   "iter": 23,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and terrain information; identifying, by the processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius, wherein the hydraulic radius is determined by generating a model of a riverbed of the river based on a location of a thalweg of the river and calculating a ratio of a cross-sectional area of the river to a wetted perimeter derived from the model.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.62283,
+    "B": 0.63599,
+    "N": 0.94371,
+    "F": 0.92698,
+    "D": 0.6,
+    "A": 0.85,
+    "K": 0.51969
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 32549,
+    "completion_tokens": 3692,
+    "total_tokens": 36241,
+    "cached_calls": 3,
+    "seconds": 116.26
+   }
+  },
+  {
+   "iter": 24,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing, by a camera, an image including a river; receiving, by a processor, terrain information and the image; identifying, by the processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river by modeling a riverbed based on a thalweg location and calculating a ratio of a cross-sectional area to a wetted perimeter; and estimating, by the processor, a flow rate of water in the river based on the slope, hydraulic radius, and a degree of resistance of the river.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74868,
+    "B": 0.72334,
+    "N": 0.94983,
+    "F": 0.92305,
+    "D": 0.58333,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 33770,
+    "completion_tokens": 3834,
+    "total_tokens": 37604,
+    "cached_calls": 3,
+    "seconds": 119.74
+   }
+  },
+  {
+   "iter": 25,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and terrain information; identifying, by the processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68593,
+    "B": 0.78766,
+    "N": 0.93453,
+    "F": 0.92683,
+    "D": 0.6,
+    "A": 0.85,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 35485,
+    "completion_tokens": 3963,
+    "total_tokens": 39448,
+    "cached_calls": 3,
+    "seconds": 123.27
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; receiving, by the processor, an estimate of the slope of the river from the terrain information; calculating, by the processor, the hydraulic radius of the river based on a boundary and course of the river identified in the image; and determining, by the processor, a flow rate of water in the river based on the calculated hydraulic radius and the received slope estimate.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69149,
+    "B": 0.76912,
+    "N": 0.99524,
+    "F": 0.86868,
+    "D": 0.67,
+    "A": 0.6675,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 36752,
+    "completion_tokens": 4087,
+    "total_tokens": 40839,
+    "cached_calls": 3,
+    "seconds": 127.24
+   }
+  },
+  {
+   "iter": 27,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and terrain information; identifying, by the processor, an area of interest in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.66963,
+    "B": 0.78941,
+    "N": 0.83796,
+    "F": 0.92385,
+    "D": 0.6,
+    "A": 0.85,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 37992,
+    "completion_tokens": 4194,
+    "total_tokens": 42186,
+    "cached_calls": 3,
+    "seconds": 130.15
+   }
+  },
+  {
+   "iter": 28,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope angle of the river based on the terrain information; determining, by the processor, a hydraulic radius value of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope angle and hydraulic radius value.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75744,
+    "B": 0.77298,
+    "N": 0.98088,
+    "F": 0.85829,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 39259,
+    "completion_tokens": 4316,
+    "total_tokens": 43575,
+    "cached_calls": 3,
+    "seconds": 134.04
+   }
+  },
+  {
+   "iter": 29,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing, by a camera, an image including a river; receiving, by a processor, terrain information; identifying, by the processor, an area of interest in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7446,
+    "B": 0.76083,
+    "N": 0.87962,
+    "F": 0.91467,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 40506,
+    "completion_tokens": 4429,
+    "total_tokens": 44935,
+    "cached_calls": 3,
+    "seconds": 136.87
+   }
+  },
+  {
+   "iter": 30,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing, by a camera, an image including a river; receiving, by a processor, terrain information and the image; identifying, by the processor, an area of interest in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75442,
+    "B": 0.75535,
+    "N": 0.87665,
+    "F": 0.91534,
+    "D": 0.66667,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 42228,
+    "completion_tokens": 4563,
+    "total_tokens": 46791,
+    "cached_calls": 4,
+    "seconds": 141.01
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing, by a camera, an image including a water body; receiving, by a processor, terrain information; identifying, by the processor, a region of interest in the image that includes the water body; estimating, by the processor, a slope of the water body based on the terrain information; determining, by the processor, a hydraulic radius of the water body based on a boundary and course of the water body identified in the image; and estimating, by the processor, a flow rate of water in the water body based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72813,
+    "B": 0.7497,
+    "N": 0.88223,
+    "F": 0.82437,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 43540,
+    "completion_tokens": 4682,
+    "total_tokens": 48222,
+    "cached_calls": 4,
+    "seconds": 144.92
+   }
+  },
+  {
+   "iter": 32,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river and terrain information; identifying, by the processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius, wherein the flow rate is estimated without direct measurements of the river's velocity.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.64678,
+    "B": 0.70789,
+    "N": 0.98256,
+    "F": 0.92683,
+    "D": 0.6,
+    "A": 0.85,
+    "K": 0.48658
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 44761,
+    "completion_tokens": 4808,
+    "total_tokens": 49569,
+    "cached_calls": 4,
+    "seconds": 147.95
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving, by a processor, an image including a river; identifying, by the processor, an area of interest (AOI) in the image that includes the river; receiving, by the processor, terrain information; identifying, by the processor, a course and a boundary of the river based on the area of interest in the image; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on the boundary and course of the river; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72942,
+    "B": 0.70577,
+    "N": 0.93625,
+    "F": 0.94876,
+    "D": 0.55,
+    "A": 0.76429,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing, by a camera, an image including a river and inputting, by a user, terrain information; identifying, by a processor, an area of interest (AOI) in the image that includes the river; estimating, by the processor, a slope of the river based on the terrain information; determining, by the processor, a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating, by the processor, a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7608357445693437,
+   "U_all": 0.7608357445693437,
+   "scores": {
+    "B": 0.78047,
+    "N": 0.98256,
+    "F": 0.86948,
+    "D": 0.6,
+    "A": 0.6675,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 46001,
+    "completion_tokens": 4945,
+    "total_tokens": 50946,
+    "cached_calls": 4,
+    "seconds": 151.65
+   }
+  },
+  {
+   "iter": 34,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information; identifying an area of interest in the image that includes the river; estimating a slope of the river based on the terrain information; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating a flow rate of water in the river based on the slope and hydraulic radius.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.76864,
+    "B": 0.78564,
+    "N": 0.96735,
+    "F": 0.94634,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information; identifying an area of interest in the image that includes the river; estimating a slope of the river based on the terrain information; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7686373026999186,
+   "U_all": 0.7686373026999186,
+   "scores": {
+    "B": 0.78564,
+    "N": 0.96735,
+    "F": 0.94634,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 47248,
+    "completion_tokens": 5031,
+    "total_tokens": 52279,
+    "cached_calls": 4,
+    "seconds": 153.66
+   }
+  },
+  {
+   "iter": 35,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information using a processor; identifying an area of interest in the image that includes the river using the processor; estimating a slope of the river based on the terrain information using the processor; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image using the processor; and estimating a flow rate of water in the river based on the slope and hydraulic radius using the processor.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75869,
+    "B": 0.76083,
+    "N": 0.91362,
+    "F": 0.96521,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information; identifying an area of interest in the image that includes the river; estimating a slope of the river based on the terrain information; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7686373026999186,
+   "U_all": 0.7686373026999186,
+   "scores": {
+    "B": 0.78564,
+    "N": 0.96735,
+    "F": 0.94634,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 48975,
+    "completion_tokens": 5150,
+    "total_tokens": 54125,
+    "cached_calls": 4,
+    "seconds": 157.02
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: receiving an image of a river using a processor; identifying an area of interest in the image that includes the river using the processor; receiving terrain information using the processor; estimating a slope of the river based on the terrain information using the processor; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image using the processor; and estimating a flow rate of water in the river based on the slope and hydraulic radius using the processor.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74388,
+    "B": 0.76083,
+    "N": 0.87329,
+    "F": 0.97916,
+    "D": 0.6,
+    "A": 0.75,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information; identifying an area of interest in the image that includes the river; estimating a slope of the river based on the terrain information; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7686373026999186,
+   "U_all": 0.7686373026999186,
+   "scores": {
+    "B": 0.78564,
+    "N": 0.96735,
+    "F": 0.94634,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 50172,
+    "completion_tokens": 5251,
+    "total_tokens": 55423,
+    "cached_calls": 4,
+    "seconds": 160.03
+   }
+  },
+  {
+   "iter": 37,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information; identifying an area of interest in the image that includes the river; estimating a slope of the river based on the terrain information by calculating a gradient between elevation points in the area of interest; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image by measuring a width and depth of the river within the area of interest; and estimating a flow rate of water in the river based on the slope and hydraulic radius by applying a Manning's equation.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75817,
+    "B": 0.72968,
+    "N": 0.99244,
+    "F": 0.91441,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information; identifying an area of interest in the image that includes the river; estimating a slope of the river based on the terrain information; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7686373026999186,
+   "U_all": 0.7686373026999186,
+   "scores": {
+    "B": 0.78564,
+    "N": 0.96735,
+    "F": 0.94634,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 51397,
+    "completion_tokens": 5369,
+    "total_tokens": 56766,
+    "cached_calls": 4,
+    "seconds": 163.67
+   }
+  },
+  {
+   "iter": 38,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information; identifying an area of interest in the image that includes the river; estimating a slope of the river by processing the terrain information and the area of interest; determining a hydraulic radius of the river by analyzing the boundary and course of the river within the area of interest; and estimating a flow rate of water in the river based on the estimated slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7057,
+    "B": 0.7746,
+    "N": 0.96477,
+    "F": 0.94913,
+    "D": 0.51667,
+    "A": 0.6875,
+    "K": 0.28347
+   },
+   "claim": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information; identifying an area of interest in the image that includes the river; estimating a slope of the river based on the terrain information; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7686373026999186,
+   "U_all": 0.7686373026999186,
+   "scores": {
+    "B": 0.78564,
+    "N": 0.96735,
+    "F": 0.94634,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 52622,
+    "completion_tokens": 5462,
+    "total_tokens": 58084,
+    "cached_calls": 4,
+    "seconds": 166.33
+   }
+  },
+  {
+   "iter": 39,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information via a processor; identifying an area of interest in the image that includes the river using an image analysis component; estimating a slope of the river based on the terrain information using a river analysis component; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image using the river analysis component; and estimating a flow rate of water in the river based on the slope and hydraulic radius using a flow rate estimation component, wherein the processor executes the image analysis component, the river analysis component, and the flow rate estimation component.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76208,
+    "B": 0.65043,
+    "N": 0.95173,
+    "F": 0.97448,
+    "D": 0.68333,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information; identifying an area of interest in the image that includes the river; estimating a slope of the river based on the terrain information; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7686373026999186,
+   "U_all": 0.7686373026999186,
+   "scores": {
+    "B": 0.78564,
+    "N": 0.96735,
+    "F": 0.94634,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 53906,
+    "completion_tokens": 5593,
+    "total_tokens": 59499,
+    "cached_calls": 4,
+    "seconds": 170.42
+   }
+  },
+  {
+   "iter": 40,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: capturing a visual data of a water body using a camera; receiving geographical data; identifying a region of interest in the visual data that includes the water body; estimating a slope of the water body based on the geographical data; determining a hydraulic radius of the water body based on a boundary and course of the water body identified in the visual data; and estimating a flow rate of water in the water body based on the slope and hydraulic radius.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68276,
+    "B": 0.77127,
+    "N": 0.86111,
+    "F": 0.78502,
+    "D": 0.36667,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "claim": "A computer-implemented method comprising: capturing an image of a river using a camera; receiving terrain information; identifying an area of interest in the image that includes the river; estimating a slope of the river based on the terrain information; determining a hydraulic radius of the river based on a boundary and course of the river identified in the image; and estimating a flow rate of water in the river based on the slope and hydraulic radius.",
+   "U": 0.7686373026999186,
+   "U_all": 0.7686373026999186,
+   "scores": {
+    "B": 0.78564,
+    "N": 0.96735,
+    "F": 0.94634,
+    "D": 0.6,
+    "A": 0.6875,
+    "K": 0.0
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 55629,
+    "completion_tokens": 5706,
+    "total_tokens": 61335,
+    "cached_calls": 5,
+    "seconds": 174.0
+   },
+   "compliance": {
+    "compliant": true,
+    "issues": [],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 396.7,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1653,
+  "completion_tokens": 196,
+  "total_tokens": 1849,
+  "cached_calls": 0,
+  "seconds": 10.97
+ }
+}

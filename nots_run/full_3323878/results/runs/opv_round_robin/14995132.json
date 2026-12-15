@@ -1,0 +1,1539 @@
+{
+ "patent_id": "14995132",
+ "condition": "opv_round_robin",
+ "active": [
+  "B",
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "round_robin",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: growing a microbial culture on a single-carbon substrate; tolerating a high concentration of lower alkyl alcohols by the microbial culture; producing lower alkyl alcohols from carbon dioxide or carbon monoxide by the microbial culture; tolerating a high concentration of organic acids by the microbial culture; producing organic acids from carbon dioxide or carbon monoxide by the microbial culture.",
+  "U": 0.7473832603741785,
+  "U_all": 0.7473832603741785,
+  "scores": {
+   "B": 0.82824,
+   "N": 0.7505,
+   "F": 0.98123,
+   "D": 0.6,
+   "A": 0.125,
+   "K": 0.55067
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+ "final_U": 0.7664223334977821,
+ "final_U_all": 0.7664223334977821,
+ "iterations": 40,
+ "converged_at": 11,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 64925,
+  "completion_tokens": 5205,
+  "total_tokens": 70130,
+  "cached_calls": 6,
+  "seconds": 161.78
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; tolerating high concentrations of alcohols by the microbial culture; producing lower alkyl alcohols from CO2 or CO by the microbial culture; tolerating high concentrations of acids by the microbial culture; producing organic acids from CO2 or CO by the microbial culture.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.76496,
+    "B": 0.8399,
+    "N": 0.81369,
+    "F": 0.97485,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.45119
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; tolerating high concentrations of alcohols by the microbial culture; producing lower alkyl alcohols from CO2 or CO by the microbial culture; tolerating high concentrations of acids by the microbial culture; producing organic acids from CO2 or CO by the microbial culture.",
+   "U": 0.7649586003280925,
+   "U_all": 0.7649586003280925,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.81369,
+    "F": 0.97485,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.45119
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1615,
+    "completion_tokens": 70,
+    "total_tokens": 1685,
+    "cached_calls": 0,
+    "seconds": 1.91
+   }
+  },
+  {
+   "iter": 2,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture selected from the genera Citrobacter, Klebsiella, Escherichia, Salmonella, and Enterobacter on a single-carbon substrate; tolerating high concentrations of lower alkyl alcohols by the microbial culture, wherein the microbial culture produces lower alkyl alcohols from CO2 or CO; tolerating high concentrations of organic acids by the microbial culture, wherein the microbial culture produces organic acids from CO2 or CO; and growing the microbial culture under aerobic conditions, wherein the microbial culture is capable of rapid growth and is chemoautotrophic and non-photosynthetic.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70321,
+    "B": 0.68501,
+    "N": 0.78777,
+    "F": 0.94954,
+    "D": 0.6,
+    "A": 0.125,
+    "K": 0.67804
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; tolerating high concentrations of alcohols by the microbial culture; producing lower alkyl alcohols from CO2 or CO by the microbial culture; tolerating high concentrations of acids by the microbial culture; producing organic acids from CO2 or CO by the microbial culture.",
+   "U": 0.7649586003280925,
+   "U_all": 0.7649586003280925,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.81369,
+    "F": 0.97485,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.45119
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 3095,
+    "completion_tokens": 204,
+    "total_tokens": 3299,
+    "cached_calls": 0,
+    "seconds": 5.6
+   }
+  },
+  {
+   "iter": 3,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a single-carbon substrate; tolerating high concentrations of lower alkyl alcohols by the microbial culture; producing lower alkyl alcohols from carbon dioxide (CO2) or carbon monoxide (CO) by the microbial culture; tolerating high concentrations of organic acids by the microbial culture; producing organic acids from carbon dioxide (CO2) or carbon monoxide (CO) by the microbial culture; and operating in a fermentation broth.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73802,
+    "B": 0.79436,
+    "N": 0.70942,
+    "F": 1.0,
+    "D": 0.6,
+    "A": 0.125,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; tolerating high concentrations of alcohols by the microbial culture; producing lower alkyl alcohols from CO2 or CO by the microbial culture; tolerating high concentrations of acids by the microbial culture; producing organic acids from CO2 or CO by the microbial culture.",
+   "U": 0.7649586003280925,
+   "U_all": 0.7649586003280925,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.81369,
+    "F": 0.97485,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.45119
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4589,
+    "completion_tokens": 306,
+    "total_tokens": 4895,
+    "cached_calls": 0,
+    "seconds": 9.63
+   }
+  },
+  {
+   "iter": 4,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: providing a microbial culture that grows rapidly and tolerates high concentrations of lower alkyl alcohols and organic acids in a fermentation broth; introducing a single-carbon substrate into the fermentation broth; detecting the growth of the microbial culture; detecting the production of lower alkyl alcohols or organic acids in the fermentation broth; and maintaining conditions favorable for the growth and production activities of the microbial culture.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69104,
+    "B": 0.81903,
+    "N": 0.81982,
+    "F": 0.93707,
+    "D": 0.53,
+    "A": 0.125,
+    "K": 0.8347
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; tolerating high concentrations of alcohols by the microbial culture; producing lower alkyl alcohols from CO2 or CO by the microbial culture; tolerating high concentrations of acids by the microbial culture; producing organic acids from CO2 or CO by the microbial culture.",
+   "U": 0.7649586003280925,
+   "U_all": 0.7649586003280925,
+   "scores": {
+    "B": 0.8399,
+    "N": 0.81369,
+    "F": 0.97485,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.45119
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 6075,
+    "completion_tokens": 393,
+    "total_tokens": 6468,
+    "cached_calls": 0,
+    "seconds": 12.41
+   }
+  },
+  {
+   "iter": 5,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; allowing the microbial culture to tolerate high concentrations of lower alkyl alcohols and organic acids; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; wherein the microbial culture grows rapidly and thrives in the presence of the substrate, lower alkyl alcohols, and organic acids, thereby facilitating efficient production of the organic products.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69298,
+    "B": 0.79123,
+    "N": 0.81883,
+    "F": 0.91948,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.78418
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; tolerating high concentrations of lower alkyl alcohols by the microbial culture; producing lower alkyl alcohols from CO2 or CO by the microbial culture; tolerating high concentrations of organic acids by the microbial culture; producing organic acids from CO2 or CO by the microbial culture.",
+   "U": 0.749891881081198,
+   "U_all": 0.749891881081198,
+   "scores": {
+    "B": 0.83658,
+    "N": 0.82993,
+    "F": 0.97102,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 8078,
+    "completion_tokens": 592,
+    "total_tokens": 8670,
+    "cached_calls": 0,
+    "seconds": 17.55
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'computer-implemented'",
+     "missing article before 'substrate'"
+    ],
+    "applied": true,
+    "U_before": 0.76496,
+    "U_after": 0.74989
+   }
+  },
+  {
+   "iter": 6,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a single-carbon substrate; tolerating high concentrations of lower alkyl alcohols by the microbial culture; producing lower alkyl alcohols from carbon dioxide or carbon monoxide by the microbial culture; tolerating high concentrations of organic acids by the microbial culture; producing organic acids from carbon dioxide or carbon monoxide by the microbial culture.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74904,
+    "B": 0.83071,
+    "N": 0.76065,
+    "F": 0.97856,
+    "D": 0.6,
+    "A": 0.125,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; tolerating high concentrations of lower alkyl alcohols by the microbial culture; producing lower alkyl alcohols from CO2 or CO by the microbial culture; tolerating high concentrations of organic acids by the microbial culture; producing organic acids from CO2 or CO by the microbial culture.",
+   "U": 0.749891881081198,
+   "U_all": 0.749891881081198,
+   "scores": {
+    "B": 0.83658,
+    "N": 0.82993,
+    "F": 0.97102,
+    "D": 0.6,
+    "A": 0.1875,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 9591,
+    "completion_tokens": 673,
+    "total_tokens": 10264,
+    "cached_calls": 0,
+    "seconds": 19.74
+   }
+  },
+  {
+   "iter": 7,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.76642,
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 11197,
+    "completion_tokens": 751,
+    "total_tokens": 11948,
+    "cached_calls": 0,
+    "seconds": 22.12
+   }
+  },
+  {
+   "iter": 8,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture selected from the genera Citrobacter, Klebsiella, Escherichia, Salmonella, and Enterobacter on a substrate consisting of carbon dioxide (CO2) or carbon monoxide (CO); producing lower alkyl alcohols (C2-C5 alkyl alcohols) and organic acids (such as acetic acid, propionic acid, lactic acid, butyric acid, succinic acid, iso-butyric acid, valeric acid, isovaleric acid) from CO2 or CO; tolerating high concentrations of lower alkyl alcohols and organic acids (up to at least 0.5%, 1%, 2%, 3%, 4%, 5%, 6%, or greater lower alkyl alcohol volume per volume of fermentation broth (v/v)); and rapidly growing the microbial culture.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68453,
+    "B": 0.69432,
+    "N": 0.77891,
+    "F": 0.97009,
+    "D": 0.6,
+    "A": 0.125,
+    "K": 0.81112
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 12685,
+    "completion_tokens": 937,
+    "total_tokens": 13622,
+    "cached_calls": 0,
+    "seconds": 27.78
+   }
+  },
+  {
+   "iter": 9,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from carbon dioxide (CO2) or carbon monoxide (CO) by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source; and fermenting carbon dioxide (CO2) or bicarbonate (HCO3\u2212) and a chemical reducing agent to lower alkyl alcohols or organic acids in a fermentation broth.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74492,
+    "B": 0.76614,
+    "N": 0.73907,
+    "F": 0.99642,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 14191,
+    "completion_tokens": 1062,
+    "total_tokens": 15253,
+    "cached_calls": 0,
+    "seconds": 31.29
+   }
+  },
+  {
+   "iter": 10,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: providing a microbial culture that can grow on CO2 or CO as a sole carbon source and tolerate high concentrations of lower alkyl alcohols and organic acids; introducing a single-carbon substrate into a reactor containing the microbial culture; detecting the production of lower alkyl alcohols and organic acids in the fermentation broth; maintaining conditions that promote rapid growth of the microbial culture; and isolating the microbial culture for further use or analysis.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72202,
+    "B": 0.80892,
+    "N": 0.77924,
+    "F": 0.93221,
+    "D": 0.53,
+    "A": 0.0,
+    "K": 0.71823
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 16195,
+    "completion_tokens": 1317,
+    "total_tokens": 17512,
+    "cached_calls": 0,
+    "seconds": 39.84
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing semicolon after 'substrate'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture on CO2 or CO as a sole carbon source; using the microbial culture in a fermentation broth to produce the lower alkyl alcohols and organic acids.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74418,
+    "B": 0.81623,
+    "N": 0.75472,
+    "F": 0.98876,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 17710,
+    "completion_tokens": 1409,
+    "total_tokens": 19119,
+    "cached_calls": 0,
+    "seconds": 43.09
+   }
+  },
+  {
+   "iter": 12,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture on CO2 or CO; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76547,
+    "B": 0.8257,
+    "N": 0.80951,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 19231,
+    "completion_tokens": 1492,
+    "total_tokens": 20723,
+    "cached_calls": 0,
+    "seconds": 45.88
+   }
+  },
+  {
+   "iter": 13,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76642,
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 20841,
+    "completion_tokens": 1570,
+    "total_tokens": 22411,
+    "cached_calls": 0,
+    "seconds": 48.33
+   }
+  },
+  {
+   "iter": 14,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate comprising carbon dioxide (CO2) or carbon monoxide (CO) as a sole carbon source; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; rapidly growing the microbial culture under aerobic conditions; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; using microbial cultures selected from the genera Citrobacter, Klebsiella, Escherichia, Salmonella, Enterobacter, Enterococcus, and Clostridium that are capable of chemoautotrophic growth without light and are tolerant to lower alkyl alcohols and organic acids.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73303,
+    "B": 0.77863,
+    "N": 0.73886,
+    "F": 0.9796,
+    "D": 0.7,
+    "A": 0.0625,
+    "K": 0.7364
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 22329,
+    "completion_tokens": 1716,
+    "total_tokens": 24045,
+    "cached_calls": 0,
+    "seconds": 52.26
+   }
+  },
+  {
+   "iter": 15,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from carbon dioxide (CO2) or carbon monoxide (CO) by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source; and fermenting the microbial culture in a fermentation broth.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75201,
+    "B": 0.79009,
+    "N": 0.74202,
+    "F": 0.9931,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 24345,
+    "completion_tokens": 1974,
+    "total_tokens": 26319,
+    "cached_calls": 1,
+    "seconds": 61.1
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing semicolon after 'substrate'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: providing a microbial culture capable of growing rapidly and tolerating high concentrations of lower alkyl alcohols and organic acids; introducing a single-carbon substrate, carbon dioxide (CO2) or carbon monoxide (CO), into a fermentation broth containing the microbial culture; monitoring the microbial culture as it grows and produces lower alkyl alcohols and organic acids in the fermentation broth; and maintaining the microbial culture under conditions that allow it to tolerate high concentrations of the produced lower alkyl alcohols and organic acids.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70345,
+    "B": 0.82372,
+    "N": 0.73576,
+    "F": 0.9725,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.69881
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 25839,
+    "completion_tokens": 2085,
+    "total_tokens": 27924,
+    "cached_calls": 1,
+    "seconds": 64.14
+   }
+  },
+  {
+   "iter": 17,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a carbon source; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source; thereby increasing the yield and efficiency of organic product production.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73696,
+    "B": 0.79296,
+    "N": 0.78311,
+    "F": 0.92373,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.67804
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 27354,
+    "completion_tokens": 2175,
+    "total_tokens": 29529,
+    "cached_calls": 1,
+    "seconds": 67.02
+   }
+  },
+  {
+   "iter": 18,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture on CO2 or CO as a sole carbon source; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76182,
+    "B": 0.81903,
+    "N": 0.79313,
+    "F": 0.97194,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 28875,
+    "completion_tokens": 2263,
+    "total_tokens": 31138,
+    "cached_calls": 1,
+    "seconds": 69.73
+   }
+  },
+  {
+   "iter": 19,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76642,
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 30485,
+    "completion_tokens": 2341,
+    "total_tokens": 32826,
+    "cached_calls": 1,
+    "seconds": 72.68
+   }
+  },
+  {
+   "iter": 20,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture selected from the genera Citrobacter, Klebsiella, Escherichia, Salmonella, and Enterobacter on a single-carbon substrate consisting of carbon dioxide (CO2) or carbon monoxide (CO); producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture under aerobic conditions; and using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72363,
+    "B": 0.74092,
+    "N": 0.7705,
+    "F": 0.97091,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.67804
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 32483,
+    "completion_tokens": 2625,
+    "total_tokens": 35108,
+    "cached_calls": 2,
+    "seconds": 82.78
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing semicolon after 'substrate'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from carbon dioxide (CO2) or carbon monoxide (CO) by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source; and fermenting the microbial culture in a fermentation broth.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75201,
+    "B": 0.79009,
+    "N": 0.74202,
+    "F": 0.9931,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 33989,
+    "completion_tokens": 2723,
+    "total_tokens": 36712,
+    "cached_calls": 2,
+    "seconds": 85.46
+   }
+  },
+  {
+   "iter": 22,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: providing a microbial culture that can grow on CO2 or CO as a sole carbon source and is tolerant to high concentrations of lower alkyl alcohols and organic acids; introducing CO2 or CO into a fermentation broth containing the microbial culture; monitoring the production of lower alkyl alcohols and organic acids in the fermentation broth; maintaining the microbial culture under conditions that promote rapid growth and tolerance to the produced lower alkyl alcohols and organic acids.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71433,
+    "B": 0.83022,
+    "N": 0.81579,
+    "F": 0.93048,
+    "D": 0.5125,
+    "A": 0.125,
+    "K": 0.67804
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 35483,
+    "completion_tokens": 2822,
+    "total_tokens": 38305,
+    "cached_calls": 2,
+    "seconds": 88.15
+   }
+  },
+  {
+   "iter": 23,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a carbon substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source; thereby improving the production of organic products from single-carbon substrates.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74328,
+    "B": 0.79296,
+    "N": 0.77399,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.67804
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 36998,
+    "completion_tokens": 2915,
+    "total_tokens": 39913,
+    "cached_calls": 2,
+    "seconds": 91.26
+   }
+  },
+  {
+   "iter": 24,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76642,
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 38519,
+    "completion_tokens": 2993,
+    "total_tokens": 41512,
+    "cached_calls": 2,
+    "seconds": 93.12
+   }
+  },
+  {
+   "iter": 25,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76642,
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 40639,
+    "completion_tokens": 3231,
+    "total_tokens": 43870,
+    "cached_calls": 3,
+    "seconds": 100.97
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing semicolon after 'substrate'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate, wherein the microbial culture grows rapidly and tolerates high concentrations of lower alkyl alcohols and organic acids; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source and are chemoautotrophic and non-photosynthetic, and are tolerant to organic products they produce.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75839,
+    "B": 0.82092,
+    "N": 0.798,
+    "F": 0.94459,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 42127,
+    "completion_tokens": 3328,
+    "total_tokens": 45455,
+    "cached_calls": 3,
+    "seconds": 103.59
+   }
+  },
+  {
+   "iter": 27,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from carbon dioxide (CO2) or carbon monoxide (CO) by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source in a fermentation broth.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.75486,
+    "B": 0.8204,
+    "N": 0.73047,
+    "F": 0.99146,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 43633,
+    "completion_tokens": 3419,
+    "total_tokens": 47052,
+    "cached_calls": 3,
+    "seconds": 105.8
+   }
+  },
+  {
+   "iter": 28,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: providing a fermentation broth containing a microbial culture capable of growing on CO2 or CO as a sole carbon source; exposing the microbial culture to CO2 or CO to produce lower alkyl alcohols and organic acids; maintaining the microbial culture under conditions that permit rapid growth and tolerance to high concentrations of lower alkyl alcohols and organic acids; and collecting the lower alkyl alcohols and organic acids produced by the microbial culture.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72212,
+    "B": 0.83642,
+    "N": 0.77529,
+    "F": 0.93417,
+    "D": 0.6125,
+    "A": 0.275,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 45127,
+    "completion_tokens": 3514,
+    "total_tokens": 48641,
+    "cached_calls": 3,
+    "seconds": 108.6
+   }
+  },
+  {
+   "iter": 29,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO<sub>2</sub> or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture on CO<sub>2</sub> or CO as a sole carbon source; and using microbial cultures that can grow on CO<sub>2</sub> or CO as a sole carbon source to produce higher yields of lower alkyl alcohols and organic acids in a fermentation broth.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.72843,
+    "B": 0.79455,
+    "N": 0.75519,
+    "F": 0.98215,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.69881
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 46642,
+    "completion_tokens": 3639,
+    "total_tokens": 50281,
+    "cached_calls": 3,
+    "seconds": 112.47
+   }
+  },
+  {
+   "iter": 30,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76642,
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 48673,
+    "completion_tokens": 3877,
+    "total_tokens": 52550,
+    "cached_calls": 4,
+    "seconds": 120.5
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing semicolon after 'substrate'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76642,
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 50283,
+    "completion_tokens": 3955,
+    "total_tokens": 54238,
+    "cached_calls": 4,
+    "seconds": 122.78
+   }
+  },
+  {
+   "iter": 32,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture selected from the genera Citrobacter, Klebsiella, Escherichia, Salmonella, and Enterobacter on a substrate comprising CO2 or CO as a sole carbon source; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture under aerobic conditions; using microbial cultures that can grow on CO2 or CO as a sole carbon source and are tolerant to organic products they produce.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.73186,
+    "B": 0.7859,
+    "N": 0.79011,
+    "F": 0.95569,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.67804
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 51771,
+    "completion_tokens": 4079,
+    "total_tokens": 55850,
+    "cached_calls": 4,
+    "seconds": 126.16
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from carbon dioxide (CO2) or carbon monoxide (CO) by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source; and fermenting carbon dioxide (CO2) or bicarbonate (HCO3\u2212) and a chemical reducing agent to lower alkyl alcohols or organic acids.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74324,
+    "B": 0.77295,
+    "N": 0.73497,
+    "F": 0.98366,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 53277,
+    "completion_tokens": 4200,
+    "total_tokens": 57477,
+    "cached_calls": 4,
+    "seconds": 129.32
+   }
+  },
+  {
+   "iter": 34,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: providing a single-carbon substrate to microbial cultures; growing the microbial cultures on the single-carbon substrate to produce lower alkyl alcohols and organic acids; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial cultures; rapidly growing the microbial cultures; using microbial cultures that can grow on CO2 or CO as a sole carbon source and produce lower alkyl alcohols and organic acids.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74143,
+    "B": 0.81903,
+    "N": 0.78438,
+    "F": 0.93981,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 54771,
+    "completion_tokens": 4293,
+    "total_tokens": 59064,
+    "cached_calls": 4,
+    "seconds": 131.78
+   }
+  },
+  {
+   "iter": 35,
+   "target": "A",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture on CO2 or CO as a sole carbon source; using the microbial culture in a fermentation broth to produce the lower alkyl alcohols and organic acids.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74418,
+    "B": 0.81623,
+    "N": 0.75472,
+    "F": 0.98876,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 56796,
+    "completion_tokens": 4545,
+    "total_tokens": 61341,
+    "cached_calls": 5,
+    "seconds": 140.49
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing semicolon after 'substrate'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "K",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76642,
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 58317,
+    "completion_tokens": 4623,
+    "total_tokens": 62940,
+    "cached_calls": 5,
+    "seconds": 142.91
+   }
+  },
+  {
+   "iter": 37,
+   "target": "B",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76642,
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 59927,
+    "completion_tokens": 4701,
+    "total_tokens": 64628,
+    "cached_calls": 5,
+    "seconds": 145.06
+   }
+  },
+  {
+   "iter": 38,
+   "target": "N",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture selected from the genera Citrobacter, Klebsiella, Escherichia, Salmonella, and Enterobacter on a single-carbon substrate comprising CO2 or CO as a sole carbon source; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture, wherein the concentration is at least 0.5% v/v; rapidly growing the microbial culture under aerobic conditions; and using the microbial cultures that can grow on CO2 or CO as a sole carbon source without additional organic growth factors.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71269,
+    "B": 0.67269,
+    "N": 0.77157,
+    "F": 0.97244,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.67804
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 61415,
+    "completion_tokens": 4841,
+    "total_tokens": 66256,
+    "cached_calls": 5,
+    "seconds": 149.1
+   }
+  },
+  {
+   "iter": 39,
+   "target": "F",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from carbon dioxide (CO2) or carbon monoxide (CO) by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source; and fermenting carbon dioxide (CO2) or bicarbonate (HCO3\u2212) and a chemical reducing agent to lower alkyl alcohol or organic acid.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.74325,
+    "B": 0.77295,
+    "N": 0.7341,
+    "F": 0.98456,
+    "D": 0.6,
+    "A": 0.0,
+    "K": 0.63212
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 62921,
+    "completion_tokens": 4960,
+    "total_tokens": 67881,
+    "cached_calls": 5,
+    "seconds": 152.94
+   }
+  },
+  {
+   "iter": 40,
+   "target": "D",
+   "priorities": {},
+   "candidate": "A computer-implemented method comprising: providing a single-carbon substrate to microbial cultures; growing the microbial cultures aerobically on the single-carbon substrate to produce lower alkyl alcohols and organic acids; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial cultures; rapidly growing the microbial cultures; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.76273,
+    "B": 0.82824,
+    "N": 0.81269,
+    "F": 0.94863,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "claim": "A computer-implemented method comprising: growing a microbial culture on a substrate; producing lower alkyl alcohols and organic acids from CO2 or CO by the microbial culture; tolerating high concentrations of lower alkyl alcohols and organic acids by the microbial culture; rapidly growing the microbial culture; using microbial cultures that can grow on CO2 or CO as a sole carbon source.",
+   "U": 0.7664223334977821,
+   "U_all": 0.7664223334977821,
+   "scores": {
+    "B": 0.83071,
+    "N": 0.81021,
+    "F": 0.97078,
+    "D": 0.6,
+    "A": 0.0625,
+    "K": 0.55067
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 64925,
+    "completion_tokens": 5205,
+    "total_tokens": 70130,
+    "cached_calls": 6,
+    "seconds": 161.78
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing semicolon after 'substrate'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'",
+     "redundant 'the' before 'microbial culture'"
+    ],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 284.4,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 2175,
+  "completion_tokens": 83,
+  "total_tokens": 2258,
+  "cached_calls": 0,
+  "seconds": 6.13
+ }
+}

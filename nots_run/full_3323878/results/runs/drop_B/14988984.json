@@ -1,0 +1,1779 @@
+{
+ "patent_id": "14988984",
+ "condition": "drop_B",
+ "active": [
+  "N",
+  "F",
+  "D",
+  "A",
+  "K"
+ ],
+ "policy": "deficit",
+ "compliance": true,
+ "initial": {
+  "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means as long as a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+  "U": 0.6873460375042109,
+  "U_all": 0.6989729339602858,
+  "scores": {
+   "B": 0.75711,
+   "N": 0.74213,
+   "F": 0.96879,
+   "D": 1.0,
+   "A": 0.49,
+   "K": 0.78418
+  }
+ },
+ "final_claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+ "final_U": 0.7101515843443614,
+ "final_U_all": 0.7005996450812475,
+ "iterations": 40,
+ "converged_at": 15,
+ "usage": {
+  "calls": 48,
+  "prompt_tokens": 60358,
+  "completion_tokens": 7703,
+  "total_tokens": 68061,
+  "cached_calls": 9,
+  "seconds": 209.77
+ },
+ "history": [
+  {
+   "iter": 1,
+   "target": "K",
+   "priorities": {
+    "N": 0.2579,
+    "F": 0.0312,
+    "D": 0.0,
+    "A": 0.49,
+    "K": 0.7842
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.69586,
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "U": 0.6958613192431684,
+   "U_all": 0.7067481816420321,
+   "scores": {
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 1,
+    "prompt_tokens": 1355,
+    "completion_tokens": 112,
+    "total_tokens": 1467,
+    "cached_calls": 1,
+    "seconds": 7.19
+   }
+  },
+  {
+   "iter": 2,
+   "target": "K",
+   "priorities": {
+    "N": 0.2628,
+    "F": 0.0315,
+    "D": 0.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69586,
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "U": 0.6958613192431684,
+   "U_all": 0.7067481816420321,
+   "scores": {
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 2,
+    "prompt_tokens": 2708,
+    "completion_tokens": 224,
+    "total_tokens": 2932,
+    "cached_calls": 2,
+    "seconds": 9.77
+   }
+  },
+  {
+   "iter": 3,
+   "target": "A",
+   "priorities": {
+    "N": 0.2628,
+    "F": 0.0315,
+    "D": 0.0,
+    "A": 0.49,
+    "K": 0.3682
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, thereby enabling reliable monitoring of the function status of the safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69276,
+    "B": 0.7335,
+    "N": 0.85137,
+    "F": 0.96708,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.86466
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "U": 0.6958613192431684,
+   "U_all": 0.7067481816420321,
+   "scores": {
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 3,
+    "prompt_tokens": 4093,
+    "completion_tokens": 350,
+    "total_tokens": 4443,
+    "cached_calls": 3,
+    "seconds": 12.61
+   }
+  },
+  {
+   "iter": 4,
+   "target": "K",
+   "priorities": {
+    "N": 0.2628,
+    "F": 0.0315,
+    "D": 0.0,
+    "A": 0.245,
+    "K": 0.3682
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69586,
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input.",
+   "U": 0.6958613192431684,
+   "U_all": 0.7067481816420321,
+   "scores": {
+    "B": 0.76118,
+    "N": 0.73725,
+    "F": 0.96846,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.7364
+   },
+   "usage": {
+    "calls": 4,
+    "prompt_tokens": 5446,
+    "completion_tokens": 462,
+    "total_tokens": 5908,
+    "cached_calls": 4,
+    "seconds": 14.9
+   }
+  },
+  {
+   "iter": 5,
+   "target": "N",
+   "priorities": {
+    "N": 0.2628,
+    "F": 0.0315,
+    "D": 0.0,
+    "A": 0.245,
+    "K": 0.1841
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a longer period at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.7039,
+    "B": 0.61877,
+    "N": 0.83153,
+    "F": 0.95108,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77312
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a longer period at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7038972781586691,
+   "U_all": 0.6897097829460241,
+   "scores": {
+    "B": 0.61877,
+    "N": 0.83153,
+    "F": 0.95108,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77312
+   },
+   "usage": {
+    "calls": 6,
+    "prompt_tokens": 7406,
+    "completion_tokens": 820,
+    "total_tokens": 8226,
+    "cached_calls": 5,
+    "seconds": 23.57
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'control'",
+     "missing article before 'trigger'",
+     "missing article before 'test'",
+     "missing article before 'feedback'",
+     "missing article before 'trigger'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 6,
+   "target": "A",
+   "priorities": {
+    "N": 0.1685,
+    "F": 0.0489,
+    "D": 0.0,
+    "A": 0.245,
+    "K": 0.1933
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a longer period at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration, thereby enabling reliable monitoring of the function of a safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69961,
+    "B": 0.58884,
+    "N": 0.89962,
+    "F": 0.95536,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.8669
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a longer period at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7038972781586691,
+   "U_all": 0.6897097829460241,
+   "scores": {
+    "B": 0.61877,
+    "N": 0.83153,
+    "F": 0.95108,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77312
+   },
+   "usage": {
+    "calls": 7,
+    "prompt_tokens": 8873,
+    "completion_tokens": 986,
+    "total_tokens": 9859,
+    "cached_calls": 5,
+    "seconds": 28.31
+   }
+  },
+  {
+   "iter": 7,
+   "target": "K",
+   "priorities": {
+    "N": 0.1685,
+    "F": 0.0489,
+    "D": 0.0,
+    "A": 0.1225,
+    "K": 0.1933
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a longer period at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7039,
+    "B": 0.61877,
+    "N": 0.83153,
+    "F": 0.95108,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77312
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a longer period at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7038972781586691,
+   "U_all": 0.6897097829460241,
+   "scores": {
+    "B": 0.61877,
+    "N": 0.83153,
+    "F": 0.95108,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77312
+   },
+   "usage": {
+    "calls": 8,
+    "prompt_tokens": 10267,
+    "completion_tokens": 1139,
+    "total_tokens": 11406,
+    "cached_calls": 5,
+    "seconds": 32.47
+   }
+  },
+  {
+   "iter": 8,
+   "target": "N",
+   "priorities": {
+    "N": 0.1685,
+    "F": 0.0489,
+    "D": 0.0,
+    "A": 0.1225,
+    "K": 0.0966
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a longer period at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.7035,
+    "B": 0.61629,
+    "N": 0.83345,
+    "F": 0.95092,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a longer period at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7038972781586691,
+   "U_all": 0.6897097829460241,
+   "scores": {
+    "B": 0.61877,
+    "N": 0.83153,
+    "F": 0.95108,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77312
+   },
+   "usage": {
+    "calls": 9,
+    "prompt_tokens": 11620,
+    "completion_tokens": 1293,
+    "total_tokens": 12913,
+    "cached_calls": 5,
+    "seconds": 36.2
+   }
+  },
+  {
+   "iter": 9,
+   "target": "A",
+   "priorities": {
+    "N": 0.0842,
+    "F": 0.0489,
+    "D": 0.0,
+    "A": 0.1225,
+    "K": 0.0966
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a longer period at the function status output of the evaluation means while a signal at the test input is present using bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69631,
+    "B": 0.56156,
+    "N": 0.82983,
+    "F": 0.95284,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.81112
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a longer period at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7038972781586691,
+   "U_all": 0.6897097829460241,
+   "scores": {
+    "B": 0.61877,
+    "N": 0.83153,
+    "F": 0.95108,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77312
+   },
+   "usage": {
+    "calls": 10,
+    "prompt_tokens": 13087,
+    "completion_tokens": 1471,
+    "total_tokens": 14558,
+    "cached_calls": 5,
+    "seconds": 41.19
+   }
+  },
+  {
+   "iter": 10,
+   "target": "K",
+   "priorities": {
+    "N": 0.0842,
+    "F": 0.0489,
+    "D": 0.0,
+    "A": 0.0612,
+    "K": 0.0966
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a prolonged duration at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for the prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70311,
+    "B": 0.61877,
+    "N": 0.82657,
+    "F": 0.95212,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77312
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output for a longer period at the function status output of the evaluation means while a signal at the test input is present; and reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7038972781586691,
+   "U_all": 0.6897097829460241,
+   "scores": {
+    "B": 0.61877,
+    "N": 0.83153,
+    "F": 0.95108,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77312
+   },
+   "usage": {
+    "calls": 12,
+    "prompt_tokens": 15099,
+    "completion_tokens": 1829,
+    "total_tokens": 16928,
+    "cached_calls": 6,
+    "seconds": 50.39
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'control'",
+     "missing article before 'trigger'",
+     "missing article before 'test'",
+     "missing article before 'feedback'",
+     "missing article before 'trigger'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 11,
+   "target": "N",
+   "priorities": {
+    "N": 0.0842,
+    "F": 0.0489,
+    "D": 0.0,
+    "A": 0.0612,
+    "K": 0.0483
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.70401,
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 13,
+    "prompt_tokens": 16452,
+    "completion_tokens": 1983,
+    "total_tokens": 18435,
+    "cached_calls": 6,
+    "seconds": 55.06
+   }
+  },
+  {
+   "iter": 12,
+   "target": "N",
+   "priorities": {
+    "N": 0.1653,
+    "F": 0.0477,
+    "D": 0.0,
+    "A": 0.0612,
+    "K": 0.0486
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration, and wherein the trigger means is configured to initiate the function test independently of the evaluation means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.6804,
+    "B": 0.53331,
+    "N": 0.82632,
+    "F": 0.94524,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.87957
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 14,
+    "prompt_tokens": 17806,
+    "completion_tokens": 2154,
+    "total_tokens": 19960,
+    "cached_calls": 6,
+    "seconds": 59.55
+   }
+  },
+  {
+   "iter": 13,
+   "target": "N",
+   "priorities": {
+    "N": 0.0827,
+    "F": 0.0477,
+    "D": 0.0,
+    "A": 0.0612,
+    "K": 0.0486
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration, and wherein the method separates the elements causing the switch on from those starting the function test and processing the result, allowing universal function monitoring of a safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68307,
+    "B": 0.50152,
+    "N": 0.91004,
+    "F": 0.95962,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.96433
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 15,
+    "prompt_tokens": 19160,
+    "completion_tokens": 2339,
+    "total_tokens": 21499,
+    "cached_calls": 6,
+    "seconds": 64.35
+   }
+  },
+  {
+   "iter": 14,
+   "target": "A",
+   "priorities": {
+    "N": 0.0413,
+    "F": 0.0477,
+    "D": 0.0,
+    "A": 0.0612,
+    "K": 0.0486
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present using bi-stable latch circuits configured to maintain the signal at the function status output for a prolonged duration; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69926,
+    "B": 0.57142,
+    "N": 0.83383,
+    "F": 0.9472,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.79471
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 16,
+    "prompt_tokens": 20628,
+    "completion_tokens": 2513,
+    "total_tokens": 23141,
+    "cached_calls": 6,
+    "seconds": 69.72
+   }
+  },
+  {
+   "iter": 15,
+   "target": "K",
+   "priorities": {
+    "N": 0.0413,
+    "F": 0.0477,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0486
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70401,
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 18,
+    "prompt_tokens": 22642,
+    "completion_tokens": 2873,
+    "total_tokens": 25515,
+    "cached_calls": 6,
+    "seconds": 78.65
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'control'",
+     "missing article before 'trigger'",
+     "missing article before 'test'",
+     "missing article before 'feedback'",
+     "missing article before 'trigger'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 16,
+   "target": "F",
+   "priorities": {
+    "N": 0.0413,
+    "F": 0.0477,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0243
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for the duration a signal is present at the test input; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for the duration a signal is present at the test input.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68857,
+    "B": 0.60383,
+    "N": 0.82703,
+    "F": 0.96352,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.85773
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 19,
+    "prompt_tokens": 24026,
+    "completion_tokens": 3032,
+    "total_tokens": 27058,
+    "cached_calls": 6,
+    "seconds": 83.36
+   }
+  },
+  {
+   "iter": 17,
+   "target": "N",
+   "priorities": {
+    "N": 0.0413,
+    "F": 0.0239,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0243
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration, and wherein the method further comprises separating the elements causing the switch on from those starting the function test and processing the result, thereby enabling universal function monitoring of a safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.68284,
+    "B": 0.49439,
+    "N": 0.91066,
+    "F": 0.95962,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.96607
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 20,
+    "prompt_tokens": 25380,
+    "completion_tokens": 3220,
+    "total_tokens": 28600,
+    "cached_calls": 6,
+    "seconds": 88.37
+   }
+  },
+  {
+   "iter": 18,
+   "target": "A",
+   "priorities": {
+    "N": 0.0207,
+    "F": 0.0239,
+    "D": 0.0,
+    "A": 0.0306,
+    "K": 0.0243
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present using bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69595,
+    "B": 0.55911,
+    "N": 0.8327,
+    "F": 0.94815,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.81112
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 21,
+    "prompt_tokens": 26848,
+    "completion_tokens": 3399,
+    "total_tokens": 30247,
+    "cached_calls": 6,
+    "seconds": 93.08
+   }
+  },
+  {
+   "iter": 19,
+   "target": "K",
+   "priorities": {
+    "N": 0.0207,
+    "F": 0.0239,
+    "D": 0.0,
+    "A": 0.0153,
+    "K": 0.0243
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70401,
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 22,
+    "prompt_tokens": 28243,
+    "completion_tokens": 3553,
+    "total_tokens": 31796,
+    "cached_calls": 6,
+    "seconds": 97.49
+   }
+  },
+  {
+   "iter": 20,
+   "target": "F",
+   "priorities": {
+    "N": 0.0207,
+    "F": 0.0239,
+    "D": 0.0,
+    "A": 0.0153,
+    "K": 0.0121
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for the duration of a function test while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for the duration of a function test.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.69099,
+    "B": 0.60133,
+    "N": 0.83134,
+    "F": 0.96153,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.84792
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 24,
+    "prompt_tokens": 30246,
+    "completion_tokens": 3919,
+    "total_tokens": 34165,
+    "cached_calls": 7,
+    "seconds": 107.07
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'control'",
+     "missing article before 'trigger'",
+     "missing article before 'test'",
+     "missing article before 'feedback'",
+     "missing article before 'trigger'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 21,
+   "target": "N",
+   "priorities": {
+    "N": 0.0207,
+    "F": 0.0119,
+    "D": 0.0,
+    "A": 0.0153,
+    "K": 0.0121
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration, and wherein the trigger means is configured to initiate the function test based on a specific signal pattern at the control input and the test input.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67644,
+    "B": 0.50875,
+    "N": 0.82935,
+    "F": 0.93921,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.89634
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 25,
+    "prompt_tokens": 31600,
+    "completion_tokens": 4100,
+    "total_tokens": 35700,
+    "cached_calls": 7,
+    "seconds": 111.63
+   }
+  },
+  {
+   "iter": 22,
+   "target": "A",
+   "priorities": {
+    "N": 0.0103,
+    "F": 0.0119,
+    "D": 0.0,
+    "A": 0.0153,
+    "K": 0.0121
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present using bi-stable latch circuits configured to maintain the signal at the function status output; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70309,
+    "B": 0.58135,
+    "N": 0.83161,
+    "F": 0.95441,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.78056
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change of the signal at the switching output at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7040145867207777,
+   "U_all": 0.6893938727629467,
+   "scores": {
+    "B": 0.61629,
+    "N": 0.83466,
+    "F": 0.95228,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 26,
+    "prompt_tokens": 33068,
+    "completion_tokens": 4270,
+    "total_tokens": 37338,
+    "cached_calls": 7,
+    "seconds": 116.4
+   }
+  },
+  {
+   "iter": 23,
+   "target": "K",
+   "priorities": {
+    "N": 0.0103,
+    "F": 0.0119,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.0121
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.70632,
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7063163216619651,
+   "U_all": 0.6941892879019441,
+   "scores": {
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 27,
+    "prompt_tokens": 34463,
+    "completion_tokens": 4417,
+    "total_tokens": 38880,
+    "cached_calls": 7,
+    "seconds": 120.07
+   }
+  },
+  {
+   "iter": 24,
+   "target": "K",
+   "priorities": {
+    "N": 0.0098,
+    "F": 0.0111,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.7769
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70632,
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7063163216619651,
+   "U_all": 0.6941892879019441,
+   "scores": {
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 28,
+    "prompt_tokens": 35851,
+    "completion_tokens": 4564,
+    "total_tokens": 40415,
+    "cached_calls": 7,
+    "seconds": 124.17
+   }
+  },
+  {
+   "iter": 25,
+   "target": "K",
+   "priorities": {
+    "N": 0.0098,
+    "F": 0.0111,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.3884
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70632,
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7063163216619651,
+   "U_all": 0.6941892879019441,
+   "scores": {
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 30,
+    "prompt_tokens": 37851,
+    "completion_tokens": 4910,
+    "total_tokens": 42761,
+    "cached_calls": 7,
+    "seconds": 133.21
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'control'",
+     "missing article before 'trigger'",
+     "missing article before 'test'",
+     "missing article before 'feedback'",
+     "missing article before 'trigger'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 26,
+   "target": "K",
+   "priorities": {
+    "N": 0.0098,
+    "F": 0.0111,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.1942
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70632,
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7063163216619651,
+   "U_all": 0.6941892879019441,
+   "scores": {
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 31,
+    "prompt_tokens": 39239,
+    "completion_tokens": 5057,
+    "total_tokens": 44296,
+    "cached_calls": 7,
+    "seconds": 136.64
+   }
+  },
+  {
+   "iter": 27,
+   "target": "K",
+   "priorities": {
+    "N": 0.0098,
+    "F": 0.0111,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.0971
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70632,
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7063163216619651,
+   "U_all": 0.6941892879019441,
+   "scores": {
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 32,
+    "prompt_tokens": 40627,
+    "completion_tokens": 5204,
+    "total_tokens": 45831,
+    "cached_calls": 7,
+    "seconds": 140.64
+   }
+  },
+  {
+   "iter": 28,
+   "target": "K",
+   "priorities": {
+    "N": 0.0098,
+    "F": 0.0111,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.0486
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70632,
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7063163216619651,
+   "U_all": 0.6941892879019441,
+   "scores": {
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 33,
+    "prompt_tokens": 42015,
+    "completion_tokens": 5351,
+    "total_tokens": 47366,
+    "cached_calls": 7,
+    "seconds": 144.3
+   }
+  },
+  {
+   "iter": 29,
+   "target": "K",
+   "priorities": {
+    "N": 0.0098,
+    "F": 0.0111,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.0243
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70632,
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7063163216619651,
+   "U_all": 0.6941892879019441,
+   "scores": {
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 34,
+    "prompt_tokens": 43403,
+    "completion_tokens": 5498,
+    "total_tokens": 48901,
+    "cached_calls": 7,
+    "seconds": 147.92
+   }
+  },
+  {
+   "iter": 30,
+   "target": "K",
+   "priorities": {
+    "N": 0.0098,
+    "F": 0.0111,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.0121
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70632,
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means for a prolonged duration while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output for a prolonged duration.",
+   "U": 0.7063163216619651,
+   "U_all": 0.6941892879019441,
+   "scores": {
+    "B": 0.63355,
+    "N": 0.84299,
+    "F": 0.95546,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.77687
+   },
+   "usage": {
+    "calls": 36,
+    "prompt_tokens": 45403,
+    "completion_tokens": 5844,
+    "total_tokens": 51247,
+    "cached_calls": 8,
+    "seconds": 157.12
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'control'",
+     "missing article before 'trigger'",
+     "missing article before 'test'",
+     "missing article before 'feedback'",
+     "missing article before 'trigger'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 31,
+   "target": "F",
+   "priorities": {
+    "N": 0.0098,
+    "F": 0.0111,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.0061
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "accepted": true,
+   "candidate_scores": {
+    "U": 0.71015,
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "U": 0.7101515843443614,
+   "U_all": 0.7005996450812475,
+   "scores": {
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 37,
+    "prompt_tokens": 46780,
+    "completion_tokens": 5983,
+    "total_tokens": 52763,
+    "cached_calls": 8,
+    "seconds": 161.69
+   }
+  },
+  {
+   "iter": 32,
+   "target": "F",
+   "priorities": {
+    "N": 0.0101,
+    "F": 0.0365,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.0059
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71015,
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "U": 0.7101515843443614,
+   "U_all": 0.7005996450812475,
+   "scores": {
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 38,
+    "prompt_tokens": 48139,
+    "completion_tokens": 6122,
+    "total_tokens": 54261,
+    "cached_calls": 8,
+    "seconds": 165.63
+   }
+  },
+  {
+   "iter": 33,
+   "target": "F",
+   "priorities": {
+    "N": 0.0101,
+    "F": 0.0183,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.0059
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71015,
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "U": 0.7101515843443614,
+   "U_all": 0.7005996450812475,
+   "scores": {
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 39,
+    "prompt_tokens": 49498,
+    "completion_tokens": 6261,
+    "total_tokens": 55759,
+    "cached_calls": 8,
+    "seconds": 169.98
+   }
+  },
+  {
+   "iter": 34,
+   "target": "N",
+   "priorities": {
+    "N": 0.0101,
+    "F": 0.0091,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.0059
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output, and wherein the trigger means and evaluation means are separated such that the trigger means initiates the function test and the evaluation means processes the result.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.67172,
+    "B": 0.51472,
+    "N": 0.81098,
+    "F": 0.95822,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.92061
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "U": 0.7101515843443614,
+   "U_all": 0.7005996450812475,
+   "scores": {
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 40,
+    "prompt_tokens": 50837,
+    "completion_tokens": 6427,
+    "total_tokens": 57264,
+    "cached_calls": 8,
+    "seconds": 174.51
+   }
+  },
+  {
+   "iter": 35,
+   "target": "F",
+   "priorities": {
+    "N": 0.005,
+    "F": 0.0091,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.0059
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71015,
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "U": 0.7101515843443614,
+   "U_all": 0.7005996450812475,
+   "scores": {
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 42,
+    "prompt_tokens": 52800,
+    "completion_tokens": 6757,
+    "total_tokens": 59557,
+    "cached_calls": 8,
+    "seconds": 183.87
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'control'",
+     "missing article before 'trigger'",
+     "missing article before 'test'",
+     "missing article before 'feedback'",
+     "missing article before 'trigger'"
+    ],
+    "applied": false
+   }
+  },
+  {
+   "iter": 36,
+   "target": "A",
+   "priorities": {
+    "N": 0.005,
+    "F": 0.0046,
+    "D": 0.0,
+    "A": 0.0077,
+    "K": 0.0059
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output, thereby enabling reliable and cost-effective monitoring of the function of a safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70291,
+    "B": 0.61877,
+    "N": 0.92384,
+    "F": 0.9699,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.8892
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "U": 0.7101515843443614,
+   "U_all": 0.7005996450812475,
+   "scores": {
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 43,
+    "prompt_tokens": 54238,
+    "completion_tokens": 6912,
+    "total_tokens": 61150,
+    "cached_calls": 8,
+    "seconds": 188.21
+   }
+  },
+  {
+   "iter": 37,
+   "target": "K",
+   "priorities": {
+    "N": 0.005,
+    "F": 0.0046,
+    "D": 0.0,
+    "A": 0.0038,
+    "K": 0.0059
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71015,
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "U": 0.7101515843443614,
+   "U_all": 0.7005996450812475,
+   "scores": {
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 44,
+    "prompt_tokens": 55618,
+    "completion_tokens": 7051,
+    "total_tokens": 62669,
+    "cached_calls": 8,
+    "seconds": 191.9
+   }
+  },
+  {
+   "iter": 38,
+   "target": "N",
+   "priorities": {
+    "N": 0.005,
+    "F": 0.0046,
+    "D": 0.0,
+    "A": 0.0038,
+    "K": 0.003
+   },
+   "candidate": "A computer-implemented method for monitoring the function of a safety switch means comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output, and wherein the trigger means is adapted to perform the function test independently from the evaluation means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70491,
+    "B": 0.54577,
+    "N": 0.94697,
+    "F": 0.97533,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.90776
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "U": 0.7101515843443614,
+   "U_all": 0.7005996450812475,
+   "scores": {
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 45,
+    "prompt_tokens": 56957,
+    "completion_tokens": 7217,
+    "total_tokens": 64174,
+    "cached_calls": 8,
+    "seconds": 196.08
+   }
+  },
+  {
+   "iter": 39,
+   "target": "F",
+   "priorities": {
+    "N": 0.0025,
+    "F": 0.0046,
+    "D": 0.0,
+    "A": 0.0038,
+    "K": 0.003
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.71015,
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "U": 0.7101515843443614,
+   "U_all": 0.7005996450812475,
+   "scores": {
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 46,
+    "prompt_tokens": 58316,
+    "completion_tokens": 7356,
+    "total_tokens": 65672,
+    "cached_calls": 8,
+    "seconds": 199.91
+   }
+  },
+  {
+   "iter": 40,
+   "target": "A",
+   "priorities": {
+    "N": 0.0025,
+    "F": 0.0023,
+    "D": 0.0,
+    "A": 0.0038,
+    "K": 0.003
+   },
+   "candidate": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output, thereby enabling reliable and cost-effective monitoring of the function status of a safety switch means.",
+   "accepted": false,
+   "candidate_scores": {
+    "U": 0.70324,
+    "B": 0.61629,
+    "N": 0.92734,
+    "F": 0.9699,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.89103
+   },
+   "claim": "A computer-implemented method comprising: receiving a signal at the control input of the trigger means; changing the signal at the trigger output of the trigger means based on signals at the control input and test input; detecting a change in the signal at the switching output via the monitoring input of the evaluation means; providing a signal with information regarding the change at the function status output of the evaluation means while a signal at the test input is present; and immediately reversing the signal change at the trigger output when a signal with information regarding the change is received at the feedback input, wherein the evaluation means includes bi-stable latch circuits configured to maintain the signal with information regarding the change at the function status output.",
+   "U": 0.7101515843443614,
+   "U_all": 0.7005996450812475,
+   "scores": {
+    "B": 0.65284,
+    "N": 0.83879,
+    "F": 0.96346,
+    "D": 1.0,
+    "A": 0.49,
+    "K": 0.76149
+   },
+   "usage": {
+    "calls": 48,
+    "prompt_tokens": 60358,
+    "completion_tokens": 7703,
+    "total_tokens": 68061,
+    "cached_calls": 9,
+    "seconds": 209.77
+   },
+   "compliance": {
+    "compliant": false,
+    "issues": [
+     "missing article before 'control'",
+     "missing article before 'trigger'",
+     "missing article before 'test'",
+     "missing article before 'feedback'",
+     "missing article before 'trigger'"
+    ],
+    "applied": false
+   }
+  }
+ ],
+ "wall_seconds": 314.9,
+ "generator": "Qwen/Qwen2.5-7B-Instruct",
+ "one_shot_usage": {
+  "calls": 1,
+  "prompt_tokens": 1769,
+  "completion_tokens": 114,
+  "total_tokens": 1883,
+  "cached_calls": 0,
+  "seconds": 2.43
+ }
+}
