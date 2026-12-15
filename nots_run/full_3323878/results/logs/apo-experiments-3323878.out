@@ -1,0 +1,1065 @@
+wrapper: job 3323878 on bb7u13g1, 2026-12-15T04:07:26-06:00, local cache /tmp/vt20_apo_cache_3323878
+wrapper: results/cache -> /tmp/vt20_apo_cache_3323878 (2.4M)
+commit unknown, job 3323878, stages prepare optimize evaluate rq2 analysis
+vLLM on port 8000 is up
+vLLM on port 8001 is up
+=== stage: prepare (Tue Dec 15 04:18:52 AM CST 2026)
+/scratch/vt20/vt20_tmp_comp554_p1/repo/code/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:241: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12020). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+prepared 50 patents (DKG + initial drafts)
+=== stage: optimize (Tue Dec 15 04:21:27 AM CST 2026)
+/scratch/vt20/vt20_tmp_comp554_p1/repo/code/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:241: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12020). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+370 jobs over 11 conditions -> /scratch/vt20/vt20_tmp_comp554_p1/repo/code/results/runs
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 45134.19it/s]
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 2646 rows, quick_check ok, 1.9s
+[1/370] full 14908657 done
+[2/370] full 15001364 done
+[3/370] full 14994525 done
+[4/370] full 14992532 done
+[5/370] full 15004636 done
+[6/370] full 14990810 done
+[7/370] full 14990941 done
+[8/370] full 15010580 done
+[9/370] full 14988984 done
+[10/370] full 15009266 done
+[11/370] full 14907596 done
+[12/370] full 14995132 done
+[13/370] full 14990581 done
+[14/370] full 14996169 done
+[15/370] full 14993388 done
+[16/370] full 15006379 done
+[17/370] full 15008412 done
+[18/370] full 15010636 done
+[19/370] full 14907500 done
+[20/370] full 14905587 done
+[21/370] full 15007224 done
+[22/370] full 14904446 done
+[23/370] full 14908432 done
+[24/370] full 14989575 done
+[25/370] full 15004074 done
+[26/370] full 15004794 done
+[27/370] full 15008942 done
+[28/370] full 15011288 done
+[29/370] drop_B 14908657 done
+[30/370] full 15001290 done
+[31/370] full 15010303 done
+[32/370] full 14990178 done
+[33/370] full 14989495 done
+[34/370] drop_B 15001364 done
+[35/370] full 14992038 done
+[36/370] full 14988566 done
+[37/370] drop_B 14994525 done
+[38/370] drop_B 14992532 done
+[39/370] drop_B 15010580 done
+[40/370] drop_B 14990178 done
+[41/370] drop_B 14988984 done
+[42/370] full 14996628 done
+[43/370] drop_B 15004636 done
+[44/370] full 15007157 done
+[45/370] drop_B 14995132 done
+[46/370] drop_B 14990581 done
+[47/370] full 14907454 done
+[48/370] drop_B 14993388 done
+[49/370] drop_B 14905587 done
+[50/370] full 14907576 done
+[51/370] drop_N 14990178 done
+[52/370] drop_B 14907596 done
+[53/370] drop_B 14992038 done
+[54/370] drop_B 14990941 done
+[55/370] full 15003117 done
+[56/370] drop_B 14989575 done
+[57/370] full 14989242 done
+[58/370] drop_B 15010303 done
+[59/370] drop_B 15006379 done
+[60/370] full 15004828 done
+[61/370] full 14997207 done
+[62/370] full 14902935 done
+[63/370] full 15009574 done
+[64/370] drop_B 15008942 done
+[65/370] full 14991389 done
+[66/370] drop_B 14990810 done
+[67/370] drop_B 15009266 done
+[68/370] drop_B 14907500 done
+[69/370] drop_N 15010580 done
+[70/370] drop_N 14908657 done
+[71/370] drop_B 15011288 done
+[72/370] drop_B 15008412 done
+[73/370] drop_B 14904446 done
+[74/370] drop_N 14988984 done
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 8668 rows, quick_check ok, 3.7s
+[75/370] full 14997899 done
+[76/370] full 14994256 done
+[77/370] drop_B 15010636 done
+[78/370] drop_N 14992532 done
+[79/370] drop_N 15001364 done
+[80/370] full 14996965 done
+[81/370] full 14905726 done
+[82/370] drop_N 14990581 done
+[83/370] drop_N 14905587 done
+[84/370] drop_B 15004794 done
+[85/370] drop_N 15004636 done
+[86/370] drop_N 14994525 done
+[87/370] drop_N 15008942 done
+[88/370] drop_B 14908432 done
+[89/370] drop_N 15010303 done
+[90/370] drop_B 15007224 done
+[91/370] drop_F 14992532 done
+[92/370] drop_N 14907596 done
+[93/370] drop_F 14990178 done
+[94/370] drop_N 14990941 done
+[95/370] drop_F 14908657 done
+[96/370] drop_N 14989575 done
+[97/370] drop_F 15010580 done
+[98/370] drop_F 15001364 done
+[99/370] drop_B 15004074 done
+[100/370] drop_N 15011288 done
+[101/370] drop_N 14992038 done
+[102/370] drop_N 14907500 done
+[103/370] drop_N 14993388 done
+[104/370] drop_N 15006379 done
+[105/370] drop_N 14995132 done
+[106/370] drop_N 15004074 done
+[107/370] drop_N 14990810 done
+[108/370] drop_N 15009266 done
+[109/370] drop_F 15004636 done
+[110/370] drop_N 15008412 done
+[111/370] drop_N 14904446 done
+[112/370] drop_F 14907596 done
+[113/370] drop_D 14988984 done
+[114/370] full 14907417 done
+[115/370] drop_F 14990810 done
+[116/370] drop_F 14990941 done
+[117/370] drop_F 15009266 done
+[118/370] drop_F 14990581 done
+[119/370] drop_F 14907500 done
+[120/370] drop_D 15001364 done
+[121/370] drop_N 15007224 done
+[122/370] drop_N 15004794 done
+[123/370] drop_F 14908432 done
+[124/370] drop_N 15010636 done
+[125/370] drop_F 14988984 done
+[126/370] drop_F 14905587 done
+[127/370] drop_F 15010636 done
+[128/370] drop_F 14992038 done
+[129/370] drop_D 14990941 done
+[130/370] drop_F 14989575 done
+[131/370] drop_N 14908432 done
+[132/370] drop_F 14994525 done
+[133/370] drop_D 14908657 done
+[134/370] drop_F 14993388 done
+[135/370] drop_D 14993388 done
+[136/370] drop_F 15010303 done
+[137/370] drop_F 15004794 done
+[138/370] drop_F 14995132 done
+[139/370] drop_F 15011288 done
+[140/370] drop_F 15006379 done
+[141/370] drop_F 15008412 done
+[142/370] drop_F 15008942 done
+[143/370] drop_D 14992532 done
+[144/370] drop_D 15010580 done
+[145/370] drop_A 14908657 done
+[146/370] drop_D 14990581 done
+[147/370] drop_D 14992038 done
+[148/370] drop_F 15007224 done
+[149/370] drop_D 14990178 done
+[150/370] drop_D 15004636 done
+[151/370] drop_A 14992038 done
+[152/370] drop_D 15010636 done
+[153/370] drop_F 14904446 done
+[154/370] drop_F 15004074 done
+[155/370] drop_D 14995132 done
+[156/370] drop_D 15006379 done
+[157/370] drop_D 14904446 done
+[158/370] drop_D 15008942 done
+[159/370] drop_A 15004636 done
+[160/370] drop_D 14907500 done
+[161/370] drop_D 14994525 done
+[162/370] drop_D 15010303 done
+[163/370] drop_A 14904446 done
+[164/370] drop_D 14905587 done
+[165/370] drop_D 14907596 done
+[166/370] drop_D 15008412 done
+[167/370] drop_A 14994525 done
+[168/370] drop_D 15004794 done
+[169/370] drop_A 14990581 done
+[170/370] drop_D 15011288 done
+[171/370] drop_K 15010580 done
+[172/370] drop_A 15001364 done
+[173/370] drop_D 15009266 done
+[174/370] drop_D 14989575 done
+[175/370] drop_A 14992532 done
+[176/370] drop_D 15007224 done
+[177/370] drop_A 14905587 done
+[178/370] drop_K 14994525 done
+[179/370] drop_A 15009266 done
+[180/370] drop_A 14993388 done
+[181/370] drop_A 15010580 done
+[182/370] drop_A 14988984 done
+[183/370] drop_A 14990178 done
+[184/370] drop_D 15004074 done
+[185/370] drop_A 14995132 done
+[186/370] drop_A 15004074 done
+[187/370] drop_A 14990941 done
+[188/370] drop_A 14989575 done
+[189/370] drop_A 15004794 done
+[190/370] drop_D 14990810 done
+[191/370] drop_A 14907500 done
+[192/370] drop_K 14904446 done
+[193/370] drop_A 15010303 done
+[194/370] drop_D 14908432 done
+[195/370] drop_A 14907596 done
+[196/370] drop_K 15004074 done
+[197/370] drop_K 14992532 done
+[198/370] drop_K 15004794 done
+[199/370] drop_A 15010636 done
+[200/370] drop_A 15008412 done
+[201/370] drop_K 14908657 done
+[202/370] drop_A 14908432 done
+[203/370] drop_A 15006379 done
+[204/370] drop_A 15007224 done
+[205/370] drop_K 14990581 done
+[206/370] drop_A 15011288 done
+[207/370] drop_K 14989575 done
+[208/370] drop_K 15001364 done
+[209/370] drop_A 15008942 done
+[210/370] drop_K 15004636 done
+[211/370] drop_K 14995132 done
+[212/370] drop_K 14990178 done
+[213/370] drop_K 14905587 done
+[214/370] drop_K 14990941 done
+[215/370] drop_K 14993388 done
+[216/370] drop_A 14990810 done
+[217/370] drop_K 15006379 done
+[218/370] drop_K 14907596 done
+[219/370] drop_K 15011288 done
+[220/370] drop_K 14988984 done
+[221/370] drop_K 15009266 done
+[222/370] opv_round_robin 15001364 done
+[223/370] drop_K 15008942 done
+[224/370] drop_K 15008412 done
+[225/370] drop_K 15007224 done
+[226/370] drop_K 14992038 done
+[227/370] drop_K 14907500 done
+[228/370] drop_K 15010303 done
+[229/370] opv_round_robin 15004636 done
+[230/370] opv_round_robin 14908657 done
+[231/370] opv_round_robin 15010580 done
+[232/370] drop_K 14908432 done
+[233/370] drop_K 15010636 done
+[234/370] opv_round_robin 14992532 done
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 14151 rows, quick_check ok, 8.0s
+[235/370] opv_round_robin 14990178 done
+[236/370] opv_round_robin 14988984 done
+[237/370] opv_round_robin 14990581 done
+[238/370] opv_round_robin 14994525 done
+[239/370] opv_round_robin 14995132 done
+[240/370] drop_K 14990810 done
+[241/370] opv_round_robin 14905587 done
+[242/370] opv_round_robin 14989575 done
+[243/370] opv_round_robin 15006379 done
+[244/370] opv_round_robin 14990941 done
+[245/370] opv_round_robin 15008412 done
+[246/370] opv_round_robin 14993388 done
+[247/370] opv_round_robin 15009266 done
+[248/370] opv_round_robin 14992038 done
+[249/370] opv_round_robin 14907500 done
+[250/370] opv_round_robin 15004794 done
+[251/370] opv_round_robin 15010303 done
+[252/370] opv_round_robin 14907596 done
+[253/370] opv_random 14908657 done
+[254/370] opv_round_robin 15008942 done
+[255/370] opv_round_robin 14904446 done
+[256/370] opv_random 15001364 done
+[257/370] opv_round_robin 15010636 done
+[258/370] opv_random 15010580 done
+[259/370] opv_round_robin 15004074 done
+[260/370] opv_round_robin 15011288 done
+[261/370] no_compliance 15010580 done
+[262/370] no_compliance 14992532 done
+[263/370] opv_round_robin 14908432 done
+[264/370] opv_random 14992532 done
+[265/370] no_compliance 14908657 done
+[266/370] no_compliance 14990581 done
+[267/370] opv_round_robin 15007224 done
+[268/370] opv_random 14994525 done
+[269/370] opv_random 14988984 done
+[270/370] no_compliance 15001364 done
+[271/370] no_compliance 14992038 done
+[272/370] no_compliance 14993388 done
+[273/370] no_compliance 14989575 done
+[274/370] no_compliance 14907596 done
+[275/370] no_compliance 15006379 done
+[276/370] no_compliance 15010303 done
+[277/370] no_compliance 14907500 done
+[278/370] no_compliance 15008942 done
+[279/370] no_compliance 14990941 done
+[280/370] no_compliance 15009266 done
+[281/370] opv_random 14990178 done
+[282/370] opv_random 14990581 done
+[283/370] opv_random 15006379 done
+[284/370] no_compliance 15007224 done
+[285/370] no_compliance 15010636 done
+[286/370] no_compliance 15004074 done
+[287/370] opv_random 15004636 done
+[288/370] opv_random 14905587 done
+[289/370] no_compliance 15004794 done
+[290/370] opv_round_robin 14990810 done
+[291/370] opv_random 14995132 done
+[292/370] opv_random 15010303 done
+[293/370] opv_random 14993388 done
+[294/370] self_refine 14990178 done
+[295/370] opv_random 15011288 done
+[296/370] opv_random 14992038 done
+[297/370] no_compliance 14994525 done
+[298/370] opv_random 15008412 done
+[299/370] self_refine 15010580 done
+[300/370] self_refine 14992038 done
+[301/370] opv_random 14907500 done
+[302/370] no_compliance 14988984 done
+[303/370] self_refine 14992532 done
+[304/370] no_compliance 15004636 done
+[305/370] self_refine 14988984 done
+[306/370] self_refine 14905587 done
+[307/370] no_compliance 14995132 done
+[308/370] opv_random 14907596 done
+[309/370] opv_random 15009266 done
+[310/370] self_refine 14907500 done
+[311/370] opv_random 14990941 done
+[312/370] self_refine 14904446 done
+[313/370] no_compliance 14990178 done
+[314/370] opv_random 14989575 done
+[315/370] opv_random 15010636 done
+[316/370] opv_random 15008942 done
+[317/370] opv_random 15007224 done
+[318/370] no_compliance 15008412 done
+[319/370] no_compliance 15011288 done
+[320/370] self_refine 15004794 done
+[321/370] no_compliance 14990810 done
+[322/370] opv_random 15004794 done
+[323/370] self_refine 15004636 done
+[324/370] no_compliance 14905587 done
+[325/370] opv_random 14904446 done
+[326/370] self_refine 14994525 done
+[327/370] self_refine 14997207 done
+[328/370] self_refine 15010303 done
+[329/370] self_refine 15001364 done
+[330/370] self_refine 14990581 done
+[331/370] opv_random 14990810 done
+[332/370] no_compliance 14908432 done
+[333/370] self_refine 14907596 done
+[334/370] self_refine 15006379 done
+[335/370] self_refine 14990941 done
+[336/370] self_refine 14989575 done
+[337/370] self_refine 14908657 done
+[338/370] no_compliance 14904446 done
+[339/370] self_refine 14995132 done
+[340/370] opv_random 14908432 done
+[341/370] self_refine 15008942 done
+[342/370] self_refine 14993388 done
+[343/370] opv_random 15004074 done
+[344/370] self_refine 15008412 done
+[345/370] self_refine 15011288 done
+[346/370] self_refine 15007224 done
+[347/370] self_refine 14908432 done
+[348/370] self_refine 14996169 done
+[349/370] self_refine 15009266 done
+[350/370] self_refine 14990810 done
+[351/370] self_refine 14907454 done
+[352/370] self_refine 14988566 done
+[353/370] self_refine 15010636 done
+[354/370] self_refine 15001290 done
+[355/370] self_refine 14989495 done
+[356/370] self_refine 15004828 done
+[357/370] self_refine 14996628 done
+[358/370] self_refine 14902935 done
+[359/370] self_refine 15003117 done
+[360/370] self_refine 15009574 done
+[361/370] self_refine 14991389 done
+[362/370] self_refine 15004074 done
+[363/370] self_refine 14989242 done
+[364/370] self_refine 14997899 done
+[365/370] self_refine 14907576 done
+[366/370] self_refine 14994256 done
+[367/370] self_refine 14996965 done
+[368/370] self_refine 15007157 done
+[369/370] self_refine 14905726 done
+[370/370] self_refine 14907417 done
+=== stage: evaluate (Tue Dec 15 05:19:09 AM CST 2026)
+/scratch/vt20/vt20_tmp_comp554_p1/repo/code/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:241: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12020). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+validate: 400 to score (0 cached)
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 18513 rows, quick_check ok, 7.3s
+validate: 50/400
+validate: 100/400
+validate: 150/400
+validate: 200/400
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 22964 rows, quick_check ok, 8.6s
+validate: 250/400
+validate: 300/400
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 27446 rows, quick_check ok, 12.9s
+validate: 350/400
+validate: 400/400
+{
+  "n": 400,
+  "patentscore": {
+    "pearson": 0.16699034879379837,
+    "spearman": 0.1714803067617646,
+    "n": 400
+  },
+  "ps_CS": {
+    "pearson": 0.10945381763884447,
+    "spearman": 0.12183011292895354,
+    "n": 400
+  },
+  "ps_CP": {
+    "pearson": 0.21027464153583578,
+    "spearman": 0.18739387132670868,
+    "n": 400
+  },
+  "ps_ER": {
+    "pearson": 0.07558286748042867,
+    "spearman": 0.0783754278961781,
+    "n": 400
+  },
+  "ps_AB": {
+    "pearson": 0.08132022954958733,
+    "spearman": 0.09325074866944943,
+    "n": 400
+  },
+  "ps_VU": {
+    "pearson": 0.15781154562286226,
+    "spearman": 0.12463444051568927,
+    "n": 400
+  },
+  "ps_AS": {
+    "pearson": 0.13868337928563274,
+    "spearman": 0.14733628169077476,
+    "n": 400
+  },
+  "judge_overall": {
+    "pearson": 0.004442557243754175,
+    "spearman": -0.00035626449770503324,
+    "n": 400
+  },
+  "judge_clarity": {
+    "pearson": -0.0014856967049068082,
+    "spearman": -0.0020795102395088317,
+    "n": 400
+  },
+  "neg_p_indefinite": {
+    "pearson": -0.12191003480614183,
+    "spearman": -0.10102261256390638
+  }
+}
+collected 1139 claim rows (682 distinct)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 44918.01it/s]
+auto: scored 682 claims (indefiniteness model test AUC 0.625)
+patentscore: 682 to score (0 cached)
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights:   4%|▍         | 15/389 [00:00<00:03, 97.30it/s]Loading weights:   7%|▋         | 28/389 [00:00<00:03, 95.14it/s]Loading weights:  10%|▉         | 38/389 [00:00<00:04, 78.52it/s]Loading weights:  19%|█▉        | 74/389 [00:00<00:01, 160.35it/s]Loading weights:  26%|██▌       | 101/389 [00:00<00:01, 192.70it/s]Loading weights:  42%|████▏     | 165/389 [00:00<00:00, 324.84it/s]Loading weights:  52%|█████▏    | 201/389 [00:00<00:00, 312.87it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 416.44it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: roberta-large
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+pooler.dense.bias         | MISSING    | 
+pooler.dense.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 30406 rows, quick_check ok, 10.4s
+patentscore: 50/682
+patentscore: 100/682
+patentscore: 150/682
+patentscore: 200/682
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 34836 rows, quick_check ok, 13.8s
+patentscore: 250/682
+patentscore: 300/682
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 39316 rows, quick_check ok, 15.3s
+patentscore: 350/682
+patentscore: 400/682
+patentscore: 450/682
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 43810 rows, quick_check ok, 17.2s
+patentscore: 500/682
+patentscore: 550/682
+patentscore: 600/682
+patentscore: 650/682
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 48263 rows, quick_check ok, 28.2s
+judge: 682 to score (0 cached)
+judge: 50/682
+judge: 100/682
+judge: 150/682
+judge: 200/682
+judge: 250/682
+judge: 300/682
+judge: 350/682
+judge: 400/682
+judge: 450/682
+judge: 500/682
+judge: 550/682
+judge: 600/682
+judge: 650/682
+pairwise: 642 to score (0 cached)
+pairwise: 50/642
+pairwise: 100/642
+pairwise: 150/642
+pairwise: 200/642
+pairwise: 250/642
+pairwise: 300/642
+pairwise: 350/642
+pairwise: 400/642
+pairwise: 450/642
+pairwise: 500/642
+pairwise: 550/642
+pairwise: 600/642
+=== stage: rq2 (Tue Dec 15 07:59:44 AM CST 2026)
+/scratch/vt20/vt20_tmp_comp554_p1/repo/code/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:241: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12020). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 63666.40it/s]
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 50863 rows, quick_check ok, 22.8s
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 52018 rows, quick_check ok, 24.5s
+{
+  "part_112b": {
+    "n": 3710,
+    "positives": 1073,
+    "n_with_dkg": 1500,
+    "metrics": {
+      "K": {
+        "n": 3710,
+        "auc": 0.5413290187916526,
+        "auc_ci": [
+          0.5195881519493848,
+          0.564386786962751
+        ],
+        "hypothesised_direction": "+",
+        "mean_indefinite": 0.6525394074198579,
+        "mean_definite": 0.6450812125956027,
+        "odds_ratio_per_sd_ctrl_length": {
+          "or": 0.8804012540705233,
+          "ci": [
+            0.8106133642450574,
+            0.9561973714692259
+          ],
+          "p": 0.0025027524426955742
+        }
+      },
+      "antecedent_errors": {
+        "n": 3710,
+        "auc": 0.548782453160469,
+        "auc_ci": [
+          0.5298832851359809,
+          0.5681884452192317
+        ],
+        "hypothesised_direction": "+",
+        "mean_indefinite": 0.8108108108108109,
+        "mean_definite": 0.59613196814562,
+        "odds_ratio_per_sd_ctrl_length": {
+          "or": 1.1827832383035275,
+          "ci": [
+            1.1019823643856868,
+            1.269508690905099
+          ],
+          "p": 3.3208106852670663e-06
+        }
+      },
+      "relative_terms": {
+        "n": 3710,
+        "auc": 0.534698521046644,
+        "auc_ci": [
+          0.5218621051006231,
+          0.5470765702775007
+        ],
+        "hypothesised_direction": "+",
+        "mean_indefinite": 0.21714818266542404,
+        "mean_definite": 0.1285551763367463,
+        "odds_ratio_per_sd_ctrl_length": {
+          "or": 1.162044304089591,
+          "ci": [
+            1.086636256571975,
+            1.2426853572206569
+          ],
+          "p": 1.1481809603236186e-05
+        }
+      },
+      "exemplary_terms": {
+        "n": 3710,
+        "auc": 0.5074066063238712,
+        "auc_ci": [
+          0.499148494659789,
+          0.5162723083843993
+        ],
+        "hypothesised_direction": "+",
+        "mean_indefinite": 0.07921714818266543,
+        "mean_definite": 0.05422828972317027,
+        "odds_ratio_per_sd_ctrl_length": {
+          "or": 1.0577718701870247,
+          "ci": [
+            0.9885117517926859,
+            1.1318847017547764
+          ],
+          "p": 0.10404083286065131
+        }
+      },
+      "words": {
+        "n": 3710,
+        "auc": 0.5770356681266414,
+        "auc_ci": [
+          0.5567523708558244,
+          0.5978374124785634
+        ],
+        "hypothesised_direction": "+",
+        "mean_indefinite": 160.72413793103448,
+        "mean_definite": 140.6753886992795
+      },
+      "F": {
+        "n": 1500,
+        "auc": 0.5212655344853195,
+        "auc_ci": [
+          0.4889698886056246,
+          0.5528470676957575
+        ],
+        "hypothesised_direction": "-",
+        "mean_indefinite": 0.8432572792577341,
+        "mean_definite": 0.846349588441579,
+        "odds_ratio_per_sd_ctrl_length": {
+          "or": 0.9406343545910614,
+          "ci": [
+            0.840935075462119,
+            1.0521537451041891
+          ],
+          "p": 0.2843353561711931
+        }
+      },
+      "N": {
+        "n": 1500,
+        "auc": 0.48677052769352314,
+        "auc_ci": [
+          0.45409228545278807,
+          0.5195039899623586
+        ],
+        "hypothesised_direction": "-",
+        "mean_indefinite": 0.7442912377070012,
+        "mean_definite": 0.7383428950435469,
+        "odds_ratio_per_sd_ctrl_length": {
+          "or": 1.052685637592425,
+          "ci": [
+            0.9400287934334114,
+            1.1788437325902696
+          ],
+          "p": 0.37395505125940776
+        }
+      },
+      "U": {
+        "n": 1500,
+        "auc": 0.5356370188426607,
+        "auc_ci": [
+          0.5024907648092016,
+          0.5686635421142664
+        ],
+        "hypothesised_direction": "-",
+        "mean_indefinite": 0.5817451776826243,
+        "mean_definite": 0.5900112168064411,
+        "odds_ratio_per_sd_ctrl_length": {
+          "or": 1.057968251082675,
+          "ci": [
+            0.9186045372370938,
+            1.2184751706816803
+          ],
+          "p": 0.43425942547298635
+        }
+      },
+      "B": {
+        "n": 3710,
+        "auc": 0.440917850886075,
+        "auc_ci": [
+          0.4200037312876792,
+          0.4617292813649051
+        ],
+        "hypothesised_direction": "+",
+        "mean_indefinite": 0.55216929979614,
+        "mean_definite": 0.5942167188772581,
+        "odds_ratio_per_sd_ctrl_length": {
+          "or": 1.2029705271375952,
+          "ci": [
+            1.0094839682341616,
+            1.433542418403244
+          ],
+          "p": 0.03887513996284365
+        }
+      },
+      "A": {
+        "n": 3710,
+        "auc": 0.5034949625393312,
+        "auc_ci": [
+          0.4833530846511634,
+          0.5241918029961973
+        ],
+        "hypothesised_direction": "+",
+        "mean_indefinite": 0.5624061032673716,
+        "mean_definite": 0.5600997837727674,
+        "odds_ratio_per_sd_ctrl_length": {
+          "or": 0.9948188056022211,
+          "ci": [
+            0.9257761465857972,
+            1.0690105374065304
+          ],
+          "p": 0.8874342539048781
+        }
+      },
+      "D": {
+        "n": 3710,
+        "auc": 0.5040991326739238,
+        "auc_ci": [
+          0.48377303616293166,
+          0.5249469375519731
+        ],
+        "hypothesised_direction": "+",
+        "mean_indefinite": 0.5727316515906781,
+        "mean_definite": 0.5696969931701913,
+        "odds_ratio_per_sd_ctrl_length": {
+          "or": 1.0265332296754985,
+          "ci": [
+            0.9556118855651813,
+            1.1027180464637842
+          ],
+          "p": 0.4734034584823765
+        }
+      }
+    }
+  },
+  "part_101_breadth": {
+    "n": 6000,
+    "groups": {
+      "G06Q business methods": {
+        "n": 51,
+        "mean_A": 0.6162213800990891,
+        "sd_A": 0.24029890295958514,
+        "rejection_rate": 0.3333333333333333
+      },
+      "other computing / communication": {
+        "n": 1381,
+        "mean_A": 0.44183529263689814,
+        "sd_A": 0.25874358428658695,
+        "rejection_rate": 0.16002896451846488
+      },
+      "physical technologies": {
+        "n": 3495,
+        "mean_A": 0.14288810258586668,
+        "sd_A": 0.13655968070664387,
+        "rejection_rate": 0.2369098712446352
+      },
+      "other": {
+        "n": 1073,
+        "mean_A": 0.21771690245717937,
+        "sd_A": 0.2083898067969454,
+        "rejection_rate": 0.157502329916123
+      }
+    },
+    "known_groups_auc_G06Q_vs_physical": {
+      "auc": 0.9653117899520323,
+      "ci": [
+        0.9486066990443253,
+        0.9787020093808674
+      ],
+      "n": 3546
+    },
+    "computing_A_vs_final_rejection": {
+      "n": 1432,
+      "rejected": 238,
+      "auc": 0.5374825809720873,
+      "ci": [
+        0.49715287267817626,
+        0.5760772315840466
+      ],
+      "odds_ratio_per_sd_ctrl_length": {
+        "or": 1.1734036377602333,
+        "ci": [
+          1.0208854341019304,
+          1.348707750267964
+        ],
+        "p": 0.024387588867669847
+      }
+    },
+    "breadth": {
+      "spearman_B_vs_words": -0.9337876927969084,
+      "B_vs_final_rejection_auc": 0.5927582617857097,
+      "ci": [
+        0.5739423869073532,
+        0.6107651676931107
+      ],
+      "note": "B is built partly from word count, so the first number is a consistency check, not validation"
+    }
+  }
+}
+=== stage: analysis (Tue Dec 15 08:34:18 AM CST 2026)
+{
+  "rq1": {
+    "n_patents": 50,
+    "trajectory": {
+      "U_all": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 50
+        },
+        {
+          "t": 5,
+          "mean_delta": 0.03561410329909988,
+          "lo": 0.02315935267294693,
+          "hi": 0.0486611132500361,
+          "n": 50
+        },
+        {
+          "t": 10,
+          "mean_delta": 0.05398578952429502,
+          "lo": 0.037854729310185686,
+          "hi": 0.07160873545664762,
+          "n": 50
+        },
+        {
+          "t": 20,
+          "mean_delta": 0.07218685439928454,
+          "lo": 0.05563216766768778,
+          "hi": 0.09069834667431695,
+          "n": 50
+        },
+        {
+          "t": 30,
+          "mean_delta": 0.07836072352525711,
+          "lo": 0.06175834682141801,
+          "hi": 0.0967019074394483,
+          "n": 50
+        },
+        {
+          "t": 40,
+          "mean_delta": 0.07979478434273084,
+          "lo": 0.06324165068003539,
+          "hi": 0.09846177481993398,
+          "n": 50
+        },
+        {
+          "t": 60,
+          "mean_delta": 0.08289229642999993,
+          "lo": 0.06544242096969095,
+          "hi": 0.10176467907817278,
+          "n": 50
+        },
+        {
+          "t": 80,
+          "mean_delta": 0.08642530224636426,
+          "lo": 0.06876108331452091,
+          "hi": 0.10568959331818856,
+          "n": 50
+        },
+        {
+          "t": 100,
+          "mean_delta": 0.08788731742125121,
+          "lo": 0.07020484785859388,
+          "hi": 0.10717691863914722,
+          "n": 50
+        }
+      ],
+      "patentscore": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 50
+        },
+        {
+          "t": 5,
+          "mean_delta": 0.05517774399185177,
+          "lo": -0.018331398270487863,
+          "hi": 0.13197977797336574,
+          "n": 50
+        },
+        {
+          "t": 10,
+          "mean_delta": 0.04160459606075285,
+          "lo": -0.032653353347015406,
+          "hi": 0.11915209191765772,
+          "n": 50
+        },
+        {
+          "t": 20,
+          "mean_delta": 0.022801076251029874,
+          "lo": -0.05224429122626782,
+          "hi": 0.09863262318165285,
+          "n": 50
+        },
+        {
+          "t": 30,
+          "mean_delta": 0.023808864500999442,
+          "lo": -0.057436511949133844,
+          "hi": 0.11088452631909827,
+          "n": 50
+        },
+        {
+          "t": 40,
+          "mean_delta": -0.000936452771186822,
+          "lo": -0.08169250904231075,
+          "hi": 0.07860432217276096,
+          "n": 50
+        },
+        {
+          "t": 60,
+          "mean_delta": 0.003916228432655373,
+          "lo": -0.07938372739651216,
+          "hi": 0.09091145031635757,
+          "n": 50
+        },
+        {
+          "t": 80,
+          "mean_delta": 0.0026778614511489885,
+          "lo": -0.08479022268900861,
+          "hi": 0.09369436889591204,
+          "n": 50
+        },
+        {
+          "t": 100,
+          "mean_delta": -0.015721964499473547,
+          "lo": -0.09614760583570003,
+          "hi": 0.06802518838310248,
+          "n": 50
+        }
+      ],
+      "judge_overall": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 50
+        },
+        {
+          "t": 5,
+          "mean_delta": 0.02,
+          "lo": -0.1,
+          "hi": 0.14,
+          "n": 50
+        },
+        {
+          "t": 10,
+          "mean_delta": 0.1,
+          "lo": -0.02,
+          "hi": 0.22,
+          "n": 50
+        },
+        {
+          "t": 20,
+          "mean_delta": 0.04,
+          "lo": -0.12,
+          "hi": 0.18,
+          "n": 50
+        },
+        {
+          "t": 30,
+          "mean_delta": 0.04,
+          "lo": -0.1,
+          "hi": 0.18,
+          "n": 50
+        },
+        {
+          "t": 40,
+          "mean_delta": 0.02,
+          "lo": -0.14,
+          "hi": 0.18,
+          "n": 50
+        },
+        {
+          "t": 60,
+          "mean_delta": -0.04,
+          "lo": -0.22,
+          "hi": 0.12,
+          "n": 50
+        },
+        {
+          "t": 80,
+          "mean_delta": -0.08,
+          "lo": -0.26,
+          "hi": 0.08,
+          "n": 50
+        },
+        {
+          "t": 100,
+          "mean_delta": -0.08,
+          "lo": -0.24,
+          "hi": 0.08,
+          "n": 50
+        }
+      ],
+      "neg_p_indefinite": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 50
+        },
+        {
+          "t": 5,
+          "mean_delta": -0.021721532126049402,
+          "lo": -0.05450522809541689,
+          "hi": 0.0054809284226441145,
+          "n": 50
+        },
+        {
+          "t": 10,
+          "mean_delta": -0.0217907060042066,
+          "lo": -0.051899034553760076,
+          "hi": 0.006731150030781713,
+          "n": 50
+        },
+        {
+          "t": 20,
+          "mean_delta": -0.010067954323855322,
+          "lo": -0.034955046267567784,
+          "hi": 0.015327963504857016,
+          "n": 50
+        },
+        {
+          "t": 30,
+          "mean_delta": -0.01615198560658092,
+          "lo": -0.038768256613907426,
+          "hi": 0.005966058185835199,
+          "n": 50
+        },
+        {
+          "t": 40,
+          "mean_delta": -0.01146642114136466,
+          "lo": -0.0340965511180188,
+          "hi": 0.01141970130205968,
+          "n": 50
+        },
+        {
+          "t": 60,
+          "mean_delta": -0.018429536322961394,
+          "lo": -0.046810004601245216,
+          "hi": 0.010389942919171249,
+          "n": 50
+        },
+        {
+          "t": 80,
+          "mean_delta": -0.017777678491266876,
+          "lo": -0.04519033983768016,
+          "hi": 0.01103744217445757,
+          "n": 50
+        },
+        {
+          "t": 100,
+          "mean_delta": -0.018972435125993736,
+          "lo": -0.04619718924360987,
+          "hi": 0.00880
+wrote results/analysis_runs/RESULTS.md
+all stages done (Tue Dec 15 08:34:51 AM CST 2026)
+results copied to /scratch/vt20/vt20_tmp_comp554_p1/backup (45M)
+wrapper: run_experiments.slurm exited with 0
+cache snapshot /tmp/vt20_apo_cache_3323878/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 52019 rows, quick_check ok, 23.9s
+wrapper: finished 2026-12-15T08:35:38-06:00
