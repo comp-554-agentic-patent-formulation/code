@@ -171,7 +171,8 @@ traces (n = 50):
   - HUPD files re-extracted with current dates.
 
   None of them changes models, prompts, seeds or sampling parameters.
-- **Not run:** the optional GPT-4.1 job (out of scope per AGENTS.md).
+- **Not run:** the optional GPT-4.1 job. AGENTS.md lists it as out of scope, and the team decided
+  on 2026-12-15 not to run it.
 
 ## 8. Files
 
