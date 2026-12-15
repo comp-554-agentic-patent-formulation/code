@@ -1,0 +1,395 @@
+wrapper: job 3323050 on bb6u21g1, 2026-12-15T02:54:10-06:00, local cache /tmp/vt20_apo_cache_3323050
+cache snapshot results/cache/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 1300 rows, quick_check ok, 1.6s
+wrapper: results/cache -> /tmp/vt20_apo_cache_3323050 (1.6M)
+commit unknown, job 3323050, stages pilot
+vLLM on port 8000 is up
+vLLM on port 8001 is up
+=== stage: pilot (Tue Dec 15 03:01:55 AM CST 2026)
+.........                                                                [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:241
+  /scratch/vt20/vt20_tmp_comp554_p1/repo/code/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:241: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12020). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+    return torch._C._cuda_getDeviceCount() > 0
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+9 passed, 1 warning in 97.64s (0:01:37)
+/scratch/vt20/vt20_tmp_comp554_p1/repo/code/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:241: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12020). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+28 jobs over 11 conditions -> results/pilot_nots
+[1/28] drop_N 14990178 skip
+[2/28] drop_B 15010580 skip
+[3/28] full 15010580 skip
+[4/28] full 14905587 skip
+[5/28] drop_B 14990178 skip
+[6/28] full 14988984 skip
+[7/28] full 14990178 skip
+[8/28] drop_N 15010580 skip
+[9/28] drop_K 15010580 skip
+[10/28] drop_D 14990178 skip
+[11/28] full 14992532 skip
+[12/28] opv_round_robin 14990178 skip
+[13/28] drop_A 14990178 skip
+[14/28] drop_K 14990178 skip
+[15/28] drop_F 15010580 skip
+[16/28] drop_D 15010580 skip
+[17/28] opv_random 14990178 skip
+[18/28] drop_A 15010580 skip
+[19/28] opv_random 15010580 skip
+[20/28] opv_round_robin 15010580 skip
+[21/28] drop_F 14990178 skip
+[22/28] self_refine 15010580 skip
+[23/28] no_compliance 15010580 skip
+[24/28] self_refine 14990178 skip
+[25/28] self_refine 14988984 skip
+[26/28] self_refine 14992532 skip
+[27/28] self_refine 14905587 skip
+[28/28] no_compliance 14990178 skip
+/scratch/vt20/vt20_tmp_comp554_p1/repo/code/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:241: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12020). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+validate: 0 to score (10 cached)
+{
+  "n": 10,
+  "patentscore": {
+    "pearson": 0.48663801492318187,
+    "spearman": 0.5209268767300211,
+    "n": 10
+  },
+  "ps_CS": {
+    "pearson": 0.15345614731036195,
+    "spearman": 0.21994654103368164,
+    "n": 10
+  },
+  "ps_CP": {
+    "pearson": 0.4304161854255183,
+    "spearman": 0.5059269509444002,
+    "n": 10
+  },
+  "ps_ER": {
+    "pearson": 0.3636533704580998,
+    "spearman": 0.38332792055408393,
+    "n": 10
+  },
+  "ps_AB": {
+    "pearson": 0.5883110059550002,
+    "spearman": 0.6542941045079028,
+    "n": 10
+  },
+  "ps_VU": {
+    "pearson": 0.22966620743040572,
+    "spearman": 0.25299570627764045,
+    "n": 10
+  },
+  "ps_AS": {
+    "pearson": 0.49105323336136847,
+    "spearman": 0.5551031749897679,
+    "n": 10
+  },
+  "judge_overall": {
+    "pearson": 0.47238152598254296,
+    "spearman": 0.5552881092138598,
+    "n": 10
+  },
+  "judge_clarity": {
+    "pearson": 0.37681159408816434,
+    "spearman": 0.3618328969716119,
+    "n": 10
+  },
+  "neg_p_indefinite": {
+    "pearson": 0.22845297570471612,
+    "spearman": 0.23304623432658841
+  }
+}
+collected 52 claim rows (40 distinct)
+patentscore: 36 to score (4 cached)
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights:  21%|██        | 80/389 [00:00<00:00, 670.59it/s]Loading weights:  38%|███▊      | 148/389 [00:00<00:00, 378.24it/s]Loading weights:  54%|█████▎    | 209/389 [00:00<00:00, 442.05it/s]Loading weights:  73%|███████▎  | 284/389 [00:00<00:00, 510.61it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 576.18it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: roberta-large
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+judge: 40 to score (0 cached)
+pairwise: 36 to score (0 cached)
+{
+  "rq1": {
+    "n_patents": 5,
+    "trajectory": {
+      "U_all": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 5
+        },
+        {
+          "t": 5,
+          "mean_delta": 0.05530726153698038,
+          "lo": 0.008546082662502185,
+          "hi": 0.12885709483922778,
+          "n": 5
+        },
+        {
+          "t": 10,
+          "mean_delta": 0.08177431153484341,
+          "lo": 0.015022777986380987,
+          "hi": 0.19268649591211504,
+          "n": 5
+        },
+        {
+          "t": 12,
+          "mean_delta": 0.10891246810445661,
+          "lo": 0.03330444550034719,
+          "hi": 0.20834004076682522,
+          "n": 5
+        }
+      ],
+      "patentscore": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 5
+        },
+        {
+          "t": 5,
+          "mean_delta": -0.0070842025089262965,
+          "lo": -0.1537433135223388,
+          "hi": 0.1199273335647586,
+          "n": 5
+        },
+        {
+          "t": 10,
+          "mean_delta": -0.015169835681915433,
+          "lo": -0.10315636404037516,
+          "hi": 0.07426538901329013,
+          "n": 5
+        },
+        {
+          "t": 12,
+          "mean_delta": 0.10390083065986637,
+          "lo": -0.06807122297286963,
+          "hi": 0.3222223598766324,
+          "n": 5
+        }
+      ],
+      "judge_overall": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 5
+        },
+        {
+          "t": 5,
+          "mean_delta": 0.0,
+          "lo": -0.6,
+          "hi": 0.6,
+          "n": 5
+        },
+        {
+          "t": 10,
+          "mean_delta": 0.0,
+          "lo": -0.6,
+          "hi": 0.6,
+          "n": 5
+        },
+        {
+          "t": 12,
+          "mean_delta": -0.4,
+          "lo": -1.2,
+          "hi": 0.4,
+          "n": 5
+        }
+      ],
+      "neg_p_indefinite": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 5
+        },
+        {
+          "t": 5,
+          "mean_delta": 0.038291071968939806,
+          "lo": 0.00906602419910399,
+          "hi": 0.07115246792042743,
+          "n": 5
+        },
+        {
+          "t": 10,
+          "mean_delta": 0.055458795327024,
+          "lo": -0.0018891444609092146,
+          "hi": 0.1237645379385274,
+          "n": 5
+        },
+        {
+          "t": 12,
+          "mean_delta": 0.038206316256296405,
+          "lo": -0.0519759951711002,
+          "hi": 0.1293186949042274,
+          "n": 5
+        }
+      ],
+      "sim_to_human": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 5
+        },
+        {
+          "t": 5,
+          "mean_delta": -0.0006459474563595968,
+          "lo": -0.0040840387344359685,
+          "hi": 0.0025491237640381526,
+          "n": 5
+        },
+        {
+          "t": 10,
+          "mean_delta": -0.015513813495635609,
+          "lo": -0.04953236579894962,
+          "hi": 0.005959188938141425,
+          "n": 5
+        },
+        {
+          "t": 12,
+          "mean_delta": -0.027058541774749645,
+          "lo": -0.05519516468048065,
+          "hi": -0.005754470825195246,
+          "n": 5
+        }
+      ],
+      "self_B": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 5
+        },
+        {
+          "t": 5,
+          "mean_delta": 0.0683596798604644,
+          "lo": 0.0014535931409603853,
+          "hi": 0.1708795487374196,
+          "n": 5
+        },
+        {
+          "t": 10,
+          "mean_delta": 0.07983578105289976,
+          "lo": 0.00913062124094477,
+          "hi": 0.19161547852971778,
+          "n": 5
+        },
+        {
+          "t": 12,
+          "mean_delta": 0.08027505593252578,
+          "lo": 0.01045240158093177,
+          "hi": 0.19032721789781737,
+          "n": 5
+        }
+      ],
+      "self_N": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 5
+        },
+        {
+          "t": 5,
+          "mean_delta": -0.005089917772279207,
+          "lo": -0.020380136326744226,
+          "hi": 0.006294692351864995,
+          "n": 5
+        },
+        {
+          "t": 10,
+          "mean_delta": 0.03025907033871522,
+          "lo": -0.00011291130048936004,
+          "hi": 0.07507305389645398,
+          "n": 5
+        },
+        {
+          "t": 12,
+          "mean_delta": 0.024363611771613215,
+          "lo": -0.022827599516079378,
+          "hi": 0.07507305389645398,
+          "n": 5
+        }
+      ],
+      "self_F": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 5
+        },
+        {
+          "t": 5,
+          "mean_delta": -0.008331867473881593,
+          "lo": -0.029883210217511568,
+          "hi": 0.005206607101470783,
+          "n": 5
+        },
+        {
+          "t": 10,
+          "mean_delta": -0.005411436693734406,
+          "lo": -0.03385450425355341,
+          "hi": 0.017306821575488594,
+          "n": 5
+        },
+        {
+          "t": 12,
+          "mean_delta": -0.016406885965432806,
+          "lo": -0.036799724691647606,
+          "hi": -0.004036606179796014,
+          "n": 5
+        }
+      ],
+      "self_D": [
+        {
+          "t": 0,
+          "mean_delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 5
+        },
+        {
+          "t": 5,
+          "mean_delta": 0.10749999999999979,
+          "lo": 0.0,
+          "hi": 0.2624999999999998,
+          "n": 5
+        },
+        {
+          "t": 10,
+          "mean_delta": 0.2099999999999998,
+          "lo": 0.017500000000000005,
+          "hi": 0.5174999999999998,
+          "n": 5
+        },
+        {
+          "t": 12,
+          "mean_delta": 0.24199999999999983,
+          "lo": 
+all stages done (Tue Dec 15 03:11:50 AM CST 2026)
+results copied to /scratch/vt20/vt20_tmp_comp554_p1/backup (5.2M)
+wrapper: run_experiments.slurm exited with 0
+cache snapshot /tmp/vt20_apo_cache_3323050/llm_cache.sqlite -> /scratch/vt20/vt20_tmp_comp554_p1/cachestore/llm_cache.sqlite: 1949 rows, quick_check ok, 1.3s
+wrapper: finished 2026-12-15T03:11:53-06:00

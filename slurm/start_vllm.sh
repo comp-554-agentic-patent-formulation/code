@@ -27,11 +27,11 @@ done
 source "$VLLM_VENV/bin/activate"
 
 CUDA_VISIBLE_DEVICES="$gpu_gen" vllm serve "$GEN_MODEL" --host 127.0.0.1 --port 8000 --max-model-len 8192 \
-  --gpu-memory-utilization 0.90 --seed 0 --disable-log-requests > "$LOG_DIR/vllm_generator.log" 2>&1 &
+  --gpu-memory-utilization 0.90 --seed 0 > "$LOG_DIR/vllm_generator.log" 2>&1 &
 echo $! > "$LOG_DIR/vllm_generator.pid"
 
 CUDA_VISIBLE_DEVICES="$gpu_judge" vllm serve "$JUDGE_MODEL" --host 127.0.0.1 --port 8001 --max-model-len 8192 \
-  --gpu-memory-utilization 0.90 --seed 0 --disable-log-requests > "$LOG_DIR/vllm_judge.log" 2>&1 &
+  --gpu-memory-utilization 0.90 --seed 0 > "$LOG_DIR/vllm_judge.log" 2>&1 &
 echo $! > "$LOG_DIR/vllm_judge.pid"
 
 deactivate
