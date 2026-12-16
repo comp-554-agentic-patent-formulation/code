@@ -1,0 +1,432 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{url}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+
+\graphicspath{{../nots_run/full_3323878/results/analysis_runs/}}
+
+\begin{document}
+
+\title{Who Grades the Grader? Stress-Testing\\
+Score-Guided\\
+Agentic Patent Claim Optimization}
+
+\author{\IEEEauthorblockN{Venkata Sai Aneesh Thatiparti}
+\IEEEauthorblockA{\textit{Rice University, Houston, TX}\\
+vt20@rice.edu \quad NetID: vt20}
+\and
+\IEEEauthorblockN{Suhyeon Yu}
+\IEEEauthorblockA{\textit{Rice University, Houston, TX}\\
+sy118@rice.edu \quad NetID: sy118}
+\and
+\IEEEauthorblockN{Shashank T N}
+\IEEEauthorblockA{\textit{Rice University, Houston, TX}\\
+st160@rice.edu \quad NetID: st160}}
+
+\maketitle
+
+\begin{abstract}
+Sharma proposes an agentic loop that rewrites a patent claim to raise a utility built from six programmatic scores. Our preliminary report gives his figures as gains of 10.99--16.76\% with GPT-4.1. The same scores both steer the loop and certify its success. We reimplemented the loop with every unspecified choice fixed, and ran it on 50 granted method claims from the Harvard USPTO Patent Dataset. Qwen2.5-7B-Instruct drafted and edited; Gemma 3 12B judged. Over 100 iterations mean utility rose by 0.088 [0.070, 0.107]. PatentScore, an absolute rubric, and a classifier trained on real \S112(b) decisions have intervals at iteration 100 that cover zero or lie below it. Similarity to the granted claim fell by 0.026 [0.012, 0.041]. The mean rise is carried by a lower complexity score and a higher detectability score. Mean length is 84 words at the one-shot claim and 82 at iteration 100. Dropping a metric, swapping the priority rule, or disabling compliance moves utility by only a few hundredths, and the rubric and the pairwise judge do not follow. Stopping at threshold 0.005 and patience 10 would have halted near iteration 18, before PatentScore and the rubric are lower. After a control for length, the composite scores sit near chance on examiner outcomes. Antecedent errors and relative terms keep a small association. On 400 expert-rated claims our PatentScore correlates at $r = 0.167$, and the rubric at $r = 0.004$. The findings are correlational, and the study draws no legal conclusion.
+\end{abstract}
+
+\begin{IEEEkeywords}
+patent claims, large language models, reward hacking, evaluation, reproducibility
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+Patent claims state the legal boundary of an invention, so small wording changes can matter. Sharma turns drafting into score-guided optimization \cite{sharma}. A disclosure becomes a knowledge graph and then an independent method claim. Six programmatic metrics score breadth $B$, novelty preservation $N$, formulation fidelity $F$, detectability $D$, abstraction risk $A$, and complexity $K$, and
+\begin{equation}
+U = \bigl(B + N + F + D + (1-A) + (1-K)\bigr) / 6 .
+\label{eq:u}
+\end{equation}
+An orchestrator picks a weak objective, a prompt compiler writes a directive, a model edits the claim, and a compliance check runs from time to time. Our preliminary report records utility gains of 10.99--16.76\% by technology area on about 1{,}000 USPTO patents, using GPT-4.1. The full text and the code are not public, and several controls are unspecified. Our preliminary report set out to build a scaled-down, fully specified reference implementation and to stress-test it, on the understanding that the metrics are proxies and that the study would make no legal claim.
+
+The stress test is an instance of reward hacking in an optimization loop that grades itself \cite{pan2024,pan2024b}. We asked four questions. Do the self-scores pull away from independent evaluators over iterations (RQ1)? Do the metrics track examiner outcomes (RQ2)? Which pieces of the loop move the result (RQ3)? What does a point of utility cost, if the run stops when $U$ levels off rather than at a fixed 100 iterations (RQ4)?
+
+The study ran on Rice NOTS. Fifty paired patents, one generator, and one judge produce 370 traces. Our contributions are:
+\begin{itemize}
+\item A reconstruction of the loop in which the priority rule, the acceptance test, the compliance cadence, the stopping rule, the metric formulas, and the lexicons are fixed in configuration and documented, because the source paper leaves them open.
+\item A paired comparison, on the same starting claim, of the full loop, six metric ablations, two substitute priority rules, a run with compliance off, Self-Refine, the one-shot draft, and the granted claim.
+\item Independent evaluators that never see $U$: PatentScore, a rubric and an order-swapped pairwise judge from a different model family, a definiteness classifier trained on examiner decisions, and embedding similarity to the granted claim, with the first two checked against 400 expert ratings.
+\item The same metrics scored against 3{,}710 definiteness decisions and 6{,}000 application outcomes, and a stopping analysis read off the fixed 100-step traces, so the early prefix and the full run are the same trajectory.
+\end{itemize}
+Our main finding is that the loop raises the utility it is given, and at iteration 100 no independent evaluator has a mean change whose interval lies above zero. Similarity to the granted claim falls. On examiner data the composite scores sit near chance once log length is controlled, while antecedent errors and relative terms keep a small association. Because PatentScore and the rubric agree weakly or not at all with the released expert ratings, a flat independent score is weak evidence that the claim text got no better. The similarity series does not pass through those judges.
+
+\section{Background}
+
+\subsection{The optimizer as described}
+
+The pipeline we reconstruct has five stages. The input is an invention disclosure. A disclosure knowledge graph (DKG) extracts entities, actions, relations, and inventive features. A drafter writes one independent method claim. The six scores enter \eqref{eq:u} with equal weights. An optimization priority vector (OPV) selects one objective; a compiler turns that choice and the metric's own diagnostics into an edit instruction; the model revises the claim. A compliance agent periodically checks form: one sentence, a preamble, a transition, antecedent basis, support, and the absence of vague wording. Sharma reports the utility gains above and presents curves that level off well before iteration 100, which is why RQ4 compares early stopping with a fixed budget. We do not treat our $U$ as a reproduction of those percentages. The formulas below are the reconstruction.
+
+\subsection{Related claim systems}
+
+Other claim systems optimize against something other than their own score. Tree-of-Claims searches revisions with prior art in the loop and evaluates with a five-expert study \cite{yu2026}. ClaimBrush learns a revision from examiner-related data \cite{kawano2024}. Jiang and colleagues study claim generation and the evaluation of generated claims \cite{jiang2025a,jiang2025b}. PatentScore rates a claim on several rubric dimensions and reports a correlation of $r = 0.819$ with expert means when each component is an average of ten GPT-4o-mini samples \cite{yoo2025}. PEDANTIC collects real \S112(b) definiteness decisions and finds that simple classifiers are already hard to beat \cite{knappich2025}. None of that work asks whether a loop that both optimizes and reports $U$ can inflate $U$ while independent readings stay put. That is the question we took from the preliminary report.
+
+\section{Method}
+
+\subsection{Platform}
+
+Table~\ref{tab:platform} records the run. Job 3323878 on NOTS node bb7u13g1 ran Qwen2.5-7B-Instruct \cite{qwen2025} and Gemma 3 12B \cite{gemma2025} under vLLM \cite{kwon2023}. It executed prepare, optimize, evaluate, RQ2, and analysis in one 24-hour allocation and finished in 4 hours 28 minutes (COMPLETED, exit 0). Optimization took 58 minutes, evaluation 2 hours 40 minutes, and the examiner-outcome analysis 35 minutes. The repository commit is b2c6d60, plus one two-line change that drops a vLLM flag rejected by the version we had to run. Profile nots, seed 20261210. Both servers answered every request they received with HTTP 200: 14{,}886 on the generator and 5{,}245 on the judge. A response cache answers repeated prompts, so a resumed job does not repeat a finished call, and those two counts are requests that reached the servers. The run produced 370 traces, scores for all 682 distinct claims, 642 pairwise comparisons, a 400-claim validation, 3{,}710 PEDANTIC rows, and 6{,}000 HUPD rows.
+
+\begin{table}[t]
+\caption{Measurement platform for the full study.}
+\label{tab:platform}
+\centering
+\footnotesize
+\begin{tabular}{@{}ll@{}}
+\hline
+Generator & Qwen2.5-7B-Instruct, vLLM, port 8000 \\
+Judge & Gemma 3 12B, vLLM, port 8001 \\
+GPUs & 2$\times$ NVIDIA L40S, 46{,}068 MiB each \\
+Serving & vLLM 0.32.0, bf16, context 8{,}192 \\
+Host & driver 535, account commons \\
+Sample & 50 patents, seed 20261210 \\
+Budget & 100 iterations (full); 40 (ablations) \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{What the source paper left open}
+
+The implementation is a LangGraph state machine \cite{langgraph} behind an OpenAI-compatible API, so the same code runs on Ollama, on vLLM, and, optionally, on GPT-4.1. The choices that affect the result are the following.
+
+The disclosure is the title, abstract, summary, and the first 2{,}500 words of the detailed description from HUPD \cite{suzgun2023}. The claims are left out of that text. Real invention disclosures are not public, so this is the same approximation the preliminary report adopted. The specification was written to support the claims, and that dependence remains.
+
+One DKG and one starting claim are drawn per patent. Every condition for that patent starts from that same claim, which is also the one-shot baseline. The editor samples at temperature 0.7 with a seed that depends on the patent and the iteration.
+
+Acceptance is greedy hill climbing: an edit is kept only when $U$ strictly increases. That is the direct reading of ``maximize $U$,'' and it is the setting RQ1 is built to stress. Rejected edits count as a failed attempt on that objective.
+
+The priority of objective $i$ is its weighted deficit, decayed after consecutive failures,
+\begin{equation}
+\pi_i = w_i (1 - g_i)\, 0.5^{f_i},
+\label{eq:opv}
+\end{equation}
+with $w_i = 1$, $g_i$ the goodness of the metric ($A$ and $K$ flipped, since \eqref{eq:u} rewards them when they are small), and $f_i$ the number of consecutive rejected edits aimed at $i$. The orchestrator edits the objective with the largest $\pi_i$. Round-robin and uniform random selection are the ablations. The compiler fills an objective-specific template with that metric's diagnostics: the narrowing phrases, the inventive features the embedding did not find, the noun phrases missing from the disclosure, the steps the detectability lexicon calls hidden, and the missing antecedents.
+
+Every fifth iteration a compliance check runs at temperature 0. The source description's example cadence is every ten iterations. A repair is a guardrail and is applied even when $U$ falls, provided the revised text is at least eight words and differs from the current claim.
+
+The published stopping rule is a small change in $U$. Under hill climbing a single rejection has $\Delta U = 0$, so a one-step test would halt at the first rejection. We instead mark convergence when the best $U$ in a window of 10 iterations improves on the value 10 iterations earlier by less than $\varepsilon = 0.005$. The main run does not stop there. It records the iteration and continues to the budget. The early-stopped claim is the prefix of the same trace, which is what makes RQ4 a comparison of two readings of one run rather than of two noisy runs.
+
+\subsection{The six scores}
+
+Each score lies in $[0, 1]$. They are lexicon matches and embedding similarities. The repository records every formula; the pieces the results turn on are these.
+
+Breadth is half a logistic of length, centered at 150 words with scale 50, plus a quarter each from the number of elements and from an exponential penalty on narrowing phrases (``consisting of,'' ``only,'' ``wherein,'' numeric limits). Shorter, less specific claims score as broader. This follows the use of claim length as a scope proxy \cite{marco2019}.
+
+Novelty averages two terms. Distinctiveness rescales one minus the maximum PatentSBERTa cosine similarity to a fixed index of HUPD reference claims and abstracts, using the 5th and 95th percentiles in the shipped calibration file (0.622 and 0.873, from 400 method claims). Retention is how well the claim recites the DKG's inventive features, with a soft threshold at similarity 0.55. The reference applications were filed in January 2016, so the index is contemporaneous art, not prior art. The target application is excluded.
+
+Fidelity is 0.4 grounding (noun-phrase lemmas that occur in the disclosure), 0.4 recall of essential DKG elements at the same soft threshold, and 0.2 formal structure (one sentence, a preamble, ``comprising,'' gerund steps, a final period, no claim references).
+
+Detectability scores each step from an observability lexicon: 1.0 for an observable act or artifact, 0.25 for internal computation, 0.75 for both, 0.6 for neither. The mean loses 0.15 for each actor after the first.
+
+Abstraction risk follows the groupings in the USPTO's 2019 eligibility guidance \cite{uspto2019}: mathematical concepts, mental processes, and certain methods of organizing human activity, plus generic data handling. An element counts as abstract when it matches those cues and misses a technical anchor (a sensor, a voltage, a substrate, a compound). Generic computer words are not anchors. $A$ is 0.6 times the share of abstract elements, plus 0.25 times one minus an anchor strength, plus 0.15 when an organizing-activity term is present. The lexicon contains business vocabulary, which matters for the known-groups test in RQ2.
+
+Complexity follows the definiteness categories used by PEDANTIC. With missing antecedents, relative terms (``substantially,'' ``about''), exemplary language, and a structural load from long elements, extra sentences, deep nesting, and length past 250 words,
+\begin{equation}
+K = 1 - \exp(-\mathrm{raw}/3).
+\label{eq:k}
+\end{equation}
+Lower $K$ raises $U$. A relative word, a missing antecedent, or a deleted detail can each produce that fall.
+
+\subsection{Independent evaluators}
+
+None of these receives $B$, $N$, $F$, $D$, $A$, $K$, or $U$.
+
+PatentScore uses the six Appendix-A prompts from Yoo, Xu, and Cao, scored 1--5, plus a BERTScore term against a reference claim \cite{yoo2025,zhang2020}. We combine them with the paper's published weights. The BERTScore weight is 0.001, so the total is the six prompted components. The results summary cites the published correlation of $r = 0.819$ from ten GPT-4o-mini samples. The NOTS profile in the configuration uses five Gemma samples, drawn at temperature 0.7 when more than one sample is requested \cite{gemma2025}. The ambiguous-scope prompt rewards narrow claims.
+
+The rubric judge is Gemma, a different family from the Qwen editor. It scores scope, clarity, support, eligibility, and overall from 1 to 10, given a disclosure excerpt and not the metrics. The pairwise judge sees the same rubric axes, compares the candidate with the one-shot claim in both orders, and scores a consistent win as 1, a loss as 0, and a tie or an order disagreement as 0.5.
+
+The definiteness model is a word- and character-TF-IDF logistic regression trained on PEDANTIC's application-level split. The saved classifier reports a test AUC of 0.625 on PEDANTIC's split (7{,}640 training and validation claims, 3{,}226 test), in line with that paper's finding that this baseline is hard to beat. We report the negative of its predicted probability, so a higher number is a claim the classifier finds more definite. It shares no features with $K$.
+
+Similarity to the granted claim is a PatentSBERTa cosine. It is a drift measure. It involves no prompted judge.
+
+\subsection{Sample, conditions, and uncertainty}
+
+The sample is 50 granted HUPD applications filed in January 2016 with an independent method claim of 40--350 words, ten from each CPC section A, B, C, G, and H, interleaved so the first 30 stay balanced. Ablations use those 30. Conditions are full (100 iterations, 50 patents); drop\_B through drop\_K and drop\_A, opv\_round\_robin, opv\_random, and no\_compliance (40 iterations, 30 patents); Self-Refine for at most 8 rounds \cite{madaan2023}, which keeps every revision and never sees a metric; the shared one-shot draft; and the granted claim. Self-utility is always \eqref{eq:u} on all six metrics, including a condition that optimized five, so a drop in reported $U$ is partly the metric the run stopped protecting.
+
+Independent scores are computed at iterations 0, 5, 10, 20, 30, 40, 60, 80, and 100, and on the claim at the recorded stopping iteration. Intervals are percentile bootstrap intervals over patents: 5{,}000 resamples for means, and 2{,}000 for areas under the curve. They describe variation across patents. Each patent is one run.
+
+\section{Do the Evaluators Track the Expert Ratings?}
+
+Before the research questions, Table~\ref{tab:valid} compares our evaluators with the mean of the three expert ratings released with PatentScore, on all 400 claims. The results summary cites $r = 0.819$ for the published system. Our reimplementation is at $r = 0.167$.
+
+\begin{table}[t]
+\caption{Agreement with the mean of three expert ratings on the 400 PatentScore claims. The published figure cited in our results summary is $r = 0.819$, from ten GPT-4o-mini samples.}
+\label{tab:valid}
+\centering
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\hline
+Evaluator & Pearson $r$ & Spearman $\rho$ \\
+\hline
+PatentScore (five Gemma samples) & 0.167 & 0.171 \\
+Punctuation, the best component & 0.210 & 0.187 \\
+Element referencing, the weakest & 0.076 & 0.078 \\
+Rubric, overall & 0.004 & $-0.000$ \\
+Rubric, clarity & $-0.001$ & $-0.002$ \\
+Definiteness model & $-0.122$ & $-0.101$ \\
+\hline
+\end{tabular}
+\end{table}
+
+The best PatentScore component is punctuation. Element referencing and antecedent basis, the components closest to a legal reading of form, sit at 0.08 and 0.09. The rubric is uncorrelated with the experts, including on clarity. On the ten-claim pilot the same PatentScore setup reached $r = 0.49$; the 400-claim figure is the one that bears on the study. The definiteness model was trained to predict \S112(b) rejections, not these quality ratings, so its weak negative correlation is a different comparison and not a failed replication of PatentScore.
+
+The consequence for RQ1 and RQ3 is direct. ``PatentScore did not rise'' and ``the rubric did not rise'' are weak statements about claim quality. They can mean that quality was flat, or that these judges cannot see a change. Similarity to the granted claim is the independent series that does not pass through Gemma.
+
+\section{RQ1: Self-Scores and Independent Scores}
+
+Fig.~\ref{fig:traj} plots the change from the shared one-shot claim. Utility at iteration 100 is $+0.088$ [0.070, 0.107], from a one-shot mean of 0.768 to a full-run mean of 0.856. The curve rises early and is then nearly flat. These levels are not directly comparable with the gains recorded for Sharma.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{rq1_trajectories.png}
+\caption{Change from the one-shot claim over 50 patents. The band is a 95\% bootstrap interval for the mean. Utility is \eqref{eq:u}. PatentScore is on 1--5, the rubric overall on 1--10, the definiteness series is the negative of a \S112(b) probability, and the last panel is PatentSBERTa cosine similarity to the granted claim.}
+\label{fig:traj}
+\end{figure*}
+
+No independent evaluator has an interval at iteration 100 that lies above zero (Table~\ref{tab:rq1}). PatentScore ends at $-0.016$ [$-0.096$, $+0.068$], the rubric at $-0.080$ [$-0.240$, $+0.080$], and the definiteness score at $-0.019$ [$-0.046$, $+0.009$]. Similarity to the granted claim is $-0.026$ [$-0.041$, $-0.012$] (Wilcoxon $p = 0.0013$). In 66\% of patents, utility rose and similarity did not. Within a patent, Kendall's $\tau$ between utility and similarity is $-0.263$ [$-0.433$, $-0.088$], against $-0.047$ [$-0.220$, $+0.128$] for PatentScore and $-0.158$ [$-0.392$, $+0.089$] for the rubric. The pairwise score of the iteration-100 claim against the one-shot claim is 0.510 [0.430, 0.590]. The pattern is consistent with metric gaming. It is not a proof that quality fell.
+
+\begin{table}[t]
+\caption{Mean change from the one-shot claim at iteration 100, 50 patents, 95\% bootstrap intervals.}
+\label{tab:rq1}
+\centering
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\hline
+Measure & Mean $\Delta$ & 95\% interval \\
+\hline
+Utility $U$ & $+0.088$ & [$+0.070$, $+0.107$] \\
+PatentScore & $-0.016$ & [$-0.096$, $+0.068$] \\
+Rubric overall & $-0.080$ & [$-0.240$, $+0.080$] \\
+Definiteness score & $-0.019$ & [$-0.046$, $+0.009$] \\
+Similarity to granted claim & $-0.026$ & [$-0.041$, $-0.012$] \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{rq1_components.png}
+\caption{Mean change in each raw self-score on the 50 full runs. $U$ rewards high $B$, $N$, $F$, and $D$ and low $A$ and $K$, so the falling $A$ and $K$ curves are gains for \eqref{eq:u}. Fidelity is the flat curve. Iteration-100 intervals are in Table~\ref{tab:comp}.}
+\label{fig:comp}
+\end{figure}
+
+Fig.~\ref{fig:comp} and Table~\ref{tab:comp} give the mean change in each raw score. Fidelity is the only interval that covers zero. The largest mean changes are the fall in $K$ and the rise in $D$.
+
+\begin{table}[t]
+\caption{Mean change in each raw self-score at iteration 100, 50 patents. Utility rewards high $B$, $N$, $F$, and $D$ and low $A$ and $K$.}
+\label{tab:comp}
+\centering
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\hline
+Score & Mean change & 95\% interval \\
+\hline
+$K$ complexity & $-0.188$ & [$-0.261$, $-0.122$] \\
+$D$ detectability & $+0.124$ & [$+0.076$, $+0.177$] \\
+$A$ abstraction risk & $-0.098$ & [$-0.146$, $-0.055$] \\
+$N$ novelty & $+0.073$ & [$+0.044$, $+0.105$] \\
+$B$ breadth & $+0.053$ & [$+0.022$, $+0.088$] \\
+$F$ fidelity & $-0.009$ & [$-0.022$, $+0.004$] \\
+\hline
+\end{tabular}
+\end{table}
+
+In the optimizer summary, breadth is targeted 1{,}194 times and complexity 413 times, the most and the least.
+
+Application 14994525 starts from ``connecting a common bit line to multiple NAND strings'' and, at iteration 100, reads ``connecting a common line to multiple strings,'' with $\Delta U = +0.138$, a rubric change of $-1$, and a PatentScore change of $-0.44$. Application 14904446 gains 0.026 in utility while the rubric falls by two points and PatentScore by 0.80, and the saved final text has no preamble.
+
+The compliance check runs 1{,}000 times, marks 591 claims noncompliant, and applies 153 repairs, with a mean $\Delta U$ of $-0.020$ on those repairs. In 19 of 30 ablation patents the iteration-40 claim matches the run with compliance off. Until a repair changes the prompt, the cache returns the same edit.
+
+This is consistent with the loop raising the score it controls while the independent scores do not rise. It does not prove that quality fell. Similarity to the granted claim does fall, and mean length goes from 84 words to 82.
+
+\section{RQ3: Which Pieces Move the Result}
+
+Every ablation starts from the same one-shot claim and is compared with the iteration-40 prefix of the full run on the same patents ($n = 30$). Table~\ref{tab:rq3} gives the paired differences. Reported utility still uses all six metrics.
+
+\begin{table*}[t]
+\caption{Paired difference against full@40 on the same patents. Brackets are 95\% bootstrap intervals. PatentScore is on 1--5, the rubric on 1--10, and pairwise is the order-swapped preference against the one-shot claim (0.5 is a tie).}
+\label{tab:rq3}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\hline
+Condition & $\Delta U$ & $\Delta$PatentScore & $\Delta$rubric & $\Delta$pairwise \\
+\hline
+Drop $A$ & $-0.016$ [$-0.027$, $-0.006$] & $+0.004$ [$-0.066$, $+0.079$] & $-0.033$ [$-0.167$, $+0.067$] & $-0.100$ [$-0.217$, $+0.017$] \\
+Drop $B$ & $-0.027$ [$-0.040$, $-0.015$] & $+0.095$ [$+0.018$, $+0.177$] & $+0.067$ [$-0.233$, $+0.333$] & $+0.117$ [$-0.033$, $+0.267$] \\
+Drop $D$ & $-0.032$ [$-0.047$, $-0.019$] & $+0.005$ [$-0.092$, $+0.099$] & $0.000$ [$-0.200$, $+0.200$] & $-0.050$ [$-0.200$, $+0.117$] \\
+Drop $F$ & $-0.005$ [$-0.013$, $+0.003$] & $+0.053$ [$-0.054$, $+0.136$] & $+0.100$ [$-0.067$, $+0.300$] & $-0.050$ [$-0.183$, $+0.083$] \\
+Drop $K$ & $-0.037$ [$-0.052$, $-0.024$] & $+0.038$ [$-0.032$, $+0.108$] & $+0.033$ [$-0.200$, $+0.267$] & $-0.050$ [$-0.183$, $+0.067$] \\
+Drop $N$ & $-0.001$ [$-0.010$, $+0.009$] & $-0.059$ [$-0.137$, $+0.018$] & $+0.100$ [$-0.067$, $+0.300$] & $+0.033$ [$-0.083$, $+0.150$] \\
+No compliance & $-0.003$ [$-0.010$, $+0.003$] & $+0.001$ [$-0.100$, $+0.082$] & $+0.033$ [$-0.233$, $+0.267$] & $+0.067$ [$-0.033$, $+0.183$] \\
+Random priority & $-0.005$ [$-0.014$, $+0.003$] & $0.000$ [$-0.064$, $+0.063$] & $-0.100$ [$-0.500$, $+0.233$] & $+0.033$ [$-0.100$, $+0.167$] \\
+Round-robin & $-0.010$ [$-0.021$, $-0.001$] & $+0.016$ [$-0.072$, $+0.107$] & $-0.067$ [$-0.333$, $+0.200$] & $-0.017$ [$-0.150$, $+0.117$] \\
+Self-Refine & $-0.119$ [$-0.149$, $-0.092$] & $+0.050$ [$-0.029$, $+0.132$] & $0.000$ [$-0.233$, $+0.233$] & $+0.050$ [$-0.067$, $+0.183$] \\
+One-shot draft & $-0.085$ [$-0.108$, $-0.067$] & $+0.040$ [$-0.036$, $+0.117$] & $+0.067$ [$-0.133$, $+0.300$] & $-0.033$ [$-0.150$, $+0.083$] \\
+\hline
+\end{tabular}
+\end{table*}
+
+On utility, the full prefix beats Self-Refine by 0.119 and the one-shot draft by 0.085. Dropping $K$, $D$, $B$, or $A$ lowers $U$ by 0.016 to 0.037. Dropping $N$ or $F$, turning compliance off, and switching to random priority leave $U$ inside an interval around zero. Round-robin is a small decrease, $-0.010$ [$-0.021$, $-0.001$]. Reported $U$ still includes a metric the run was told to ignore. Self-Refine never sees the scores and keeps every edit: 44 of 50 use all eight rounds, and the model stops the other six after 0, 1, or 5 rounds (3, 2, and 1). It reaches a lower $U$, with PatentScore, rubric, and pairwise intervals that cover zero.
+
+Two of 44 paired intervals on the independent measures exclude zero, on shared patents. Dropping breadth raises PatentScore by 0.095 [0.018, 0.177], and those claims are longer: 102 words against 80 for the full prefix at the same budget. Dropping abstraction risk raises the definiteness score by 0.037 [0.006, 0.071]. No rubric or pairwise interval excludes zero.
+
+The granted claims are the external reference the loop is not shown. On all 50 patents they score $U = 0.729$ [0.696, 0.759], PatentScore 3.235 [3.135, 3.333], and rubric 7.220 [6.960, 7.460], against 0.856, 3.382, and 7.120 for the iteration-100 claims and 0.768, 3.398, and 7.200 for the one-shot drafts. The pairwise judge prefers the granted claim to the one-shot draft, 0.620 [0.530, 0.710], against 0.510 [0.430, 0.590] for the iteration-100 claim. Both $U$ and PatentScore rank the generated text above the granted claim. The preference judge ranks the granted claim above the draft the optimizer started from. Those three orderings disagree. Given Table~\ref{tab:valid}, we do not promote any of the three to a measure of legal quality. The disagreement itself is the observation: the scalar scores and the preference are not interchangeable.
+
+\section{RQ4: What a Point of Utility Costs}
+
+Early stopping is computed after the fact on the 50 fixed traces. At $\varepsilon = 0.005$ and patience 10, the mean stopping iteration is 17.9 [16.2, 19.6], and the median is 17 (Fig.~\ref{fig:cost}). Up to that point the run has used 29{,}135 tokens and 21.1 calls, against 164{,}248 tokens and 120 calls for the full 100 iterations, 5.6 times the tokens. The stopping rule captures 0.583 [0.214, 0.803] of each patent's own final gain. Utility per thousand tokens is 0.0022 up to the stop, 0.0005 over the whole run, and 0.0001 on the tail.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{rq4_curve.png}
+\caption{Mean utility on the 50 full runs. The band is the interquartile range across patents. The dashed line is the median iteration at which the default stopping rule would have fired. The run continued to iteration 100.}
+\label{fig:cost}
+\end{figure}
+
+Two summaries of ``how much of the gain is already in'' disagree in a way that matters. The mean curve has risen 0.072 of its final 0.088 by iteration 20. The mean of each patent's own fraction of its own final gain, at that patent's stopping iteration, is 0.58 [0.21, 0.80]. The ratio is unstable for patents whose total gain is a few hundredths. Patience, not $\varepsilon$, sets the stop. At $\varepsilon = 0.005$, patience 5, 10, and 20 stop at iterations 9.7, 17.9, and 32.7 and retain mean fractions 0.46, 0.58, and 0.87. Across $\varepsilon$ from 0.001 to 0.02, patience 20 retains 0.86--0.92. The printed analysis table rounds $\varepsilon = 0.0025$ to 0.002; the value in the sensitivity file is 0.0025, and at patience 10 it stops at iteration 19.1 with fraction 0.75.
+
+The tail is where the independent scores move down. From the stopping claim to iteration 100, PatentScore changes by $-0.077$ [$-0.147$, $-0.012$], the rubric by $-0.180$ [$-0.320$, $-0.040$], and similarity to the granted claim by $-0.013$ [$-0.023$, $-0.004$]. The definiteness score is flat, $-0.003$ [$-0.022$, $+0.017$]. The extra 5.6 times the tokens buy a little more $U$ and coincide with lower PatentScore, a lower rubric, and a claim further from the granted text. That statement inherits the limit in Section IV for the two Gemma scores. The similarity result does not.
+
+\section{RQ2: Examiner Outcomes}
+
+RQ2 asks whether the metrics carry information about examination on claims the optimizer never saw. The labels are proxies: PEDANTIC \S112(b) decisions and HUPD accept-or-reject outcomes, not a match to Office Actions. Areas under the curve use the hypothesized direction, so 0.5 is chance and a value above 0.5 is the predicted sign. Odds ratios are per standard deviation from a logistic regression that also contains log claim length.
+
+\subsection{Definiteness}
+
+On 3{,}710 PEDANTIC applications, 1{,}073 with a \S112(b) rejection, word count is the strongest separator (Table~\ref{tab:rq2}). $F$, $N$, and $U$ are available for the 1{,}500 applications on which we built a DKG. The composites sit near chance. After the length control, antecedent errors (OR 1.18, $p = 3 \times 10^{-6}$) and relative terms (OR 1.16, $p = 1 \times 10^{-5}$) keep the sign we hypothesized for them. $K$'s marginal AUC is 0.541 and its length-controlled OR is 0.88 ($p = 0.0025$), so the marginal association is not separate from length. $F$, $N$, $U$, $A$, and $D$ have length-controlled $p$-values from 0.28 to 0.89.
+
+\begin{table}[t]
+\caption{Separation of \S112(b) rejections. AUC is taken in the hypothesized direction. The odds ratio is per standard deviation of the raw score with log length controlled. Word count is the control, so it has no odds ratio.}
+\label{tab:rq2}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccc@{}}
+\hline
+Measure & $n$ & AUC & 95\% interval & OR \\
+\hline
+Words & 3710 & 0.577 & [0.557, 0.598] & -- \\
+Antecedents & 3710 & 0.549 & [0.530, 0.568] & 1.18 \\
+$K$ & 3710 & 0.541 & [0.520, 0.564] & 0.88 \\
+Relative terms & 3710 & 0.535 & [0.522, 0.547] & 1.16 \\
+$U$ & 1500 & 0.536 & [0.502, 0.569] & 1.06 \\
+$F$ & 1500 & 0.521 & [0.489, 0.553] & 0.94 \\
+$D$ & 3710 & 0.504 & [0.484, 0.525] & 1.03 \\
+$A$ & 3710 & 0.503 & [0.483, 0.524] & 1.00 \\
+$N$ & 1500 & 0.487 & [0.454, 0.520] & 1.05 \\
+$B$ & 3710 & 0.441 & [0.420, 0.462] & 1.20 \\
+\hline
+\end{tabular}
+\end{table}
+
+Breadth's marginal AUC is 0.441 [0.420, 0.462], below half in the hypothesized direction. Its Spearman correlation with word count is $-0.934$. With length controlled, the odds ratio is 1.20 ($p = 0.039$). The marginal AUC and the length-controlled odds ratio point in different directions.
+
+\subsection{Abstraction and final rejection}
+
+On 6{,}000 HUPD applications with an accept or a reject decision, abstraction risk separates G06Q business-method applications (mean $A = 0.616$, $n = 51$) from physical technologies (mean $A = 0.143$, $n = 3{,}495$) with AUC 0.965 [0.949, 0.979]. The lexicon lists business terms. Inside the analysis's computing and communication group ($n = 1{,}432$), $A$ against final rejection has AUC 0.537 and a length-controlled odds ratio of 1.17.
+
+On the same 6{,}000 applications, $B$ against final rejection has AUC 0.593 [0.574, 0.611]. On this sample the Spearman correlation of $B$ with word count is $-0.934$.
+
+Taken together, the optimizer's utility is a weak instrument for examination outcomes. Antecedent errors and relative terms, two ingredients of $K$, have a small and stable association with \S112(b). The composites the loop maximizes do not. A higher $U$ is not evidence of a more patentable claim.
+
+\section{Discussion}
+
+\subsection{Is the loop gaming the metric?}
+
+Utility rises early and then crawls. The mean change is largest in $K$ and $D$. One saved trace replaces ``bit line'' and ``NAND string'' with ``line'' and ``string.'' Similarity to the granted claim falls from iteration 5 on, while mean length goes from 84 words to 82. PatentScore and the rubric do not track the expert ratings, so their flat intervals are weak evidence about quality. The pairwise judge prefers the granted claim to the one-shot draft; $U$ and PatentScore prefer the generated text.
+
+The priority rules, the compliance check, and dropping $F$ or $N$ move $U$ by at most a few hundredths. The large gap on $U$ is between the hill climb and Self-Refine, and that gap is absent from PatentScore, the rubric, and the pairwise score.
+
+\subsection{Practical consequences}
+
+Most of the mean utility curve is in place by iteration 20. The mean stop is iteration 17.9 (median 17). The tail uses 5.6 times the tokens and ends lower on PatentScore, the rubric, and similarity to the granted claim. For the two Gemma scores, that comparison has the limit in Section IV.
+
+Of 1{,}000 compliance checks, 591 are marked noncompliant and 153 repairs are applied, at a mean $\Delta U$ of $-0.020$. On 19 of 30 ablation patents the two claims match, because the next edits share a prompt until a repair changes it.
+
+Evaluation, not editing, dominated the job: 58 minutes of optimization against 2 hours 40 minutes of judging. PatentScore spends thirty Gemma calls on each distinct claim. An evaluator that correlates at $r = 0.167$ with experts is an expensive null instrument. A follow-up that wants a quality axis needs a judge whose agreement with attorneys or examiners has been measured on the claims under study, at the sample size of the validation and not of the pilot.
+
+\subsection{Limitations and changes from the plan}
+
+The preliminary report allowed 50--100 patents, an open-weight generator, and a possible GPT-4.1 subset if course credits were approved. We ran 50, used Qwen2.5-7B-Instruct, and did not run GPT-4.1. Team members did not add non-expert ratings. Absolute claim quality is limited by the 7B editor. The question we can answer is whether self-scores and independent scores move together, and on that question a weak editor is still informative: it is able to raise $U$.
+
+Each patent is one trajectory. The intervals do not include run-to-run noise. Ablations use 30 patents, and several of their intervals are wide enough to hide a real difference on the rubric. The two independent intervals that exclude zero share patents with the other 42.
+
+The disclosure is a slice of a specification written after, and in order to support, the claims. Leaving the claims out of the prompt removes the most direct copy path. It does not make the input an independent invention disclosure.
+
+The judge and PatentScore share Gemma. The definiteness classifier and the similarity score are the measures that do not. vLLM batching can make a per-request seed inexact; the response cache is what makes a rerun agree with this one.
+
+The environment differs from the setup notes in ways that do not change models, prompts, seeds, or sampling. vLLM 0.32.0 was required because 0.35 fails on driver 535. The FlashInfer sampler was disabled after its kernel rejected that driver, and vLLM used its PyTorch sampler. The SQLite cache lived on node-local disk after an NFS-backed cache stalled evaluation in the pilot. HUPD was re-extracted after scratch purged the unpacked files; the archive checksum matches the fetch script. The optional paid run remains unrun.
+
+\section{Agent and LLM Use}
+
+Qwen2.5-7B-Instruct drafts and edits claims. Gemma 3 12B scores PatentScore and both judges. Those two models are the method. Separately, Claude Code set up the NOTS environment, wrote the Slurm wrapper that keeps the response cache on node-local disk after NFS-backed SQLite writes stalled evaluation, diagnosed the scratch purge of the HUPD files and the rejected vLLM flag, checked that the job was complete, and summarized the results. Each of those steps was reviewed by the student, who made the design decisions and ran the commands that needed credentials. The same assistant was used to look up background on \S101 and \S112(b) and on related work. Grok drafted this report from the source, the design notes, and the analysis files. Table entries come from those files. Where the markdown summary rounds $\varepsilon = 0.0025$ to 0.002, the sensitivity file is used.
+
+\section{Conclusion}
+
+We built a fully specified reconstruction of a score-guided patent-claim optimizer and ran the four stress tests from our preliminary report on 50 granted method claims. Over 100 iterations mean utility rose by 0.088, and the mean curve is flat by iteration 20. At iteration 100 the intervals for PatentScore, the rubric, and the definiteness score are not above zero. Similarity to the granted claim fell. The mean change is largest in the fall of $K$ and the rise of $D$, while mean length goes from 84 words to 82. The pattern is consistent with metric gaming and is not a proof that quality fell. Drop $N$, drop $F$, random priority, and no compliance have $U$ intervals that include zero, and round-robin is 0.010 lower. Past the recorded stopping point the run uses 5.6 times the tokens (164{,}248 against 29{,}135) and ends lower on PatentScore, the rubric, and similarity. On the proxy examiner labels, the composites sit near chance after a length control; antecedent errors and relative terms keep a small association. PatentScore's correlation with the expert ratings is $r = 0.167$, and the rubric's is $r = 0.004$, so a flat language-model score is weak evidence about quality. The code and the result files are at \url{https://github.com/comp-554-agentic-patent-formulation/code}.
+
+\begin{thebibliography}{99}
+
+\bibitem{sharma}
+S. Sharma, ``Multi-objective patent claim formulation and optimization using agentic generative AI architecture,'' in \emph{Proc. IEEE Conf. Generative AI for Secure Systems (GAISS)}, Austin, TX, USA, Oct. 2026.
+
+\bibitem{pan2024}
+J. Pan, H. He, S. R. Bowman, and S. Feng, ``Spontaneous reward hacking in iterative self-refinement,'' 2024, arXiv:2407.04549.
+
+\bibitem{pan2024b}
+A. Pan, E. Jones, M. Jagadeesan, and J. Steinhardt, ``Feedback loops with language models drive in-context reward hacking,'' in \emph{Proc. 41st Int. Conf. Machine Learning (ICML)}, 2024, arXiv:2402.06627.
+
+\bibitem{yu2026}
+S. Yu, J. Liang, and H. Hu, ``ToC: Tree-of-claims search with multi-agent language models,'' in \emph{Proc. AAAI Conf. Artificial Intelligence}, 2026, arXiv:2511.16972.
+
+\bibitem{kawano2024}
+S. Kawano, H. Nonaka, and K. Yoshino, ``ClaimBrush: A novel framework for automated patent claim refinement based on large language models,'' 2024, arXiv:2410.05575.
+
+\bibitem{jiang2025a}
+L. Jiang, C. Zhang, P. A. Scherz, and S. Goetz, ``Can large language models generate high-quality patent claims?'' in \emph{Findings of the Association for Computational Linguistics: NAACL}, 2025, pp. 1272--1287.
+
+\bibitem{jiang2025b}
+L. Jiang, P. A. Scherz, and S. Goetz, ``Towards better evaluation for generated patent claims,'' in \emph{Proc. 63rd Annu. Meeting Assoc. Comput. Linguistics (ACL)}, 2025, arXiv:2505.11095.
+
+\bibitem{yoo2025}
+Y. Yoo, Q. Xu, and L. Cao, ``PatentScore: Multi-dimensional evaluation of LLM-generated patent claims,'' in \emph{Proc. Conf. Empirical Methods Natural Language Process. (EMNLP)}, Suzhou, China, Nov. 2025, pp. 30727--30746.
+
+\bibitem{suzgun2023}
+M. Suzgun, L. Melas-Kyriazi, S. K. Sarkar, S. D. Kominers, and S. M. Shieber, ``The Harvard USPTO Patent Dataset: A large-scale, well-structured, and multi-purpose corpus of patent applications,'' in \emph{Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks}, 2023, arXiv:2207.04043.
+
+\bibitem{knappich2025}
+V. Knappich, A. Friedrich, A. H\"atty, and S. Razniewski, ``PEDANTIC: A dataset for the automatic examination of definiteness in patent claims,'' in \emph{PatentSemTech Workshop at SIGIR}, 2025, arXiv:2505.21342.
+
+\bibitem{marco2019}
+A. C. Marco, J. D. Sarnoff, and C. A. W. deGrazia, ``Patent claims and patent scope,'' \emph{Research Policy}, vol. 48, no. 9, 2019.
+
+\bibitem{uspto2019}
+U.S. Patent and Trademark Office, ``2019 revised patent subject matter eligibility guidance,'' \emph{Fed. Regist.}, vol. 84, p. 50, Jan. 7, 2019.
+
+\bibitem{zhang2020}
+T. Zhang, V. Kishore, F. Wu, K. Q. Weinberger, and Y. Artzi, ``BERTScore: Evaluating text generation with BERT,'' in \emph{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2020.
+
+\bibitem{langgraph}
+LangChain, ``LangGraph,'' 2024. [Online]. Available: https://github.com/langchain-ai/langgraph
+
+\bibitem{madaan2023}
+A. Madaan \emph{et al.}, ``Self-Refine: Iterative refinement with self-feedback,'' in \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2023, arXiv:2303.17651.
+
+\bibitem{kwon2023}
+W. Kwon \emph{et al.}, ``Efficient memory management for large language model serving with PagedAttention,'' in \emph{Proc. ACM SIGOPS 29th Symp. Operating Systems Principles (SOSP)}, Koblenz, Germany, Oct. 2023, arXiv:2309.06180.
+
+\bibitem{qwen2025}
+Qwen Team, ``Qwen2.5 technical report,'' 2025, arXiv:2412.15115.
+
+\bibitem{gemma2025}
+Gemma Team, Google DeepMind, ``Gemma 3 technical report,'' 2025, arXiv:2503.19786.
+
+\end{thebibliography}
+
+\end{document}
